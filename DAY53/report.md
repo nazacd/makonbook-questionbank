@@ -69,3 +69,41 @@ Verdicts: key_correct 83, broken 12, key_wrong 2, ambiguous 1. Adjudicated: 35.
 | **Subagents** | | 16 | **1,310,044** | **$5.10** |
 
 Per question ≈ 13,367 tokens, ≈ $0.052 at API list prices (90/10 input/output split assumed; the main session is not included).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #1 (csv 2661)** (red, invented, medium): The bank's equation image is garbled beyond recovery (no x^2 term, constant -sqrt(5k+9)), so I wrote a quadratic with leading coefficient 5/9 and constant 5k+9 that matches the existing explanation and key, and added 7.2 as an accepted form.
+- **Math M1 #4 (csv 2656)** (yellow, corrected, high): Restored the lost parentheses and commas in f(x), y = f(x) and the two points; choices and key unchanged.
+- **Math M1 #5 (csv 2657)** (red, corrected, invented, high): Choice B (20 and 60) also proved similarity by SAS, so I changed PQ to 30 to break the 1/3 ratio, tidied the stem's math formatting, and rewrote the explanation.
+- **Math M1 #9 (csv 2664)** (yellow, corrected, high): Restored the lost parentheses in the two factored forms; key and accepted forms unchanged.
+- **Math M1 #15 (csv 2670)** (yellow, redrawn, high): The original graph's line had slope near 5.7 and its shading did not follow the line, so I redrew it exactly as the dashed line y = 4x + 1 with the region below it shaded.
+- **Math M1 #19 (csv 2674)** (red, restored, high): Restored the absolute value bars and the coefficient 9 lost in transcription ("97-x+5=95" -> \(9|7-x|+5=95\)), the only reading that gives two solutions and fits the choices, and rewrote the explanation.
+- **Math M1 #20 (csv 2675)** (yellow, corrected, high): Restored the parentheses and exponent lost from choices B, C and D, and set the defining equation on its own display line.
+- **Math M2 #3 (csv 2680)** (yellow, corrected, high): Restored the parentheses lost from the expression, \((3x + 5)(7x - 8)\), which the existing explanation and key already use.
+- **Math M2 #10 (csv 2687)** (yellow, no change, high): No change needed: the solvers were only moderately sure, but the question is clear and key D is right because the angle sum fixes only a + b = 2.
+- **Math M2 #11 (csv 2691)** (red, corrected, low): Fixed spacing ("sunspotsas", "months , x ,"), put the domain in LaTeX and wrote \(y=s(x)\); the missing graph still needs a person. **A person must:** Add the graph of y = s(x) (monthly mean number of sunspots versus months since April 2015, 0 ≤ x ≤ 30) from the original question: it is missing from the bank and there are no original screenshots, so it cannot be redrawn and key D (53) cannot be checked until it is attached.
+- **Math M2 #14 (csv 2702)** (yellow, corrected, high): Restored the lost pi in "\(br\)" to \(b\pi\) (r was undefined) and removed the stray space before the comma.
+- **Math M2 #15 (csv 2703)** (red, restored, corrected, high): Restored the missing question line and the + sign lost as × in the second inequality (only +8 makes key D work), and added parentheses to the ordered-pair choices.
+- **Math M2 #16 (csv 2704)** (red, corrected, high): Set the accepted answers to 580.6 per the key_wrong verdict (the bank used 8 instead of 128 for the base area), rewrote the explanation, wrote l as \(\ell\) to match the figure, and removed stray spaces before commas.
+- **Math M2 #17 (csv 2705)** (red, invented, medium): The linear equation has one solution, so "the sum of the solutions" made no sense; rewrote the question line to ask for the solution, which keeps the key 35/38, and added its decimal grid-in forms. **A person must:** Check the original: the equation was likely \(|6x + 3| = 73\) asking for the sum of the solutions (answer \(-1\)); if so, restore that stem and set the key to -1 instead of this fix.
+- **Math M2 #18 (csv 2706)** (red, restored, invented, high): Restored the missing question line (no-solution value of c, the reading the key fits) and replaced duplicate choice D with the new distractor \(-\frac{2}{5}\).
+- **Math M2 #19 (csv 2707)** (yellow, corrected, high): Restored the lost function-notation parentheses, f(x) and f(a) + 1, and removed the explanation's note about the missing parentheses.
+- **Math M2 #20 (csv 2708)** (red, corrected, high): Rebuilt the garbled choices (704.2, 1.002, exponents), wrote B(x) and x as math, removed the doubled "an" and the spaces before commas.
+- **Math M2 #21 (csv 2709)** (yellow, corrected, high): Restored the parentheses around all points and wrote the line name t as math.
+- **R&W M1 #5 (csv 2945)** (red, restored, high): Restored the missing underline on the first sentence, which the stem refers to and the bank explanation identifies.
+- **R&W M1 #6 (csv 2946)** (red, restored, high): Restored the missing underline on the 3D-glasses comparison, which the stem refers to and the bank explanation identifies.
+- **R&W M1 #7 (csv 2947)** (red, no change, high): No change needed: the question we hold already has key C, the key the review confirmed, and the passage, stem and choices match the original screenshot.
+- **R&W M1 #15 (csv 2955)** (yellow, no change, high): No change needed: the solver was only moderately sure, but the text is clean and key C is the only logical completion.
+- **R&W M1 #22 (csv 3014)** (yellow, no change, high): No change needed: the stray quotation marks the review noted are not present in the text we hold, and key C is correct.
+- **R&W M1 #23 (csv 3015)** (yellow, corrected, high): Added the missing period after "bird watchers" so the blank starts a new sentence, as the transition choices require; the stray quotation marks the review noted are not in our text.
+- **R&W M2 #3 (csv 3022)** (yellow, no change, high): No change needed: the solver was only moderately sure, but the text is clean and key C is the only precise word.
+- **R&W M2 #4 (csv 3023)** (red, restored, high): Restored the missing blank and the colon that the transcription had replaced with dashes, so the sentence has a slot for the main verb.
+- **R&W M2 #5 (csv 3024)** (red, restored, high): Restored the underline on the clause the stem asks about, identified by the bank explanation and the passage structure.
+- **R&W M2 #10 (csv 3029)** (yellow, corrected, high): Fixed typos in choice B ("Philip I's" to "Philip II's", "builds or" to "builds on") and hyphenated "short-term" in the passage.
+- **R&W M2 #12 (csv 3031)** (yellow, no change, high): No change needed: the passage is complete and clear, and key A is the only choice consistent with the contrast that shielded CLPs still declined while exposed direct transmitters stayed stable.
+- **R&W M2 #20 (csv 3039)** (yellow, invented, medium): Replaced distractor C ("shade, though"), which could be read as a grammatical "though"-subordinate clause and so gave a second defensible answer, with "shade though,", a clear comma splice; updated the explanation.
+- **R&W M2 #25 (csv 3044)** (red, invented, restored, medium): Wrote the missing notes from the facts used in the four choices and restored the cut-off opening article in choice B. **A person must:** The bank's original notes are missing and no screenshot was supplied; the notes were rebuilt from the facts in the choices. If the original notes can be found, compare them with this version.
+- **R&W M2 #26 (csv 3045)** (red, invented, medium): Wrote the missing notes and replaced distractor A (flat terrain, which also read as an advantage) with a fact about the site's name, so D is the only choice that explains an advantage. **A person must:** The attached image belongs to the Kepler question (m2-27), and the real Antelope House notes are missing; the notes were rebuilt from the choices. If the original notes can be found, compare them with this version, and remove the wrong image from this question.
+- **R&W M2 #27 (csv 3046)** (yellow, no change, high): No change needed: the notes match the screenshot word for word, and key D is correct; the solver was only moderately sure.
