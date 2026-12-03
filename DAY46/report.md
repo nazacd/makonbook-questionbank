@@ -58,3 +58,26 @@ Verdicts: key_correct 91, broken 4, key_wrong 2, ambiguous 1. Adjudicated: 23.
 | **Subagents** | | 43 | **3,416,402** | **$12.33** |
 
 Per question ≈ 34,861 tokens, ≈ $0.126 at API list prices (90/10 input/output split assumed; the main session is not included).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #22 (csv 2220)** (yellow, no change, high): No change needed: the stem matches the screenshot word for word (the crop only clips 'fence,' and 'he', which the transcription already has right), and the key 420 is correct.
+- **Math M2 #13 (csv 2233)** (red, invented, high): The figure (line k through (-2, 2) and (2, -3)) and the point (19, 23) give a y-intercept of 39/5, which no choice offered, so keyed choice A was changed from -39/4 to 39/5 and the explanation rewritten.
+- **Math M2 #22 (csv 2243)** (yellow, no change, high): No change needed: the stem matches the screenshot, and the key 60000 is right; the dissenting solver forgot to convert the ratio 600 to a percent.
+- **R&W M1 #3 (csv 2540)** (red, corrected, high): The bank keyed C "grudgingly"; per the key_wrong verdict the key is now A "unfailingly", and the explanation is rewritten for key A.
+- **R&W M1 #16 (csv 2552)** (yellow, no change, high): No change needed: the passage and choices are clear, and the key A is right because list items that contain commas must be separated by semicolons, matching '; and inlaid enamel accents'.
+- **R&W M1 #21 (csv 2557)** (yellow, no change, high): No change: one solver disagreed, but the question is clear and key D is right, since A, B and C each leave a comma splice or run-on before "the book celebrates."
+- **R&W M1 #24 (csv 2560)** (red, restored, corrected, high): Replaced the stray stem about Kenorland (from another question) with the goal the notes and explanation imply, added the missing period to choice C, and italicized the book title in A and D as in the notes.
+- **R&W M2 #2 (csv 2574)** (yellow, no change, high): No change: the solver was only moderately sure, but "may seem ______, but ... risks disregarding" clearly needs a word meaning convincing, and only "irrefutable" fits.
+- **R&W M2 #8 (csv 2580)** (red, no change, high): No change: the review's fix (key D) is already the key in our version, and the explanation already argues for D.
+- **R&W M2 #9 (csv 2581)** (yellow, corrected, high): Added the missing final periods to choices A and B so all four choices match.
+- **R&W M2 #10 (csv 2582)** (red, restored, invented, medium): Restored a plausible ending for the cut-off passage (a claim about the model matching some participants' ratings better for one style, then "For example, ______") and rewrote the choices so they describe the graph's correlations, since the old choices spoke of P4's ratings, which the graph does not show. **A person must:** The original passage is cut off in the bank's image; the ending of the passage and all four choices were rewritten to fit the graph. If the official full text is available, compare and replace.
+- **R&W M2 #12 (csv 2584)** (yellow, no change, high): No change needed: the text is complete and clear, and key C is the only choice that follows from CLPs declining despite their shielded transmission.
+- **R&W M2 #14 (csv 2586)** (yellow, no change, high): No change needed: the solvers disagreed, but the question is clear and key A is correct.
+- **R&W M2 #17 (csv 2589)** (yellow, no change, high): No change needed: the question is clear and key D is correct.
+- **R&W M2 #18 (csv 2590)** (yellow, no change, high): No change needed: the question is clear and key D is correct.
+- **R&W M2 #19 (csv 2591)** (yellow, no change, high): No change needed: the question is clear and key D is right, since "quindoxin and isobutylene" is a restrictive appositive and no comma may separate the subject from "have"; the flag was only a medium-confidence solver.
+- **R&W M2 #24 (csv 2596)** (red, invented, medium): Rewrote the first sentence as an expectation that the next sentence contradicts, because in the original the second sentence was an example supporting the first, so the keyed "However" did not fit and no choice clearly did.
+- **R&W M2 #25 (csv 2597)** (red, corrected, high): Changed the semicolon after "feldspar" to a comma (the likely original), since with the semicolon the keyed C was ungrammatical and A and B both worked; also rewrote the explanation, which argued for A.
