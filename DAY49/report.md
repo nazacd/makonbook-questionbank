@@ -57,3 +57,25 @@ Verdicts: key_correct 90, key_wrong 6, broken 2. Adjudicated: 24.
 | **Subagents** | | 14 | **1,165,483** | **$4.25** |
 
 Per question ≈ 11,892 tokens, ≈ $0.043 at API list prices (90/10 input/output split assumed; the main session is not included).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #2 (csv 2058)** (yellow, redrawn, high): The question is correct as written (r and s are vertical angles); I only redrew the figure because the original screenshot also contains the note and the question text, which the stem repeats below it.
+- **Math M1 #16 (csv 2651)** (red, restored, high): Restored the cut-off end of the stem as "undefined?", the only completion consistent with the key A (x = 4), and removed the explanation's guess about the truncation.
+- **Math M1 #22 (csv 2077)** (yellow, corrected, restored, high): Restored the missing question line, fixed the dropped "T" in choice A, the missing period in C and the stray spaces before commas in D, and set the district data as a list with spaces and commas.
+- **Math M2 #8 (csv 2085)** (red, invented, medium): No choice fit the plotted data (all slopes were -1 or -0.1, while the points fall about 10 per unit), so I changed choice D to y = 90 - 10x, as the review proposed; the figure is clear and kept.
+- **Math M2 #11 (csv 2088)** (red, corrected, high): Replaced the bank answer 24, which lies in the 15 to 24 interval and cannot be the median, with accepted answers 25 through 34 (30 listed first as the key) and rewrote the explanation; the table matches the original screenshot.
+- **Math M2 #14 (csv 2091)** (red, corrected, high): The bank's key D was wrong: the expression, I and II all simplify to x^(11/3)y^(2/3)/5, so the key is C; the text matches the screenshot and the explanation already shows C.
+- **R&W M1 #18 (csv 2711)** (yellow, no change, high): No change needed: one solver picked the comma, but 'it boils at around 202°F' and 'As ... López-Alt points out, lower boiling points ... can wreak all sorts of havoc' are independent clauses, so the key D is right and the question is clear.
+- **R&W M1 #22 (csv 2715)** (yellow, no change, high): No change needed: the solvers were only moderately sure, but 'There' clearly refers back to the park in France and no other transition fits, so the key C is right.
+- **R&W M1 #27 (csv 2720)** (red, corrected, high): The bank's key A was wrong because it pairs a dockless disadvantage with docked advantages; C is the only choice comparing a disadvantage of each, and the text matches the screenshot.
+- **R&W M2 #7 (csv 2727)** (yellow, no change, high): No change needed: the text matches the screenshot, and both authors say the current focus limits the picture of modernist fiction, so the key B is right.
+- **R&W M2 #9 (csv 2729)** (red, corrected, high): Set the key to D: the bank key B misstates the July male wing size (the table, which matches the screenshot, shows 2.02 mm, not 2.31 mm); the existing explanation already supports D; wrote the explanation for the new key into changes.
+- **R&W M2 #10 (csv 2730)** (yellow, corrected, high): Only made choice A's quotation marks match the other choices; the question is clear and key B is right.
+- **R&W M2 #13 (csv 2733)** (yellow, corrected, high): Fixed the ungrammatical sentence ("The family has many words in the Mayan languages ... are" to "Many words in the Mayan languages ... are"), removed the stray quotation marks around the passage, and lowercased the choices that complete the sentence.
+- **R&W M2 #16 (csv 2736)** (red, corrected, high): Set the key to C (a single comma before the essential title is an error), removed the stray quotation marks around the passage, italicized the exhibition title, and made the blank six underscores; wrote the explanation for the new key into changes.
+- **R&W M2 #19 (csv 2739)** (yellow, no change, high): No change needed: one solver disagreed, but the question is clear and key B is right, as the existing explanation shows.
+- **R&W M2 #20 (csv 2740)** (yellow, no change, high): No change needed: one solver disagreed, but the question is clear and key B is the only choice that avoids a comma splice.
+- **R&W M2 #27 (csv 2748)** (red, restored, high): Restored the missing opening word "A" in choice A; the key is already D, which the review confirmed, and the notes match the original screenshot.
