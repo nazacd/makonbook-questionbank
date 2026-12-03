@@ -59,3 +59,23 @@ Verdicts: key_correct 92, broken 3, key_wrong 3. Adjudicated: 24.
 | **Subagents** | | 43 | **3,398,311** | **$12.31** |
 
 Per question ≈ 34,676 tokens, ≈ $0.126 at API list prices (90/10 input/output split assumed; the main session is not included).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #22 (csv 2033)** (yellow, no change, high): No change needed: the stem and all four choices match the original screenshots, and key D is correct.
+- **Math M2 #11 (csv 2044)** (yellow, no change, high): No change needed: the solver was unsure, but the histogram is readable (3, 6, 2, 1, 2 salmon), the text matches the original, and key B is correct.
+- **Math M2 #15 (csv 2056)** (red, invented, medium): The first inequality was garbled ("y <- 5x-21") and as printed no table satisfies the system; rewrote it as y < -5x + 21 (one sign changed), which D satisfies, and tidied the spacing of both inequalities. **A person must:** If the original source is available, confirm the first inequality: the bank's "y <- 5x-21" is garbled and was reconstructed as y < -5x + 21.
+- **R&W M1 #19 (csv 2621)** (yellow, no change, high): No change needed: the solver was unsure, but the sentence is clear and key B (a comma before the absolute phrase) is the only standard choice; the explanation already labels the phrase correctly.
+- **R&W M1 #21 (csv 2627)** (red, corrected, high): Changed the key from C to A per the key_wrong verdict ("consist" is the main verb, so the blank needs the participle "classified") and wrote a new explanation for the new key.
+- **R&W M1 #23 (csv 2629)** (red, corrected, high): The key is already A (Moreover), matching the review's key_wrong fix, and the explanation already supports A; I only added the trailing commas the transitions need before "he stamped," as on the SAT.
+- **R&W M1 #24 (csv 2630)** (yellow, restored, high): Restored the missing opening word "A" in choice A; the notes match the original screenshot and the key is right.
+- **R&W M1 #25 (csv 2631)** (yellow, restored, high): Restored the missing opening word "A" in choice A; the notes match the original screenshot and the key is right.
+- **R&W M2 #1 (csv 2634)** (yellow, no change, high): No change needed: a solver was only moderately confident, but the question is clear and "popular" is the only word that fits "Nonetheless" and the "fifth most commonly used password" example.
+- **R&W M2 #7 (csv 2649)** (red, restored, high): Restored the cropped last words of Text 2 ("modernist era."), whose tops are visible in the screenshot, so the sentence is complete; the key B is unaffected.
+- **R&W M2 #12 (csv 2655)** (red, restored, corrected, high): Restored the missing word "among" before the blank, set the key to A (its), since the collection belongs to the singular museum, and rewrote the explanation for the new text and key.
+- **R&W M2 #16 (csv 2660)** (red, corrected, high): Removed the stray closing quote, period and capital "In" after the blank (a transcription slip that let the passage end the sentence itself) and rewrote the explanation, which had answered C.
+- **R&W M2 #19 (csv 2664)** (yellow, no change, medium): No change: one solver chose B, but the question is clear and key A is right, and the existing explanation already addresses B.
+- **R&W M2 #20 (csv 2666)** (yellow, no change, medium): No change: both solvers disagreed with the key, but the question is grammatical as written, key C is the only choice without a comma splice, and the explanation is correct.
+- **R&W M2 #27 (csv 2677)** (red, restored, high): Restored the missing opening "A" in choice B; the stored key is already A (the review's key_wrong refers to the bank's D), and the notes match the original screenshot.
