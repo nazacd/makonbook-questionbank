@@ -69,3 +69,34 @@ Per question ≈ 36,213 tokens, ≈ $0.136 at API list prices (90/10 input/outpu
 - transcribe english-m1-c needed 2 re-runs (empty stems on english-m1-19 and english-m1-20).
 - explain english-m1-b re-run once: english-m1-16 has choices that cannot fill the blank (flagged by the explainer as a blocking missing_info issue).
 - english-m1-15 has identical choices A and B (bank data issue).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #7 (csv 1974)** (yellow, restored, high): Restored the missing opening words "For the" at the start of the stem.
+- **Math M1 #16 (csv 1983)** (yellow, redrawn, high): Redrew the figure, which in the bank is a moire-striped photo of a screen, as a clean diagram with the same lines, labels and angle positions; the text and key are unchanged.
+- **Math M2 #14 (csv 2003)** (red, invented, medium): The printed relation CV = PR matches no choice; rewrote it as CV = sqrt(PR) (the most likely lost square root), which makes D the only correct choice, and rewrote the explanation.
+- **Math M2 #18 (csv 2007)** (yellow, corrected, high): Replaced the off-format note "k?(3.d.p)" with a plain rounding instruction; key and accepted answers are unchanged.
+- **Math M2 #20 (csv 2009)** (yellow, no change, high): Fine as is: the text matches the original screenshot and key C is correct; the dissenting solver forgot to subtract the original 100%.
+- **R&W M1 #1 (csv 2500)** (yellow, corrected, restored, high): Fixed the misspelling "succesfull" in choice A and restored the standard words-in-context question line, which was blank.
+- **R&W M1 #2 (csv 2501)** (yellow, restored, high): Restored the standard words-in-context question line, which was blank; the passage matches the original.
+- **R&W M1 #3 (csv 2502)** (yellow, restored, high): Restored the standard words-in-context question line, which was blank; the passage matches the original.
+- **R&W M1 #4 (csv 2503)** (yellow, restored, high): Restored the standard words-in-context question line, which was blank; the passage matches the original.
+- **R&W M1 #9 (csv 2508)** (red, no change, high): No change needed: the screenshot is only cropped at line ends, and our text already reads "translated by" and "visible" correctly, with the stem, choices and key matching the original.
+- **R&W M1 #15 (csv 2514)** (red, invented, restored, high): Choice B duplicated A word for word and the original B cannot be recovered, so I wrote a new distractor that reverses the passage's logic; I also added the missing question line.
+- **R&W M1 #16 (csv 2515)** (red, invented, restored, medium): The choices were verb forms copied from english-m1-17 and could not fill the noun slot, so I wrote a punctuation set (restrictive appositive) around the evident missing word "photograph" with key A kept, and added the missing question line.
+- **R&W M1 #17 (csv 2516)** (yellow, restored, high): Added the missing question line; the passage and choices match the original and key B is right.
+- **R&W M1 #18 (csv 2517)** (yellow, restored, high): Added the missing question line; the passage and choices match the original and key A is right.
+- **R&W M1 #19 (csv 2518)** (yellow, restored, high): Added the missing question line; the passage and choices match the original and key D is right.
+- **R&W M1 #20 (csv 2519)** (yellow, restored, high): Restored the missing standard Standard English conventions question line; the passage matches the screenshot and the key and explanation are already right.
+- **R&W M2 #1 (csv 2527)** (yellow, no change, high): No change needed: the passage matches the screenshot, the stem and choices are clear, and the key D is the only word supported by the "monkey" example of a commonly used password.
+- **R&W M2 #6 (csv 2532)** (yellow, no change, high): No change needed: both texts match the screenshot, and the solver's uncertainty does not reflect a problem, since only A states the shared view that scholarship's current focus is too narrow.
+- **R&W M2 #11 (csv 2537)** (red, invented, medium): The bank paired the IGF-1 passage shown in the screenshot with the stem and choices of a different question (dogs hearing languages); kept the passage and wrote a matching stem and four new choices with A as the key.
+- **R&W M2 #12 (csv 2564)** (red, corrected, high): Changed the key from A to B per the review (the graph shows Kalmarinjärvi falling from about 198 to about 152 days), fixed the spelling "Kalmariinjärvi" to match the graph legend, and wrote the explanation for key B.
+- **R&W M2 #14 (csv 2566)** (yellow, corrected, high): Restored the dropped article "a" at the start of choices A and C so they complete "posit that ______" grammatically.
+- **R&W M2 #19 (csv 2571)** (yellow, no change, high): No change needed: the text matches the original screenshot, the choices are clean, and key A is the only correct punctuation.
+- **R&W M2 #20 (csv 2572)** (yellow, no change, high): No change needed: the text matches the original, and key C is correct; the solver who chose B missed that B leaves a comma splice before "deposits ... lend".
+- **R&W M2 #22 (csv 2612)** (red, restored, high): Restored the missing Duchamp passage, which the bank's own explanation quotes in full; the screenshot shows only the stem and choices.
+- **R&W M2 #23 (csv 2613)** (red, corrected, high): Changed the key from A to D per the review's key_wrong verdict, added the missing period to choice A, and wrote a new explanation for key D.
+- **R&W M2 #27 (csv 2626)** (red, corrected, restored, high): Set the key to C (A contradicts the notes by saying populated districts are overrepresented), restored the missing opening article "A" in choice D, and wrote a new explanation for the changed key.
