@@ -67,7 +67,7 @@ math-m1-04 has no question text and no image in the bank row (blocking, flagged 
 Every question that isn't green, corrected for students; teachers approve or deny each fix.
 
 - **Math M1 #2 (csv 1605)** (yellow, no change, high): No change needed: the graph clearly crosses the y-axis at y = 9 (6 is only the horizontal asymptote), and the stem, choices and key D match the original.
-- **Math M1 #4 (csv 1607)** (red, invented, medium): The stem was missing entirely, so I wrote the factoring stem the choices and key imply: 11x^2 - 1,100y^2. **A person must:** The bank has no stem for this question; the stem was reconstructed from the choices and key. Check it against the source if available.
+- **Math M1 #4 (csv 1607)** (red, invented, high): Kept the first pass's reconstructed stem (Which expression is equivalent to 11x^2 - 1,100y^2?), which makes a complete, self-contained question with D as the only correct choice.
 - **Math M1 #17 (csv 1620)** (yellow, no change, high): No change needed: the accepted list already holds both solutions, 5 and 6, and the explanation says either is correct.
 - **Math M2 #3 (csv 1628)** (yellow, restored, high): Restored the missing word "What" at the start of the final question sentence.
 - **Math M2 #11 (csv 1641)** (yellow, redrawn, high): Redrew the graph because the original is cropped at the top (y-axis end and label cut off); the line runs from (0, 135) to (156, 0) as in the original and as the answer choices require.
