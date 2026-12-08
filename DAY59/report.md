@@ -51,3 +51,25 @@ Not logged.
 ## Notes from the session
 
 SVG question images unreadable by tooling; affected questions replaced in fix step.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #17 (csv 2616)** (yellow, corrected, high): Repaired the garbled equation in the stem to \(10x+26{,}255=26{,}956\) and set x in math format.
+- **Math M1 #19 (csv 2620)** (yellow, corrected, high): Fixed the stray variable p in choice A to y.
+- **Math M2 #2 (csv 2631)** (red, corrected, high): Set the key to A (the bank's D is wrong: X's mean is greater and the medians are equal), wrote a matching explanation, and tidied the data-set formatting.
+- **Math M2 #7 (csv 2646)** (yellow, invented, high): Changed the inequality from 4x + 5y < 9 to 4x + 4y < 8 so its boundary passes exactly through (2, 0) and (0, 2) as drawn in the choice graphs, and rewrote the explanation.
+- **Math M2 #9 (csv 2643)** (yellow, corrected, high): Fixed the OCR error 8IT/13 to 8π/13 in the stem, wrote π as \pi in choices C and D, and dropped the explanation's note about the typo.
+- **Math M2 #11 (csv 2645)** (yellow, restored, corrected, high): Restored the missing \(x\) in "The ratio \(x\) to \(y\)", removed the stray space before the comma, and dropped the explanation's remark about the missing letter.
+- **Math M2 #13 (csv 2649)** (yellow, corrected, high): Corrected the decimal comma in 1,40 to 1.40 and braced the exponent; removed the explanation's note about reading the base.
+- **Math M2 #18 (csv 2634)** (red, corrected, invented, high): Fixed the typo POR to PQR and changed choice B's PQ from 90 to 60 so it no longer proves similarity by SAS, leaving C as the only correct answer.
+- **Math M2 #19 (csv 2633)** (yellow, restored, corrected, high): Restored the minus sign missing in the second factor (x - sqrt(4k+9)), removed stray spacing, and capitalized "What".
+- **R&W M1 #4 (csv 3346)** (yellow, no change, high): No change needed: the solver was only moderately sure, but the text is complete and untrained participants easily following a complex beat clearly points to an instinctive ability.
+- **R&W M1 #9 (csv 3351)** (yellow, corrected, high): Replaced the hyphens around 'mostly from beach cobbles' with em dashes; the question and key are otherwise sound.
+- **R&W M1 #19 (csv 3361)** (red, corrected, high): Removed the stray comma after the blank (placing the blank after the italic title fragment) and capitalized the stem so each choice reads cleanly in the sentence.
+- **R&W M2 #4 (csv 3374)** (yellow, no change, high): No change needed: the solver was unsure, but the passage is complete and the key is right.
+- **R&W M2 #14 (csv 3384)** (yellow, no change, high): No change needed: the question is clear, complete, and the key is correct.
+- **R&W M2 #16 (csv 3386)** (yellow, corrected, high): Replaced the hyphens around the 'including ... Mexico' aside with em dashes; the question and key are otherwise sound.
+- **R&W M2 #25 (csv 3395)** (yellow, no change, high): No change needed: the solver was only moderately confident, but the passage, choices and key are clear and complete, and only B fits the logic.
+- **R&W M2 #27 (csv 3397)** (yellow, corrected, high): Restored the em dashes around "as Stoecker et al. note" in choice A, which had a missing opening dash and a hyphen in place of the closing one.
