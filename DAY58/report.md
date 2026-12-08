@@ -55,3 +55,24 @@ Not logged.
 ## Notes from the session
 
 SVG question images unreadable by tooling; affected questions replaced in fix step.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #2 (csv 2912)** (red, invented, redrawn, high): The figure was missing and unrecoverable, so I wrote a new parallel-lines question with a drawn figure (same-side interior angles, 61 and x), keeping 119 as key C.
+- **Math M1 #4 (csv 2914)** (red, invented, redrawn, high): The scatterplot was missing, so I drew a new one whose line of best fit is y = 40x + 190, which keeps the original choices and key D correct.
+- **Math M1 #5 (csv 2915)** (red, invented, redrawn, high): The graph was missing, so I drew a new graph of f with y-intercept 15 (gridlines every 5 dollars), keeping the stem and key 15.
+- **Math M1 #9 (csv 2919)** (red, invented, redrawn, high): The graph was missing, so I drew the polynomial f(x) = -(x+2)(x-3)(x-7)/14, which has a zero at x = 7 and makes the distractors -3 = f(0) and 2 = f(5), keeping key C.
+- **Math M1 #13 (csv 2923)** (red, invented, redrawn, high): The triangle figure was missing, so I drew a right triangle (right angle at L, angle y at K, hypotenuse JK = 32) and stated it in the stem, which makes key 31 certain.
+- **Math M2 #4 (csv 2936)** (red, invented, high): The four answer tables were missing, so I wrote four new three-row tables (as pipe tables) where only table C satisfies both inequalities, keeping the stem and key C.
+- **Math M2 #10 (csv 2942)** (red, invented, high): The four frequency tables were missing, so I wrote four new tables (values 2, 4, 6, 8, each with total frequency 10) whose means are 4, 6, 5 and 5.4, keeping key B.
+- **R&W M1 #8 (csv 3649)** (yellow, corrected, high): The question is complete and key A is right; I only italicized the titles *Stalingrad*, *Life and Fate* and *Harper’s Magazine* as the SAT prints them.
+- **R&W M1 #12 (csv 3653)** (red, invented, high): The table image was unreadable and the named study's data could not be recovered (choices A and D even disagreed on Ireland's count), so I replaced it with a new command-of-evidence question about a generic study with a pipe table.
+- **R&W M1 #14 (csv 3655)** (red, invented, high): The table image was unreadable and the named study's data could not be recovered, so I replaced it with a new command-of-evidence question about a generic hummingbird study with a pipe table and the same complete-the-statement format.
+- **R&W M1 #22 (csv 3663)** (yellow, no change, high): No change needed: one solver was unsure, but the question is clear and B is right, since memorizing the charts is a further distinctive feature rather than a contrast.
+- **R&W M2 #8 (csv 3676)** (yellow, no change, high): No change needed: the question is complete and C is the only statement both authors would accept.
+- **R&W M2 #11 (csv 3679)** (red, restored, medium): Restored the missing table as a pipe table built from the bird, order, and display facts that the four choices state, so the stem's 'data from the table' is on the page.
+- **R&W M2 #15 (csv 3683)** (yellow, no change, high): No change needed: the question is complete and D is the only logical completion.
+- **R&W M2 #19 (csv 3687)** (yellow, no change, high): No change needed: one solver disagreed, but 'the former in... and the latter in...' is a verbless phrase attached to the main clause with a comma, so B is right.
+- **R&W M2 #20 (csv 3688)** (yellow, no change, high): No change needed: the solver was only moderately sure, but the text and choices are complete and B is the only choice that follows Standard English conventions.
