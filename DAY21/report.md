@@ -52,3 +52,26 @@ Not logged.
 ## Notes from the session
 
 english-m1-a transcription was blocked by content filtering in an earlier session; it succeeded on re-run.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M2 #5 (csv 1002)** (red, invented, high): The original (and screenshot) defined x as cups sold, which contradicts every choice; redefined x as hours after opening so key A is correct, and rewrote the explanation.
+- **R&W M1 #1 (csv 1139)** (yellow, corrected, high): Italicized the novel title, hyphenated 19th-century, and added the missing answer line to the explanation; the question and key were already correct.
+- **R&W M1 #3 (csv 1141)** (red, corrected, high): Changed the key from A to D (triggered), since the text says humans caused the decrease, added the missing final period, and set the explanation for key D.
+- **R&W M1 #7 (csv 1145)** (yellow, corrected, high): Added the missing "by" in choice D and rewrote the explanation, which quoted the old choice text.
+- **R&W M1 #11 (csv 1149)** (yellow, no change, medium): Fine as is: the solvers were only moderately sure, but the claim about an intimate understanding of the reader is matched only by A's "your soul and body are laid bare"; the key is right.
+- **R&W M1 #12 (csv 1150)** (yellow, corrected, high): Choice B wrongly said the non-lullaby was sung in Scots; corrected it to the Seri language as in the passage and rewrote the explanation that quoted it.
+- **R&W M1 #19 (csv 1157)** (red, corrected, invented, high): No choice gave the needed semicolon after "2016", so key C was corrected to "App, in 2016; a digital platform,"; the untrue achievements credited to Neil deGrasse Tyson were moved to a fictional communicator, "widely-acclaimed" was corrected, and the explanation rewritten.
+- **R&W M1 #22 (csv 1160)** (yellow, no change, high): Fine as is: compiling and ranking the responses follows from the survey, and the other transitions signal restatement, contrast, or illustration, so B is the only fit.
+- **R&W M1 #25 (csv 1163)** (yellow, corrected, invented, high): Corrected the false note that Eiffel designed both landmarks (he designed the statue's internal framework), adjusted choice A to match, recast C to stress a similarity so B is clearly the only answer, and rewrote the explanation.
+- **R&W M1 #26 (csv 1164)** (yellow, no change, medium): Fine as is: the text matches the screenshot and A, combining egg-laying with the mix of features from several animals, best highlights the platypus's uniqueness among mammals.
+- **R&W M2 #9 (csv 1174)** (yellow, invented, high): Replaced the four fabricated quotations attributed to Joyce with genuine lines from the public-domain 1914 text of "Araby" and tightened the claim to match; key stays A.
+- **R&W M2 #11 (csv 1176)** (yellow, no change, high): Kept as is: the solver was only moderately sure, but the hypothesis chain is clear and only C contradicts the claim that iguana damage ultimately improves baobab health.
+- **R&W M2 #12 (csv 1177)** (yellow, corrected, high): Italicized the scientific species names (formatting only); the question and key are correct.
+- **R&W M2 #17 (csv 1182)** (yellow, corrected, invented, high): Moved "the judges" before the blank so the pronoun has a clear plural antecedent (the original's forward reference let "it" seem possible) and corrected the fact that the 1974 prize was shared by Johnson and Martinson.
+- **R&W M2 #21 (csv 1186)** (yellow, invented, high): Replaced distractor C "reshapes" (also grammatical, making the question ambiguous) with "reshape," a subject-verb agreement error, so B is the only correct choice.
+- **R&W M2 #22 (csv 1187)** (yellow, no change, high): No change needed: the blank already uses six underscores, the key A is right, and the current explanation correctly rules out D.
+- **R&W M2 #26 (csv 1191)** (red, corrected, high): Set the key to A as the review found (the bank's key B only credits Morse) and rewrote the explanation to match.
+- **R&W M2 #27 (csv 1192)** (red, corrected, invented, medium): Key B did not meet the goal and A and C both showed lasting appeal, so the key moves to C (as the bank's explanation already argued), A is revised to drop "still attracts millions of visitors annually" so only C fits, the title is italicized, and the explanation is rewritten.
