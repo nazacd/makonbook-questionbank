@@ -58,3 +58,25 @@ Not logged.
 ## Notes from the session
 
 SVG question images unreadable by tooling; affected questions replaced in fix step.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #2 (csv 2780)** (red, invented, redrawn, high): The figure file could not be opened and could not be recovered, so I drew a new parallel-lines figure with a 103 degree same-side interior angle, making the key 77 (A); choice C changed from 167 to 103 as a plausible distractor.
+- **Math M1 #3 (csv 2781)** (red, invented, redrawn, high): The scatterplot file could not be opened, so I drew a new scatterplot with a line of best fit through (3, 100), keeping the key 100, and made the animal generic so the invented data is not presented as real.
+- **Math M1 #4 (csv 2782)** (red, invented, high): The table image could not be opened, so I wrote a new table (10, 30, 60 grams; 5.5, 11.5, 20.5 cm) for the linear relationship e = 0.3m + 2.5, which gives the existing key 17.5 (D).
+- **Math M1 #13 (csv 2791)** (red, invented, redrawn, high): The triangle figure could not be opened, so I drew right triangle QRS with legs 4 and 9, hypotenuse c, and angle y at S, which matches all four choices and the key 4/9 (B).
+- **Math M1 #15 (csv 2793)** (red, invented, high): The table image could not be opened, so I wrote a new table (c = 2, 4, 6; p = 102, 198, 294) for p = 48c + 6, which makes the existing key D the only correct equation.
+- **Math M1 #22 (csv 2800)** (red, corrected, high): Set the accepted answer to 2 (bank key was -16) and wrote a new explanation: b = -22 from the y-intercept and a = 24 from (2, 26), so a + b = 2.
+- **Math M2 #4 (csv 2804)** (red, invented, high): The four table choices were unreadable images with blank text, so I wrote new x-y tables as pipe tables in the choices, keeping the same system and key A.
+- **Math M2 #7 (csv 2807)** (red, corrected, high): Set the accepted answer to 15000 (the bank's "15"/"000" was 15,000 split at its comma) and wrote a new explanation.
+- **Math M2 #11 (csv 2811)** (red, invented, high): The four frequency-table choices were unreadable images with blank text, so I wrote new frequency tables as pipe tables, keeping the stem and key C.
+- **R&W M1 #8 (csv 3487)** (yellow, corrected, high): Fixed the typo "istrative" to "administrative" in the passage; the key A is correct.
+- **R&W M1 #11 (csv 3490)** (red, invented, medium): The table image was unreadable and its rows could not be recovered, so I rebuilt the question around a pipe table of three well-documented Irish hoards (Broighter 1896, Balline 1940, Derrynaflan 1980), reframed the claim as twentieth-century finds, and rewrote the choices so D stays the only supported answer.
+- **R&W M1 #15 (csv 3494)** (yellow, no change, high): No change needed: the solver was only moderately sure, but the text is complete and A is the only conclusion supported by the deep layers matching Caribbean conditions plus the mention of subterranean networks.
+- **R&W M1 #24 (csv 3503)** (yellow, no change, high): No change needed: the question is complete and clear, and "Of course" correctly concedes the obvious point that time kept passing despite the missing rock.
+- **R&W M2 #6 (csv 3512)** (red, corrected, invented, high): C (sample size) also matched a flaw in Text 2 and D's 'successful entrepreneurs' was not a true control group, so I made D describe a proper control group and replaced C with a question Text 1 already answers (the country).
+- **R&W M2 #8 (csv 3514)** (red, invented, redrawn, high): The graph image was unreadable and its data could not be recovered, so I wrote a new question of the same type with a generic, unnamed study and a line graph I drew exactly, keeping the key at B.
+- **R&W M2 #9 (csv 3515)** (red, invented, high): The original table image was unreadable and the key depended on its data, so the question was rewritten with a self-contained pipe table of clearly generic invented studies (no named real sources), keeping the same skill, structure, choices and key.
+- **R&W M2 #22 (csv 3528)** (yellow, no change, high): No change needed: the solvers were only moderately confident, but the transition question is clear and key C is right.
