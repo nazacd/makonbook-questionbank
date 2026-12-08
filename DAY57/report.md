@@ -61,3 +61,28 @@ Not logged.
 ## Notes from the session
 
 SVG question images unreadable by tooling; affected questions replaced in fix step.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #11 (csv 3006)** (red, invented, high): The table was missing (unreadable image), so a pipe table consistent with the bank key D (h(x)=2^x+27) was written into the stem and the explanation rewritten.
+- **Math M1 #13 (csv 3008)** (yellow, no change, high): No change needed: the accepted list already contains 1, 6 and 9, which is exactly the review's proposed fix, and the question and explanation are correct.
+- **Math M1 #16 (csv 3011)** (red, invented, high): The table was missing (unreadable image), so a pipe table consistent with the bank key A (p=34c+9) was written into the stem and the explanation rewritten.
+- **Math M1 #17 (csv 3012)** (red, redrawn, invented, high): The triangle figure was missing (unreadable image), so a right triangle labeled with opposite side 14 and hypotenuse 29 (matching key 14/29) was drawn in SVG, and decimal forms were added to the accepted list.
+- **Math M1 #19 (csv 3014)** (yellow, no change, high): No change needed: the accepted list already contains both 11 and 140, which is exactly the review's proposed fix, and the explanation is correct.
+- **Math M2 #1 (csv 3018)** (red, invented, redrawn, high): The scatterplot image was unreadable, so I drew a new scatterplot of data set A with points following about 6.9(2.11)^x, which matches the existing choices and key, and updated the explanation.
+- **Math M2 #4 (csv 3021)** (red, invented, redrawn, high): The graph image was unreadable, so I drew the line y = -2x + 10, whose y-intercept is (0, 10), matching the key, and put the figure before the stem.
+- **Math M2 #8 (csv 3025)** (red, invented, redrawn, high): The graph image was unreadable, so I drew the line y = 5 - x/5 and the curve y = 2^(x-3), which meet only at (5, 4), matching the key, and rewrote the explanation.
+- **Math M2 #10 (csv 3027)** (red, invented, redrawn, high): The bar graph image was unreadable, so I drew a new bar graph (A 8, B 14, C 10, D 6, E 18) in which only D is one-third of E, matching the key, and rewrote the explanation.
+- **Math M2 #12 (csv 3029)** (yellow, corrected, high): Removed the word "shown" because the triangle figure is unreadable and the text alone gives everything needed.
+- **Math M2 #14 (csv 3031)** (red, invented, redrawn, high): The original graph is unreadable, so I drew a new graph of y = x/4 + 1 through lattice points (-4, 0), (0, 1), (4, 2), (8, 3) so the slope 1/4 (key C) can be read, and rewrote the explanation to use those points.
+- **Math M2 #17 (csv 3034)** (red, invented, redrawn, high): The original triangle figure is unreadable, so I drew a new triangle with angles x°, (x + 24)° and 66° (drawn to scale as 45°, 69°, 66°) so that the existing choices work with key C, and rewrote the explanation.
+- **R&W M1 #11 (csv 3760)** (red, invented, high): The table of real national data is missing and cannot be recovered, so I replaced the question with a new one of the same type and skill using a clearly invented table of four fictional firms, keeping the choice structure and key B.
+- **R&W M1 #12 (csv 3761)** (red, invented, high): The table of real Oklahoma tribal economic data is missing and cannot be recovered, so I replaced the passage with a new one of the same type and skill about a fictional county's tourism industry with an invented table, keeping the choices and key D.
+- **R&W M2 #4 (csv 3780)** (yellow, corrected, high): The question is clear and key D is right; I only removed a stray colon after the stage direction "(Loses interest and returns to his writing.)" to match the other lines.
+- **R&W M2 #10 (csv 3786)** (red, invented, high): The graph was missing and its data unrecoverable, so I rewrote the question around a self-contained table of generic invented prices (no longer attributed to the real USDA report) in which walnuts are lowest in 2018/19, keeping key C.
+- **R&W M2 #11 (csv 3787)** (red, invented, high): The fish-count graph was missing and its data unrecoverable, so I rewrote the question with a self-contained table of generic invented counts (no longer attributed to named researchers) that makes key D the only match.
+- **R&W M2 #12 (csv 3788)** (red, restored, invented, medium): The table image was missing, so I added it as a pipe table using the Angola figures quoted in choices A and B and 2015 figures for the other countries, and rewrote choice D, which cited 2010 populations, so every choice refers to data on the page.
+- **R&W M2 #22 (csv 3798)** (yellow, no change, high): No change needed: the solvers were only moderately sure, but the passage is complete and the last sentence calls the sculpture an example, so For instance is clearly the only logical transition.
+- **R&W M2 #27 (csv 3803)** (yellow, corrected, high): Removed the stray bank metadata "Section: Section 2, Module 1: Math, Regular" from the end of choice D.
