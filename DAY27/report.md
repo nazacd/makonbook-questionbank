@@ -64,15 +64,22 @@ Per question ≈ 35,435 tokens, ≈ $0.130 at API list prices (90/10 input/outpu
 
 Every question that isn't green, corrected for students; teachers approve or deny each fix.
 
+- **Math M1 #4 (csv 1245)** (red, corrected, high): Extended the radical over the +1 (\(\sqrt{5x+1}\)) since the printed \(\sqrt{5x}+1\) matches no choice; rewrote the explanation accordingly.
+- **Math M1 #6 (csv 1247)** (yellow, corrected, redrawn, high): Redrew the text-art triangle as a to-scale SVG (BC = sqrt(107)) and removed the pasted 'Text:' block that restated the labels and the cosine definition; choices already show the fractions.
 - **Math M1 #12 (csv 1253)** (yellow, redrawn, high): Redrew the graph as the line y = 0.5x + 4.8 so it actually passes through the point (1, 5.3) asked about, and removed the old screenshot's equation legend and cropped caption mentioning (0, 5.3).
+- **Math M2 #4 (csv 1267)** (yellow, corrected, high): Fixed the x-rows of choices B and C from '1, 0, 1' to '-1, 0, 1'.
 - **Math M2 #17 (csv 1280)** (red, no change, high): Fine as is: the stored key 71/73 and accepted forms already match the corrected answer, and a grid-in key cannot be changed here.
+- **Math M2 #18 (csv 1281)** (yellow, corrected, high): Replaced period thousands separators with commas in choices A-C and removed the explanation's note about periods.
 - **R&W M1 #6 (csv 1591)** (yellow, no change, high): Transcription matches the screenshot exactly and key B is correct; no change needed.
 - **R&W M1 #7 (csv 1592)** (yellow, no change, high): The passage text, choices and explanation all concern 3D vision and agree; the unrelated Ojibwe screenshot is not used, so nothing needs changing.
+- **R&W M1 #12 (csv 1597)** (yellow, corrected, high): Restored the missing initial "A" in choice D.
 - **R&W M1 #13 (csv 1598)** (red, invented, high): The table is cropped before a 2005–06 column whose values are unknown, so choices C and D were rewritten to compare 1980–81 with 2000–01, the last visible column; D now uses Mirror Lake (122 to 141 days), which the table shows increasing.
 - **R&W M1 #20 (csv 1605)** (yellow, no change, high): Question and key are correct and the explanation already explains choice A; no change needed.
 - **R&W M2 #3 (csv 1615)** (yellow, corrected, high): Removed the stray space before the final period and italicized the album titles.
 - **R&W M2 #8 (csv 1620)** (yellow, no change, high): No change needed: the passage, choices and key are complete and consistent; only C is supported.
 - **R&W M2 #12 (csv 1624)** (yellow, no change, high): No change needed: the question is clear and key B is the only finding that implies a net CO2 increase.
+- **R&W M2 #16 (csv 1628)** (red, corrected, high): Changed the key from D to C, since "for" must close the clause "what the area is well known for" and a colon introduces "its lush greenery".
+- **R&W M2 #21 (csv 1633)** (yellow, corrected, high): Removed the stray comma before the blank so the filled sentence reads "all involved;".
 - **R&W M2 #23 (csv 1635)** (yellow, no change, high): No change needed: the regional figures confirm the preceding claim, so "Indeed" is the only fitting transition.
 - **R&W M2 #24 (csv 1636)** (yellow, no change, high): No change needed: naming the course reflects an action taken in service of Nazareth's belief, so "To that end" is the key.
 - **R&W M2 #26 (csv 1638)** (yellow, restored, high): Restored the standard introductory line so the stem's reference to "the student" and the notes makes sense; the notes match the screenshot exactly.

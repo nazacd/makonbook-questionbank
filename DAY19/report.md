@@ -62,5 +62,6 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **R&W M1 #13 (csv 1011)** (red, corrected, redrawn, high): Redrew the graph from the screenshot without the cropped passage text, and removed the dangling fragment "Due to the Chorotega region's" so the passage ends with the full assertion to complete.
 - **R&W M1 #20 (csv 1018)** (yellow, no change, high): No change needed: A leaves a comma splice before "all light", C and D add an extra clause and still splice, so B is the only correct choice.
 - **R&W M2 #6 (csv 1031)** (yellow, no change, high): Fine as is: the text gives two reasons scholars value juvenilia and key B is the only fitting purpose.
+- **R&W M2 #18 (csv 1043)** (yellow, corrected, high): Added the missing article 'a' before the measurement.
 - **R&W M2 #20 (csv 1045)** (yellow, no change, high): Fine as is: the colon introduces one complete 'while ..., the reverse is also true' sentence, and the explanation is already correct.
 - **R&W M2 #21 (csv 1046)** (yellow, no change, high): Fine as is: a semicolon must separate two independent clauses and key B is the only correct choice.

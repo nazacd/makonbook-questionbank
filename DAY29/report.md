@@ -70,10 +70,21 @@ Source row issue: english-m1-18 has two identical choices in the bank (duplicate
 Every question that isn't green, corrected for students; teachers approve or deny each fix.
 
 - **Math M2 #16 (csv 1368)** (yellow, no change, high): No change needed: the transcription matches the screenshot and the key and explanation are correct.
+- **R&W M1 #7 (csv 1558)** (yellow, corrected, high): Restored the missing article "A" in B and D, added the final period in C, and replaced the incomplete explanation.
+- **R&W M1 #12 (csv 2284)** (red, corrected, high): Key and explanation already show B (the review's key); restored the missing article "A" at the start of every choice.
+- **R&W M1 #14 (csv 1563)** (red, corrected, high): Key and explanation already show D (the review's key); fixed the garbled "steel at a higher concentration of iron" to "steel and a higher concentration of iron".
 - **R&W M1 #18 (csv 1567)** (red, invented, high): Choices C and D were identical, so C was rewritten as a new distractor (no comma before 'that' but a comma after 'Puerto Rico'), and the explanation was rewritten to cover all four choices.
+- **R&W M1 #23 (csv 1572)** (yellow, restored, high): Inserted the missing blank before "the World Cup included only 16 teams" and rewrote the explanation to end with the answer line.
+- **R&W M2 #3 (csv 1579)** (yellow, corrected, high): Added the missing closing period to the passage.
+- **R&W M2 #6 (csv 1582)** (red, restored, corrected, medium): Underlined "more than 7,000 in all", the portion the key and explanation refer to, since the stem's underline was lost; added the missing period to choice D.
+- **R&W M2 #8 (csv 1584)** (yellow, corrected, high): Restored the missing "B" in choice D ("y claiming") and added the missing period to choice B.
 - **R&W M2 #12 (csv 1642)** (yellow, corrected, high): Italicized the titles Pedro Páramo and My Name Is Red (underline already correct) and rewrote the explanation to end with the answer line.
+- **R&W M2 #15 (csv 1646)** (red, corrected, high): Choice B said "negatively correlated," contradicting the passage; changed to "positively" (and added the missing article "a") so the keyed B is correct, and rewrote the explanation, which wrongly argued for C.
+- **R&W M2 #16 (csv 1647)** (red, corrected, high): Key is already A (the review's corrected key) with a matching explanation; added end periods to A, C and D so all choices match B's formatting.
 - **R&W M2 #18 (csv 1649)** (yellow, corrected, high): Italicized the painting title Butterfly and rewrote the explanation to cover the wrong choices and end with the answer line; the question and key were already right.
 - **R&W M2 #19 (csv 1650)** (yellow, corrected, high): Shortened the blank to six underscores and rewrote the explanation to cover the wrong choices and end with the answer line.
 - **R&W M2 #20 (csv 1653)** (yellow, corrected, high): Shortened the blank to six underscores; the question, key and explanation are otherwise correct.
 - **R&W M2 #21 (csv 1652)** (yellow, corrected, high): Shortened the blank to six underscores; the question, key and explanation are otherwise correct.
+- **R&W M2 #24 (csv 1657)** (red, corrected, high): Key is already C (the review's corrected key) with a matching explanation; added the missing period to D and italicized the sculpture title in B and C as in the notes.
+- **R&W M2 #25 (csv 1658)** (red, corrected, high): Key is already A (the review's corrected key) with a matching explanation; added the missing period to C and italicized the painting title in A as in the notes.
 - **R&W M2 #27 (csv 1660)** (yellow, corrected, high): Added the missing final periods to choices A and C; the passage matches the screenshot and key B is correct.
