@@ -46,3 +46,26 @@ Verdicts: key_correct 95, broken 3. Adjudicated: 21.
 ## Usage
 
 Not logged.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #2 (csv 1516)** (yellow, redrawn, high): Redrew the heavily watermarked figure exactly (same lines, labels and angle positions); text and key unchanged.
+- **Math M1 #5 (csv 1519)** (yellow, redrawn, high): Redrew the heavily watermarked graph exactly (solid boundary at y = 33, shading above) with gridlines aligned to the tick labels and the x-axis on a gridline; text, choices and key unchanged.
+- **Math M1 #13 (csv 1527)** (yellow, redrawn, corrected, high): Redrew the watermarked graph exactly (line through (0, 2) and (3, 0)) and wrote choice A as a LaTeX fraction; key unchanged.
+- **Math M1 #15 (csv 1529)** (red, invented, high): As transcribed the system gave x = 4 ± 4√2 (no choice correct); changed the second equation to 4x - 4 - y = 0 so the system has the single solution (2, 4), matching key C.
+- **Math M1 #18 (csv 1532)** (yellow, no change, high): No change needed: the figure (right angle at S, hypotenuse RT = 79) is legible, the stem matches the original, and the key 78/79 with decimal forms .9873 and 0.987 is correct.
+- **Math M2 #6 (csv 1542)** (red, invented, high): The original stem's +3t made no choice correct; changed it to -3t so the difference matches key B, and rewrote the explanation.
+- **R&W M1 #15 (csv 1870)** (yellow, corrected, high): Lowercased the first word of each choice, since each completes the sentence mid-text; the key A is correct.
+- **R&W M1 #19 (csv 1874)** (yellow, no change, high): No change needed: the question is clear and key B is correct; the explanation already states B.
+- **R&W M1 #23 (csv 1878)** (yellow, no change, high): No change needed: the question is clear and key D is correct.
+- **R&W M2 #6 (csv 1888)** (yellow, corrected, high): Restored the missing opening article "A" in choice A; passage matches the screenshot.
+- **R&W M2 #12 (csv 1894)** (yellow, no change, high): No change needed: the question is complete and key A is correct.
+- **R&W M2 #13 (csv 1895)** (yellow, no change, high): No change needed: the question is clear and key C is correct.
+- **R&W M2 #16 (csv 1898)** (red, corrected, high): Removed the stray semicolon after the blank, which made key C produce a double semicolon, and rewrote the explanation (it had been changed to argue for A).
+- **R&W M2 #17 (csv 1899)** (yellow, no change, high): No change needed: the question is clear and key D is correct.
+- **R&W M2 #18 (csv 1900)** (yellow, corrected, high): Italicized the album title and replaced the explanation, which wrongly described the period as separating thoughts "within a single sentence."
+- **R&W M2 #20 (csv 1902)** (yellow, no change, high): No change needed: the question matches the review, the key is right, and the explanation already gives the correct restrictive-appositive reasoning.
+- **R&W M2 #23 (csv 1905)** (yellow, no change, high): No change needed: the text is clear and the key is right.
+- **R&W M2 #27 (csv 1909)** (yellow, no change, high): No change needed: the notes match the screenshot exactly and the key is right.

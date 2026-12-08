@@ -57,3 +57,23 @@ Verdicts: key_correct 95, broken 1, ambiguous 1, key_wrong 1. Adjudicated: 24.
 | **Subagents** | | 44 | **3,408,792** | **$12.54** |
 
 Per question ≈ 34,783 tokens, ≈ $0.128 at API list prices (90/10 input/output split assumed; the main session is not included).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #10 (csv 1384)** (red, corrected, high): Changed the x = 1 table value from 13 (misprinted in the original) to 9 so the table agrees with y = 4(x^2) + 5.
+- **Math M1 #13 (csv 1387)** (yellow, no change, high): No change needed: the transcription matches the screenshot and the key 12 is correct.
+- **Math M2 #8 (csv 1404)** (yellow, no change, high): No change needed: the four choice graphs are slightly blurry but legible, and only graph A crosses the x-axis at both -5 and 7.
+- **Math M2 #17 (csv 1413)** (yellow, corrected, high): Fixed the typos f(z) and "increase of a" to f(x) and "increase of x", and removed stray spaces before commas.
+- **R&W M1 #4 (csv 1694)** (yellow, corrected, high): Added "a" to choices A and B so grammar no longer eliminates them, italicized the film title, smoothed the illogical "photographed them to invent" clause, and rewrote the explanation.
+- **R&W M1 #12 (csv 1706)** (yellow, corrected, high): The stem referred to a nonexistent "journalist’s claim"; it now points to the claim in the text (UN estimates can be significantly higher than city-proper populations). Table matches the screenshot.
+- **R&W M1 #13 (csv 1707)** (yellow, corrected, high): Fixed "as evident by the" to "as evidenced by the ______" so the completion is clear, and replaced the unfinished explanation; the graph screenshot is clear and kept.
+- **R&W M1 #21 (csv 1715)** (yellow, corrected, high): Changed the five-underscore blank to the standard six, italicized the ship name, and rewrote the explanation (it misspelled the ship as "Pinoia" and lacked the answer line).
+- **R&W M2 #8 (csv 1729)** (yellow, corrected, high): Italicized the story and collection titles and replaced the explanation, which had no answer line; the question itself is clear and key C is supported.
+- **R&W M2 #10 (csv 1731)** (yellow, corrected, high): Italicized the exhibition titles in choices A and D to match the passage; the question and key B are otherwise correct and match the screenshot.
+- **R&W M2 #14 (csv 1735)** (red, corrected, invented, high): Changed the key from B to A (raising the trade threshold would worsen the crisis) and rewrote choices A and D as mirror options so only A raises the coins' silver percentage: the old D (heavier coins, same proportion) let solvers argue for it; also lowercased the choices and made apostrophes consistent.
+- **R&W M2 #18 (csv 1739)** (yellow, no change, high): No change needed: the solvers disagreed, but 'for instance' belongs with Macchia's clause as an example of the variety of topics, so A is the only logical, correctly punctuated choice.
+- **R&W M2 #19 (csv 1740)** (yellow, corrected, high): Removed the stray quotation marks around the whole passage, changed the single quotes around krummholz to double quotes, and italicized the book title; the key A and explanation are correct.
+- **R&W M2 #26 (csv 1747)** (yellow, no change, high): No change needed: the transcription matches the screenshot and A is the only choice that states Einstein's argument and places it in historical context.
+- **R&W M2 #27 (csv 1748)** (red, no change, high): Our version already has key C, the review's corrected key, and the explanation already supports C, so no change is needed.

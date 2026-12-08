@@ -43,3 +43,13 @@ Verdicts: key_correct 97, ambiguous 1. Adjudicated: 5.
 ## Usage
 
 Not logged.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **R&W M1 #19 (csv 3714)** (yellow, no change, high): No change needed: the text is complete and "By 2023" (a past reference point) requires the past perfect, so B is the only correct choice.
+- **R&W M1 #23 (csv 3718)** (yellow, no change, high): No change needed: the second sentence specifies how the acid protects cells, so the key C is clear and right.
+- **R&W M2 #9 (csv 3731)** (yellow, invented, redrawn, high): Replaced with a new quantitative-evidence question: the original bar chart has cut-off category labels and no readable values beyond the top category, so it could not be redrawn exactly; the new chart is drawn from stated invented data.
+- **R&W M2 #13 (csv 3735)** (yellow, no change, high): No change needed: the defenders rebut the 'distinctively modern tendency' claim, so C is the one logical completion.
+- **R&W M2 #19 (csv 3741)** (red, invented, high): Changed choice A to "species: the" (a colon introducing the verbless elaboration, which is clearly correct) and replaced distractor C ("species, the", a defensible absolute-phrase comma) with "species the" (no punctuation), so exactly one choice is right; key stays A and the explanation is rewritten.

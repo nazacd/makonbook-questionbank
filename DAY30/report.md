@@ -54,3 +54,24 @@ Verdicts: key_correct 96, broken 1, key_wrong 1. Adjudicated: 20.
 | **Subagents** | | 44 | **3,395,672** | **$12.44** |
 
 Per question ≈ 34,649 tokens, ≈ $0.127 at API list prices (90/10 input/output split assumed; the main session is not included).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #7 (csv 1115)** (red, corrected, high): Changed the denominator from 4 to 7 so that the equation matches the choices (with 4, no choice was correct), removed the stray "The question is:" text, and rewrote the explanation.
+- **Math M2 #16 (csv 1146)** (yellow, no change, high): No change needed: the transcription matches the original, and the key and explanation are correct.
+- **R&W M1 #7 (csv 1468)** (yellow, corrected, high): Restored the ogonek in "Hoocąk" in choices A, B and D to match the passage, and rewrote the explanation, which misspelled paraparač.
+- **R&W M1 #8 (csv 1475)** (yellow, no change, high): No change needed: the transcription matches the original image, and the key is correct.
+- **R&W M1 #12 (csv 1481)** (yellow, corrected, high): Removed the stray line break in choice A and made the slash spacing consistent in choices A, B and D; the wording is unchanged.
+- **R&W M1 #23 (csv 1492)** (yellow, corrected, high): Replaced the ungrammatical stem (an imperative ending in a question mark) with the standard SAT transition stem and wrote a fuller explanation.
+- **R&W M1 #27 (csv 1496)** (yellow, no change, high): No change needed: the notes match the original screenshot, the key is right, and the explanation already states why B is best.
+- **R&W M2 #2 (csv 1526)** (yellow, corrected, high): Question text and key are correct as is; only the thin explanation was rewritten to address each choice.
+- **R&W M2 #4 (csv 1528)** (yellow, corrected, high): Question text and key are correct as is; the explanation was expanded to address each distractor.
+- **R&W M2 #5 (csv 1529)** (yellow, no change, high): No change needed: the text is clear, the key D is correct, and the explanation already lays out the concession logic and each distractor.
+- **R&W M2 #7 (csv 1531)** (yellow, no change, high): The passage, stem and choices match the original screenshot and key A is right; the explanation already states correctly that both authors would answer no, so nothing needs changing.
+- **R&W M2 #14 (csv 1538)** (red, corrected, high): Changed the key from D to B, as the review found: only B gives the captive-versus-wild hormone difference that the premise about surroundings predicts; wrote a full explanation for the new key.
+- **R&W M2 #15 (csv 1539)** (yellow, corrected, high): Replaced the semicolon after "grandmother" with a comma, since an introductory participial phrase cannot be followed by a semicolon; this makes choice A fully correct.
+- **R&W M2 #20 (csv 1544)** (yellow, corrected, high): The question and key are right; the one-line bank explanation did not explain why A, B and C create a comma splice, so it was rewritten.
+- **R&W M2 #22 (csv 1546)** (yellow, corrected, high): The question and key are right; the bank explanation misdescribed the passage, so it was rewritten to explain the concession and each wrong choice.
+- **R&W M2 #25 (csv 1549)** (yellow, no change, high): No change needed: the text is complete and the plurality rule makes a sub-50% win a direct consequence, so the key C is right.
