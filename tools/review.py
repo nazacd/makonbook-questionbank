@@ -1569,8 +1569,9 @@ def v_fix(f: dict, src: dict) -> list[str]:
         want = fixed["key"] if src["type"] == "mcq" else (fixed["accepted"] or [""])[0]
         if not m or not matches(m.group(1).strip(" .*"), want, fixed["accepted"] or [], src["type"]):
             errs.append(f"the new explanation must end **Answer:** {want}")
-    if f.get("needs_person") is not None and not str(f["needs_person"]).strip():
-        errs.append("needs_person: null or what a person must do")
+    if f.get("needs_person") is not None:
+        errs.append("needs_person must be null: no question is left for a person; keep it, fix it, or "
+                    "replace it with a new question written from scratch (tools/prompts/fix.md)")
     for k in ("note", "check"):
         if not str(f.get(k) or "").strip():
             errs.append(f"no {k}")
@@ -1630,6 +1631,9 @@ def cmd_fix_finish(a) -> None:
     person = sum(1 for r in records if (r.get("fix") or {}).get("needs_person"))
     print(f"fixes: {len(fixes)} questions; " + ", ".join(f"{k} {n}" for k, n in c.most_common())
           + f"; a person must step in on {person}")
+    unfixed = [r["qid"] for r in records if r["risk"] != "green" and not r.get("fix")]
+    if unfixed:
+        errs.append(f"no fix for non-green questions (every one needs a fix, no question is left for a person): {', '.join(unfixed)}")
     if errs:
         print("\n".join(errs))
         raise Fail(f"{len(errs)} check errors")

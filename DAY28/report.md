@@ -67,3 +67,16 @@ Per question ≈ 35,786 tokens, ≈ $0.131 at API list prices (90/10 input/outpu
 - math-m1-05 has no scatterplot figure attached, so a student cannot answer it as shown; the figure list needs the scatterplot (Screenshot_2024-08-08_at_2.02.55AM.png) added by a teacher.
 - math-m1-04's figure alt text still calls its image a scatterplot; it is the table.
 - adj-1 was re-run once because its first output failed the figure check on these two questions.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #4 (csv 1201)** (yellow, corrected, high): Replaced the screenshot (table plus duplicated question text) with a pipe table of the table's values and removed the image reference.
+- **Math M1 #5 (csv 1202)** (yellow, redrawn, high): The stem referred to data shown but had no figure; redrew the bank's scatterplot in SVG from the point positions read off the original grid and placed it above the stem.
+- **R&W M1 #7 (csv 1450)** (yellow, corrected, high): Italicized the novel title Sula in the stem and choices as in the passage, and rewrote the explanation to end with the answer line.
+- **R&W M1 #12 (csv 1457)** (yellow, invented, high): The keyed choice D was an invented line presented as a quotation from a translation of Colette's Claudine at School and the real wording could not be confirmed, so the question was rewritten as the same easy textual-evidence item about an unnamed novel with fresh quotations.
+- **R&W M1 #17 (csv 1465)** (yellow, no change, high): No change needed: the sentence already has its main verb "was," so the blank needs the participle modifier "appearing"; the question and key are correct as is.
+- **R&W M2 #9 (csv 1506)** (red, restored, corrected, medium): Restored the aware group's symptom severity reduction rating to 92.00 (the value choice A's range 5.0 to 92.00 points to; the bank's 2.00 made key D false), fixed the redundant 'who knew they were aware of taking' wording, added the blank, and rewrote the explanation.
+- **R&W M2 #14 (csv 1511)** (yellow, no change, high): No change needed: the question is clear and the current explanation already correctly supports key A.
+- **R&W M2 #18 (csv 1515)** (yellow, no change, high): No change needed: the question is clear and the current explanation already correctly supports key A.

@@ -52,3 +52,15 @@ Verdicts: key_correct 98. Adjudicated: 12.
 | **Subagents** | | 42 | **2,418,210** | **$8.61** |
 
 Per question ≈ 24,675 tokens, ≈ $0.088 at API list prices (90/10 input/output split assumed; the main session is not included).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #14 (csv 771)** (yellow, no change, high): No change needed: the transcription is complete (the crop only hid the word "a" in the screenshot) and the accepted answers are right.
+- **Math M2 #22 (csv 850)** (yellow, no change, high): No change needed: the text matches the screenshot and the key is right.
+- **R&W M1 #13 (csv 1011)** (red, corrected, redrawn, high): Redrew the graph from the screenshot without the cropped passage text, and removed the dangling fragment "Due to the Chorotega region's" so the passage ends with the full assertion to complete.
+- **R&W M1 #20 (csv 1018)** (yellow, no change, high): No change needed: A leaves a comma splice before "all light", C and D add an extra clause and still splice, so B is the only correct choice.
+- **R&W M2 #6 (csv 1031)** (yellow, no change, high): Fine as is: the text gives two reasons scholars value juvenilia and key B is the only fitting purpose.
+- **R&W M2 #20 (csv 1045)** (yellow, no change, high): Fine as is: the colon introduces one complete 'while ..., the reverse is also true' sentence, and the explanation is already correct.
+- **R&W M2 #21 (csv 1046)** (yellow, no change, high): Fine as is: a semicolon must separate two independent clauses and key B is the only correct choice.

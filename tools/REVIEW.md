@@ -104,6 +104,17 @@ The command prints how many questions are flagged and why. Launch its batches (o
 
 Every question that isn't green gets a corrected version for teachers to approve or deny.
 
+**Policy: no question is left for a person.** The group approves a whole test at once ("Apply AI
+fixes and approve all"), and that only works when every red or yellow question has a complete
+fix. So the fix step must always finish the job: keep the question (empty `changes`) when it is
+fine, correct or restore it when a clean repair exists, and when it is broken beyond repair (cut-off
+text, unreadable or undrawable figure, data nobody can confirm, a key that can't be verified)
+**write a new question from scratch** with the same type, subject, skill and difficulty, and put
+the whole question in `changes` (kind `invented`). `needs_person` must be `null`: `fix-finish`
+rejects anything else and the batch is re-run. After `fix-finish`, every non-green question of
+the test must have a `fix`; if one doesn't, run `fix` again before committing. Details are in
+`tools/prompts/fix.md`.
+
 ```
 python3 tools/review.py fix T
 ```

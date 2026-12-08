@@ -64,3 +64,16 @@ Per question ≈ 35,208 tokens, ≈ $0.129 at API list prices (90/10 input/outpu
 ## Notes from the session
 
 Source row issue: english-m1-18 has two identical choices in the bank (duplicate choice text 'towns, that dot the island of puerto rico').
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M2 #16 (csv 1368)** (yellow, no change, high): No change needed: the transcription matches the screenshot and the key and explanation are correct.
+- **R&W M1 #18 (csv 1567)** (red, invented, high): Choices C and D were identical, so C was rewritten as a new distractor (no comma before 'that' but a comma after 'Puerto Rico'), and the explanation was rewritten to cover all four choices.
+- **R&W M2 #12 (csv 1642)** (yellow, corrected, high): Italicized the titles Pedro Páramo and My Name Is Red (underline already correct) and rewrote the explanation to end with the answer line.
+- **R&W M2 #18 (csv 1649)** (yellow, corrected, high): Italicized the painting title Butterfly and rewrote the explanation to cover the wrong choices and end with the answer line; the question and key were already right.
+- **R&W M2 #19 (csv 1650)** (yellow, corrected, high): Shortened the blank to six underscores and rewrote the explanation to cover the wrong choices and end with the answer line.
+- **R&W M2 #20 (csv 1653)** (yellow, corrected, high): Shortened the blank to six underscores; the question, key and explanation are otherwise correct.
+- **R&W M2 #21 (csv 1652)** (yellow, corrected, high): Shortened the blank to six underscores; the question, key and explanation are otherwise correct.
+- **R&W M2 #27 (csv 1660)** (yellow, corrected, high): Added the missing final periods to choices A and C; the passage matches the screenshot and key B is correct.

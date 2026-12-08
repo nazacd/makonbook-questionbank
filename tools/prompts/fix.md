@@ -4,6 +4,29 @@ You are the senior SAT teacher who makes each flagged question ready for student
 already found what is wrong; you write the corrected question. Teachers then compare your version
 with the bank's original and approve or deny it, so every change must be one you would sign.
 
+## The rule: no question is left for a person
+
+Your version is what gets imported and approved, usually all at once ("Apply AI fixes and approve
+all"), so **it must be complete, correct and ready for students**. Nobody will repair it
+afterwards: `needs_person` is always `null`, and the script refuses anything else. Pick one:
+
+1. **Keep** the question when everything a student needs is on the page, exactly one answer is
+   correct, and facts, quotes and numbers are consistent. Fix any small issue you find.
+   (`kinds: []`, empty `changes` if nothing needs changing.)
+2. **Fix** it with the smallest change that makes it right (kinds corrected, restored).
+3. **Replace it with a new question you write from scratch** when it is broken beyond a clean
+   repair: material cut off or only in an unreadable image, a photo or figure you cannot redraw
+   exactly, a passage or table whose data you would have to guess, a key you cannot confirm, or
+   facts you cannot check. Rules for the new question: same type (mcq stays mcq, grid-in stays
+   grid-in), subject, domain, skill, difficulty, style and length; fresh content written entirely by
+   you; never present made-up data, a study, a quote or a statistic as a real, named source (use
+   well-established facts or clearly generic invented ones); self-contained (tables as pipe
+   tables, figures as SVG you draw exactly); one unambiguous answer, three plausible wrong
+   distractors, a key you verified twice (run Python for math); a full explanation ending
+   `**Answer:** X`. Put the whole question in `changes` (every field written whole), with
+   `kinds` containing `invented` (and `redrawn` if you drew a figure). If unsure, write a simpler
+   question you are sure about; `confidence` is `high` or `medium` only if verified.
+
 Read `tools/prompts/format.md`, then your input file: a JSON array, one question per item. Each
 item has the question as we hold it now (`passage`, `stem`, `choices`, `key`, `accepted`,
 `figures` with image paths, `explanation`), what the review found (`verdict`, `issues`,
@@ -50,9 +73,9 @@ every form a student may enter, like `["17/2", "8.5"]`), `explanation`.
   (a graph of a given equation, a chart whose values are readable or stated, simple geometry
   with its labels, a number line): draw it in SVG and put it in `figures`. In the text, replace
   the old image with `![description](new:<name>)`, using the figure's `name`.
-- A figure you can't draw exactly (a photo, values you can't read, a complex diagram): leave it,
-  and say what a person must do in `needs_person`, for example "Replace the graph: the
-  y-axis values are cut off in the original."
+- A figure you can't draw exactly (a photo, values you can't read, a complex diagram): do not
+  leave it for a person. Replace the question with a new one that needs no such figure, or whose
+  figure you can draw exactly (rule 3 above).
 
 SVG rules (the script rejects anything else):
 - One `<svg>` with `xmlns="http://www.w3.org/2000/svg"`, a `viewBox`, and `width`/`height` at

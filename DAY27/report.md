@@ -59,3 +59,20 @@ Verdicts: key_correct 94, broken 2, key_wrong 2. Adjudicated: 22.
 | **Subagents** | | 44 | **3,472,696** | **$12.76** |
 
 Per question ≈ 35,435 tokens, ≈ $0.130 at API list prices (90/10 input/output split assumed; the main session is not included).
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #12 (csv 1253)** (yellow, redrawn, high): Redrew the graph as the line y = 0.5x + 4.8 so it actually passes through the point (1, 5.3) asked about, and removed the old screenshot's equation legend and cropped caption mentioning (0, 5.3).
+- **Math M2 #17 (csv 1280)** (red, no change, high): Fine as is: the stored key 71/73 and accepted forms already match the corrected answer, and a grid-in key cannot be changed here.
+- **R&W M1 #6 (csv 1591)** (yellow, no change, high): Transcription matches the screenshot exactly and key B is correct; no change needed.
+- **R&W M1 #7 (csv 1592)** (yellow, no change, high): The passage text, choices and explanation all concern 3D vision and agree; the unrelated Ojibwe screenshot is not used, so nothing needs changing.
+- **R&W M1 #13 (csv 1598)** (red, invented, high): The table is cropped before a 2005–06 column whose values are unknown, so choices C and D were rewritten to compare 1980–81 with 2000–01, the last visible column; D now uses Mirror Lake (122 to 141 days), which the table shows increasing.
+- **R&W M1 #20 (csv 1605)** (yellow, no change, high): Question and key are correct and the explanation already explains choice A; no change needed.
+- **R&W M2 #3 (csv 1615)** (yellow, corrected, high): Removed the stray space before the final period and italicized the album titles.
+- **R&W M2 #8 (csv 1620)** (yellow, no change, high): No change needed: the passage, choices and key are complete and consistent; only C is supported.
+- **R&W M2 #12 (csv 1624)** (yellow, no change, high): No change needed: the question is clear and key B is the only finding that implies a net CO2 increase.
+- **R&W M2 #23 (csv 1635)** (yellow, no change, high): No change needed: the regional figures confirm the preceding claim, so "Indeed" is the only fitting transition.
+- **R&W M2 #24 (csv 1636)** (yellow, no change, high): No change needed: naming the course reflects an action taken in service of Nazareth's belief, so "To that end" is the key.
+- **R&W M2 #26 (csv 1638)** (yellow, restored, high): Restored the standard introductory line so the stem's reference to "the student" and the notes makes sense; the notes match the screenshot exactly.
