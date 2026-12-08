@@ -57,3 +57,23 @@ Not logged.
 ## Notes from the session
 
 Math/English SVG question images unreadable by tooling; ~14 questions missing figures/tables (see report); they get replaced in fix step.
+
+## Fixes
+
+Every question that isn't green, corrected for students; teachers approve or deny each fix.
+
+- **Math M1 #2 (csv 3044)** (yellow, corrected, high): Changed "The triangle shown" to "A triangle" because the figure is missing and not needed; the text gives all side lengths.
+- **Math M1 #9 (csv 3051)** (red, invented, high): The four choice tables were unreadable and empty, so I wrote four x/y tables (x = 0 to 3) with C correct and distractors from sign-error versions of the equation.
+- **Math M1 #16 (csv 3058)** (red, invented, redrawn, high): The original scatterplot was unreadable and its data could not be recovered, so I replaced the study with a generic lake data set, drew the scatterplot, and kept the choices and key B.
+- **Math M1 #20 (csv 3062)** (red, invented, high): The figure that showed which angle of RST matches angle X was unreadable, so I replaced the parallel-sides setup with a stated similarity and vertex correspondence (X to T) that makes key A the only answer.
+- **Math M2 #4 (csv 3068)** (red, restored, high): Restored the unreadable table as a pipe table with the values the key fixes (2 hours: $65, 4 hours: $125) and wrote a full explanation.
+- **Math M2 #7 (csv 3071)** (red, invented, high): The table image was unreadable and no original screenshot was available, so I wrote a new table (as a pipe table) whose slope is 21/4, keeping the stem, choices and key.
+- **Math M2 #19 (csv 3083)** (red, invented, high): The neuron table image was unreadable and no original screenshot was available, so I wrote a new generic table (as a pipe table) that gives the key 61/65, and added the decimal forms to accepted.
+- **Math M2 #22 (csv 3086)** (red, restored, high): The figure was unreadable, so I removed the reference to it and stated in the stem that AC is a diameter (the setup the key requires), making the question self-contained; the explanation no longer mentions a missing figure.
+- **R&W M1 #11 (csv 3814)** (red, invented, high): The table image was unreadable and the real country data could not be checked, so I rewrote the question with the same skill and structure around a generic invented table (four plants of a company) where only D is supported.
+- **R&W M1 #12 (csv 3815)** (red, invented, high): The three-industry table image was unreadable and the real Oklahoma data could not be checked, so I rewrote the question with the same skill, choices and key around a generic invented region and table.
+- **R&W M1 #13 (csv 3816)** (yellow, no change, high): No change needed: the solver was only moderately sure, but the text is complete and only D shows a feature that could come from several similar substrates.
+- **R&W M2 #8 (csv 3838)** (yellow, no change, high): No change needed: the question is complete and clear and key D is right.
+- **R&W M2 #9 (csv 3839)** (red, invented, redrawn, high): The original graph is missing and its data cannot be recovered, so the question was replaced with a new quantitative command-of-evidence question about generic invented survey data, with a self-drawn grouped bar graph.
+- **R&W M2 #13 (csv 3843)** (yellow, no change, high): No change needed: one solver chose C, but C overreaches (the text gives a tradition of reimagining myths generally, not of focusing on female characters) and key A is right.
+- **R&W M2 #21 (csv 3851)** (yellow, no change, high): No change needed: the question is complete and key A is right.
