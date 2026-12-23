@@ -1,0 +1,25 @@
+package practice
+
+import (
+ "encoding/json"
+ "os"
+ "testing"
+ "github.com/nazacd/makonbook-api/internal/practice/practicedb"
+)
+func TestPartnerOffline(t *testing.T) {
+ file:=os.Getenv("REVIEW_JSONL")
+ if file==""{ t.Skip("Set REVIEW_JSONL to an absolute questions.jsonl path") }
+ test,err:=Read(file);if err!=nil{ t.Fatal(err) }
+ if len(test.Records)!=98{ t.Fatal("Incomplete test") }
+ y:=0
+ for _,v:=range test.Records{
+ cur:=practicedb.Question{Version:1,Subject:v.Source.Subject,Type:v.Type,Stem:v.Stem,Passage:text(v.Passage),AiRisk:text(&v.Risk),Explanation:v.Explanation.Text,Skill:v.Tags.Skill,Domain:v.Tags.Domain,Difficulty:text(&v.Tags.Difficulty)}
+ cur.Figures,_=json.Marshal(v.Figures)
+ if v.Type=="mcq"{cur.Choices,_=json.Marshal(v.Choices);cur.Correct=text(&v.Key)}else{cur.Accepted=v.Accepted}
+ edit,err:=editOf(cur);if err!=nil{t.Fatal(err)}
+ _,_,left,err:=aiFixed(edit,cur,[]practicedb.QuestionReviewsRow{{Code:test.Code,Record:v.raw}},test.Code)
+ if err!=nil||left!=""||v.Risk=="red"{ t.Error(v.QID,left,err,v.Risk) }
+ if v.Risk=="yellow"{y++}
+ }
+ t.Log(test.Code,len(test.Records),"items,",y,"yellow")
+}
