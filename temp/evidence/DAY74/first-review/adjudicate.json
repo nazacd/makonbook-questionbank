@@ -1,0 +1,275 @@
+[
+ {
+  "qid": "english-m1-09",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The first line of the graph title is cut off, leaving only “by Three Countries for Marketing Years 2009/2010–2013/2014”."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key D is right: Argentina fell from about 81% to 70% in 2012/2013 and stayed highest; the cut-off graph title is kept once, as cosmetic, because the passage, axis and legend say what is plotted."
+ },
+ {
+  "qid": "english-m2-15",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Keyed choice B says sensitivity to warming is “negatively correlated” with the number of vertebrate species, but in the passage the parasites that need more vertebrate species are the ones that declined, which is a positive correlation."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "As printed, the key B reverses the direction the passage supports, and the only rival, C, makes a strong claim (“there were no changes among the eight studied host species that affected two-host parasite abundance”) that the text supports only loosely; a teacher should check the source for whether B should read “positively” or the key should be C."
+ },
+ {
+  "qid": "english-m2-23",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "Sentence 1: the researchers determined the ratio of three plant subtypes within the sheep’s diet. Sentence 2: they determined the relative quantities of the plants the animal consumed. A ratio of the parts of a diet is, by definition, the relative quantities of the plants consumed, so sentence 2 restates sentence 1 and gives no new action or finding. “In addition” (C) requires a further, different point, “Next” (B) a later step, and “By contrast” (A) a difference; none is present. Only “That is” (D) introduces a restatement.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is C (“In addition,”), but the second sentence only restates the “ratio” as “relative quantities”, so the transition must be D (“That is,”)."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "The first sentence says the researchers determined the ratio of three plant subtypes in the sheep’s diet.\n\nThe second says they determined the relative quantities of the plants the animal consumed. A ratio within a diet **is** a statement of relative quantities.\n\nSo the second sentence restates the first in other words, which is what **That is** signals.\n\n- A is wrong: there is no contrast between the sentences.\n- B is wrong: determining the relative quantities is not a later step; it is the same task.\n- C is wrong: “In addition” would introduce a second, different finding, but none is given.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The key C is wrong because the second sentence defines the ratio again in other words and adds nothing, so only D (“That is,”) fits."
+ },
+ {
+  "qid": "math-m1-04",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "Complete the square: (x − 3)² + (y − 6)² = 36 + 9 + 36 = 81, so r = 9. The side of the circumscribed square equals the diameter, 18, and the perimeter is 4 × 18 = 72, choice C. The keyed 18 is only the side length.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is A (18), which is the side length of the square; the perimeter is 72 (C)."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "Move the constant to the right side: \\(x^2 - 6x + y^2 - 12y = 36\\).\n\nComplete the square for each variable by adding 9 and 36 to both sides: \\((x - 3)^2 + (y - 6)^2 = 81\\).\n\nThe radius is \\(\\sqrt{81} = 9\\), so the diameter is 18.\n\nA circle inscribed in a square touches all four sides, so each side of the square equals the diameter, 18.\n\nThe perimeter is \\(4(18) = 72\\).\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "The key A gives the side of the square, 18, not its perimeter, 4 × 18 = 72, which is C."
+ },
+ {
+  "qid": "math-m1-13",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key 330 is right: the exponent t/330 grows by 1 every 330 minutes, and the small exponent in the image matches the transcription."
+ },
+ {
+  "qid": "math-m2-05",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "Set equal: 2x² − 23x + 64 = x + a, so 2x² − 24x + (64 − a) = 0. One intersection means a double root, x = 24/(2·2) = 6, choice C. Check: a = 64 − 72 = −8, and 2x² − 24x + 72 = 2(x − 6)². The keyed −8 is the value of a, not x.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is A (-8), which is the value of the constant a; the question asks for x, which is 6 (C)."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "Set the two expressions for \\(y\\) equal: \\(2x^2 - 23x + 64 = x + a\\).\n\nRewrite: \\(2x^2 - 24x + (64 - a) = 0\\).\n\nExactly one intersection point means this quadratic has exactly one solution. That solution is the \\(x\\)-coordinate of the vertex: the opposite of the \\(x\\)-coefficient divided by twice the \\(x^2\\)-coefficient.\n\nSo \\(x = \\frac{24}{2(2)} = 6\\).\n\nChoice A, -8, is the value of the constant \\(a\\), but the question asks for \\(x\\).\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "The key A gives the constant a = -8, but the question asks for x, which is 6 (C)."
+ },
+ {
+  "qid": "math-m2-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key A is right: 5x/(ty) = 15/t = 135 gives t = 1/9, and the transcription matches the image."
+ },
+ {
+  "qid": "math-m2-13",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "F(x + 8.80) − F(x) = (9/5)(x + 8.80 − 273.15) + 32 − [(9/5)(x − 273.15) + 32] = (9/5)(8.80) = 15.84, choice A. The keyed 47.84 = 15.84 + 32 wrongly adds the constant to a change in temperature.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is B (47.84), which wrongly adds 32 to the change; the increase is 15.84 (A)."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "\\(F\\) is linear, so a change in kelvins is multiplied by the slope, \\(\\frac{9}{5}\\), to get the change in degrees Fahrenheit.\n\nThe constants \\(-273.15\\) and \\(+32\\) cancel when you subtract two temperatures.\n\nSo the increase is \\(\\frac{9}{5}(8.80) = 15.84\\) degrees Fahrenheit.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The key B adds 32 to a temperature change, but the constant cancels and the increase is (9/5)(8.80) = 15.84 (A)."
+ },
+ {
+  "qid": "math-m2-16",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "f(x + 6)/f(x) = 1.30^((x + 6)/3 − x/3) = 1.30² = 1.69, an increase of 69%, so p = 69, choice D. A value of 41 would need a factor of 1.41, which the function does not give.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is B (41), but raising x by 6 multiplies f(x) by 1.30² = 1.69, so p is 69 (D)."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "Compare \\(f(x + 6)\\) with \\(f(x)\\): \\(f(x + 6) = 24(1.30)^{\\frac{x + 6}{3}} = 24(1.30)^{\\frac{x}{3}}(1.30)^2\\).\n\nSo \\(f(x + 6) = f(x) \\cdot 1.69\\).\n\nMultiplying by 1.69 is an increase of 69%, so \\(p = 69\\).\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The key B is wrong because increasing x by 6 multiplies f(x) by 1.30² = 1.69, a 69% increase (D)."
+ },
+ {
+  "qid": "math-m2-17",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "For x > 3 there are x − 3 additional hours, so y = 234 + 65(x − 3) = 65x + 39, choice A. Check x = 4: the charge is 234 + 65 = 299; A gives 65(4) + 39 = 299, but the keyed C gives 65(4) + 234 = 494.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is C (y = 65x + 234), which charges $65 for the first 3 hours as well; the correct equation is y = 65x + 39 (A)."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The first 3 hours cost $234 in total.\n\nFor \\(x > 3\\), there are \\(x - 3\\) additional hours, each costing $65.\n\nSo \\(y = 234 + 65(x - 3) = 65x + 39\\).\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The key C charges $65 for all x hours on top of the flat rate; only x - 3 hours are additional, so y = 65x + 39 (A)."
+ },
+ {
+  "qid": "math-m2-18",
+  "verdict": "key_wrong",
+  "proposed_key": "4/225",
+  "proof": "The expression is (119n)^(1/5) · (119n)^(2/6) = (119n)^(1/5 + 1/3) = (119n)^(8/15). So 30x = 8/15 and x = 8/450 = 4/225. The keyed 1/450 would give 30x = 1/15, which is not 8/15.",
+  "accepted": [
+   "4/225",
+   "8/450",
+   ".0177",
+   ".0178",
+   "0.017",
+   "0.018"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is 1/450, but 30x = 1/5 + 2/6 = 8/15 gives x = 4/225."
+   }
+  ],
+  "proposed_fix": {
+   "key": "4/225"
+  },
+  "explanation": "Write the roots as fractional exponents: \\(\\sqrt[5]{119n} = (119n)^{\\frac{1}{5}}\\) and \\(\\left(\\sqrt[6]{119n}\\right)^2 = (119n)^{\\frac{2}{6}} = (119n)^{\\frac{1}{3}}\\).\n\nAdd the exponents: \\(\\frac{1}{5} + \\frac{1}{3} = \\frac{8}{15}\\), so the expression is \\((119n)^{\\frac{8}{15}}\\).\n\nSince \\(n > 1\\), the exponents must match: \\(30x = \\frac{8}{15}\\).\n\nSo \\(x = \\frac{8}{450} = \\frac{4}{225}\\).\n\n**Answer:** 4/225",
+  "answer_stated": "4/225",
+  "reason": "The key 1/450 is wrong because the exponents add to 8/15, so 30x = 8/15 and x = 4/225."
+ },
+ {
+  "qid": "math-m2-19",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "At least 10 years of age: 35 + 35 = 70 participants. Of these, group A has 19 + 11 = 30. The probability is 30/70 = 3/7, choice B. The keyed 6/7 = 30/35 divides by the size of group A, which is P(at least 10 | group A), the reverse condition.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is D (6/7), which is the probability of being at least 10 given group A; the question asks for the reverse, 3/7 (B)."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The condition is that the participant is at least 10 years old, so use only the 10–19 and 20+ columns.\n\nThat is \\(35 + 35 = 70\\) participants.\n\nOf these, group A has \\(19 + 11 = 30\\).\n\nThe probability is \\(\\frac{30}{70} = \\frac{3}{7}\\).\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "The key D reverses the condition (30/35); given at least 10 years of age, the probability is 30/70 = 3/7 (B)."
+ },
+ {
+  "qid": "math-m2-22",
+  "verdict": "key_wrong",
+  "proposed_key": "-38",
+  "proof": "Multiply by 152cx (c ≠ 0, x ≠ 0): 152 = cx² + 152x, so cx² + 152x − 152 = 0. x = 0 is not a root, so exactly one solution needs discriminant 152² + 608c = 0, giving c = −23104/608 = −38 (then x = 2). With the keyed c = 38 the discriminant is 46208 > 0, so there are two solutions.",
+  "accepted": [
+   "-38"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is 38, but the discriminant 152² + 608c is zero only when c = -38."
+   }
+  ],
+  "proposed_fix": {
+   "key": "-38"
+  },
+  "explanation": "Multiply both sides by \\(152cx\\), where \\(c \\neq 0\\) and \\(x \\neq 0\\): \\(152 = cx^2 + 152x\\).\n\nRewrite: \\(cx^2 + 152x - 152 = 0\\). Note that \\(x = 0\\) is not a root.\n\nExactly one solution means the discriminant is zero: \\(152^2 - 4(c)(-152) = 0\\).\n\nSo \\(152(152 + 4c) = 0\\), which gives \\(c = -38\\).\n\n**Answer:** -38",
+  "answer_stated": "-38",
+  "reason": "The key 38 has the wrong sign: it gives two solutions, and the equation has exactly one solution only when c = -38."
+ }
+]
