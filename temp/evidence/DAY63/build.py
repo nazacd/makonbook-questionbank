@@ -154,6 +154,25 @@ def fixes(T):
  print('changed:',list(ch))
  rc=base/'work'/(T+'R');shutil.rmtree(rc,ignore_errors=True)
  if ch:prep(T,set(ch),T+'R')
+def revise(T,f):
+ """Coordinator edits to drafts. FILE: {qid:{changes:{field:value,...,figures?,topic?},note,check,confidence}}. Old text goes to revisions.json."""
+ ed=r.read_json(Path(f));w=base/'work'/T;ev=base/'evidence'/T/'revisions.json';old=r.read_json(ev) if ev.exists() else {}
+ store=w/'fixlog.json';log=r.read_json(store) if store.exists() else {}
+ for s in('english-m1','english-m2','math-m1','math-m2'):
+  p=w/'authored'/(s+'.json');L=r.read_json(p)
+  for x in L:
+   if x['qid'] not in ed:continue
+   e=ed[x['qid']];old.setdefault(x['qid'],[]).append(dict(reason=e['note'],before={k:v for k,v in x.items()}))
+   log.setdefault(x['qid'],[]).append(dict(kinds=['corrected'],changes={k:v for k,v in e['changes'].items() if k!='figures'},needs_person=None,note=e['note'],check=e['check'],confidence=e.get('confidence','high')))
+   for k,v in e['changes'].items():
+    if k.startswith('choices.'):x['choices'][k[8:]]=v
+    elif k=='accepted':x['accepted']=v;x['key']=v[0]
+    else:x[k]=v
+  r.write_json(p,L);lint(p)
+ r.write_json(store,log);r.write_json(ev,old)
+ if (w/'out'/'solve_a').exists() and any((w/'out'/'solve_a').iterdir()):
+  shutil.rmtree(base/'work'/(T+'R'),ignore_errors=True);prep(T,set(ed),T+'R')
+ else:prep(T)
 def mergerecheck(T):
  """Put the recheck outputs in place of the old ones, then adjudicate/finish run again on the full test."""
  got=r.require(T+'R','transcribe','solve_a','solve_b','explain')
@@ -185,6 +204,9 @@ def finalize(T):
  (od/'preview.html').write_text(r.preview(T,recs))
  fr=base/'evidence'/T/'first-review'/'questions.jsonl'
  first={json.loads(l)['qid']:json.loads(l) for l in fr.open()} if fr.exists() else {}
+ rv=base/'evidence'/T/'revisions.json'
+ if rv.exists():
+  for q,l in r.read_json(rv).items():first[q]=l[0]['before']
  (od/'original.jsonl').write_text(''.join(json.dumps({k:first.get(x['qid'],x)[k] for k in('qid','type','passage','stem','choices','key','accepted')},ensure_ascii=False)+'\n' for x in recs))
  top={}
  for row in csv.DictReader((od/'overlap.csv').open()):
@@ -213,5 +235,5 @@ def sheet(T):
   if x.get('figures'):print(x['qid'],x['key'],'|',(x['passage'] or '')[-500:],x['stem'][:600],x['choices'] if x['choices'] else '','\n')
 if __name__=='__main__':
  op,*a=sys.argv[1:]
- r1={'blueprint':blueprint,'lint':lint,'prep':prep,'fixes':fixes,'merge-recheck':mergerecheck,'finalize':finalize,'sheet':sheet,'finish':lambda T:r.cmd_finish(__import__('argparse').Namespace(test=T)),'adj':lambda T:r.cmd_stage(__import__('argparse').Namespace(test=T,step='adjudicate'))}[op](*a)
+ r1={'blueprint':blueprint,'lint':lint,'prep':prep,'fixes':fixes,'revise':revise,'merge-recheck':mergerecheck,'finalize':finalize,'sheet':sheet,'finish':lambda T:r.cmd_finish(__import__('argparse').Namespace(test=T)),'adj':lambda T:r.cmd_stage(__import__('argparse').Namespace(test=T,step='adjudicate'))}[op](*a)
  if op=='lint' and r1:sys.exit(1)
