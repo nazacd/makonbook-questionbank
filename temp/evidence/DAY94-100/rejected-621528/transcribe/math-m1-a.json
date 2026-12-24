@@ -1,0 +1,207 @@
+[
+ {
+  "qid": "math-m1-01",
+  "passage": null,
+  "stem": "\\[11x + 50 = 160\\]\n\nWhich equation has the same solution as the given equation?",
+  "choices": {
+   "A": "\\(11x = 50\\)",
+   "B": "\\(11x = 60\\)",
+   "C": "\\(11x = 110\\)",
+   "D": "\\(11x = 160\\)"
+  },
+  "figures": [],
+  "confidence": "medium",
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The plus sign in \"11x + 50 = 160\" is almost invisible in the scan, and some equals signs look like a single bar."
+   }
+  ],
+  "notes": "Faint operators were read from an enlarged, contrast-boosted crop."
+ },
+ {
+  "qid": "math-m1-02",
+  "passage": null,
+  "stem": "![Graph in the xy-plane of an increasing exponential curve that is nearly level at y = 5 on the left and rises steeply near the y-axis](r2:partner/621528/math-m1-02.png)\n\nWhat is the \\(y\\)-intercept of the graph shown?",
+  "choices": {
+   "A": "\\((-8, 0)\\)",
+   "B": "\\((-5, 0)\\)",
+   "C": "\\((0, 5)\\)",
+   "D": "[missing]"
+  },
+  "figures": [
+   {
+    "key": "partner/621528/math-m1-02.png",
+    "kind": "graph",
+    "alt": "Graph in the xy-plane of an increasing exponential curve that is nearly level at y = 5 on the left and rises steeply near the y-axis"
+   }
+  ],
+  "confidence": "low",
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The image is cut off at the bottom, so choice D shows only the top edge of its box and no text."
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-03",
+  "passage": null,
+  "stem": "For a particular tree species, it is recommended to plant a maximum of 111 trees per acre. Based on this recommendation, what is the maximum number of trees of this species that can be planted on 2 acres?",
+  "choices": {
+   "A": "109",
+   "B": "113",
+   "C": "222",
+   "D": "333"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-04",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(14(x^2 - 100y^2)\\)?",
+  "choices": {
+   "A": "\\(14(x - 10y)(x - 10y)\\)",
+   "B": "\\(14(x - 10y)(x + 10y)\\)",
+   "C": "\\(14(x - 2y)(x - 50y)\\)",
+   "D": "\\(14(x - 2y)(x + 50y)\\)"
+  },
+  "figures": [],
+  "confidence": "medium",
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The minus sign in \"14(x^2 - 100y^2)\" and the operators in choices B and D are almost invisible in the scan."
+   }
+  ],
+  "notes": "Faint operators were read from an enlarged, contrast-boosted crop."
+ },
+ {
+  "qid": "math-m1-05",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\((3c + 9) - (4c^3 - 5)\\)?",
+  "choices": {
+   "A": "\\(4c^3 + 3c + 14\\)",
+   "B": "\\(-4c^3 + 3c + 14\\)",
+   "C": "\\(4c^3 + 3c + 4\\)",
+   "D": "\\(-4c^3 + 3c + 4\\)"
+  },
+  "figures": [],
+  "confidence": "medium",
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The two minus signs in \"(3c + 9) - (4c^3 - 5)\" are almost invisible in the scan."
+   }
+  ],
+  "notes": "Faint operators were read from an enlarged, contrast-boosted crop."
+ },
+ {
+  "qid": "math-m1-06",
+  "passage": null,
+  "stem": "In \\(\\triangle JKL\\), the measures of both \\(\\angle J\\) and \\(\\angle K\\) are equal and the measure of \\(\\angle L\\) is \\(136^\\circ\\). What is the measure of \\(\\angle J\\)?",
+  "choices": {
+   "A": "\\(22^\\circ\\)",
+   "B": "\\(44^\\circ\\)",
+   "C": "\\(68^\\circ\\)",
+   "D": "\\(90^\\circ\\)"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-07",
+  "passage": null,
+  "stem": "A student council group is selling car stickers for a fundraiser. They use the function \\(p(x) = 5x - 190\\) to determine their profit \\(p(x)\\), in dollars, for selling \\(x\\) car stickers. In order to earn a profit of $400, how many car stickers must they sell?",
+  "choices": null,
+  "figures": [],
+  "confidence": "medium",
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The minus sign in \"p(x) = 5x - 190\" is almost invisible in the scan."
+   }
+  ],
+  "notes": "Faint operators were read from an enlarged, contrast-boosted crop."
+ },
+ {
+  "qid": "math-m1-08",
+  "passage": null,
+  "stem": "Line \\(r\\) is defined by the equation \\(6x - 5y = 6\\). Line \\(s\\) is parallel to line \\(r\\) in the \\(xy\\)-plane. What is the slope of line \\(s\\)?",
+  "choices": {
+   "A": "\\(-6\\)",
+   "B": "\\(-5\\)",
+   "C": "\\(\\frac{5}{6}\\)",
+   "D": "\\(\\frac{6}{5}\\)"
+  },
+  "figures": [],
+  "confidence": "medium",
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The minus signs in \"6x - 5y = 6\" and in choice B \"-5\" are almost invisible in the scan."
+   }
+  ],
+  "notes": "Faint operators were read from an enlarged, contrast-boosted crop."
+ },
+ {
+  "qid": "math-m1-09",
+  "passage": null,
+  "stem": "| \\(x\\) | \\(y\\) |\n|---|---|\n| 0 | 15 |\n| 1 | 22 |\n| 2 | 29 |\n\nThe table shows three values of \\(x\\) and their corresponding values of \\(y\\). There is a linear relationship between \\(x\\) and \\(y\\). What is the \\(y\\)-coordinate of the \\(y\\)-intercept of the line in the \\(xy\\)-plane that represents this relationship?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-10",
+  "passage": null,
+  "stem": "At how many points do the graphs of the equations \\(y = x + 13\\) and \\(y = 4x\\) intersect in the \\(xy\\)-plane?",
+  "choices": {
+   "A": "0",
+   "B": "1",
+   "C": "2",
+   "D": "4"
+  },
+  "figures": [],
+  "confidence": "medium",
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "In \"y = x + 13\" and \"y = 4x\" the equals signs look like a single bar and the plus sign has lost its horizontal stroke."
+   }
+  ],
+  "notes": "Faint operators were read from an enlarged, contrast-boosted crop."
+ },
+ {
+  "qid": "math-m1-11",
+  "passage": null,
+  "stem": "A quadratic model gives the predicted instantaneous rate of change, in bacteria per hour, of a bacteria population as a function of the population size. According to the model, the predicted instantaneous rate of change is 0 bacteria per hour for a population size of 0, and the maximum predicted instantaneous rate of change is 0.200 bacteria per hour for a population size of 7,000. Based on this model, what is the predicted instantaneous rate of change, in bacteria per hour, of the bacteria population for a population size of 700?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "qid": "english-m1-15",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The date January 24, 2013 and “was later included” require the simple past “published”; the transcription, including the Navajo names, matches the enlarged scan."
+ },
+ {
+  "qid": "english-m2-06",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "The bank key is empty. The text says Parisi’s collection focuses on “the false starts...and mistakes that beset real scientific research” and that Kean values this focus and faults scientists who omit it, so the two agree about how the work of science should be shown (D). A fails: neither man objects to research methods and no difference is explored. B fails: nonfiction narrative is Kean’s own form, and Parisi’s accomplishments are not discussed. C fails: Parisi’s modesty is never mentioned.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source has no answer key for this question."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "1. Kean values Parisi's book for showing the false starts and mistakes in real research.\n2. Kean argues that scientists too often leave this out.\n3. So the text shows that the two agree about what an account of science should include.\n\n- A: Neither one is objecting to research methods, and no difference between them is explored.\n- B: The text is not about sharing Parisi's accomplishments; Kean is the one noted for nonfiction narrative.\n- C: Parisi's modesty is never discussed.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The source has no key; D is the only choice the text supports, because Parisi’s focus on false starts and mistakes matches Kean’s view of what accounts of science should include."
+ },
+ {
+  "qid": "english-m2-15",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source has no answer key for this question."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source shows only “This question is missing from the partner PDF.”, so the passage, stem and all four choices are absent."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": "This source question is damaged, so its answer cannot be confirmed. A is only a working letter until the question is repaired or replaced.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The whole question is missing from the source PDF, so no answer can be determined and it must be replaced. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "english-m2-24",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source has no answer key for this question."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source shows only “This question is missing from the partner PDF.”, so the passage, stem and all four choices are absent."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": "This source question is damaged, so its answer cannot be confirmed. A is only a working letter until the question is repaired or replaced.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The whole question is missing from the source PDF, so no answer can be determined and it must be replaced. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-03",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source has no answer key for this question."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The choices have lost their parentheses (“5x^2 6x + 6”, “30xx + 1”, “65x^2 + x + 1”, “42x^2 + x + 1”), so no choice as shown is equivalent to 30x^2 + 6x + 6."
+   }
+  ],
+  "proposed_fix": {
+   "choices.A": "\\(5x^2(6x + 6)\\)",
+   "choices.B": "\\(30x(x + 1)\\)",
+   "choices.C": "\\(6(5x^2 + x + 1)\\)",
+   "key": "C"
+  },
+  "explanation": null,
+  "answer_stated": "C",
+  "reason": "The scan itself shows the choices without their parentheses, so none equals the expression; C was clearly 6(5x^2 + x + 1), which is correct, and the patch restores A, B and C but leaves D, whose original form is uncertain and which is wrong as printed. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-16",
+  "verdict": "key_wrong",
+  "proposed_key": "-563/6300",
+  "proof": "The bank key is empty. 0.7w - 0.57 = 7(w - 0.001) gives 0.7w - 0.57 = 7w - 0.007, so -0.563 = 6.3w and w = -0.563/6.3 = -563/6300 = -0.089365... A linear equation with unequal w-coefficients has exactly one solution.",
+  "accepted": [
+   "-563/6300",
+   "-.0894",
+   "-.0893",
+   "-0.089"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source has no answer key for this question."
+   }
+  ],
+  "proposed_fix": {
+   "key": "-563/6300"
+  },
+  "explanation": "1. Distribute: \\(0.7w - 0.57 = 7w - 0.007\\).\n2. Collect terms: \\(-0.57 + 0.007 = 6.3w\\), so \\(6.3w = -0.563\\).\n3. \\(w = -\\frac{0.563}{6.3} = -\\frac{563}{6300} \\approx -0.0894\\).\n\n**Answer:** \\(-\\frac{563}{6300}\\)",
+  "answer_stated": "-563/6300",
+  "reason": "The source has no key; solving the equation as printed gives w = -563/6300, and the possible-typo issue was dropped because the enlarged scan is clear and the value can be entered as -.0894."
+ },
+ {
+  "qid": "math-m1-18",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source has no answer key for this question."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The scan is cut off just below “Which of the following could the model describe?”, so choices A, B, C and D are not visible."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": "This source question is damaged, so its answer cannot be confirmed. A is only a working letter until the question is repaired or replaced.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The scan is cut off below the question line, so all four choices are missing and no letter can be chosen; the graph shows a 60-mile drive in 1 hour, a 4-hour stay and a 1-hour return. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m2-17",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The top of the figure is cut off, so any group titles, the full vertical axis label (“Number of o...”) and the height of the 11 to 12 bar in the right histogram are not visible."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The figure is cropped at the top and needs replacing, but the key C looks right: the 0 to 5 histogram must be group A (mean 2.1) and piles up at its ends, while group B’s tallest bar is in the middle."
+ }
+]

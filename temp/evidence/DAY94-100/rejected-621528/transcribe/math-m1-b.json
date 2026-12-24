@@ -1,0 +1,179 @@
+[
+ {
+  "qid": "math-m1-12",
+  "passage": null,
+  "stem": "The cost to rent a bus from Company X is $950 for the first 2 hours and an additional $50 per hour for each hour after the first 2 hours. If the total cost to rent the bus from Company X for \\(t\\) hours, where \\(t > 2\\), is $1,150, which equation represents this situation?",
+  "choices": {
+   "A": "\\(950(t - 2) + 50t = 1{,}150\\)",
+   "B": "\\(950(2t) + 50t = 1{,}150\\)",
+   "C": "\\(950 + 50(t - 2) = 1{,}150\\)",
+   "D": "\\(950 + 50(2t) = 1{,}150\\)"
+  },
+  "figures": [],
+  "confidence": "medium",
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The minus signs in \"(t - 2)\" in choices A and C are almost invisible in the scan."
+   }
+  ],
+  "notes": "Faint operators were read from an enlarged, contrast-boosted crop."
+ },
+ {
+  "qid": "math-m1-13",
+  "passage": null,
+  "stem": "A machine fills bags with approximately 11 ounces of sugar. To test the accuracy of the filling process, 132 bags of sugar were selected at random and weighed. Based on the sample, it is estimated that the average weight of all bags of sugar filled by the machine in an 8-hour period is 10.83 ounces, with an associated margin of error of 0.2 ounce. Which of the following is the best interpretation of this estimate?",
+  "choices": {
+   "A": "Plausible values for the average weight of all bags of sugar filled by the machine are between 10.63 ounces and 11.03 ounces.",
+   "B": "Plausible values for the average weight of all bags of sugar filled by the machine are less than 10.63 ounces or greater than 11.03 ounces.",
+   "C": "The average weight of all bags of sugar filled by the machine is greater than 10.98 ounces.",
+   "D": "The average weight of all bags of sugar filled by the machine is less than 10.98 ounces."
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-14",
+  "passage": null,
+  "stem": "![Semicircle with diameter JM and center L on top of rectangle KMNO, with K between J and L and right angles marked at K, M, N, and O](r2:partner/621528/math-m1-14.png)\n\nNote: Figure not drawn to scale.\n\nIn the figure shown, \\(\\overline{JM}\\) is the diameter and \\(\\overline{LM}\\) is a radius of semicircle \\(L\\), and point \\(K\\) is the midpoint of \\(\\overline{JL}\\). If the length of \\(\\overline{KL}\\) is 13 units and the length of \\(\\overline{MN}\\) is 14 units, which expression represents the area, in square units, of this figure?",
+  "choices": {
+   "A": "\\(546 + 676\\pi\\)",
+   "B": "\\(364 + 676\\pi\\)",
+   "C": "\\(546 + 338\\pi\\)",
+   "D": "\\(364 + 338\\pi\\)"
+  },
+  "figures": [
+   {
+    "key": "partner/621528/math-m1-14.png",
+    "kind": "geometry",
+    "alt": "Semicircle with diameter JM and center L on top of rectangle KMNO, with K between J and L and right angles marked at K, M, N, and O"
+   }
+  ],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-15",
+  "passage": null,
+  "stem": "The kinetic energy \\(K\\), in joules, of an object is given by the formula \\(K = \\frac{1}{2}mv^2\\), where \\(m\\) is the mass of the object, in kilograms, and \\(v\\) is the velocity of the object, in meters per second. If the kinetic energy of a certain object can be found by using the formula \\(K = 34v^2\\), what is the mass of the object, in kilograms?",
+  "choices": {
+   "A": "17",
+   "B": "34",
+   "C": "68",
+   "D": "1,156"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-16",
+  "passage": null,
+  "stem": "The function \\(f(x) = 236(1.022)^x\\) models the value, in dollars, of a certain bank account from 1958 through 1973, where \\(x\\) is the number of years after the end of 1958. Which of the following is the best interpretation of “\\(f(5)\\) is approximately equal to 263” in this context?",
+  "choices": {
+   "A": "The value of the bank account is estimated to increase by approximately 263 dollars every 5 years between the end of 1958 and the end of 1973.",
+   "B": "The value, in dollars, of the bank account is estimated to be approximately 5 times greater at the end of 1963 than at the end of 1958.",
+   "C": "The value of the bank account is estimated to be approximately 5 dollars greater at the end of 1963 than at the end of 1958.",
+   "D": "The value of the bank account is estimated to be approximately 263 dollars at the end of 1963."
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-17",
+  "passage": null,
+  "stem": "\\[(3x - 8)^2 - 11(3x - 8) + 28 = 0\\]\n\nWhat is a solution to the given equation?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-18",
+  "passage": null,
+  "stem": "\\[f(x) = -10x + b\\]\n\nFor the linear function \\(f\\), \\(b\\) is a constant and \\(f\\left(\\frac{2}{5}\\right) = -53\\). What is the value of \\(b\\)?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-19",
+  "passage": null,
+  "stem": "The scatterplot shows the relationship between two variables, \\(x\\) and \\(y\\).\n\n![Scatterplot in the xy-plane with both axes from 0 to 5,000, showing eight points that rise from about (1,200, 800) to about (4,100, 4,050)](r2:partner/621528/math-m1-19.png)\n\nWhich of the following equations is the most appropriate model for the data shown?",
+  "choices": {
+   "A": "\\(y = -694 + 1.2x\\)",
+   "B": "\\(y = 694 - 1.2x\\)",
+   "C": "\\(y = -694(1.2)^x\\)",
+   "D": "\\(y = 694(1.2)^x\\)"
+  },
+  "figures": [
+   {
+    "key": "partner/621528/math-m1-19.png",
+    "kind": "scatterplot",
+    "alt": "Scatterplot in the xy-plane with both axes from 0 to 5,000, showing eight points that rise from about (1,200, 800) to about (4,100, 4,050)"
+   }
+  ],
+  "confidence": "high",
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The vertical gridline at x = 1,000 is missing from the scanned scatterplot, while the gridlines at 2,000 through 5,000 are shown."
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-20",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = (x - 10)(x - 8)(x - 4)\\). In the \\(xy\\)-plane, the graph of \\(y = g(x)\\) is the result of translating the graph of \\(y = f(x)\\) up 6 units. What is the value of \\(g(0)\\)?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-21",
+  "passage": null,
+  "stem": "\\[(x + 3)^2 + (y - 18)^2 = 169\\]\n\nThe graph of the given equation is a circle in the \\(xy\\)-plane. The point \\((a, b)\\) lies on the circle. Which of the following is a possible value for \\(a\\)?",
+  "choices": {
+   "A": "\\(-17\\)",
+   "B": "\\(-11\\)",
+   "C": "13",
+   "D": "18"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ },
+ {
+  "qid": "math-m1-22",
+  "passage": null,
+  "stem": "![Right triangle ABC with the right angle at C, AC = 19, and AB = 38](r2:partner/621528/math-m1-22.png)\n\nNote: Figure not drawn to scale.\n\nRight triangle \\(ABC\\) is shown. What is the value of \\(\\sin A\\)?",
+  "choices": null,
+  "figures": [
+   {
+    "key": "partner/621528/math-m1-22.png",
+    "kind": "geometry",
+    "alt": "Right triangle ABC with the right angle at C, AC = 19, and AB = 38"
+   }
+  ],
+  "confidence": "high",
+  "issues": [],
+  "notes": ""
+ }
+]
