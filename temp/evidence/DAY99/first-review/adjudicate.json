@@ -1,0 +1,269 @@
+[
+ {
+  "qid": "english-m1-01",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The question is absent; the image only says \"This question is missing from the partner PDF.\""
+   },
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner key is absent for this question."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The partner PDF does not contain this question, so there is no text, no choices and no key to judge. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "english-m1-04",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Missing space after the comma in \"soil erosion,and\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice C says \"when the Calamophyton forest likely merged\", where \"emerged\" is meant."
+   }
+  ],
+  "proposed_fix": {
+   "choices.C": "It provides two competing views of when the Calamophyton forest likely emerged.",
+   "passage": "Scientists discovered a 390-million-year-old fossilized forest of Calamophyton trees in modern-day England. The scientists believe the emergence of these Calamophyton forests changed the land significantly. <u>For example, the tree roots would have greatly reduced soil erosion, and the accumulated twigs the trees shed likely created new habitats for animal life.</u>"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "A is right because \"For example\" introduces two ways the forests changed the land; the typo in choice C does not affect the answer."
+ },
+ {
+  "qid": "english-m1-05",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "1. A requires a list of entertaining activities that the narrator and Celestine do with Dot. The text has none: the only activity is Dot's own bouncing in her stroller, which she does \"to exhaustion\" to develop her leg muscles. So A fails.\n2. B fails because no one's appearance is compared. C fails because no hope about Celestine's personality is expressed; the narrator likens Dot to herself (\"as impatient with babyhood as I\").\n3. D matches directly: \"Dot and I had a mental connection\", \"I understood things about the baby that her mother could not accept\" and \"Celestine never saw that\". So D is the only correct choice.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is A, but the text says \"I understood things about the baby that her mother could not accept\", which is choice D."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The title \"The Beet Queen\" is not italicized."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key A contradicts the text, which lists no shared activities; the narrator's claim to understand Dot better than Celestine does makes D the only correct choice."
+ },
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1. The quotation must show that the house in Kansas is remote and solitary.\n2. A describes Dorothy's dream of Aunt Em being glad to have her home. It says nothing about where the house stands or what is near it, so A fails.\n3. B describes only the house's faded paint and gray color. D describes birds and flowers in Oz. Both fail.\n4. C says that from the doorway Dorothy \"could see nothing but the great gray prairie on every side\" and that \"Not a tree nor a house\" was in view, which is exactly remote and solitary. So C is the only correct choice.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is A, but only choice C (\"Not a tree nor a house broke the broad sweep of flat country\") shows a remote and solitary house."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Missing space in \"The Wonderful Wizard ofOz\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Missing space before the blank in \"writing that______\"."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The title \"The Wonderful Wizard of Oz\" is not italicized."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key A is about a dream in Oz and says nothing about the house being remote; only C shows that no other house or tree is in sight."
+ },
+ {
+  "qid": "english-m1-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The title \"The Edge of the World: A Cultural History of the North Sea and the Transformation of Europe\" is not italicized."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The shores are those of the singular North Sea, so \"its\" is right; solver 2 wrongly took the peoples, cultures and economies, which are located on the shores, as the owners."
+ },
+ {
+  "qid": "english-m2-06",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Missing space after the comma in \"that is,a word\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The passage says the Nahuatl word's \"original form is tomate\", the same as the Spanish word; the Nahuatl form is \"tomatl\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "\"Tomato\" is an example of a loanword–<u>that is, a word that originated in one language and was later adopted by another.</u> The word came to English indirectly from tomate, the Spanish word for the widely cultivated plant. Spanish had borrowed it from Nahuatl, an Indigenous language of Central Mexico, in which the word's original form is tomatl. \"Iguana\" also has an Indigenous origin and entered English through Spanish. But in this case, the original source was Taíno, a language of the Caribbean islands, in which the word for the group of related lizard species is iwana."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B is right because the underlined portion defines \"loanword\"; the misprinted Nahuatl form does not affect the answer."
+ },
+ {
+  "qid": "english-m2-23",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Missing space after the closing quotation mark in \"\"charismatic,\"which was defined\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "C is right because the tiger's top rank contrasts with the high placement of the lion and crocodile, and it is not an example, a result or a restatement of it."
+ },
+ {
+  "qid": "english-m2-26",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice D is cut off: \"Located in southwestern Colorado, Yellow Jacket Pueblo was desi\"."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The sentence that introduces the student's notes is absent, although the question refers to \"The student\" and \"the notes\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Choice D is cut off in the middle of a word, so the question is defective as printed, although B fits the goal and is better than A and C."
+ },
+ {
+  "qid": "math-m1-15",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The table in choice D is cropped: the row after \"10 | 5\" is cut in half (it looks like \"11 | 20\") and the rows for 12 and 13 are not shown."
+   },
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner key is absent for this question."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": null,
+  "answer_stated": "D",
+  "reason": "The table in choice D is cropped and the key is missing; D is still the likely answer, since the half-visible row reads 11 | 20, and with the last 5 nests at 12 or 13 its variance is at most about 0.81, against 1 for C. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m2-13",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "image_text_mismatch",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The stem says point P \"lies in the shaded region\", but the graph shows no shaded region."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "![Graphs of two lines in the xy-plane intersecting at (2, -1)](r2:partner/621563/math-m2-13.png)\n\nThe graphs of \\(y = -3x + 5\\) and \\(y = x - 3\\) are shown. Point \\(P\\) (not shown) has coordinates \\((2, -3)\\). The coordinates of \\(P\\) satisfy which of the following inequalities?\n\nI. \\(y < -3x + 5\\)\nII. \\(y > x - 3\\)"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "At x = 2 both lines have y = -1, and -3 < -1, so only I holds and A is right; the missing shading is not needed. The two reports of the missing shading are merged into one issue."
+ }
+]
