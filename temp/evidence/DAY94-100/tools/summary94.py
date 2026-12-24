@@ -25,7 +25,7 @@ L+=['','Every question was solved twice without the key, its explanation was che
 for r in T: L.append(f"| {r['PDF ID']} | {r['Planned role']} | {r['Assigned DAY']} | {r['Reason']} |")
 HIST,LIVE=open(E/'corpus.txt').read().split()
 L+=['','## Duplicate check','',f'Compared with every live question (DAY1-62 baseline: 6,076; DAY63-93: 3,038; the seven new tests; {int(LIVE):,} in all) and {int(HIST):,} older originals that had already been replaced. The comparison used shared word sequences, answers and choices, and, for Math, equal numbers; doubtful pairs were read. After the last test all seven final texts were compared again with everything (`tools/final94.py`, output in `verification.log`).','',
-'## Branches read','','All at the last fetch; none is changed except `main` and the working branch.','']+(E/'branches.txt').read().strip().split('\n')
+'## Branches read','','All at the last fetch; none is changed except `main` and the working branch.','']+(E/'branches.txt').read_text().strip().split('\n')
 L+=['','## Not done','','- The import test in makonbook-api (`TestPartnerOffline`) is **pending**: this session has no checkout of that repository. Nothing has been imported or published.','- The figure PNGs are in `temp/figures/` and are not uploaded to R2.','- Each `report.md` lists the damaged source pages and what was reconstructed.','']
 (E/'SUMMARY.md').write_text('\n'.join(L));print('\n'.join(L[:16]));print(dict(tot),len(figs),'figure files')
 if '-z' in sys.argv:

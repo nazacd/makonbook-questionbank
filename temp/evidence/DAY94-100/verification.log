@@ -147,3 +147,35 @@ DAY98 Counter({'yellow': 69, 'green': 29})
 exit 0
 
 makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+
+== final cross-check of DAY94-100, 2026-12-24T21:38:50Z
+$ python3 evidence/DAY94-100/tools/final94.py
+corpus 9800 live questions, 1444 replaced originals
+near DAY94/math-m1-17 DAY40/math-m2-09 1.0 75 81 100 | x^2-16x+64=0 | x^2-18x+81=0
+kept, its twin was replaced DAY95/english-m1-08 H:DAY99/english-m2-09 1.0 100 93 100 | ramchandisremorsefulaboutarrivingtoworkl | ramchandisremorsefulaboutarrivingtoworkl
+near DAY95/english-m2-16 H:DAY98/english-m2-15 0.94 0 92 100 | despiteachangeintheroleofsocialstructure | 
+near DAY95/math-m1-14 H:DAY74/math-m1-08 1.0 78 77 78 | y=89.87+0.80x | y=8.7-0.8x
+near DAY95/math-m1-19 H:DAY88/math-m2-13 1.0 55 45 68 | y-4x+6 | y3x+5
+near DAY95/math-m2-02 H:DAY95/math-m2-06 1.0 0 82 87 | frac2740 | 
+near DAY95/math-m2-17 DAY51/math-m2-01 0.93 0 22 64 | frac4757 | 66
+kept, its twin was replaced DAY97/english-m2-05 H:DAY96/english-m1-05 0.95 100 100 100 | itimpliesthatacommonperceptionofhorizont | itimpliesthatacommonperceptionofhorizont
+kept, its twin was replaced DAY97/english-m2-23 H:DAY96/english-m1-21 0.94 100 100 100 | still | still
+near DAY97/math-m1-22 DAY99/math-m2-20 1.0 0 100 73 | 9 | 12
+near DAY98/math-m1-07 DAY92/math-m1-05 1.0 90 80 71 | y=431.04^x | y=341.04^x
+near DAY98/math-m1-13 H:DAY76/math-m2-01 0.9 62 70 45 | fx=frac6x+3+3 | fx=-frac25x-4
+read, not a duplicate: 4x^2-5x-5=0 against 4x^2+5x-5=0, other answer DAY98/math-m1-16 DAY49/math-m2-09 0.98 97 98 99 | frac58+fracsqrt1058 | -frac58+fracsqrt1058
+near DAY98/math-m2-10 H:DAY91/math-m1-13 1.0 0 36 91 | 25 | 
+near DAY99/math-m2-20 DAY97/math-m1-22 1.0 0 100 73 | 12 | 9
+near DAY100/math-m1-22 DAY52/math-m1-22 1.0 75 71 87 | -320 | -360
+near DAY100/math-m2-02 DAY52/math-m2-02 1.0 67 70 69 | -15 | -14
+confirmed-rule duplicates in final texts: 0
+DAY94 98 {'yellow': 23, 'green': 75} figures 4 missing [] check exit 0 OK
+DAY95 98 {'green': 61, 'yellow': 37} figures 10 missing [] check exit 0 OK
+DAY96 98 {'green': 45, 'yellow': 53} figures 13 missing [] check exit 0 OK
+DAY97 98 {'green': 70, 'yellow': 28} figures 11 missing [] check exit 0 OK
+DAY98 98 {'yellow': 69, 'green': 29} figures 6 missing [] check exit 0 OK
+DAY99 98 {'yellow': 45, 'green': 53} figures 4 missing [] check exit 0 OK
+DAY100 98 {'green': 47, 'yellow': 51} figures 8 missing [] check exit 0 OK
+total {'yellow': 306, 'green': 380, 'n': 686, 'fig': 56}
+changed outside this task: none
+FINAL OK
