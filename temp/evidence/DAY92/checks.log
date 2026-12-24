@@ -1,0 +1,18 @@
+$ python3 parallel.py inventory
+Kit hashes OK
+exit 0
+
+$ python3 evidence/DAY92/tools/par.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92
+DAY92 overlap.csv ready
+exit 0
+
+$ python3 tools/review.py check DAY92
+98 questions: green 59, yellow 39, red 0 | key_correct 98
+check: ok (DAY92/questions.jsonl)
+exit 0
+
+$ python3 evidence/DAY92/tools/par.py verify DAY92
+DAY92 Counter({'green': 59, 'yellow': 39})
+exit 0
+
+makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
