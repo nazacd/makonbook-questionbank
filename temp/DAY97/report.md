@@ -15,6 +15,10 @@ Every yellow item carries a complete `fix` with no pending change, so it can be 
 
 The PDF has no answer key. All 98 answers are **AI-derived, never partner-verified**: two blind solves and a separate explanation pass, with an adjudicator on every disagreement or flag.
 
+## Damaged items replaced (1)
+
+Their text cannot be restored from the source, so the slots hold new AI-written questions: math-m1-17.
+
 ## Source gaps
 
 - The PDF has no answer key. All answers are AI-derived (two blind solves, explanation check and adjudication) and never partner-verified.

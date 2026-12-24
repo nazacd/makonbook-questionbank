@@ -9,7 +9,7 @@ r.ROOT=Path('.').resolve();t=sys.argv[1];w=r.work(t);od=r.out_dir(t);ev=r.ROOT/'
 pages=r.read_json(w/'pages.json');m=r.manifest(t);order=[x['qid'] for x in m['questions']]
 first={x['qid']:x for x in map(json.loads,open(w/'first.jsonl'))}
 dups=r.read_json(w/'dups.json');miss=r.read_json(w/'missing.json') if (w/'missing.json').exists() else {}
-extra=r.read_json(w/'extra.json') if (w/'extra.json').exists() else {};rep={q for q,v in extra.items() if v.startswith('The source text of this item is cut off')} if t in MAP else set()
+extra=r.read_json(w/'extra.json') if (w/'extra.json').exists() else {};rep={q for q,v in extra.items() if v.startswith('The source text of this item is cut off')}
 gaps=r.read_json(w/'gaps.json') if (w/'gaps.json').exists() else []
 cat=next(x for x in csv.DictReader(open('catalog.csv')) if x['Source'][:6]==MAP[t]);src=cat['Source'][:6]
 n=1
