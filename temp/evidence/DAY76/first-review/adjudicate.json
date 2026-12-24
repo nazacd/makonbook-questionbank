@@ -1,0 +1,175 @@
+[
+ {
+  "qid": "english-m1-07",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "Key C has three parts, and the text contradicts or lacks the first two. It opens with a team that “created a computer model,” not with a summary of trends in recent urban development, and it never names a problem facing urban planners; the subjectivity of neighborhood boundaries is a difficulty the researchers handled in their own method. B matches in order: the study is introduced (sentence 1), the “clustering algorithm” is part of its methodology (sentence 2), and “determining the optimal mix of a city’s amenities” is a potential application (sentence 3). A fails because the text says nothing about business success or other fields, and D fails because no key finding is reported.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is C (“It summarizes trends in recent urban development...”), but the text summarizes no such trends; the only correct choice is B."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is wrong and B is right: the text introduces a study, explains its clustering method and suggests an application, and never summarizes urban development trends."
+ },
+ {
+  "qid": "english-m1-11",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "The claim is that “people don’t need to be famous to be worthy of memoirs.” C says exactly this: it is not “essential to the interest and value of biography, that its subject be of exalted rank, or illustrious name.” Key B says only that a deceptive light around famous names can “dazzle and mislead”; it warns about famous people and never says that people who are not famous deserve memoirs or biographies. A defends one plain story without mentioning fame, and D is about telling the truth.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is B, which only warns that famous names “dazzle and mislead”; the only choice that states the claim is C."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "The claim is that people do not need to be famous to be worthy of memoirs.\n\nChoice C says directly that a biography's value does not depend on its subject having “exalted rank, or illustrious name,” that is, high status or fame.\n\n- **A** is wrong: it asks readers not to reject Elleanor's simple story, but it does not say whether a person must be famous to deserve a memoir.\n- **B** is wrong: it warns that famous names can mislead people, which does not say that people without fame are worthy of memoirs.\n- **D** is wrong: it is about the importance of telling the truth, not about fame.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "Key B is wrong and C is right: C restates the claim that a biography's subject need not be famous, while B only warns that fame can mislead; the replacement explanation corrects the misspelled name “Eleanor.”"
+ },
+ {
+  "qid": "english-m2-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A is right: if volitional laughter in natural settings sounds like spontaneous laughter, the study's laughs made on command may not show a real ability to tell the two apart, while B, C and D do not challenge the conclusion."
+ },
+ {
+  "qid": "english-m2-14",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "Vitamin D levels rise with UVB irradiance and show “no evidence of plateauing” even at the highest local UVB. A plateau would mark the limit of synthesis; without one, the chimpanzees have not reached that limit, so more UVB would let them make more. They therefore synthesize less than they are capable of (D). Key C does not follow: the finding points to a possible shortfall in vitamin D, which gives no reason to think supplements would not help. A fails because no emerging adaptation is reported, and B fails because wild chimpanzees' levels are never given.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is C (supplements “would likely not be beneficial”), which the finding of no plateau does not support; the only correct choice is D."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is wrong and D is right: levels that never plateau show the chimpanzees are below their capacity to synthesize vitamin D, which gives no reason to think supplements would not help."
+ },
+ {
+  "qid": "english-m2-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is right: “for example” marks the Australian Desert as an example of the arid type just listed, and the semicolon separates two independent clauses, while D wrongly makes the desert's size the example."
+ },
+ {
+  "qid": "english-m2-19",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "The subject “the observatory sites” and its verb “number” are interrupted by the supplement “or SuperDARN, as space physicists like Tadahiko Ogawa call it.” The printed text closes that supplement with a dash after “call it.” A supplement in the middle of a sentence must be opened and closed by matching punctuation, so a dash must open it (C). Key D opens it with a comma and closes it with a dash, which is a mismatched pair. A (colon) is also mismatched, and B leaves the supplement unopened.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is D (“Network,”), but the supplement is closed by a dash after “call it,” so the only correct choice is C (“Network—”)."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is wrong and C is right: the dash that closes the supplement after “call it” needs a matching opening dash, not a comma."
+ },
+ {
+  "qid": "english-m2-26",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "The goal is “an overview of the NWR program,” so the choice must describe the program as a whole. Key D describes only the Coachella Valley refuge and never mentions the program or its extent. C covers the whole program: its size (“more than 500 NWRs”), its purpose (protecting endangered species) and its reach (“from coast to coast”). A covers only two refuges, and B gives details of only Mason Neck.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is D, which describes only the Coachella Valley refuge; the only choice that gives an overview of the program is C."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is wrong and C is right: only C describes the whole NWR program, while D covers a single refuge."
+ },
+ {
+  "qid": "math-m2-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is right: enlarging the image confirms the exponent x/12, so the value is multiplied by 0.18 every 12 months, an 82% yearly decrease."
+ },
+ {
+  "qid": "math-m2-20",
+  "verdict": "key_wrong",
+  "proposed_key": "155",
+  "proof": "Let u = 39 - x, so u >= 0 because a square root is never negative. Then k - x = k - 39 + u, and squaring gives u^2 - u + (39 - k) = 0, with u >= 0. A real solution needs a discriminant 1 - 4(39 - k) = 4k - 155 >= 0, so 4k >= 155. At 4k = 155, (u - 1/2)^2 = 0 gives the single solution u = 1/2, x = 38.5; check: k = 38.75, sqrt(38.75 - 38.5) = 0.5 = 39 - 38.5. So the minimum is 155. With the key, 4k = 55 gives a discriminant of -100, so there is no real solution.",
+  "accepted": [
+   "155"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is 55, but 4k = 55 gives the equation no real solution; the correct answer is 155."
+   }
+  ],
+  "proposed_fix": {
+   "key": "155"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 55 is wrong and 155 is right: real solutions need 4k >= 155, and 4k = 155 gives exactly one, x = 38.5."
+ }
+]
