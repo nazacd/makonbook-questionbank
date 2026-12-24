@@ -1,0 +1,46 @@
+[
+ {
+  "qid": "english-m1-11",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "The bank key is empty, so it cannot stand. The claim needs a peak in one age range and lower numbers among older participants, repeated each year. D: Seniors (14–17) versus Brownies (6–8) is 50 < 1,319, 43 < 1,225, 45 < 1,181 and 52 < 1,142 (thousands), so it is true every year and compares an older group with the peak group. A is false: Ambassadors never exceed Brownies (863 < 1,319, 826 < 1,225, 802 < 1,181, 784 < 1,142). C is false: Daisies are always fewer than Ambassadors (207 < 863, 191 < 826, 190 < 802, 195 < 784). B is true but follows one age group over time, so it says nothing about older participants.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank gives no answer key for this question (\"Partner key absent\")."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "The claim is that in these years participation peaked in a certain age range and was lower among older participants.\n\nBrownies (ages 6 to 8) are the largest group every year, while Seniors (ages 14 to 17), who are older, are far fewer. Choice D states this comparison for every year.\n\n- A is wrong: Ambassadors never outnumbered Brownies in these years.\n- B is wrong: this is true, but it compares Brownies across years, not younger participants with older ones.\n- C is wrong: this is false, since Ambassadors outnumbered Daisies every year.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The bank has no key; D is the only true choice that compares the peak age group with an older one each year, and the issue about Ambassadors undercutting the claim is dropped because they too stay below the Brownie peak every year."
+ },
+ {
+  "qid": "english-m2-11",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "The bank key is empty, so it cannot stand. The claim has two parts: Richard is \"not entirely ready\" and what he is not ready for is to \"show subservience.\" D states both: \"I hardly yet have learn'd\" (not ready) \"To insinuate, flatter, bow, and bend my knee\" (acts of subservience), \"Before I have shook off the regal thoughts.\" C fails: Richard gives up his power (\"You may my glories and my state depose\") and keeps only his griefs; he says nothing about how he will behave toward Henry. A fails: he says \"God save the King! although I be not he,\" which accepts that he is no longer king. B fails: he mourns his lost name and title and does not mention submitting to Henry.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank gives no answer key for this question (\"Partner key absent\")."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "The claim is that Richard is not entirely ready to show subservience to Henry.\n\nIn choice D, he says he has not yet \"shook off the regal thoughts\" and has hardly learned to \"bow, and bend my knee.\" Bowing and kneeling are acts of subservience, and \"hardly yet\" shows he is not ready for them.\n\n- A is wrong: Richard says \"God save the King! although I be not he,\" which mostly accepts that he is no longer king.\n- B is wrong: he mourns the loss of his name and title but says nothing about submitting to Henry.\n- C is wrong: he lets Henry take his glories and state and keeps only his griefs, so this is about his sorrow, not about refusing to bow to Henry.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The bank has no key; D is the only quotation that names acts of subservience and says Richard is not ready for them, while solver 2's C yields his power and keeps only his griefs."
+ }
+]
