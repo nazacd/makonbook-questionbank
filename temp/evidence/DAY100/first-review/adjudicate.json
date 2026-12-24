@@ -1,0 +1,281 @@
+[
+ {
+  "qid": "english-m1-07",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The image says only \"This question is missing from the partner PDF.\"; there is no stem and there are no choices."
+   },
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank key is empty."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The source PDF does not contain this question, so there is no stem, no choices and no key; the two duplicate missing_info issues are merged into one. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B is right because tours that persuade people to visit in person disprove the concern, and the transcription matches the image."
+ },
+ {
+  "qid": "english-m1-17",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": "The sentence already has its main verb, \"was.\" The blank must begin a phrase that describes \"profile,\" so it needs the participle \"appearing.\"\n\n- B: \"Has appeared\" adds a second main verb with nothing to connect it to the sentence.\n- C: \"Appeared\" is a past-tense main verb here. It cannot describe \"profile\" the way \"published\" could, because a profile appears; nobody \"appears\" it.\n- D: \"Appears\" is also a main verb with nothing to connect it.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "A is the only choice that can modify \"profile\"; the explanation is replaced because it wrongly allowed \"appeared\" as a past participle modifier."
+ },
+ {
+  "qid": "english-m1-18",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1. \"Nanette Kelley joined the growing number of Indigenous women adding their voices to North American cinema\" is an independent clause (subject \"Kelley,\" verb \"joined\"). 2. \"Her film, a selection of the Native Women in Film Festival, is about the art of...\" is also an independent clause (subject \"film,\" verb \"is\"). 3. Key A joins them with only a comma, which is a comma splice. D joins them with nothing, a run-on. C uses \"and\" without the comma needed between two full independent clauses. 4. Only B separates them correctly, with a period.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The key is A (\"cinema, her\"), a comma splice; the correct answer is B (\"cinema. Her\")."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "\"Nanette Kelley joined ... North American cinema\" is a complete sentence.\n\n\"Her film, a selection of the Native Women in Film Festival, is about ...\" is also a complete sentence. A period correctly separates the two.\n\n- A: A comma alone between two complete sentences is a comma splice.\n- C: \"And\" needs a comma before it when it joins two complete sentences like these.\n- D: With no punctuation at all, the result is a run-on.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "Key A creates a comma splice between two independent clauses, and only B separates them correctly."
+ },
+ {
+  "qid": "english-m1-22",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "1. \"Author of *The Very Rich Hours*\" is a noun phrase with no article that adds information about the already named Emily Hiestand, so it is a nonrestrictive appositive and needs a comma before it. 2. Key C gives \"the poet Emily Hiestand author of *The Very Rich Hours*,\" with no comma, which is an error; B has the same error. 3. In \"the poet Emily Hiestand,\" the name tells which poet is meant (no poet was mentioned earlier), so no comma goes between \"poet\" and the name, which rules out A. 4. Only D has the needed comma and no extra one.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The key is C (\"poet Emily Hiestand\"), which lacks the comma needed before \"author of\"; the correct answer is D (\"poet Emily Hiestand,\")."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "\"The poet Emily Hiestand\" uses the name to say which poet, so there is no comma between \"poet\" and the name.\n\n\"Author of *The Very Rich Hours*\" is extra information about a person already named, so a comma is needed before it.\n\n- A: The comma between \"poet\" and the name wrongly treats the name as extra information.\n- B: The comma is in the wrong place, and the one before \"author\" is missing.\n- C: Without a comma, the name runs straight into \"author of.\"\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "Key C leaves out the comma required before the appositive \"author of *The Very Rich Hours*\", and only D punctuates the sentence correctly."
+ },
+ {
+  "qid": "english-m2-03",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "C is right because the price rise drew out new demand; the missing_key issue is dropped as false, since the bank key is C."
+ },
+ {
+  "qid": "english-m2-05",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "A is right because the fixed ranges explain the speculation about mammoths, which the tusk data did not support; the transcription matches the image."
+ },
+ {
+  "qid": "english-m2-07",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1. B says the story's age and the way it must be told are \"both indicators that the story itself is important.\" The text calls the story \"very much worth telling\" before it mentions age, and gives the age only as the reason for the tense (\"must necessarily be told with verbs whose tense is that of the deepest past\"). It never treats age or tense as evidence of importance, so B fails. 2. Every part of C is in the text: \"very much worth telling\" (remarkable story), \"perfectly ordinary\" (unremarkable person), and \"in Hans Castorp's favor it should be noted that it is *his* story, and that not every story happens to everybody\" (some of the value goes to him). 3. A fails because the text never says all people's stories are interesting or that this story's interest is hard to understand. D fails because the text makes no claim about all stories of inconsequential people. Only C is supported.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The key is B, but the text never presents the story's age or tense as signs of importance; the correct answer is C."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "The narrator calls Hans Castorp \"perfectly ordinary\" but says the story itself is \"very much worth telling.\"\n\nThe narrator then adds, \"in Hans Castorp's favor,\" that it is *his* story and that \"not every story happens to everybody.\" So some of the story's value reflects on the ordinary man it happened to.\n\n- A: The text does not say that all people's stories are interesting, or that time makes this one hard to understand.\n- B: The story's age explains only why it is told in the past tense. It is not offered as a sign that the story is important.\n- D: The text makes no claim about how all stories of inconsequential people must be told.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "Key B claims that age and manner of telling show the story's importance, which the text never says, while every part of C is stated in the text."
+ },
+ {
+  "qid": "english-m2-08",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1. The claim to illustrate is that flies collected in warmer months should live longer. The text links life span to body size, measured by wing centroid size, so the finding must show larger wings in a warmer month. 2. Key C compares only low temperatures (September 54, May 50) and says nothing about wing size. The wing sizes in those two months are in fact identical (1.98 and 2.27 mm). C cannot illustrate the claim. 3. A: July is warmer than May (high 87 vs. 73, low 62 vs. 50), and male wing size is larger (2.02 vs. 1.98 mm), as the claim predicts. 4. B compares sexes, not months. D is false: the July female average is 2.31 mm, not 2.02 mm. Only A works.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The key is C, which compares only temperatures; the correct answer is A, which links a warmer month to larger wings."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The claim is that flies from warmer months should live longer. Wing size stands for body size, and body size correlates with life span.\n\nSo the evidence must show larger wings in a warmer month. July (high 87°F) is warmer than May (high 73°F), and male wings averaged 2.02 mm in July but 1.98 mm in May.\n\n- B: This compares females with males, not warmer months with cooler ones.\n- C: This compares only temperatures and says nothing about wing size or life span.\n- D: This misreads the table. The July female average was 2.31 mm, not 2.02 mm.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "Key C gives only temperatures and no wing-size evidence, while A is the only accurate choice that shows larger wings in a warmer month."
+ },
+ {
+  "qid": "english-m2-09",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The top of the graph's title is cut off by a black bar; only its last line, \"for Various Pollinators\", is visible."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "A is right because red mason bees (about 775 pC) are far above the honeybees (about 150 pC) that already exceed the threshold; the cut-off title does not affect the answer, and its two duplicate issues are merged into one."
+ },
+ {
+  "qid": "math-m1-07",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The image says only \"This question is missing from the partner PDF.\"; there is no stem and there are no choices."
+   },
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank key is empty."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The source PDF does not contain this question, so there is no stem, no choices and no key; the two duplicate missing_info issues are merged into one. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m2-02",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice B is cut off at the bottom of the image; only the tops of its characters are visible."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choices C and D are absent because the image ends partway through choice B."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The graph confirms A, (-1, 5), but the image is cropped after choice A, so choices B, C and D are missing; the overlapping missing_choice issues are merged into two."
+ },
+ {
+  "qid": "math-m2-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "5/9",
+   ".5555",
+   ".5556",
+   "0.555",
+   "0.556"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The left edge of the image slightly clips the first letters of \"In the given equation\" and \"the value of\", but every word is still readable."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Equal x-coefficients, 3r/19 = 5/57, give r = 5/9; the decimal forms are added to the accepted list, and the clipped left edge is only cosmetic."
+ },
+ {
+  "qid": "math-m2-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": {
+   "stem": "The equation \\(N(m) = 65(Q)^{\\frac{m}{4}}\\) gives the predicted population \\(N(m)\\), in thousands, of a certain bacteria colony \\(m\\) minutes after the initial measurement, where \\(Q\\) is a constant greater than 1. The predicted population increases by \\(p\\%\\) every 120 **seconds**. What is the value of \\(p\\) in terms of \\(Q\\)?"
+  },
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "120 seconds is 2 minutes, so the growth factor is Q^(1/2) and C is right; the transcription only missed the bold on \"seconds\"."
+ }
+]
