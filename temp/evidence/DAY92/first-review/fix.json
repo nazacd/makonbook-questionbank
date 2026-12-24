@@ -1,0 +1,654 @@
+[
+ {
+  "qid": "english-m1-01",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "The following text is from a short story set in Wales. Gwen is learning to carve wooden seats for a church choir.\n\nGwen ran her thumb along the oak leaf she had finished that morning. She had hoped the old carver might not notice the crack, but it was <u>plain</u>, running from the stem to the tip, and his eyes went to it the moment he came through the door.",
+   "stem": "As used in the text, what does the word “plain” most nearly mean?",
+   "choices.A": "Ordinary",
+   "choices.B": "Truthful",
+   "choices.C": "Obvious",
+   "choices.D": "Undecorated",
+   "explanation": "Gwen hoped the carver would miss the crack, but he saw it at once. The crack was easy to see.\n\nSo *plain* means obvious.\n\n- A is wrong: the point is how visible the crack is, not how common it is.\n- B is wrong: a crack cannot be truthful.\n- D is wrong: the text does not describe the crack as lacking decoration.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY27/english-m1-02. New text and choices written for the same skill and difficulty.",
+  "check": "Contrast with 'might not notice' and 'his eyes went to it the moment' require 'easy to see'; only C fits.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-06",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "The following text is from a short story set in the 1930s. Idris operates the elevator in a hotel.\n\nBy his third winter, Idris could tell a guest’s business from the way the guest stepped into the car. Salesmen set their cases down before he had closed the gate; honeymooners forgot to name a floor. <u>The woman in the gray coat did neither.</u> She stood with one glove on and one glove off, studying the brass dial as if it might answer a question, and when he asked which floor she wanted, she said, “Whichever one you would choose.” Idris, who in three years had never been asked to choose anything, let the car stand still.",
+   "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices.A": "It introduces a guest whose behavior does not fit the patterns that Idris has learned to recognize.",
+   "choices.B": "It suggests that Idris has met the woman before but cannot recall her name.",
+   "choices.C": "It explains why Idris has grown tired of guessing what brings guests to the hotel.",
+   "choices.D": "It indicates that Idris disapproves of guests who do not follow the hotel’s customs.",
+   "explanation": "Before the underlined sentence, Idris can read guests by their habits: salesmen put down their cases, and honeymooners forget to name a floor.\n\nThe woman does neither, so she falls outside his usual patterns. The rest of the text describes her unusual behavior.\n\n- B is wrong: nothing suggests that they have met.\n- C is wrong: the text never says that he is tired of guessing.\n- D is wrong: he is surprised by her, but he shows no disapproval.\n\n**Answer:** A"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY91/english-m1-14. New text and choices written for the same skill and difficulty.",
+  "check": "'Neither' refers to the two habits he uses to classify guests, so the sentence marks her as an exception; only A says this.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-10",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the half-cut first line is legible and is transcribed in full, and the question is complete.",
+  "check": "Only D calls Oz beautiful and Kansas dry and gray; A, B and C do not compare the two places.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-11",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Average Elevator Wait Times in Four Buildings Before and After Installation of New Software\n\n| Building | Wait before (seconds) | Wait after (seconds) | Change in seconds | Percent change |\n|---|---|---|---|---|\n| Harbor House | 40 | 36 | −4 | −10% |\n| Mill Court | 48 | 36 | −12 | −25% |\n| Beacon Tower | 60 | 42 | −18 | −30% |\n| Regent Tower | 75 | 60 | −15 | −20% |\n\nSome office elevators now use software that groups passengers who are going to nearby floors. The owner of four office buildings had this software installed in each of them and then compared the average time that passengers waited for an elevator before and after the change. The owner noted that the size of an improvement can look different depending on how it is measured: ______",
+   "stem": "Which choice most effectively uses data from the table to complete the statement?",
+   "choices.A": "the wait time decreased by a greater percentage in Regent Tower than it did in any of the other three buildings.",
+   "choices.B": "the decrease in seconds was greater in Regent Tower than it was in Mill Court but smaller than it was in Harbor House.",
+   "choices.C": "the wait time increased in Harbor House, while it decreased in Mill Court, Beacon Tower, and Regent Tower.",
+   "choices.D": "the decrease in Mill Court was smaller than the decrease in Regent Tower in seconds but larger as a percentage.",
+   "explanation": "The statement needs an example in which the two ways of measuring give different impressions.\n\nMill Court’s wait fell by 12 seconds, less than Regent Tower’s 15 seconds. But Mill Court’s percent decrease (25%) was larger than Regent Tower’s (20%).\n\n- A is wrong: Beacon Tower had the greatest percent decrease (30%).\n- B is wrong: Regent Tower’s decrease (15 seconds) was larger than Harbor House’s (4 seconds).\n- C is wrong: the wait time in Harbor House fell from 40 to 36 seconds.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the source item is damaged (the end of the passage and the blank are cut off). New text and choices written for the same skill and difficulty.",
+  "check": "12 < 15 seconds but 25% > 20%, so D is true and fits the statement; A, B and C contradict the table. Percentages computed in Python.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-12",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Carved Choir Seats in Four Churches\n\n| Church | Seats for senior clergy | Senior seats with story scenes | Other seats | Other seats with story scenes |\n|---|---|---|---|---|\n| W | 8 | 6 | 32 | 8 |\n| X | 6 | 3 | 24 | 12 |\n| Y | 10 | 4 | 20 | 14 |\n| Z | 5 | 4 | 30 | 6 |\n\nThe choir seats of many old churches have a small carving under each folding seat. Some of these carvings show scenes from stories, while others show only leaves or simple patterns. After studying four churches, a historian claimed that carvers in the region generally favored senior clergy, giving story scenes to a larger share of their seats than of the other seats. A second historian argues that the data do not show a general practice, pointing out that ______",
+   "stem": "Which choice most effectively uses data from the table to complete the statement?",
+   "choices.A": "in each of the four churches, the number of story scenes on the other seats was greater than the number on the seats for senior clergy.",
+   "choices.B": "story scenes appeared on 80 percent of the seats for senior clergy in Church Z but on only 20 percent of the other seats there.",
+   "choices.C": "story scenes appeared on the same share of both kinds of seats in Church X and on a smaller share of senior seats than of other seats in Church Y.",
+   "choices.D": "Church Y had the most seats for senior clergy, but story scenes appeared on a smaller share of those seats than they did in any other church.",
+   "explanation": "The first historian’s claim is about shares: a larger share of senior seats than of other seats should have story scenes. To challenge it, we need churches where this is not so.\n\nIn Church X, the shares are equal (3 of 6 and 12 of 24, both 50%). In Church Y, the senior share is smaller (4 of 10, or 40%, against 14 of 20, or 70%). So two of the four churches do not fit the claim.\n\n- A is wrong: it is true, but there are far more other seats in each church, so raw counts say nothing about shares.\n- B is wrong: Church Z fits the first historian’s claim.\n- D is wrong: it is true, but it compares senior seats across churches, not senior seats with other seats.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the source item is damaged (the end of the passage with the statement to complete is cut off, and there is no key). New text and choices written for the same skill and difficulty.",
+  "check": "Shares (senior/other): W 75/25, X 50/50, Y 40/70, Z 80/20, checked in Python. Only C gives counterexamples to a claim about shares.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-14",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "choices.D": "“For *Our Town*, I studied photographs from the early 1900s so that the cut and fabric of each costume would match what people of the period actually wore.”",
+   "explanation": "The student claims that the design shows aesthetics winning over historical accuracy.\n\nIn B, the designer left out fabric typical of the period because it looked unappealing, a choice of looks over accuracy.\n\n- A is wrong: the change was made for the actors’ comfort, not for appearance.\n- C is wrong: it comments on whether audiences noticed changes, not on choosing looks over accuracy.\n- D is wrong: it shows the designer putting historical accuracy first, the opposite of the claim.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Choice D was reconstructed because the source cuts it off; the passage, stem and choices A to C are as printed.",
+  "check": "Only B shows appearance outweighing period accuracy; A is about comfort, C about audience awareness, D about accuracy.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-17",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "choices.A": "mountains;",
+   "choices.C": "mountains,",
+   "choices.D": "mountains:",
+   "explanation": "The sentence lists three actions: forms mountains, creates volcanoes, and causes earthquakes.\n\nItems in a series of three are separated by commas, so a comma follows *mountains*.\n\n- A is wrong: a semicolon does not separate items in a simple series whose other items are separated by a comma.\n- B is wrong: without punctuation, the first two items run together.\n- D is wrong: a colon would wrongly break the series after its first item.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "The punctuation marks in choices A, C and D were reconstructed because they are smudged in the source.",
+  "check": "The series 'forms mountains, creates volcanoes, and causes earthquakes' needs a comma; only C has it.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-18",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "At a small tea cooperative in the Yungas, a humid region of Bolivia, workers do not use an electric ______ they stack trays of freshly picked leaves above a wood-burning stove, whose rising heat slowly removes the moisture.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices.A": "dryer, instead,",
+   "choices.B": "dryer instead",
+   "choices.C": "dryer, instead",
+   "choices.D": "dryer; instead,",
+   "explanation": "“Workers do not use an electric dryer” and “they stack trays of freshly picked leaves” are both independent clauses.\n\nA semicolon can join them, and a comma follows the introductory word *instead*.\n\n- A is wrong: a comma alone cannot join two independent clauses.\n- B is wrong: with no punctuation, the clauses run together.\n- C is wrong: it also joins the clauses with only a comma.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY89/english-m1-17. New text and choices written for the same skill and difficulty.",
+  "check": "Two independent clauses need a semicolon or period; only D supplies one. A and C are comma splices, B a run-on.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-20",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "passage": "In the book *A Theory of Harmony* (1985), Swiss musicologist Ernst Levy argued that every chord has an opposite that can be substituted for it. For example, a pianist could replace the ♭vii6 chord for the II7 chord while ______ chord is a given chord’s opposite can be determined using a music visualization tool called the circle of fifths."
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "The letter b in “bvii6” was replaced by the flat sign it stands for; the faded period in choice D is already restored.",
+  "check": "'Which chord is a given chord’s opposite can be determined' is a full sentence, so only D's period works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-24",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Teresa Quiroga is a basket weaver in the town of Alto Sereno.\n- She makes coiled baskets out of palm fiber.\n- To make a coiled basket, a weaver wraps a bundle of plant fibers with thread and stitches each row to the row below it.\n- A coiled basket the size of a teacup can take Quiroga three weeks to finish.\n- Each row of such a basket holds about ninety stitches.",
+   "stem": "The student wants to emphasize how much time a small coiled basket can require to an audience unfamiliar with how such baskets are made. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices.A": "Teresa Quiroga’s coiled baskets take patience: one the size of a teacup, with about ninety stitches in each row, can take her three weeks to finish.",
+   "choices.B": "Because a weaver must wrap a bundle of plant fibers with thread and stitch each row to the one below it, even a teacup-sized coiled basket can take Teresa Quiroga three weeks to finish.",
+   "choices.C": "To make a coiled basket, a weaver wraps a bundle of plant fibers with thread and then stitches each row to the row below it.",
+   "choices.D": "Teresa Quiroga, a weaver in Alto Sereno, makes coiled baskets, some of which are no bigger than a teacup, out of palm fiber.",
+   "explanation": "The audience does not know how coiled baskets are made, so the sentence should explain the method. It should also stress the time that a small basket requires.\n\nB does both: it describes the wrapping and stitching, and it says that a teacup-sized basket can take three weeks.\n\n- A is wrong: it gives the time but does not explain how a coiled basket is made.\n- C is wrong: it explains the method but says nothing about time.\n- D is wrong: it mentions neither the method nor the time.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY31/english-m2-23. New text and choices written for the same skill and difficulty.",
+  "check": "The goal has two parts, method and time; only B covers both.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-25",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- A chess clock has two displays, one for each player.\n- After making a move, a player presses a button on the clock.\n- Pressing the button stops that player’s time and starts the opponent’s time.\n- A chess club in the Indian state of Kerala uses digital chess clocks.\n- The club bought twelve of these clocks in 2019.",
+   "stem": "The student wants to explain how a chess clock works. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices.A": "In 2019, a chess club in Kerala bought twelve chess clocks.",
+   "choices.B": "The chess clocks used by a club in the Indian state of Kerala are digital.",
+   "choices.C": "Chess players use a clock that has two displays, and some clubs own several of these clocks.",
+   "choices.D": "When a player moves and then presses a button on a chess clock, that player’s time stops and the opponent’s time starts.",
+   "explanation": "The goal is to explain how a chess clock works.\n\nD describes what a player does and what the clock does in response.\n\n- A is wrong: it tells when a club bought clocks.\n- B is wrong: it tells which type of clock a club uses, not how the clock works.\n- C is wrong: it mentions the two displays but does not explain what the clock does.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY89/english-m2-26. New text and choices written for the same skill and difficulty.",
+  "check": "Only D describes the operation of the clock.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-02",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "The arrows in an archer’s set should be ______ in weight. If one is even slightly heavier than the rest, it will land lower on the target, and the archer will not know whether to blame the arrow or a mistake in aiming.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices.A": "excessive",
+   "choices.B": "limitless",
+   "choices.C": "uniform",
+   "choices.D": "unpredictable",
+   "explanation": "The second sentence describes the problem caused when one arrow is heavier than the rest. So the arrows should all weigh the same.\n\n*Uniform* means the same throughout.\n\n- A is wrong: *excessive* means too great.\n- B is wrong: *limitless* means without end.\n- D is wrong: *unpredictable* means impossible to know in advance, the opposite of what an archer needs.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY89/english-m1-02. New text and choices written for the same skill and difficulty.",
+  "check": "The text requires 'the same as one another'; only C has that meaning.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-06",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "**Text 1**\n\nMany schools have started chess clubs in the hope that the game will make students better at mathematics. The idea is an appealing one: chess, like math, rewards careful planning and the ability to spot patterns. Moreover, schools with chess clubs often report higher average math scores than schools without them.\n\n**Text 2**\n\nComparing schools that have chess clubs with schools that do not reveals little about chess itself. A school that can pay for a chess coach can often pay for math tutors and smaller classes as well, and the students who choose to join a chess club may be those who already enjoy solving problems. A fairer test would assign some students to chess and others to a different activity at random and then compare the results.",
+   "stem": "Based on the texts, how would the author of Text 2 most likely respond to the observation about math scores in the last sentence of Text 1?",
+   "choices.A": "By questioning whether average math scores at schools with chess clubs are in fact higher than those at other schools",
+   "choices.B": "By contending that the difference in scores may be due to factors other than students’ participation in chess",
+   "choices.C": "By asserting that the difference in scores would be even greater if more students were to join chess clubs",
+   "choices.D": "By arguing that the skills students need for chess have little in common with those they need for math",
+   "explanation": "Text 1 notes that schools with chess clubs often report higher math scores.\n\nText 2 says that such comparisons reveal little about chess, because those schools may also have tutors and smaller classes, and the students who join may already enjoy solving problems. So the difference may have other causes.\n\n- A is wrong: Text 2 questions what the difference means, not whether it exists.\n- C is wrong: Text 2 never predicts a greater difference.\n- D is wrong: Text 2 does not compare the skills used in chess and math.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the source item is damaged (the end of Text 2 and all of choice D are cut off, and there is no key). New text and choices written for the same skill and difficulty.",
+  "check": "Text 2 offers school resources and self-selection as other explanations; only B states this.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-08",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "When an archer shoots a traditional wooden bow, the arrow does not stay perfectly straight. The sudden push of the string makes the shaft bend one way and then the other as it leaves the bow. This may look like a flaw, but it is actually helpful. Because the arrow rests against the side of the bow, a shaft that could not bend would be knocked off course by the handle. A shaft that bends the right amount curves around the handle and flies toward the target.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices.A": "Archers who use traditional wooden bows usually choose the stiffest arrows they can find.",
+   "choices.B": "The bending of an arrow shot from a traditional wooden bow is useful, not a defect.",
+   "choices.C": "Traditional wooden bows are more accurate than other types of bows.",
+   "choices.D": "An arrow bends only when it strikes the handle of a bow.",
+   "explanation": "The text says that an arrow’s bending “may look like a flaw, but it is actually helpful.” It then explains that bending lets the arrow get around the handle.\n\n- A is wrong: the text says that an arrow that could not bend would go off course.\n- C is wrong: the text does not compare types of bows.\n- D is wrong: the push of the string makes the arrow bend.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY90/english-m2-09. New text and choices written for the same skill and difficulty.",
+  "check": "The turning point and the explanation both concern the usefulness of bending; only B states this.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-10",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "choices.B": "Seattle, Washington."
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Added the missing final period to choice B.",
+  "check": "4,709 (Phoenix) is the smallest of the four values, so only C is correct.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-11",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Hedgehogs often travel through several gardens in one night to find food. In some towns, gardens are separated by wooden fences, while in others they are separated by hedges. A student argues that <u>hedgehogs can move between gardens more easily in towns with hedges than in towns with wooden fences</u>.",
+   "stem": "Which statement, if true, would most directly support the underlined argument?",
+   "choices.A": "Many people think that hedges are more attractive than wooden fences.",
+   "choices.B": "Most hedges have gaps near the ground, but most wooden fences do not.",
+   "choices.C": "Hedges usually need to be trimmed several times each year.",
+   "choices.D": "Hedgehogs eat beetles, worms, and other small animals found in gardens.",
+   "explanation": "The argument is that hedgehogs can get from garden to garden more easily where there are hedges.\n\nIf most hedges have gaps near the ground and most wooden fences do not, a hedgehog can pass through a hedge but is blocked by a fence.\n\n- A is wrong: people’s taste does not affect how hedgehogs move.\n- C is wrong: trimming says nothing about passing through hedges or fences.\n- D is wrong: what hedgehogs eat does not show which barrier is easier to cross.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY89/english-m1-05. New text and choices written for the same skill and difficulty.",
+  "check": "Only B compares how passable the two barriers are for a small ground animal.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-14",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "A rule of thumb for estimating the age of an old hedge is to count the species of trees and shrubs in a short stretch of it and allow about one hundred years for each species. The rule rests on the assumption that a hedge is planted with a single species and that others take root in it slowly, at a fairly steady rate. In one valley, however, estate records show that landowners commonly planted new hedges with five or six species at once so that the hedges would provide fruit and firewood as well as a barrier for livestock. Therefore, if researchers were to rely on the rule in this valley, they would probably ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices.A": "conclude that many hedges are older than they actually are, since species that were present from the start would be counted as later arrivals.",
+   "choices.B": "conclude that many hedges are younger than they actually are, since hedges planted with several species provide more than a barrier for livestock.",
+   "choices.C": "estimate the ages of the hedges accurately, since the number of species in each hedge at the time of its planting is known.",
+   "choices.D": "find fewer species in the hedges than the records describe, since new species take root in a hedge at a slow and steady rate.",
+   "explanation": "The rule allows about one hundred years for each species because it assumes that a hedge starts with only one.\n\nIn this valley, hedges often started with five or six species. A newly planted hedge would already seem to be about five or six hundred years old under the rule. So the rule would tend to make hedges seem older than they are.\n\n- B is wrong: the extra species raise the estimate rather than lower it.\n- C is wrong: the rule itself ignores how many species were planted at first, so its estimates would be off.\n- D is wrong: slow arrival adds species over time; it gives no reason to expect fewer than were planted.\n\n**Answer:** A"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the source item is damaged (the end of the passage with the blank is cut off, and there is no key). New text and choices written for the same skill and difficulty.",
+  "check": "Species count at planting is 5-6 instead of the assumed 1, so the rule overestimates age; only A says this, with the right reason.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-17",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "A young hedgehog named Pip lives at a wildlife center in Liechtenstein. The small ______ spines are made of keratin, the same substance found in human hair and fingernails.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices.A": "animals",
+   "choices.B": "animals’",
+   "choices.C": "animal",
+   "choices.D": "animal’s",
+   "explanation": "The spines belong to one hedgehog, Pip, so a singular possessive noun is needed: *animal’s*.\n\n- A is wrong: *animals* is plural and does not show possession.\n- B is wrong: *animals’* refers to more than one animal.\n- C is wrong: *animal* does not show possession.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY89/english-m2-16. New text and choices written for the same skill and difficulty.",
+  "check": "One hedgehog owns the spines, so the singular possessive in D is the only correct form.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-18",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Soap forms when fats or oils react with a strong alkali, such as lye. This reaction, which is known as saponification, also ______ glycerin, a clear liquid that helps keep skin moist.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices.A": "producing",
+   "choices.B": "to produce",
+   "choices.C": "having produced",
+   "choices.D": "produces",
+   "explanation": "The subject *This reaction* needs a main verb that agrees with it: *produces*.\n\n- A is wrong: *producing* cannot be the main verb of a sentence by itself.\n- B is wrong: *to produce* is an infinitive, not a main verb.\n- C is wrong: *having produced* is a participle, so the sentence would have no main verb.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY57/english-m2-16. New text and choices written for the same skill and difficulty.",
+  "check": "The main clause lacks a finite verb; only D is finite.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-19",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Tall hedges can make it hard for drivers to see around a corner. For this reason, the town of Rainfeld asks residents who have hedges near an intersection to trim ______ twice a year.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices.A": "them",
+   "choices.B": "it",
+   "choices.C": "their",
+   "choices.D": "its",
+   "explanation": "The blank refers to *hedges*, a plural noun, and it is the object of the verb *trim*.\n\nThe correct pronoun is *them*.\n\n- B is wrong: *it* is singular.\n- C is wrong: *their* is possessive and would need a noun after it.\n- D is wrong: *its* is singular and possessive.\n\n**Answer:** A"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY89/english-m1-20. New text and choices written for the same skill and difficulty.",
+  "check": "Plural antecedent 'hedges' in object position requires 'them'; only A works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-20",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "A sail is not simply a flat sheet of cloth. When wind fills the sail, ______ surface bends into a smooth curve, much like the top of an airplane wing.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices.A": "they’re",
+   "choices.B": "it’s",
+   "choices.C": "their",
+   "choices.D": "its",
+   "explanation": "The surface belongs to *the sail*, a singular noun, so the blank needs the singular possessive *its*.\n\n- A is wrong: *they’re* means “they are.”\n- B is wrong: *it’s* means “it is” or “it has.”\n- C is wrong: *their* is plural, but *the sail* is singular.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY92/english-m1-19. New text on how a sail works, testing a possessive pronoun.",
+  "check": "The only possible owner of the surface is the singular noun “the sail,” so only D, the singular possessive, works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-21",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "For centuries, naturalists who dissected European eels caught in rivers and lakes struggled to find any eggs or sperm. The reason became clear only much later: an eel’s reproductive organs mature after the animal has left fresh water for the ocean. ______ an eel taken from an inland lake will not be ready to breed, no matter how large it is.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices.A": "Alternatively,",
+   "choices.B": "Regardless,",
+   "choices.C": "In comparison,",
+   "choices.D": "Accordingly,",
+   "explanation": "Eels mature only after leaving fresh water. It follows that an eel from a lake is not ready to breed.\n\n*Accordingly* introduces this consequence.\n\n- A is wrong: the sentence does not offer another option.\n- B is wrong: the sentence follows from the fact before it; it does not set that fact aside.\n- C is wrong: two things are not being compared.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY85/english-m2-20. New text on eel reproduction with a cause-and-effect transition.",
+  "check": "The last sentence is a direct consequence of the one before it, so only D fits.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-22",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Many builders of wooden sailing ships start with the frame and then fasten planks to it. ______ traditional shipbuilders in South Sulawesi, Indonesia, join the planks of the hull first and fit the frame inside afterward.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices.A": "By contrast,",
+   "choices.B": "As a result,",
+   "choices.C": "For instance,",
+   "choices.D": "In other words,",
+   "explanation": "Many builders start with the frame, but builders in South Sulawesi start with the planks.\n\n*By contrast* shows this difference.\n\n- B is wrong: the first method does not cause the second.\n- C is wrong: the second method is the opposite of the first, not an example of it.\n- D is wrong: the second sentence gives a different method; it does not restate the first.\n\n**Answer:** A"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY89/english-m2-20. New text contrasting two orders of building a wooden ship.",
+  "check": "The two sentences describe opposite building orders, so only the contrast transition in A works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-24",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- A sail loft is a workshop where sails are cut and sewn.\n- A sail loft opened in the town of Tessen Harbor in 1911.\n- The floor of the loft is 30 meters long.\n- The loft made sails for fishing boats.\n- The building is now a museum.",
+   "stem": "The student wants to explain what a sail loft is. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices.A": "The sail loft in Tessen Harbor, which opened in 1911, has a floor that is 30 meters long.",
+   "choices.B": "A sail loft, such as the one that opened in Tessen Harbor in 1911, is a workshop where sails are cut and sewn.",
+   "choices.C": "A building in Tessen Harbor that was once a sail loft is now a museum.",
+   "choices.D": "In 1911, a sail loft opened in the town of Tessen Harbor.",
+   "explanation": "The goal is to explain what a sail loft is.\n\nOnly B gives a definition: a workshop where sails are cut and sewn.\n\n- A is wrong: it gives the opening year and the floor’s length.\n- C is wrong: it tells how the building is used now.\n- D is wrong: it tells only when and where one loft opened.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY89/english-m2-24. New notes on a sail loft in an invented town, with a different goal.",
+  "check": "Only B says what a sail loft is; A, C and D give only facts about one building.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-01",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "stem": "The function \\(f\\) is defined by \\(f(x)=\\frac{8}{11-x}\\). What is the value of \\(f(x)\\) when \\(x=9\\)?"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "The numerator, almost invisible in the scan, was reconstructed as 8 from its remaining fragments and the working answer 4 (a grid-in has no choices to compare); the faded x in the denominator was also restored.",
+  "check": "f(9) = 8/(11 − 9) = 8/2 = 4.",
+  "confidence": "medium"
+ },
+ {
+  "qid": "math-m1-05",
+  "kinds": [
+   "redrawn",
+   "invented"
+  ],
+  "changes": {
+   "stem": "![Scatterplot in the xy-plane with x-axis from 0 to 50 and y-axis from 0 to 300. Six points rise from left to right at x = 0, 10, 20, 30, 40, and 50.](new:scatter)\n\nWhich of the following equations is the most appropriate exponential model for the data shown in the scatterplot?",
+   "choices.C": "\\(y=180(1.04)^{-x}\\)",
+   "choices.D": "\\(y=180(1.04)^{x}\\)",
+   "explanation": "The points rise from left to right, so the model must show growth. This rules out A and C, which decrease as \\(x\\) increases.\n\nAt \\(x=0\\), the data value is a little more than 30. Choice B gives 34 at \\(x=0\\), but choice D gives 180, which is far too high.\n\nCheck \\(y=34(1.04)^{x}\\): at \\(x=20\\) it gives about 74, and at \\(x=40\\) about 163, both close to the plotted points.\n\n**Answer:** B"
+  },
+  "figures": [
+   {
+    "name": "scatter",
+    "kind": "scatterplot",
+    "alt": "Scatterplot in the xy-plane with x-axis from 0 to 50 and y-axis from 0 to 300. Six points rise from left to right at x = 0, 10, 20, 30, 40, and 50.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 480\" width=\"480\" height=\"480\">\n<rect x=\"0\" y=\"0\" width=\"480\" height=\"480\" fill=\"#ffffff\"/>\n<line x1=\"34.0\" y1=\"446.0\" x2=\"34.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"108.91\" y1=\"446.0\" x2=\"108.91\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"183.82\" y1=\"446.0\" x2=\"183.82\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"258.73\" y1=\"446.0\" x2=\"258.73\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"333.64\" y1=\"446.0\" x2=\"333.64\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"408.55\" y1=\"446.0\" x2=\"408.55\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"446.0\" x2=\"446.0\" y2=\"446.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"405.74\" x2=\"446.0\" y2=\"405.74\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"365.48\" x2=\"446.0\" y2=\"365.48\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"325.23\" x2=\"446.0\" y2=\"325.23\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"284.97\" x2=\"446.0\" y2=\"284.97\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"244.71\" x2=\"446.0\" y2=\"244.71\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"204.45\" x2=\"446.0\" y2=\"204.45\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"164.19\" x2=\"446.0\" y2=\"164.19\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"123.94\" x2=\"446.0\" y2=\"123.94\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"83.68\" x2=\"446.0\" y2=\"83.68\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"43.42\" x2=\"446.0\" y2=\"43.42\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"446.0\" x2=\"458.0\" y2=\"446.0\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<line x1=\"34.0\" y1=\"446.0\" x2=\"34.0\" y2=\"18.0\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<path d=\"M463.0 446.0 L454.0 441.5 L454.0 450.5 Z\" fill=\"#111\"/>\n<path d=\"M34.0 13.0 L29.5 22.0 L38.5 22.0 Z\" fill=\"#111\"/>\n<text x=\"470.0\" y=\"451.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">x</text>\n<text x=\"48.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">y</text>\n<line x1=\"108.91\" y1=\"443.0\" x2=\"108.91\" y2=\"450.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"108.91\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">10</text>\n<text x=\"108.91\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">10</text>\n<line x1=\"183.82\" y1=\"443.0\" x2=\"183.82\" y2=\"450.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"183.82\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">20</text>\n<text x=\"183.82\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">20</text>\n<line x1=\"258.73\" y1=\"443.0\" x2=\"258.73\" y2=\"450.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"258.73\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">30</text>\n<text x=\"258.73\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">30</text>\n<line x1=\"333.64\" y1=\"443.0\" x2=\"333.64\" y2=\"450.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"333.64\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">40</text>\n<text x=\"333.64\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">40</text>\n<line x1=\"408.55\" y1=\"443.0\" x2=\"408.55\" y2=\"450.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"408.55\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">50</text>\n<text x=\"408.55\" y=\"465.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">50</text>\n<line x1=\"30.0\" y1=\"405.74\" x2=\"37.0\" y2=\"405.74\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"410.74\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">30</text>\n<text x=\"26.0\" y=\"410.74\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">30</text>\n<line x1=\"30.0\" y1=\"365.48\" x2=\"37.0\" y2=\"365.48\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"370.48\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">60</text>\n<text x=\"26.0\" y=\"370.48\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">60</text>\n<line x1=\"30.0\" y1=\"325.23\" x2=\"37.0\" y2=\"325.23\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"330.23\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">90</text>\n<text x=\"26.0\" y=\"330.23\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">90</text>\n<line x1=\"30.0\" y1=\"284.97\" x2=\"37.0\" y2=\"284.97\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"289.97\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">120</text>\n<text x=\"26.0\" y=\"289.97\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">120</text>\n<line x1=\"30.0\" y1=\"244.71\" x2=\"37.0\" y2=\"244.71\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"249.71\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">150</text>\n<text x=\"26.0\" y=\"249.71\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">150</text>\n<line x1=\"30.0\" y1=\"204.45\" x2=\"37.0\" y2=\"204.45\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"209.45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">180</text>\n<text x=\"26.0\" y=\"209.45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">180</text>\n<line x1=\"30.0\" y1=\"164.19\" x2=\"37.0\" y2=\"164.19\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"169.19\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">210</text>\n<text x=\"26.0\" y=\"169.19\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">210</text>\n<line x1=\"30.0\" y1=\"123.94\" x2=\"37.0\" y2=\"123.94\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"128.94\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">240</text>\n<text x=\"26.0\" y=\"128.94\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">240</text>\n<line x1=\"30.0\" y1=\"83.68\" x2=\"37.0\" y2=\"83.68\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"88.68\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">270</text>\n<text x=\"26.0\" y=\"88.68\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">270</text>\n<line x1=\"30.0\" y1=\"43.42\" x2=\"37.0\" y2=\"43.42\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"48.42\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">300</text>\n<text x=\"26.0\" y=\"48.42\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">300</text>\n<text x=\"27.0\" y=\"463.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">O</text>\n<text x=\"27.0\" y=\"463.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">O</text>\n<circle cx=\"34.0\" cy=\"402.35\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"108.91\" cy=\"374.17\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"183.82\" cy=\"347.41\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"258.73\" cy=\"260.18\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"333.64\" cy=\"209.11\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"408.55\" cy=\"70.89\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n</svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Reconstructed: the cut-off top of the scatterplot, redrawn from the six data points listed in the scan (y-axis extended to 300), and the missing choices C and D, which are new wrong answers of the same form.",
+  "check": "The data grow from about 33 at x = 0; only B both grows and starts near 33. A and C decrease, and D starts at 180.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-07",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: only the degree symbols were faded in the scan, and our version already has them.",
+  "check": "(180 − 138)/2 = 21, so only D works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-14",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the enlarged scan agrees with our reading of the faded choices, and all four are different and well typeset.",
+  "check": "x = (5 ± √(25 − 8))/2 = (5 ± √17)/2, so only A is a solution.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-18",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the enlarged scan agrees with our reading of the faded exponents, and all four choices are different and well typeset.",
+  "check": "A 60% increase every 3 days means a factor of 1.60 with exponent x/3, so only C works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-20",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the faded parts are read correctly, as the product matches exactly.",
+  "check": "(x + 3)(7x² − 21x + 63) = 7x³ + 189, so r = 21.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-21",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "choices.D": "| \\(x\\) | \\(y\\) |\n|---|---|\n| \\(2\\) | \\(55\\) |\n| \\(4\\) | \\(83\\) |\n| \\(6\\) | \\(111\\) |",
+   "explanation": "Find \\(14x+12\\) at each \\(x\\): at 2 it is 40, at 4 it is 68, and at 6 it is 96.\n\nEach \\(y\\)-value must be strictly less than these.\n\nIn choice B, \\(25<40\\), \\(53<68\\), and \\(81<96\\), so all three are solutions.\n\n- A is wrong: 83 is not less than 68.\n- C is wrong: the \\(y\\)-values equal 40, 68, and 96, and a strict inequality does not allow equality.\n- D is wrong: every \\(y\\)-value is greater than the limit.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Choice D, cut off in the source, was reconstructed as a new wrong table whose y-values are all too large.",
+  "check": "The limits are 40, 68 and 96; only B has every y-value below them. A fails at x = 4, C fails at equality, and D fails in every row.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-22",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the faded characters are read correctly.",
+  "check": "2k = −22 gives k = −11, and m − 29 = 10k = −110 gives m = −81, so only D works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-04",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the faded denominators π are already restored.",
+  "check": "r = 180/π, so the total area is (36)(360) + 2π(180/π)², which is only A.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-10",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the enlarged scan agrees with our reading of the faded choices, and all four are different and well typeset.",
+  "check": "(x − 9)(7x − 2) / (3(x − 9)) = (7x − 2)/3, so only B is equivalent.",
+  "confidence": "medium"
+ },
+ {
+  "qid": "math-m2-12",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the faded exponent is x, as in our version.",
+  "check": "b = 36 − 1 = 35 and f(2) = 400 + 35 = 435, so p = 435 − 19 = 416.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-13",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the text and choices are complete and clear.",
+  "check": "3,744/144 = 26, so only A works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-16",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "\\[d(x)=-0.02(x+5)(x-35)\\]\n\nA fence built above a mountain village catches drifting snow to help prevent avalanches. The function \\(d\\) gives the estimated depth, in feet, of the snow at a distance of \\(x\\) feet downhill from the fence, where \\(0\\le x\\le 35\\). According to the function, what is the maximum estimated depth, in feet, of the snow?",
+   "choices.A": "3.5",
+   "choices.B": "8",
+   "choices.C": "15",
+   "choices.D": "35",
+   "explanation": "The graph of \\(d\\) is a parabola that opens downward, so the maximum is at its vertex.\n\nThe zeros of \\(d\\) are \\(-5\\) and \\(35\\). The vertex is halfway between them: \\(x=\\frac{-5+35}{2}=15\\).\n\n\\[d(15)=-0.02(20)(-20)=8\\]\n\n- A is wrong: 3.5 is the depth at the fence, \\(d(0)\\).\n- C is wrong: 15 is the distance from the fence where the depth is greatest, not the depth.\n- D is wrong: 35 is the distance from the fence where the depth is 0.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the source item is damaged (the exponent that decides the answer is almost completely faded). New quadratic question about snow caught by an avalanche fence.",
+  "check": "The vertex is at x = 15, within the domain, and d(15) = −0.02(20)(−20) = 8, so only B works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-19",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "choices.D": "\\(\\frac{4}{3}\\)",
+   "explanation": "In right triangle \\(WXY\\), \\(\\tan Y=\\frac{WX}{WY}=\\frac{501}{668}=\\frac{3}{4}\\).\n\nAngles \\(Y\\) and \\(Z\\) are complementary because angle \\(X\\) is \\(90^\\circ\\).\n\nSo \\(\\tan Z=\\frac{1}{\\tan Y}=\\frac{4}{3}\\).\n\n- A is wrong: \\(\\frac{3}{5}\\) is \\(\\cos Z\\).\n- B is wrong: \\(\\frac{3}{4}\\) is \\(\\tan Y\\).\n- C is wrong: \\(\\frac{4}{5}\\) is \\(\\sin Z\\).\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Choice D, blank in the scan, was reconstructed as 4/3, the value of tan Z; the explanation was updated.",
+  "check": "Angle WXY equals angle Z, so tan Z = WY/WX = 668/501 = 4/3, which is only D.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-21",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change needed: the faded minus sign in choice A is already restored.",
+  "check": "The given line is x − y = 2n. D is x − y = n, parallel and different since n > 0; A is the same line, and B and C have another slope.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-22",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "stem": "In triangle \\(ABC\\), the measure of angle \\(B\\) is \\(90^\\circ\\) and \\(\\overline{BD}\\) is an altitude of the triangle. The length of \\(\\overline{AB}\\) is 13 and the length of \\(\\overline{AC}\\) is 19 greater than the length of \\(\\overline{AB}\\). What is the value of \\(\\frac{BC}{BD}\\)?"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Added the missing segment bar over BD, to match the other segments.",
+  "check": "AC = 32, and AB · BC = AC · BD gives BC/BD = 32/13, so only D works.",
+  "confidence": "high"
+ }
+]

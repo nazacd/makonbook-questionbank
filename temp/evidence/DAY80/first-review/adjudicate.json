@@ -1,0 +1,252 @@
+[
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": {
+   "passage": "Average Monetized Productivity Loss at Two Points After Programs Began, in Australian Dollars\n\n| Type of training | 12 weeks | 12 months |\n|---|---|---|\n| EET | 268 | 171 |\n| EHP | 282 | 436 |\n\nMichelle Pereira et al. hypothesized that introducing health improvements into workplaces would increase productivity by reducing absenteeism (sick employees not working) and presenteeism (sick workers working less productively due to illness). Pereira’s team enrolled groups of Australian workers in two programs: one that gave employees exercise training (EET) and one that enrolled employees in health promotion seminars (EHP). They then calculated the productivity loss of those groups at 12 weeks and 12 months after the programs began (based on the 28 days preceding each point). They concluded that exercise training was more effective at restraining productivity loss than health promotion seminars were, though this result took time to become apparent."
+  },
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "question",
+    "detail": "The middle digit of the EHP value at 12 weeks is blurry: it reads most like \"282\" but could be \"262\"; the answer is D either way."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": "The conclusion is that exercise training (EET) limited productivity loss better than seminars (EHP), but only after some time.\n\nAt 12 weeks the losses were similar (268 and 282). At 12 months, EET's loss had fallen to 171 while EHP's had risen to 436. Choice D describes this pattern.\n\n- **A** is wrong: EET's loss did not barely decrease; it fell from 268 to 171.\n- **B** is wrong: the table gives no breakdown into absenteeism and presenteeism.\n- **C** is wrong: the difference between the groups grew from 14 to 265; it did not decrease.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "D is the only choice that shows similar losses at 12 weeks and a clear EET advantage at 12 months; the EHP value at 12 weeks reads more like 282 than 262 in the scan, so the table and explanation are corrected, and D holds with either value."
+ },
+ {
+  "qid": "english-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "A is right because the essential clause \"that often incorporate\" must follow \"scribbles\" with no punctuation; the transcription matches the scan."
+ },
+ {
+  "qid": "english-m1-21",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "The passage says the magnetic poles “have swapped places several times through a process called polar wandering”, but pole swaps are geomagnetic reversals, not polar wandering."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B is right because \"though\" closes the first independent clause and the semicolon separates it from the second; the factual slip about polar wandering does not affect the answer."
+ },
+ {
+  "qid": "english-m1-26",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "D is the only choice that states a difference between the two plants (native and non-native); the transcription matches the scan."
+ },
+ {
+  "qid": "math-m1-12",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The screen is cut off at the bottom: choice C shows only the table header \"x | f(x)\" without values, and choice D is not shown at all."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B is mathematically right because f(x) = 47 for every x, but the screen is cut off, so choice C has no values and choice D is missing; the two duplicate issues are merged."
+ },
+ {
+  "qid": "math-m1-22",
+  "verdict": "key_wrong",
+  "proposed_key": "187.1",
+  "proof": "The bank key is empty, so it cannot be correct. 1 yard = 0.914 meter, so 1 cubic yard = 0.914^3 = 0.763551944 cubic meter. 245.00 × 0.763551944 = 187.0702..., which is 187.1 when rounded to fit the five-character answer box (187.0 when truncated).",
+  "accepted": [
+   "187.1",
+   "187.0",
+   "187.07"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   }
+  ],
+  "proposed_fix": {
+   "key": "187.1"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The partner key is blank; the volume is 245(0.914)^3 ≈ 187.07 cubic meters, entered as 187.1."
+ },
+ {
+  "qid": "math-m2-02",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "No partner key is printed; The line is about y = -x + 1.5, which none of the visible choices A to C gives; choice D is cut off and the key is absent, and the pattern of the choices shows that D is y = -x + 1.5.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The screen is cut off below choice C (\"y = x - 1.5\"), so choice D is not shown, and none of choices A to C matches the line."
+   }
+  ],
+  "proposed_fix": {
+   "choices.D": "\\(y=-x+1.5\\)",
+   "key": "D"
+  },
+  "explanation": null,
+  "answer_stated": "D",
+  "reason": "The line is about y = -x + 1.5, which none of the visible choices A to C gives; choice D is cut off and the key is absent, and the pattern of the choices shows that D is y = -x + 1.5. (Adjudicator verdict: broken. A working answer letter was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m2-04",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The slope fraction in \"y = (2/7)x + 3\" is very faint, and its numerator, read as 2, is not certain; the answer does not depend on it."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Infinitely many solutions means both equations describe the same line, so b = 3; the blurry slope fraction does not affect the answer."
+ },
+ {
+  "qid": "math-m2-05",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "No partner key is printed; Graph A fits y = 58πx² (about 1,640 at x = 3 and about 4,555 at x = 5), so the answer is A, but choices B to D are cut off and the key is absent.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The screen is cut off at the bottom: only choice A's graph is complete, choice B shows just the top of its graph, and choices C and D are not shown."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "Graph A fits y = 58πx² (about 1,640 at x = 3 and about 4,555 at x = 5), so the answer is A, but choices B to D are cut off and the key is absent. (Adjudicator verdict: broken. A working answer letter was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m2-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key is right: (809.33 - 32)(5/9) + 273.15 = 705; the transcription matches the scan."
+ },
+ {
+  "qid": "math-m2-15",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "unreadable_image",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "In the given equation the exponent of p (it looks like 4 or 9), both numbers in the fractional exponent of t, and the root index (read as 7) are too blurry to read with certainty."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The exponents in the given equation are too blurry to read in the only scan and the key is absent, so n cannot be found; the two issues about the exponents are merged. (Adjudicator verdict: unsolvable.)"
+ },
+ {
+  "qid": "math-m2-19",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The small fraction in choice A, read as 5/3 in \"(0, 5/3)\", is blurry; the answer does not depend on it."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The tangent has slope 5/3 through (3, -1), so it passes through (6, 4), choice C; it meets the y-axis at -6, so choice A fails whatever its blurry positive fraction is."
+ }
+]

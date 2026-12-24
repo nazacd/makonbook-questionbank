@@ -1,0 +1,46 @@
+[
+ {
+  "qid": "english-m1-24",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "The bank key is empty, so it cannot stand. Every choice ends in a semicolon, so the transition closes the clause \"The researchers did not perform this analysis on all such ungulates\" and links that clause to the sentence before it. The sentence before says the study looked at \"the diets of North American ungulates\"; the clause limits that broad statement (not all of them), which is a contrast, so \"however\" fits. B fails: \"in other words\" would make \"did not perform this analysis on all such ungulates\" a restatement of the first sentence, which never says this. It could only link to \"they focused exclusively on\" if the semicolon came before it. C fails: the clause is not an example of the first sentence. A fails: nothing is being set aside or done in spite of something.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank gives no answer key for this question (\"Partner key absent\")."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "The semicolon comes *after* the blank, so the transition belongs to the clause \"The researchers did not perform this analysis on all such ungulates\" and connects it to the sentence before.\n\nThe first sentence speaks broadly of the diets of North American ungulates. The next clause limits that statement: the study did *not* cover all of them. That is a contrast, so \"however\" fits. The part after the semicolon then says which animals were studied.\n\n- A is wrong: \"regardless\" means \"in spite of that,\" which doesn't fit this limitation.\n- B is wrong: \"in other words\" would fit between the two clauses, but the semicolon ties it to the first clause, which limits the previous sentence and doesn't restate it.\n- C is wrong: the first clause is not an example of the previous sentence.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The bank has no key; D is the only answer that works, because the semicolon after the blank ties the transition to the previous sentence, and solver 2's B wrongly links it to the clause that follows."
+ },
+ {
+  "qid": "english-m2-22",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "The bank key is empty, so it cannot stand. The clause before the blank says responses were \"suppressed\" during performances; the clause after it says they were \"normal in nonacting contexts.\" Opposite results in opposite situations need a contrast transition, and \"conversely\" is the only one. B fails: normal responses outside acting are not a detail of the suppressed ones. C fails: the results differ, so they are not alike. D fails: the normal responses are not a result of the suppressed ones.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank gives no answer key for this question (\"Partner key absent\")."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "During performances, actors' responses to their names were suppressed.\n\nIn nonacting situations, their responses were normal. The two situations have opposite results, so \"conversely\" fits.\n\n- B is wrong: \"specifically\" would give more detail about the suppressed responses, but this describes the opposite case.\n- C is wrong: \"likewise\" signals similarity, but the results differ.\n- D is wrong: \"thus\" signals a result, but normal responses outside acting don't result from suppressed ones.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The bank has no key; A is the only contrast transition, both solvers chose it, and suppressed versus normal responses require a contrast."
+ }
+]

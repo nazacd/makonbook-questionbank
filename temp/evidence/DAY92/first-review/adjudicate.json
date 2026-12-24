@@ -1,0 +1,553 @@
+[
+ {
+  "qid": "english-m1-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The first line of the passage, “The Wonderful Wizard of Oz is a 1900 novel by L. Frank”, is cut in half at the top screen edge but can still be read."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Only D sets \"this beautiful country\" (Oz) against \"the dry, gray place you call Kansas\"; the first line of the passage is half cut but still legible."
+ },
+ {
+  "qid": "english-m1-11",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The passage is cut off at the bottom screen edge after “The student”, so the rest of the conclusion and the blank are missing."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The end of the passage with the blank is cropped, so the question cannot be shown as is; D is still the only choice the table supports (447 is less than 712 but more than 325 and 177), and the two missing_info issues are merged into one."
+ },
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source gives no answer key for this question."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The passage is cut off at the bottom screen edge after “(less than 30 meters below”, so the rest of the text and the statement with the blank are missing."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "C",
+  "reason": "The statement to be completed is cropped and nothing visible says which species or depth it concerns, so no answer can be proven; the drafted explanation's C is only a guess and should not be used, and the two missing_info issues are merged. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "english-m1-14",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice D is cut off at the bottom screen edge; only the top border of its box is visible."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Choice D is cropped out of the scan; of the visible choices only B shows looks (\"unappealingly bulky\") winning over period accuracy, but D must be recovered from another source; the two missing_choice issues are merged."
+ },
+ {
+  "qid": "english-m1-17",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The punctuation after “mountains” in choices A, C and D is faded to a small smudge, so it cannot be confirmed which of them is “mountains,”."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The right text is certainly \"mountains,\" because it is the first item of a three-part series, but the marks in A, C and D are smudges, so the letter C is only the likeliest reading and needs a clean copy; duplicate_choice is dropped because the A/D match comes from the faded scan, not proven print."
+ },
+ {
+  "qid": "english-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "In choice D the period in “improvising. Which” is faded out; only a wider gap before the capital W is visible."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "“bvii6 chord” uses a letter b where a flat sign is probably intended."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "\"Which chord is a given chord's opposite can be determined ...\" is a full sentence, so a period is needed, and the capital W in D confirms the faded period."
+ },
+ {
+  "qid": "english-m1-24",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice D is cut off at the bottom screen edge after “others have called it “the world’s most boring”."
+   }
+  ],
+  "proposed_fix": {
+   "choices.D": "While some have praised slow TV for affording “a visceral kind of armchair tourism,” others have called it “the world’s most boring television.”"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B alone uses Heller's quotation to reject the \"boring\" claim about slow TV programs in general; D only reports both views, and its cut-off end can be restored from the quotation in the notes."
+ },
+ {
+  "qid": "english-m2-06",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source gives no answer key for this question."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Text 2 is cut off at the bottom of the screen after “placed next to books like Robert”."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice D is not visible; the screen is cut off after choice C."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "B",
+  "reason": "The end of Text 2 and all of choice D are cropped; B is the best visible choice (Text 1: digressions muddy the reasoning; Text 2: different aims), but it cannot be confirmed without the missing parts; repeated issues are merged. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "english-m2-14",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source gives no answer key for this question."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The passage is cut off at the bottom of the screen after “although the effects are usually greater on arthropods, addressing”, so the end of the text and the blank are missing."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The end of the passage with the blank is cropped; A is the likeliest answer because different effects on birds would undercut the first group's plan, but the missing lead-in means it cannot be proven; the two missing_info issues are merged. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-01",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The numerator of the fraction in “f(x) = 8/(11 − x)” is faded to fragments, so 8 is only the best reading, and the x in the denominator is almost gone."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The answer depends entirely on the numerator, which is faded to fragments; the best reading is 8, giving 8/(11 - 9) = 4, but it needs a clean copy, so the issue is raised to blocking."
+ },
+ {
+  "qid": "math-m1-05",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choices C and D are cut off at the bottom screen edge; only “y = 34(1.04)^(−x)” and “y = 34(1.04)^x” are visible."
+   },
+   {
+    "kind": "missing_image",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The scatterplot is cut off at the top just above the y-axis label 90, so only 3 of its 6 points are visible."
+   },
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The scan includes screen-reader text under the scatterplot that lists the 6 data points, such as “(0 comma 32.53)”."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Choices C and D and the top of the scatterplot are cropped; of the visible choices B fits (growth, about 34 at x = 0 and 74 at x = 20) and A decreases, but the missing choices must be recovered; repeated issues are merged, and the claim of lost text above the figure is dropped as unproven."
+ },
+ {
+  "qid": "math-m1-07",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The degree symbols after “138” and in the choices are almost completely faded out."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "(180 - 138)/2 = 21, so D is correct; only the degree symbols are faded."
+ },
+ {
+  "qid": "math-m1-14",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "question",
+    "detail": "The fractions in choices A to D are badly faded; in B and D the denominators are gone and the number under the root, read as 33, is only fragments."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The quadratic formula gives (5 ± √17)/2, and choice A is legible enough to confirm (5 + √17)/2; the other choices differ in the sign of 5 or the number under the root."
+ },
+ {
+  "qid": "math-m1-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "question",
+    "detail": "The exponents in choices A, B and C are faded to a few specks; they are read as x/3, −x and x/3, and only 3x in choice D is fairly clear."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "A 60% increase every 3 days needs base 1.60 and exponent x/3; A and B have base 0.60 and D clearly has exponent 3x, so C is the only possible answer even though its exponent is faded."
+ },
+ {
+  "qid": "math-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The “f(x)” in the first equation and the exponents in “7x^2” and “7x^3” are partly faded."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The x² coefficient 21 - r and the x coefficient 63 - 3r must both be 0, so r = 21, and this consistency confirms the reading of the faded parts."
+ },
+ {
+  "qid": "math-m1-21",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice D is cut off at the bottom screen edge; only the tables of choices A, B and C are visible."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Choice D is cropped out of the scan; B is a correct answer (25 < 40, 53 < 68, 81 < 96) while A and C fail, but the missing table must be recovered; the two missing_choice issues are merged."
+ },
+ {
+  "qid": "math-m1-22",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The leading minus sign, the x and the denominator 2 in “(−22x − 29 + m)/2” are partly faded."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Matching coefficients gives 2k = -22, so k = -11, and m - 29 = 10k = -110, so m = -81."
+ },
+ {
+  "qid": "math-m2-04",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The denominator π in “180/π” is faded to a few specks in choices A, B and C."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "r = 360/(2π) = 180/π, so the total surface area is (36)(360) + 2π(180/π)², which is A."
+ },
+ {
+  "qid": "math-m2-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice A is so faded that its digits cannot be confirmed; “(x − 9)/3” is only the best reading."
+   },
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choices B, C and D are heavily faded fractions, read as “(7x − 2)/3”, “(7x^2 − 2x − 18)/(3x − 27)” and “(7x^2 − 2x − 81)/(3x − 27)”."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The numerator factors as (x - 9)(7x - 2) and the denominator as 3(x - 9), giving (7x - 2)/3, which matches the legible parts of B."
+ },
+ {
+  "qid": "math-m2-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "question",
+    "detail": "The exponent on 20 in “f(x) = 20^x + b” is almost completely faded; it is read as “x”."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "With exponent x, 1 + b = 36 gives b = 35, and 400 + 35 = p + 19 gives p = 416; the faded exponent position holds one small symbol and x is the only natural reading."
+ },
+ {
+  "qid": "math-m2-13",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "One square foot is 144 square inches, and 3,744/144 = 26."
+ },
+ {
+  "qid": "math-m2-16",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The exponent in “N(t) = 1,000(3/2)^(6t/5)” is almost completely faded; it is a fraction with t in the numerator, and the digits 6 and 5 are only the best reading."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The answer depends entirely on the exponent, which is almost gone; the best reading, 6t/5, gives 5/6 hour = 50 minutes (B), but other exponents would give other choices, so a clean copy is needed."
+ },
+ {
+  "qid": "math-m2-19",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The source gives no answer key for this question."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice D is blank except for one faded dot, so its value cannot be read, and none of A to C equals 4/3."
+   },
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "question",
+    "detail": "The fractions in choices A, B and C are heavily faded; “3/5”, “3/4” and “4/5” are the best readings."
+   }
+  ],
+  "proposed_fix": {
+   "choices.D": "\\(\\frac{4}{3}\\)",
+   "key": "D"
+  },
+  "explanation": null,
+  "answer_stated": "D",
+  "reason": "tan Z = WY/WX = 668/501 = 4/3, which is none of A to C, and choice D is blank in the scan, so D must be 4/3; the repeated missing_choice issue is merged. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m2-21",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "question",
+    "detail": "The operator in choice A, “4x   4y = 8n”, is completely faded; it is read as a minus sign because a plus sign would repeat choice C."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The given equation is x - y = 2n; D is x - y = n, a parallel and different line since n > 0, B and C have another slope, and A must have a minus sign (a plus would repeat C), which makes it the same line."
+ },
+ {
+  "qid": "math-m2-22",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "AC = 32, and writing the area two ways gives BC/BD = AC/AB = 32/13."
+ }
+]

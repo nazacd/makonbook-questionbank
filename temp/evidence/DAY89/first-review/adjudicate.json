@@ -1,0 +1,603 @@
+[
+ {
+  "qid": "english-m1-05",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The stem refers to \"the underlined argument\", but nothing is underlined in print; the only argument is the student's claim \"viewers usually can't examine works of art in a museum as carefully as they can examine works in online collections\"."
+   },
+   {
+    "kind": "grammar",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "\"Tokyo Fuji Art Museum Tokyo, Japan\" lacks a word or comma after \"Museum\" (probably \"in\"); transcribed as printed."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice D prints \"differentartists\"; transcribed as \"different artists\"."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Title or name italics are lost in print; restored for \"Fine Breezy Day\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "It may seem that works of art are best experienced in person. However, in an online collection from the Tokyo Fuji Art Museum in Tokyo, Japan, people can zoom in on a high-quality image of the woodblock print *Fine Breezy Day* by Katsushika Hokusai. A student argues that <u>viewers usually can't examine works of art in a museum as carefully as they can examine works in online collections</u>."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is right: if visitors can't get close to the works, they can't examine them as carefully as online; the lost underline can only be the student's claim, so the patch restores it and the missing \"in\". Repeated entries for the same defect were merged."
+ },
+ {
+  "qid": "english-m1-08",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "The bank key is blank. Shurin defines cyberpunk only by an idea (technology's influence on human affairs); the \"however\" clause says critics see it as \"not just idea driven\" but as having aesthetic components too, so his definition may leave something out: D. A fails because no shared trait of Tiptree's and Lakshminarayan's work is given. B fails because the text never mentions several points of disagreement. C fails because no critic comments on the anthology. These three are false for any part of the text, so the lost underline does not change the answer.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The stem refers to \"the underlined portion\", but nothing is underlined in print; the choices suggest the last clause, \"many critics have previously argued ... aesthetic components as well\"."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Title or name italics are lost in print; restored for \"The Big Book of Cyberpunk\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D",
+   "passage": "Editor Jared Shurin's 2023 anthology *The Big Book of Cyberpunk* contains 108 stories, an enormous number. The anthology has a vast chronological scope, including both James Tiptree Jr.'s \"The Girl Who Was Plugged In\" (1973) and Lavanya Lakshminarayan's \"Études\" (2020). In his introduction, Shurin defines cyberpunk as a subgenre of speculative fiction concerning \"the influence of technology on the scale, the pace, or the pattern of human affairs\"; however, <u>many critics have previously argued that cyberpunk is a literary movement that is not just idea driven but that has distinctive aesthetic components as well</u>."
+  },
+  "explanation": "Shurin defines cyberpunk by an idea: technology's influence on human affairs. The underlined portion gives a different view. Many critics say cyberpunk is \"not just idea driven\" but also has \"distinctive aesthetic components.\"\n\nThis suggests that Shurin's definition leaves something out, which is choice D.\n\n- **A** is wrong: the portion says nothing about the work of Tiptree or Lakshminarayan in particular.\n- **B** is wrong: the text does not mention several points of disagreement.\n- **C** is wrong: no critic in the text judges the anthology itself.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The bank has no key; D is the only choice true of any part of the text, and the lost underline evidently marked the critics' view. Repeated entries for the same defect were merged."
+ },
+ {
+  "qid": "english-m1-09",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The print reads \"Integiity\"; transcribed as \"Integrity\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice C prints \"a ste with\"; transcribed as \"a site with\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "A hyphen is printed for a dash in \"structures-mainly jetties\"; transcribed as an em dash."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice A prints the site name \"Margothy\" (probably \"Magothy\"); transcribed as printed."
+   },
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "This item is nearly identical to english-m1-14 in the same module: same study, stem and choices."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is right: Mill, with more hardening and less development, scores higher than Langford, the reverse of what the conclusion predicts; the item is a near duplicate of english-m1-14. Repeated entries for the same defect were merged."
+ },
+ {
+  "qid": "english-m1-10",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The stem refers to \"the underlined sentence\", but nothing is underlined in print, and more than one sentence could match a choice (for example the last sentence with B, or \"Together, they envisioned ...\" with D)."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Title or name italics are lost in print; restored for \"The River Niger\" and \"A Raisin in the Sun\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "D",
+  "reason": "The underline and the key are both missing, and the answer depends on which sentence was underlined (the sentences on Hooks and Ward fit D, the last sentence fits B), so a teacher must supply the underline from the source. Repeated entries for the same defect were merged. (Adjudicator verdict: unsolvable. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "The bank key is blank. The text says bison and elk dung cannot be told apart by their fecal-steroidal profiles, and the lake data then show only that \"bison, elk, or both\" were dominant; the first fact explains why the data leave several possibilities: D. A fails because nothing in the text accounts for the species staying the same. B fails because the text reports no shift. C fails because the lake finding relies on the similarity rather than questioning it. These three are false for any part of the text, so the lost underline does not change the answer.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The stem refers to \"the underlined portion\", but nothing is underlined in print; the choices suggest it lies in the second sentence (\"bison dung cannot be distinguished from elk dung ... among other sterols\")."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice C prints \"Buffalo Ford I ake\"; transcribed as \"Buffalo Ford Lake\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "The text says that bison dung and elk dung cannot be told apart by their fecal-steroidal profiles alone.\n\nThat is why the lake sediments can show only that \"bison, elk, or both\" were dominant. The information explains why the data allow more than one possibility.\n\n- **A** is wrong: the similar profiles do not explain why the dominant species stayed the same.\n- **B** is wrong: the text does not say that the dominant species shifted.\n- **C** is wrong: the lake research does not question the similarity; its conclusion depends on it.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The bank has no key; D is the only choice true of any part of the text, but a teacher must restore the underline because its exact extent in the second sentence is uncertain. Repeated entries for the same defect were merged."
+ },
+ {
+  "qid": "english-m1-14",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The print reads \"shoreline-hardenina\"; transcribed as \"shoreline-hardening\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice B prints \"Stony and Cultis\"; transcribed as \"Curtis\", the name in the matching choice of english-m1-09."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Hyphens are printed for dashes in \"structures-mainly breakwalls-along\"; transcribed as em dashes."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice A prints the site name \"Margothy\" (probably \"Magothy\"); transcribed as printed."
+   },
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "This item is nearly identical to english-m1-09 in the same module: same study, stem and choices."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is right: Mill, with more hardening and less development, scores higher than Langford, the reverse of what the conclusion predicts; the item is a near duplicate of english-m1-09. Repeated entries for the same defect were merged."
+ },
+ {
+  "qid": "english-m1-16",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "The bank key is blank. The last sentence limits its 2050 result to \"these hypothetical conditions\"; the opening of that sentence (a conservative estimate and a doubled pace) states what the conditions are, so it gives details about the qualification later in the sentence: B. A fails because the text never says superheavy elements rapidly expanded the chemical space. C fails because human inefficiency is never raised. D fails because the doubled pace is an assumption, and no current rate is compared with a past one. These three are false for any part of the text, so the lost underline does not change the answer.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The stem refers to \"the underlined portion\", but nothing is underlined in print; choice B (\"later in the sentence\") suggests \"Using a conservative estimate of the number of viable compounds and assuming a doubling of the historical pace of discovery\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The print reads \"uraer these hypothetical conditions\"; transcribed as \"under\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice C prints \"emphas'zes\" and \"primal y constraint\"; transcribed as \"emphasizes\" and \"primary constraint\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B",
+   "passage": "The synthesis of novel superheavy elements, such as nihonium (Nh), has led theorists to consider the feasibility of synthesizing all possible chemical compounds. In 2022, Guillermo Restrepo calculated the historical rates at which newly discovered compounds have entered the scientific literature, expanding the \"chemical space.\" <u>Using a conservative estimate of the number of viable compounds and assuming a doubling of the historical pace of discovery</u>, Restrepo found that under these hypothetical conditions, all potential compounds could be synthesized and documented by 2050."
+  },
+  "explanation": "The last sentence says that all compounds could be documented by 2050, but only \"under these hypothetical conditions.\" That phrase is the qualification.\n\nThe underlined portion tells us what the conditions are: a conservative estimate of the number of compounds and a doubled pace of discovery. So it provides details about the qualification.\n\n- **A** is wrong: the text does not say that superheavy elements rapidly expanded the chemical space.\n- **C** is wrong: human inefficiency is never mentioned.\n- **D** is wrong: the doubled pace is an assumption, not a comparison of real past and current rates.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "The bank has no key; B is the only choice true of any part of the text, and \"later in the sentence\" shows that the lost underline marked the opening phrases of the last sentence. Repeated entries for the same defect were merged."
+ },
+ {
+  "qid": "english-m1-21",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "A hyphen is printed for a dash in \"history-took\" and a short dash in choice D, \"Susana Martinez–\"; both transcribed as em dashes."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is right: the dash that closes the appositive after \"history\" needs a matching opening dash; the transcription correctly restores the dashes."
+ },
+ {
+  "qid": "english-m1-23",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The print lacks the period before the blank (\"Meisner technique____ by acting teacher\"); restored because every choice starts with a capital letter."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is right: the past participle \"Developed\" modifies \"this technique\"; the transcription correctly restores the period before the blank."
+ },
+ {
+  "qid": "math-m1-03",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The number of radians is missing: the print reads \"The measure of angle G isradians less than the measure of angle F\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The print reads \"angle I'\"; transcribed as \"angle F\", which the next sentence names."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice A, \"48π/36\", is not in lowest terms, unlike the other choices, and may be a typing slip; transcribed as printed."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B",
+   "stem": "The measure of angle \\(F\\) is 145 degrees. The measure of angle \\(G\\) is \\(\\frac{7\\pi}{18}\\) radians less than the measure of angle \\(F\\). The measure of angle \\(H\\) is 10 degrees more than the measure of angle \\(G\\). What is the measure of angle \\(H\\), in radians?"
+  },
+  "explanation": null,
+  "answer_stated": "B",
+  "reason": "The number of radians is missing, so H cannot be computed; since H must be under 155 degrees, only B (85 degrees) can fit, which forces the lost value to be 7pi/18. Repeated entries for the same defect were merged. (Adjudicator verdict: unsolvable. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-07",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice B prints \"between a and s\"; transcribed as \"q\", since the standard deviations are q and s."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The question ends with a period instead of a question mark: \"is true.\""
+   }
+  ],
+  "proposed_fix": {
+   "stem": "The values in data sets \\(X\\) and \\(Y\\) are shown in the table.\n\n| Data set \\(X\\) | 15 | 15 | 16 | 17 | 17 | 18 | 18 | 19 | 19 |\n|---|---|---|---|---|---|---|---|---|---|\n| Data set \\(Y\\) | 1 | 1 | 2 | 3 | 3 | 4 | 4 | 5 | 5 |\n\nThe standard deviation of data set \\(X\\) is \\(q\\), and the standard deviation of data set \\(Y\\) is \\(s\\). Which of the following statements about the standard deviation of the data sets is true?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is right: every value in Y is the matching value in X minus 14, so the standard deviations are equal; choice B's \"a\" is a misprint of \"q\". Repeated entries for the same defect were merged."
+ },
+ {
+  "qid": "math-m1-08",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The stem prints \"7b2\" and \"26²\"; transcribed as \"7b²\" and \"2b²\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice A prints \"96²\"; transcribed as \"9b²\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice C prints \"+5b\" without an exponent; transcribed as \"5b⁴\" to match the form of choice B."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A is right: a^2 - 10ab + 9b^2; the transcription correctly repairs the lost exponents and the b's misprinted as 6."
+ },
+ {
+  "qid": "math-m1-09",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "other",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "No choice as printed is a correct greatest solution: the equation \"3x²+x-6=0\" gives a first term of -1/6, but the choices print \"1/6\" and \"1/3\", so minus signs were probably lost in the choices (or \"+x\" should be \"-x\"); transcribed as printed."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A",
+   "stem": "\\[3x^2-x-6=0\\]\n\nWhat is the greatest solution to the given equation?"
+  },
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The greatest solution of the printed equation is (-1 + sqrt(73))/6, which is not a choice; changing \"+x\" to \"-x\" is the smallest repair and makes A correct, though the source may instead have lost minus signs in the choices (A is the key either way). Repeated entries for the same defect were merged. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-11",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The print reads \"the point (1400)\"; transcribed as \"(1, 400)\", which lies on the graph since f(1) = 400."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A is right: f(1) = 400 means a speed of 400 meters per second at 1 second; \"(1400)\" is a misprint of \"(1, 400)\"."
+ },
+ {
+  "qid": "math-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice C prints \"9x³ -4x + 10x\"; transcribed as \"9x³-4x²+10x\" because the exponent was lost."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is right: 9x^3 - 4x^2 + 10x; the exponent lost in choice C is correctly restored, and no other choice matches."
+ },
+ {
+  "qid": "math-m1-13",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Prime marks are lost in \"to obtain triangle TUV\", \"U corresponds to U\" and \"angle V\"; transcribed as T'U'V', U' and V', since T' is printed."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B is right: a dilation preserves angle measures, so angle V' is 24 degrees; the lost prime marks are correctly restored."
+ },
+ {
+  "qid": "math-m1-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The print reads \"P(x) = 685(1.128)\" without the exponent x; restored because 685(1.128)^9 is about 2,025."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is right: x = 9 is 1976 and 685(1.128)^9 is about 2,025, which also confirms the restored exponent x."
+ },
+ {
+  "qid": "math-m1-22",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "The extent of the radical is unclear in \"g(x) = √(4x-8) (4x+8) +4\": it may cover the first factor only or the whole product (4x-8)(4x+8); transcribed as printed, and both readings give the same g(2)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 4 is right: at x = 2 the factor 4x - 8 is 0, so the radical term is 0 under either reading of the radical."
+ },
+ {
+  "qid": "math-m2-05",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "The source prints \"f(x) =1/3x\", which could be read as one-third times x; read as 1/(3x), because (1/3)(4) = 4/3 is not a choice and 1/12 is."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The source has no period after \"1/3x\"; one was added."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is right: 1/(3*4) = 1/12, and the other reading of \"1/3x\" gives 4/3, which is not a choice."
+ },
+ {
+  "qid": "math-m2-18",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The source prints the exponent flat as \"k(4)^x\"; written as a superscript."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "No choice is correct as printed: both f(-1) = 3 and f(2) = 192 give k = 12, but the choices are \"2\", \"11\", \"4\", \"3\"; one choice, possibly A, has probably lost or changed a digit; kept as printed."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A",
+   "choices.A": "12"
+  },
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "Both conditions give k = 12, which is not a choice; choice A, printed \"2\", most likely lost its first digit, so the patch restores 12 and keys A. Repeated entries for the same defect were merged. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ }
+]

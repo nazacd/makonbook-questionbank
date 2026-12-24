@@ -1,0 +1,55 @@
+[
+ {
+  "qid": "english-m1-18",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "The town’s narrow drawbridge is still raised with hand ______ side by side, two workers turn the iron handles for nearly ten minutes whenever a tall boat needs to pass.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices.A": "cranks. Standing",
+   "choices.B": "cranks, standing",
+   "choices.C": "cranks standing",
+   "choices.D": "cranks, they stand",
+   "explanation": "The words up to \"hand cranks\" form a complete sentence, and \"two workers turn the iron handles\" is the main clause of another. A period separates them, and \"Standing side by side\" then describes the two workers.\n\n- **B** is wrong: commas alone cannot join two complete sentences.\n- **C** is wrong: with no punctuation, the two sentences run together.\n- **D** is wrong: it adds another complete clause joined only by commas.\n\n**Answer:** A"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY45/english-m1-17. The new question is a sentence-boundary item on a drawbridge.",
+  "check": "Two independent clauses need a full stop, and the participle phrase belongs to \"two workers\"; only A does this.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-24",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Not all trees rely on thorns to keep animals from eating them; some use chemicals instead. ______ the leaves of oak trees contain bitter compounds called tannins, which can make the leaves unpleasant to eat.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices.A": "However,",
+   "choices.B": "For example,",
+   "choices.C": "Therefore,",
+   "choices.D": "Afterward,",
+   "explanation": "The first sentence says that some trees protect themselves with chemicals. The oak, with its bitter tannins, is one such tree, so *For example* fits.\n\n- **A** is wrong: the oak agrees with the general statement.\n- **C** is wrong: the oak's tannins are not a result of the general statement.\n- **D** is wrong: the sentences do not describe events in order.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY79/english-m1-21. The new question is an example transition.",
+  "check": "The oak is an instance of the general claim, so only B fits.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-16",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "passage": "A scallop may have as many as 200 tiny eyes arranged just inside the edges of its shell. Unlike a human eye, which uses a cornea and a lens to focus light, each of these eyes forms images with a concave ______ of guanine, stacked in thin layers at the back of the eye, reflect light onto the retina."
+  },
+  "figures": [],
+  "note": "Removed the word “crystals” after the blank, because every choice already ends with it.",
+  "check": "Independent clauses stand on both sides of the blank and the second explains the first; only A's colon joins them (B splice, C fused, D leaves 'reflect' without a subject).",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "math-m1-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The equation is in the form \\(ax^2+bx+c=0\\), with \\(a=1\\), \\(b=-5\\), and \\(c=2\\). It does not factor with integers, so use the quadratic formula:\n\n\\[x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\]\n\nSubstitute the values:\n\n\\[x=\\frac{-(-5)\\pm\\sqrt{(-5)^2-4(1)(2)}}{2(1)}=\\frac{5\\pm\\sqrt{17}}{2}\\]\n\nSo one of the solutions is \\(\\frac{5+\\sqrt{17}}{2}\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "There were 236 views on January 1, when \\(x=0\\), so the initial value is 236.\n\nAn increase of \\(60\\%\\) means each new amount is \\(100\\%+60\\%=160\\%\\) of the previous amount, so the growth factor is \\(1.60\\).\n\nThis factor is applied once every 3 days. In \\(x\\) days there are \\(\\frac{x}{3}\\) periods of 3 days, so the exponent is \\(\\frac{x}{3}\\):\n\n\\[f(x)=236(1.60)^{\\frac{x}{3}}\\]\n\nCheck: \\(f(3)=236(1.60)\\), which is a \\(60\\%\\) increase after 3 days.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-10",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Both terms in the numerator contain the factor \\((x-9)\\), so factor it out:\n\n\\[7x(x-9)-2(x-9)=(7x-2)(x-9)\\]\n\nFactor the denominator:\n\n\\[3x-27=3(x-9)\\]\n\nSince \\(x>9\\), \\(x-9\\) is not zero, so it can be canceled:\n\n\\[\\frac{(7x-2)(x-9)}{3(x-9)}=\\frac{7x-2}{3}\\]\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "qid": "english-m1-06",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "The bank key is empty. Every sentence concerns books made into movies: fans watch the movie versions, and Lee studies whether adaptations lead people to read the original books. B fails because the students are only asked about reading and watching, not about becoming filmmakers. C fails because Dr. Seuss is one example in one sentence and his career is not discussed. D fails because bookstores are never mentioned. Only A is left, and it covers the whole text.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The italics are lost in \"How the Grinch Stole Christmas\"; they are restored."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The text opens with readers watching movie versions of books and then describes research on whether such movies lead people to read the books.\n\nThe topic throughout is books that have been made into movies.\n\nWhy the other choices are wrong:\n- B: No one in the text wants to become a filmmaker.\n- C: Dr. Seuss's book is only an example.\n- D: Bookstore workers are never mentioned.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The bank has no key; A is the only choice the text supports, so A is proposed."
+ },
+ {
+  "qid": "english-m1-19",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "The bank key is empty. \"The Delhi Metro\" renames \"its rapid transit system\", and the main clause continues after it with \"in 2002\". An appositive set off in the middle of a clause needs matching punctuation on both sides: \"its rapid transit system, the Delhi Metro, in 2002\". A has only the closing comma and D has only the opening comma, so each leaves an unpaired comma inside the clause. C puts a colon in the middle of the clause and runs \"in 2002\" into the name. No choice leaves out both commas, so whether the name is restrictive does not matter. Only B is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "\"The Delhi Metro\" renames \"its rapid transit system,\" so it is an appositive.\n\nThe appositive is set off with a comma on both sides before the sentence continues with \"in 2002.\"\n\nWhy the other choices are wrong:\n- A: It is missing the comma before the appositive.\n- C: A colon before the name with no punctuation after it lets \"in 2002\" run into the name.\n- D: It opens the appositive with a comma but does not close it.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "The bank has no key; B is proposed because the mid-sentence appositive \"the Delhi Metro\" needs a comma on both sides, and solver 2's choice D leaves the second comma out."
+ },
+ {
+  "qid": "math-m1-06",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The point is printed as \"(-80)\" with the comma lost; it is repaired to (-8, 0)."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "\"The function is defined by f(x)\" lacks the function name; it is repaired to \"The function f is defined by\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "f(-8) = 0 gives k = 64, so f(0) = 6(-2)(-64) = 768; the point printed \"(-80)\" is (-8, 0) with its comma lost."
+ },
+ {
+  "qid": "math-m1-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The choices print the angle without a degree sign (\"19 cos53\", \"19/sin53\"); the degree sign shown in the figure is restored."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The figure note reads \"Note: Figure not drawn to scaleF\" with a stray \"F\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "AB is opposite the 53° angle and the hypotenuse is 19, so AB = 19 sin 53° and C is right."
+ },
+ {
+  "qid": "math-m1-11",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "As printed, \"√(x^(9k)) * cube root of (x^13)\" equal to \"fifth root of (x) divided by x^5\" gives k = -274/135, which is not among the choices, so the expression was probably mistyped."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The radicals are typed in words (\"cube root of (x^13)\", \"fifth root of (x) divided by x^5\"); they are set as math."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": "This source question is damaged, so its answer cannot be confirmed. A is only a working letter until the question is repaired or replaced.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "As printed, 9k/2 + 13/3 = 1/5 - 5 gives k = -274/135, which is not a choice (all four are positive), and there is no key or sure way to restore the original expression; the repeated issue was merged. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-15",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The equation is printed as \"x = 2n√7x^n +30\" with the root formatting lost; it is repaired to the 2n-th root of 7x^n + 30."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The question ends \"the value of x\"?\", where the exponent n was misread as a quotation mark; it is repaired to x^n."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Raising to the power 2n gives u^2 - 7u - 30 = 0 for u = x^n, and since x is an even root u = 10, so the key is right and the restored root and exponent are correct."
+ },
+ {
+  "qid": "math-m1-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice A \"k=1/m-11j\" does not show whether 11j belongs to the denominator; it is transcribed as 1/m minus 11j, and it is incorrect under either reading."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "9k = m - 11j gives k = (m - 11j)/9, so B is right; choice A is wrong under either reading."
+ },
+ {
+  "qid": "math-m1-19",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The first equation is printed as \"(x-2) =8(y 6)\" with the sign between y and 6 missing, and neither sign gives a value of x - y that is among the choices, so a factor before (x-2) is probably also missing."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": "This source question is damaged, so its answer cannot be confirmed. A is only a working letter until the question is repaired or replaced.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The first equation has lost the sign between y and 6 and probably a factor before (x - 2); neither sign alone gives a listed choice, and different repairs give different choices (4(x - 2) = 8(y - 6) gives -40, 3(x - 2) = 8(y - 6) gives 56), so no key can be set; the repeated issue was merged. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m2-01",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "The equation is printed \"(p) +61=66\"; the needless parentheses may be a mistyped absolute value, |p| + 61 = 66, so the printed form was kept."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "p = 66 - 61 = 5, and 5 is also a solution if the parentheses were meant as absolute-value bars, so A is right."
+ }
+]
