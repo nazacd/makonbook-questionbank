@@ -55,6 +55,25 @@
    "note": "Replaced: the draft was a near copy of DAY36 math-m1-10, with the same coefficient and answer.",
    "check": "The left side expands to 6x - 15, so the sides are identical only when c = -15.",
    "confidence": "high"
+  },
+  {
+   "kinds": [
+    "corrected"
+   ],
+   "changes": {
+    "stem": "When 9 is subtracted from 4 times a number, the result is 15 more than the number. What is the number?",
+    "choices": {
+     "A": "8",
+     "B": "12",
+     "C": "24",
+     "D": "40"
+    },
+    "topic": "finding a number from a verbal equation"
+   },
+   "needs_person": null,
+   "note": "Replaced again: the first replacement had the same structure and answer as DAY66 math-m1-02.",
+   "check": "4n - 9 = n + 15 gives 3n = 24, so n = 8; 24 is the value of 3n.",
+   "confidence": "high"
   }
  ]
 }

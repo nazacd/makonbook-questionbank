@@ -16,7 +16,7 @@
   "qid": "math-m1-02",
   "bank_status": "missing",
   "disputed_quote": null,
-  "explanation": "Distribute the 3 on the left side: \\(3(2x-5)=6x-15\\).\n\nThe equation becomes \\(6x-15=6x+c\\).\n\nFor every real number \\(x\\) to be a solution, the two sides must be identical. The \\(x\\)-terms already match, so the constants must match too: \\(c=-15\\).\n\n**Answer:** A",
+  "explanation": "Let \\(x\\) be the number. \"When 9 is subtracted from 4 times a number\" means \\(4x - 9\\).\n\n\"The result is 15 more than the number\" means the result equals \\(x + 15\\), so \\(4x - 9 = x + 15\\).\n\nSubtract \\(x\\) from both sides and add 9 to both sides: \\(3x = 24\\).\n\nDivide by 3: \\(x = 8\\). Check: \\(4(8) - 9 = 23\\), which is 15 more than 8.\n\n**Answer:** A",
   "explanation_source": "drafted",
   "answer_stated": "A",
   "key_concern": null,
