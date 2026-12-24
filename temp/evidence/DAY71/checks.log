@@ -1,0 +1,18 @@
+$ python3 parallel.py inventory
+Kit hashes OK
+exit 0
+
+$ python3 parallel.py screen DAY71
+DAY71 overlap.csv ready
+exit 0
+
+$ python3 tools/review.py check DAY71
+98 questions: green 77, yellow 21, red 0 | key_correct 98
+check: ok (DAY71/questions.jsonl)
+exit 0
+
+$ python3 parallel.py verify DAY71
+DAY71 Counter({'green': 77, 'yellow': 21})
+exit 0
+
+makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.

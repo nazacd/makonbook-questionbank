@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "english-m1-25",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is right: it is the only choice that names the type of neutrino research, neutrino oscillations."
+ },
+ {
+  "qid": "english-m1-27",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is right: it introduces Cooper as a composer without explaining the MBC project, while A shifts to other composers, B explains the project to readers who already know it, and D gives only his dates."
+ },
+ {
+  "qid": "english-m2-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A is right: the same amount of silver in a lighter coin raises the silver percentage at no extra silver cost, while B, C and D would leave the coins' silver share below the 80% threshold."
+ },
+ {
+  "qid": "english-m2-26",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "The notes say \"Einstein argued that subatomic entities like electrons had a reality independent of observation\" and that Bohr held they \"had only probable realities until they were observed.\" Key D says Einstein disagreed with \"Bohr's argument that subatomic entities like electrons had a reality independent of observation,\" which reverses the two positions and contradicts the notes. B and C never state what Einstein argued, so they cannot place his argument in context. A states his argument (\"the independent reality of some subatomic entities\") and gives its historical context (\"the dawn of quantum theory\" and the later acceptance of Bohr's view), all supported by the notes.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is D, which attributes to Bohr the argument that subatomic entities \"had a reality independent of observation,\" but the notes attribute it to Einstein; the only correct choice is A."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is wrong and A is right: D gives Einstein's own position to Bohr, while A states Einstein's argument correctly and places it at the dawn of quantum theory."
+ },
+ {
+  "qid": "english-m2-27",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is right: \"Any mineral with a Mohs number of 9\" is the only general statement about minerals, while A, B and D concern only the specific minerals named."
+ },
+ {
+  "qid": "math-m2-21",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "The bank key is empty, so there is no key to uphold. For \\(a < x < b\\), \\(x - a > 0\\) and \\(x - b < 0\\), so \\(3(x - a)(x - b) < 0\\). Since \\(f(x) > 0\\) there, \\(x - c < 0\\) for every \\(x\\) in the interval, so \\(c \\ge b\\); the constants are distinct, so \\(a < b < c\\). Then: for \\(x < a\\) all three factors are negative, so \\(f(x) < 0\\) and I is impossible; for \\(b < x < c\\) exactly one factor is negative, so \\(f(x) < 0\\) and II is impossible; for \\(x > c\\) all factors are positive and \\(f\\) increases from 0 without bound, so \\(f(r) = 8\\) for some \\(r > c\\) and III is possible. Only III could be true, which is choice B.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank key is empty (\"\") for this question; the correct answer is B."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The bank has no key, and the answer is B: the sign pattern forces a < b < c, so of the three statements only r > c allows f(r) = 8; the two missing_key issues were the same, so one is kept."
+ }
+]

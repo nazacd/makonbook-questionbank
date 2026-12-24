@@ -1,0 +1,326 @@
+[
+ {
+  "qid": "english-m1-11",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The photo cuts off the left edge of the passage, so the start of each line is missing: \"…dy of interactions\", \"Anna …t gathered data\", \"various …ns.\", \"a … plant\" and \"the musk …, which grows\" (the last is \"thistle\" in the table)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands because the table row for musk thistle and Peruvian lily lists Argentina; the photo cuts off the left edge of the passage, so a teacher should restore the missing words, but the answer does not depend on them."
+ },
+ {
+  "qid": "english-m1-15",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "\"a higher percentage of chromium (at least 10.5%) than does austenitic stainless steel\" does not strictly imply that austenitic steel has less than 10.5%, which choice A requires (and real stainless steel has at least 10.5% chromium)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands as the intended answer: furnaces and washing machines both use austenitic steel, which the text contrasts with ferritic steel at \"at least 10.5%\" chromium, while B and C contradict the text and D has no support; solver 2 is right only that the 10.5% limit is loosely stated."
+ },
+ {
+  "qid": "english-m2-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "\"the data in the graph suggest that the model predicted that\" asks for predicted ratings, but correlations alone do not strictly show whether the predicted ratings for the two styles differ, so choice C is the best choice rather than a strict conclusion."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C stands as the only choice the graph can support: with equal reported ratings, very different correlations (about 0.58 and 0.14) point to different predictions, and correlations give no direction for A or B; I dropped the unreadable_image issue because the graph title is complete in the original screenshot."
+ },
+ {
+  "qid": "english-m2-18",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "1) The clause \"an ecological study ... found Milvus migrans eggs to be longer\" has the subject \"study\" and the main verb \"found\". 2) With B, \", which compared the lengths of eggs produced by different bird species\" is a nonessential clause opened by a comma. Such a clause needs a closing comma before the main verb, and none is printed before \"found\", so a single comma separates the subject from its verb. B fails. 3) A has the same lone comma, before \"that\". 4) C leaves two finite verbs, \"compared\" and \"found\", with no conjunction. 5) D, \"study that compared ... found\", is an essential clause with no commas and is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"B\", but the correct answer is \"D\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "The subject is \"an ecological study\" and the main verb is \"found.\"\n\n\"That compared the lengths of eggs...\" is essential information identifying the study, so no comma is used: **study that**.\n\n- **A** is wrong: A comma should not come before an essential \"that\" clause.\n- **B** is wrong: \", which\" opens a nonessential clause, which would need a second comma before \"found.\"\n- **C** is wrong: Without \"that,\" \"compared\" and \"found\" become two main verbs with no conjunction.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "Key B is wrong because \", which\" opens a nonessential clause that is never closed before the main verb \"found\"; only D (\"study that\") is grammatical, as both solvers found."
+ },
+ {
+  "qid": "english-m2-19",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1) The sentence already has a main verb: \"Antiquarians ... might instead procure a copy\". 2) The dashes enclose only an interruption, so they do not start a new clause. 3) D gives \"Antiquarians have hoped to read one of Suetonius's extant works ... might instead procure\", two finite verbs for one subject with no conjunction, which is ungrammatical. 4) A (\"hope\") and B (\"hoped\") fail in the same way. 5) C, the participle \"hoping\", modifies \"Antiquarians\" and leaves \"might procure\" as the only main verb.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"D\", but the correct answer is \"C\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "The main verb of the sentence is \"might instead procure.\"\n\nThe words between \"Antiquarians\" and that verb must be a modifier, not a second main verb. The participle **hoping** describes the antiquarians: \"Antiquarians hoping to read one of Suetonius's extant works ... might instead procure a copy.\"\n\n- **A** is wrong: \"Hope\" is a second main verb with no conjunction joining it to \"might procure.\"\n- **B** is wrong: \"Hoped\" is also a second main verb with no conjunction.\n- **D** is wrong: \"Have hoped\" has the same problem.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "Key D is wrong because \"have hoped\" adds a second finite verb beside \"might instead procure\" with no conjunction; only the participle in C (\"hoping\") works."
+ },
+ {
+  "qid": "english-m2-20",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1) In \"an approach to music instruction that ... emphasizes retaining and reviewing\", the relative pronoun \"that\" is the subject of \"emphasizes\". 2) A gives \"that, is aiming to teach ... language, emphasizes\": two finite verbs, \"is aiming\" and \"emphasizes\", for one subject with no conjunction, and a comma between \"that\" and its verb. A fails. 3) C (\"that aims ..., emphasizes\") and D (\"that has aimed ..., emphasizes\") also have two finite verbs with no conjunction. 4) B gives \"that, aiming to teach ... language, emphasizes\": a participial phrase between two commas, with one verb for \"that\". B is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"A\", but the correct answer is \"B\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The relative pronoun \"that\" needs a verb, and that verb is \"emphasizes.\"\n\nThe words between the commas must therefore be a modifier: \"that, **aiming** to teach music in the same natural way children learn language, emphasizes retaining and reviewing...\"\n\n- **A** is wrong: \"That, is aiming ..., emphasizes\" puts a comma between \"that\" and its verb and gives two verbs with no conjunction.\n- **C** is wrong: \"That aims ..., emphasizes\" also gives two verbs with no conjunction.\n- **D** is wrong: \"That has aimed ..., emphasizes\" has the same problem.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "Key A is wrong because \"that, is aiming ..., emphasizes\" gives \"that\" two finite verbs with no conjunction; only B (\"that, aiming\") leaves \"emphasizes\" as its single verb."
+ },
+ {
+  "qid": "english-m2-23",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: \"Then\" means at that time, at the 1986 parade, when shredded paper was used, while \"In addition\" conflicts with the ticker tape having been retired and B and C do not fit the relationship."
+ },
+ {
+  "qid": "math-m1-17",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "5",
+   "6"
+  ],
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 5 is correct, but the equation has two solutions, since 2x - 7 = 3 gives x = 5 and 2x - 7 = 5 gives x = 6, and the question asks for \"a solution\", so 6 must be accepted too."
+ },
+ {
+  "qid": "math-m1-18",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner key has no answer for this question."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The image only says \"[This question is missing from the partner PDF]\", so there is no stem and there are no choices."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The source has no question, choices or key, only a note that the question is missing from the partner PDF, so there is nothing to decide until the original is found."
+ },
+ {
+  "qid": "math-m1-19",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The image is cut off after choice C, \"y = -582(1.2)^x\", so choice D is not shown."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Choice D is cut off in the source, so the question cannot be shown as printed; key A does fit the data (linear, slope about 1.2, about 858 at x = 1,200) and B and C do not, so only the text of choice D is needed."
+ },
+ {
+  "qid": "math-m1-22",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "0.866",
+   ".866",
+   ".8660"
+  ],
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 0.866 is correct: BC = 12√3, so sin A = √3/2 ≈ 0.8660; I added the equivalent entries .866 and .8660."
+ },
+ {
+  "qid": "math-m2-03",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The right edge of the image is cut off, so the question reads \"is the value of t?\" without its first word, \"What\"."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "\\[0 = (x - k)(7x + t) - (x - k)\\]\n\nIn the given equation, \\(k\\) and \\(t\\) are positive constants. A solution to the equation is \\(-\\frac{22}{7}\\). What is the value of \\(t\\)?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 23 is correct: the equation factors as (x - k)(7x + t - 1) = 0, and since k is positive, x = -22/7 gives -22 + t - 1 = 0; I merged the two issues about the cut-off word \"What\" into one and propose restoring it."
+ },
+ {
+  "qid": "math-m2-04",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1) Lines q and r are parallel, so the angle above r and to the right of s corresponds to the 61° angle above q and to the right of s, and equals 61°. 2) The y° angle is above r and to the left of s, so it forms a linear pair with that angle: y = 180 - 61 = 119. 3) 2x + 9 = 119, so 2x = 110 and x = 55, choice C. 4) Key A gives y = 2(26) + 9 = 61, which treats the two supplementary angles as equal.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"A\", but the correct answer is \"C\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "Because \\(q\\) is parallel to \\(r\\), the angle above line \\(r\\) and to the right of line \\(s\\) corresponds to the \\(61^\\circ\\) angle, so it is also \\(61^\\circ\\).\n\nThe \\(y^\\circ\\) angle and that \\(61^\\circ\\) angle form a straight line, so \\(y = 180 - 61 = 119\\).\n\nSubstitute into \\(y = 2x + 9\\):\n\n\\[119 = 2x + 9\\]\n\nSo \\(2x = 110\\) and \\(x = 55\\).\n\nChoice A, 26, comes from setting \\(y\\) equal to 61 instead of 119.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "Key A is wrong because it sets y equal to 61, but the y° angle is supplementary to the angle corresponding to 61°, so y = 119 and x = 55 (C)."
+ },
+ {
+  "qid": "math-m2-10",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The top of the image is cut off: the introductory text, the column headings and the first rows of the table are missing, and the fully visible rows (85, 90, 95) account for only 21 of the \"Total\" of 51 stamps."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The top of the table is cropped, so the ages of the 26th and 27th stamps cannot be read and the medians cannot be confirmed; key B is likely intended, since a 135-year-old stamp raises the mean if the ages are listed in increasing order, but the full table is needed."
+ },
+ {
+  "qid": "math-m2-11",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The top of the graph is cut off just above the 140 gridline, so the upper end of the y-axis is not shown."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: the line meets the x-axis at about 156 M-type stars, and 129,492 / 156 ≈ 830; the crop at the top of the graph does not affect the answer."
+ },
+ {
+  "qid": "math-m2-17",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1) The graph of y = f(x) + 2 passes through (0, 4), (1, 3), (2, 1) and (3, -3). 2) So f(0) = 4 - 2 = 2, f(1) = 1, f(2) = -1 and f(3) = -5. 3) B, f(x) = -2^x + 3, gives 2, 1, -1 and -5, matching every point. 4) Key D gives f(0) = -1 + 5 = 4, so y = f(0) + 2 = 6 at x = 0, but the graph shows 4. 5) A gives f(0) = 0 and C gives f(0) = 3, so they fail too.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"D\", but the correct answer is \"B\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The graph of \\(y = f(x) + 2\\) passes through \\((0, 4)\\), \\((1, 3)\\) and \\((2, 1)\\).\n\nThese points fit \\(y = -2^x + 5\\).\n\nSo \\(f(x) + 2 = -2^x + 5\\). Subtract 2:\n\n\\[f(x) = -2^x + 3\\]\n\nChoice D is the equation of the graph shown, not of \\(f\\).\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "Key D is wrong because -2^x + 5 is the equation of the graph itself, y = f(x) + 2; subtracting 2 gives f(x) = -2^x + 3 (B)."
+ }
+]

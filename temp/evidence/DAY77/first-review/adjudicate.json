@@ -1,0 +1,473 @@
+[
+ {
+  "qid": "english-m1-02",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1. The object of the blank is \"his right to hold the throne\", and the context is \"questions of legitimacy\". 2. C, \"reciprocate\", means to give or do something in return; a monarch's own right cannot be reciprocated, so the key has no sensible meaning here. 3. B, \"annotate\", means to add notes; D, \"disengage\", means to detach, which contradicts successfully holding the throne. 4. A, \"assert\", means to state and defend a claim, and \"assert a right\" is exactly what questioned legitimacy calls for, so A is the only answer.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"C\", but the correct answer is \"A\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key C (\"reciprocate\") makes no sense with \"his right to hold the throne\"; only A (\"assert\") fits."
+ },
+ {
+  "qid": "english-m1-11",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The passage stops at \"future reproduction potential.\" at the bottom edge of the screenshot, so the conclusion with the blank that the choices complete is not shown."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key A is the only choice the table supports, but the end of the passage with the conclusion and its blank is cut off in the screenshot, so the full passage must be recovered."
+ },
+ {
+  "qid": "english-m1-14",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1. The text says a larger difference between worker and drone cell sizes makes the construction problem worse, and bees fill the gaps with cells that do not have six sides. 2. The graph shows about 0.45% 5-sided, 0.4% 7-sided and 0.1% 8-sided cells for the western honeybee, against about 2.5% and 2.4% for the black dwarf honeybee and 2.6%, 2.1% and 0.2% for the dwarf honeybee. 3. Fewer gap-filling cells imply a smaller size difference in western honeybee hives, which is A. 4. C contradicts the graph: the western and dwarf honeybees use the same three nonhexagonal shapes, so the western honeybee does not use \"many more\" shapes than either species. 5. B is unsupported (nothing says which shapes hold drone eggs, and the black dwarf honeybee has no 8-sided bar), and D is reversed, since fewer nonhexagonal cells mean a higher hexagonal percentage.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"C\", but the correct answer is \"A\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key C contradicts the graph, where the western and dwarf honeybees use the same three nonhexagonal shapes; only A follows from the western honeybee's much lower percentages."
+ },
+ {
+  "qid": "english-m1-17",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The image only says \"[This question is missing from the partner PDF]\", so the passage, stem and all four choices are missing."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The whole question is missing from the partner PDF, so the key C cannot be checked and the question must be recovered from another source."
+ },
+ {
+  "qid": "english-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Two independent clauses need the period in B; A is a comma splice, D is a run-on and C joins the clauses without the needed comma, and the transcription matches the image."
+ },
+ {
+  "qid": "english-m2-01",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1. \"On the other hand\" contrasts the blank with \"words used mainly in specialized or academic publications\", so the blank must mean ordinary, in general use. 2. The example is \"world\", one of the most commonly used nouns \"in standard English\". 3. C, \"profound\", means deep or intense; it is not the opposite of specialized and does not describe the word \"world\". 4. A, \"trivial\" (unimportant), and D, \"accidental\" (by chance), also do not give the contrast. 5. B, \"conventional\" (ordinary, standard), is the only choice that does.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"C\", but the correct answer is \"B\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key C (\"profound\") does not fit the contrast with specialized words or the example \"world\"; only B (\"conventional\") does."
+ },
+ {
+  "qid": "english-m2-03",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1. The analysis helped \"preclude\" (rule out) claims of the blank by \"confirming the signal at a confidence level of over 99%\". 2. So the blank must be something that a high confidence level rules out, namely doubt or uncertainty. 3. C, \"probability\", reverses the logic: confirming the signal supports claims that the event was probable and cannot rule them out. 4. A, \"discretion\" (caution, judgment), is not a property of the event. 5. D, \"inconspicuousness\", is how hard the event is to notice; a statistical confidence level does not make a faint signal less faint. 6. B, \"ambiguity\" (uncertainty of interpretation), is exactly what a confidence level over 99% rules out.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"C\", but the correct answer is \"B\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key C (\"probability\") reverses the logic, since confirming a signal at over 99% does not rule out its probability; B (\"ambiguity\") is what it rules out."
+ },
+ {
+  "qid": "english-m2-06",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1. The answer must be a point that the author of Text 1 accepts. 2. B says Asimov's style is \"often unfairly criticized\", but the author of Text 1 criticizes it himself (\"mediocre writing style\", \"workmanlike\" prose, \"flat\" characters), so B contradicts Text 1; it is the view of Text 2 only. 3. C is stated in Text 1 (\"his characters ... discuss ideas rather than emotions\") and matches Text 2 (*Foundation* \"consists of people discussing science and politics\" with little about their lives). 4. A is in neither text, and D rests on an idea found only in Text 2. So C is the only answer.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"B\", but the correct answer is \"C\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key B contradicts Text 1, which itself calls Asimov's style \"mediocre\"; C is the point both texts state."
+ },
+ {
+  "qid": "english-m2-11",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1. The proposal is that as governments become more efficient, the importance of GDP per capita growth to ULE rises relative to population growth. 2. In Region 1 the GDP share fell from about 38% to about 26%, while the population share rose from about 63% to about 74%. 3. Under the proposal, a falling relative GDP share points to declining government efficiency in Region 1, which is B. 4. A fails twice: it claims \"increasing national government efficiency in Region 1\", the opposite of what the data and the proposal imply, and it claims a rate of economic growth, which the graph (shares of ULE) does not show. 5. C also claims rising efficiency in Region 1, and D makes claims about individual countries that the graph does not show.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"A\", but the correct answer is \"B\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key A claims rising government efficiency in Region 1, but its GDP share of ULE fell from about 38% to 26%, which under the proposal suggests the decline stated in B."
+ },
+ {
+  "qid": "english-m2-12",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1. \"Thus\" requires a conclusion from the previous sentence: the architects consider every aspect \"from location characteristics and initial materials selection to ultimate interior design choices and building installation\". 2. That range covers planning and carrying out the project, which is A (\"both the conception and execution\"). 3. C says firms aim to use \"unique building materials for each project\"; the text mentions only materials selection and never uniqueness, so C does not follow. 4. B (large crews, speed) is never mentioned, and D contradicts the text, which joins the physical and emotional relationship with nature. So A is the only answer.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"C\", but the correct answer is \"A\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key C (unique materials for each project) has no support in the text; only A sums up the range from initial choices to installation."
+ },
+ {
+  "qid": "english-m2-13",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1. The acorn worm's genes serve as markers for head (anterior), trunk and tail (posterior) regions, and the text says close relatives are expected to have similar markers. 2. In the sea star, anterior genes were active across the entire body and some posterior genes only at the edges, with no trunk activity reported. 3. So the body is mostly a head region without a trunk, which corrects the earlier view of a \"headless layout\"; this is C. 4. B does not follow: the finding relies on the markers corresponding between the two species, and it concerns where the genes are active, not a lack of matching markers. 5. A's claim that posterior genes cause the star shape is unsupported, and D contradicts the \"known bilateral origin\". So C is the only answer.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"B\", but the correct answer is \"C\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key B undercuts the shared markers the study relies on; anterior genes active across the whole body show a mostly-head body with no trunk, which is C."
+ },
+ {
+  "qid": "english-m2-15",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1. The subject of the blank is the gerund phrase \"Having proportionally large populations\"; \"populations\" is only the object inside it. 2. A single gerund phrase used as a subject takes a singular verb. 3. A (\"are\"), C (\"were\") and D (\"have been\") are all plural, so the key D breaks subject-verb agreement. 4. B (\"is\") is the only singular verb, and the present tense fits the general statement.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"D\", but the correct answer is \"B\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key D (\"have been\") is plural, but the gerund phrase \"Having ...\" is a singular subject, so only B (\"is\") agrees."
+ },
+ {
+  "qid": "english-m2-22",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The sentence gives the overall total of parades from 1886 to 2022, so \"In sum\" fits; solver 2's \"In other words\" fails because the dates and the count of twenty-nine are new information, not a rewording."
+ },
+ {
+  "qid": "math-m1-04",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "In \"f(x) = 7 + √x\" the equals and plus signs are partly missing in the scan and look like a minus sign and a vertical bar; the text restores them."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "7 + sqrt(36) = 13, and the faint signs in the image can only be the equals and plus signs our text has."
+ },
+ {
+  "qid": "math-m1-09",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The screenshot is cut off just below the top of graph B, so choice B is incomplete and choices C and D are not shown."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key B fits (a falling line with an upward parabola), but most of graph B and all of graphs C and D are cut off, so they must be recovered."
+ },
+ {
+  "qid": "math-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "In \"54y^5 - 36y^4\" and \"(9y - 6)\" the minus signs are not visible in the scan, leaving only gaps; the text restores them."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "54 = 9r and 36 = 6r both give r = 6, and the minus signs lost in the scan do not affect the result."
+ },
+ {
+  "qid": "math-m1-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "(539.33 - 32)(5/9) + 273.15 = 281.85 + 273.15 = 555, and the transcription matches the image."
+ },
+ {
+  "qid": "math-m2-05",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "Let n be the number of umbrellas. Profit = revenue - expenses, so 16n - 144 = 400. Then 16n = 544 and n = 544/16 = 34, which is D. Check of the key C: 16(32) - 144 = 512 - 144 = 368, not 400. A gives 112 and B gives 256, so only D works.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"C\", but the correct answer is \"D\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "16n - 144 = 400 gives n = 34 (D), while the key's 32 gives a profit of $368."
+ },
+ {
+  "qid": "math-m2-06",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "In \"1 + √k\" the vertical stroke of the plus sign is very faint in the scan, so it can look like a minus sign; the text restores it."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Completing the square gives (x - 1)^2 = 19, so k = 19 (B) whichever way the faint sign is read."
+ },
+ {
+  "qid": "math-m2-11",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "In \"x ≥ -6\" the minus sign before 6 is not visible in the scan, leaving only a gap; the text restores it."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "ax ≤ 42 has the solutions x ≥ -6 only when a is negative and 42/a = -6, so a = -7; the lost minus sign must be there, since x ≥ 6 would be impossible."
+ },
+ {
+  "qid": "math-m2-18",
+  "verdict": "key_wrong",
+  "proposed_key": "300",
+  "proof": "Line g passes through (-10, 12) and (0, 1), both marked on the graph. Its slope is (1 - 12)/(0 + 10) = -11/10 and its y-intercept is 1, so y = -(11/10)x + 1, or 11x + 10y = 10. Infinitely many solutions means line k is the same line. Multiplying by 165/11 = 15 gives 165x + 150y = 150, so p = 150, w = 150 and p + w = 300. The key 330 fails: (0, 1) on line k gives p = w, so 330 would mean p = w = 165, and then (-10, 12) gives -1650 + 1980 = 330, not 165.",
+  "accepted": [
+   "300"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"330\", but the correct answer is \"300\"."
+   },
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "In \"165x + py = w\" the plus and equals signs are partly missing in the scan and look like a vertical bar and a minus sign; the text restores them."
+   }
+  ],
+  "proposed_fix": {
+   "key": "300"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The marked points (-10, 12) and (0, 1) give 165x + 150y = 150, so p + w = 300, not 330."
+ },
+ {
+  "qid": "math-m2-19",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The screenshot ends in choice C after the row \"6 | 15\", so its row for 7 seems to be missing, and choice D is not shown at all."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key A has the smallest spread of the tables shown, but the end of table C and all of choice D are cut off, so they must be recovered."
+ },
+ {
+  "qid": "math-m2-21",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "With \"f(x) = ax^2 - bx + c\" as shown, a + b = 6a matches no choice for an integer a > 1; the sign before bx should be a plus."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "The function \\(f\\) is defined by \\(f(x) = ax^2 + bx + c\\), where \\(a\\), \\(b\\), and \\(c\\) are constants. The graph of \\(y = f(x)\\) in the \\(xy\\)-plane passes through the points \\((10, 0)\\) and \\((-5, 0)\\). If \\(a\\) is an integer greater than 1, which of the following could be the value of \\(a + b\\)?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "As printed with \"- bx\", a + b = 6a is at least 12 and no choice fits; with \"+ bx\" (the scan often loses the vertical stroke of a plus sign) a + b = -4a, and a = 2 gives the key A, -8, as the only match."
+ }
+]

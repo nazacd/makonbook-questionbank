@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m2-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "At an intersection point, both equations give the same \\(y\\), so set them equal:\n\n\\[4x^2 + 3x + 1 = kx - 8\\]\n\nMove every term to one side:\n\n\\[4x^2 + (3 - k)x + 9 = 0\\]\n\nThe graphs intersect at exactly one point, so this quadratic has exactly one solution. That happens when its discriminant \\(b^2 - 4ac\\) equals 0:\n\n\\[(3 - k)^2 - 4(4)(9) = 0\\]\n\nSo \\((3 - k)^2 = 144\\), which gives \\(3 - k = 12\\) or \\(3 - k = -12\\). Then \\(k = -9\\) or \\(k = 15\\).\n\nSince \\(k\\) is positive, \\(k = 15\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The canvas covers the four triangular faces. Each face has a base of 140 centimeters and a height of 125 centimeters.\n\nConvert to meters first: the base is 1.4 meters and the height is 1.25 meters.\n\nThe area of one face is\n\n\\[\\frac{1}{2}(1.4)(1.25) = 0.875\\]\n\nsquare meters.\n\nThe area of all four faces is \\(4(0.875) = 3.5\\) square meters. The square base is not included because the canvas does not cover it.\n\n**Answer:** 3.5",
+  "explanation_source": "drafted",
+  "answer_stated": "3.5",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "issues": []
+ }
+]
