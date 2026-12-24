@@ -1,0 +1,456 @@
+[
+ {
+  "qid": "math-m2-01",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A cable car travels down a mountain at a constant rate. Its elevation decreases by \\(45\\) meters every \\(10\\) seconds. If the cable car is at an elevation of \\(1{,}370\\) meters \\(80\\) seconds after it leaves the upper station, what is the elevation, in meters, of the upper station?",
+  "choices": {
+   "A": "\\(1{,}010\\)",
+   "B": "\\(1{,}415\\)",
+   "C": "\\(1{,}450\\)",
+   "D": "\\(1{,}730\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "topic": "upper station elevation of a cable car",
+  "rationale": "In 80 seconds the car descends 8(45) = 360 meters, so it started at 1,370 + 360 = 1,730. A subtracts the 360, B adds only one 45-meter drop, and C adds the 80 seconds."
+ },
+ {
+  "qid": "math-m2-02",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(\\left(\\dfrac{16x^{8}}{y^{12}}\\right)^{\\frac{3}{4}}\\), where \\(x\\) and \\(y\\) are positive?",
+  "choices": {
+   "A": "\\(\\dfrac{2x^{6}}{y^{9}}\\)",
+   "B": "\\(\\dfrac{8x^{6}}{y^{9}}\\)",
+   "C": "\\(\\dfrac{12x^{6}}{y^{9}}\\)",
+   "D": "\\(\\dfrac{8x^{6}}{y^{12}}\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "topic": "fractional power of a quotient",
+  "rationale": "The coefficient becomes the cube of the fourth root of 16, which is 8, and the exponents become 6 and 9. A takes only the fourth root of 16, C multiplies 16 by 3/4, and D does not apply the power to the denominator."
+ },
+ {
+  "qid": "math-m2-03",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The mass of glass that a recycling center collected in 2023 was \\(20\\%\\) greater than the mass it collected in 2022. The mass it collected in 2024 was \\(15\\%\\) less than the mass it collected in 2023. The mass of glass collected in 2024 was what percent of the mass collected in 2022?",
+  "choices": {
+   "A": "\\(102\\%\\)",
+   "B": "\\(105\\%\\)",
+   "C": "\\(135\\%\\)",
+   "D": "\\(138\\%\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Percentages",
+  "difficulty": "medium",
+  "topic": "glass collected over three years",
+  "rationale": "(1.20)(0.85) = 1.02, or 102%. B adds 20 and subtracts 15, C adds both percents, and D treats the second change as an increase."
+ },
+ {
+  "qid": "math-m2-04",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[\\sqrt{5x+9}=x-1\\]\n\nSquaring both sides of the given equation results in a quadratic equation whose solutions are \\(-1\\) and \\(8\\). Which statement is true about the solutions to the given equation?",
+  "choices": {
+   "A": "Both \\(-1\\) and \\(8\\) are solutions.",
+   "B": "Neither \\(-1\\) nor \\(8\\) is a solution.",
+   "C": "\\(8\\) is a solution, but \\(-1\\) is not.",
+   "D": "\\(-1\\) is a solution, but \\(8\\) is not."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "topic": "checking which candidate roots are extraneous",
+  "rationale": "At x = 8 both sides equal 7. At x = -1 the left side is 2 and the right side is -2, so -1 is extraneous. A skips the check, B rejects a valid solution, and D reverses the results."
+ },
+ {
+  "qid": "math-m2-05",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[6x+ky=15\\]\n\\[kx+24y=-30\\]\n\nIn the given system of equations, \\(k\\) is a constant. If the system has no solution, what is the value of \\(k\\)?",
+  "choices": {
+   "A": "\\(-12\\)",
+   "B": "\\(-4\\)",
+   "C": "\\(4\\)",
+   "D": "\\(12\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "one constant in both equations of system",
+  "rationale": "No solution requires 6(24) = k², so k = 12 or -12. When k = 12 the left sides are proportional but the constants are not; when k = -12 (A) the equations describe the same line. B and C come from dividing 24 by 6 and give intersecting lines."
+ },
+ {
+  "qid": "math-m2-06",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A podcast host uses the equation \\(d=12-0.1m\\) to predict the number of downloads \\(d\\), in thousands, for an episode that is \\(m\\) minutes long. The table shows the length and the actual number of downloads for six episodes.\n\n| Length (minutes) | Downloads (thousands) |\n|---|---|\n| 10 | 12.0 |\n| 20 | 9.0 |\n| 30 | 9.5 |\n| 40 | 9.5 |\n| 50 | 4.0 |\n| 60 | 6.5 |\n\nFor the episode whose actual number of downloads was farthest from the predicted number, how did the actual number compare with the predicted number?",
+  "choices": {
+   "A": "It was \\(1{,}500\\) less.",
+   "B": "It was \\(1{,}500\\) greater.",
+   "C": "It was \\(3{,}000\\) less.",
+   "D": "It was \\(3{,}000\\) greater."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Two-variable data: models and scatterplots",
+  "difficulty": "medium",
+  "topic": "podcast episode farthest from its predicted downloads",
+  "rationale": "The differences (actual minus predicted), in thousands, are 1, -1, 0.5, 1.5, -3, and 0.5, so the 50-minute episode was 3,000 below its prediction. B is the greatest difference above the prediction, A reverses the sign of B, and D reverses the subtraction."
+ },
+ {
+  "qid": "math-m2-07",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "If \\(7(2x-3)+5=3(2x-3)+33\\), what is the value of \\(6x-9\\)?",
+  "choices": null,
+  "key": "21",
+  "accepted": [
+   "21"
+  ],
+  "figures": [],
+  "skill": "Linear equations in one variable",
+  "difficulty": "medium",
+  "topic": "treating a repeated expression as one quantity",
+  "rationale": "Subtracting 3(2x - 3) and 5 gives 4(2x - 3) = 28, so 2x - 3 = 7 and 6x - 9 = 3(7) = 21."
+ },
+ {
+  "qid": "math-m2-08",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The function \\(A(t)=0.5t^{2}+3t+4\\) gives the area, in square millimeters, of a bacterial colony \\(t\\) hours after it was first measured, where \\(0\\le t\\le 10\\). According to the function, by how many square millimeters did the area of the colony increase from \\(t=2\\) to \\(t=6\\)?",
+  "choices": {
+   "A": "\\(28\\)",
+   "B": "\\(36\\)",
+   "C": "\\(40\\)",
+   "D": "\\(52\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "topic": "growth in area of a bacterial colony",
+  "rationale": "A(6) - A(2) = 40 - 12 = 28. B is A(6) without the constant term, C is A(6) alone, and D adds the two areas."
+ },
+ {
+  "qid": "math-m2-09",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "A warehouse shelf holds storage bins, each in the shape of a right rectangular prism with no top. The base of each bin is \\(40\\) centimeters long and \\(30\\) centimeters wide, and the volume of each bin is \\(24{,}000\\) cubic centimeters. What is the total area, in square centimeters, of the outside of one bin, including the bottom but not the open top? (Assume the thickness of the material is negligible.)",
+  "choices": null,
+  "key": "4000",
+  "accepted": [
+   "4000"
+  ],
+  "figures": [],
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "topic": "outside area of an open storage bin",
+  "rationale": "The height is 24,000/(40·30) = 20, so the area is 40(30) + 2(40)(20) + 2(30)(20) = 1,200 + 1,600 + 1,200 = 4,000 square centimeters."
+ },
+ {
+  "qid": "math-m2-10",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The shaded region in which graph represents all solutions to the inequality \\(2x-3y<6\\)?",
+  "choices": {
+   "A": "![Coordinate plane with a dashed line through (0, −2) and (3, 0); the region above the line is shaded.](new:figA)",
+   "B": "![Coordinate plane with a dashed line through (0, −2) and (3, 0); the region below the line is shaded.](new:figB)",
+   "C": "![Coordinate plane with a dashed line through (0, −3) and (2, 0); the region above the line is shaded.](new:figC)",
+   "D": "![Coordinate plane with a dashed line through (0, −3) and (2, 0); the region below the line is shaded.](new:figD)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "figA",
+    "kind": "graph",
+    "alt": "Coordinate plane with a dashed line through (0, −2) and (3, 0); the region above the line is shaded.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 292\" width=\"292\" height=\"292\"><rect x=\"0\" y=\"0\" width=\"292\" height=\"292\" fill=\"white\"/><polygon points=\"26.00,266.00 38.00,266.00 266.00,114.00 266.00,26.00 26.00,26.00\" fill=\"#cfcfcf\" stroke=\"none\" fill-opacity=\"1\"/><line x1=\"26.00\" y1=\"266.00\" x2=\"26.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"50.00\" y1=\"266.00\" x2=\"50.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"74.00\" y1=\"266.00\" x2=\"74.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"98.00\" y1=\"266.00\" x2=\"98.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"122.00\" y1=\"266.00\" x2=\"122.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"146.00\" y1=\"266.00\" x2=\"146.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"170.00\" y1=\"266.00\" x2=\"170.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"194.00\" y1=\"266.00\" x2=\"194.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"218.00\" y1=\"266.00\" x2=\"218.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"242.00\" y1=\"266.00\" x2=\"242.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"266.00\" y1=\"266.00\" x2=\"266.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"266.00\" x2=\"266.00\" y2=\"266.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"242.00\" x2=\"266.00\" y2=\"242.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"218.00\" x2=\"266.00\" y2=\"218.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"194.00\" x2=\"266.00\" y2=\"194.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"170.00\" x2=\"266.00\" y2=\"170.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"146.00\" x2=\"266.00\" y2=\"146.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"122.00\" x2=\"266.00\" y2=\"122.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"98.00\" x2=\"266.00\" y2=\"98.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"74.00\" x2=\"266.00\" y2=\"74.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"50.00\" x2=\"266.00\" y2=\"50.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"26.00\" x2=\"266.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"20.00\" y1=\"146.00\" x2=\"272.00\" y2=\"146.00\" stroke=\"black\" stroke-width=\"1.6\" /><line x1=\"146.00\" y1=\"272.00\" x2=\"146.00\" y2=\"20.00\" stroke=\"black\" stroke-width=\"1.6\" /><polygon points=\"278.00,146.00 269.00,141.50 269.00,150.50\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><polygon points=\"146.00,14.00 141.50,23.00 150.50,23.00\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><text x=\"282.00\" y=\"138.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">x</text><text x=\"159.00\" y=\"17.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">y</text><line x1=\"38.00\" y1=\"266.00\" x2=\"266.00\" y2=\"114.00\" stroke=\"black\" stroke-width=\"2.5\" stroke-dasharray=\"8 5\"/><line x1=\"50.00\" y1=\"143.00\" x2=\"50.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"50.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−4</text><line x1=\"98.00\" y1=\"143.00\" x2=\"98.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"98.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−2</text><line x1=\"194.00\" y1=\"143.00\" x2=\"194.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"189.00\" y=\"139.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >2</text><line x1=\"242.00\" y1=\"143.00\" x2=\"242.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"242.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >4</text><line x1=\"143.00\" y1=\"242.00\" x2=\"149.00\" y2=\"242.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"247.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−4</text><line x1=\"143.00\" y1=\"194.00\" x2=\"149.00\" y2=\"194.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"189.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−2</text><line x1=\"143.00\" y1=\"98.00\" x2=\"149.00\" y2=\"98.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"103.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >2</text><line x1=\"143.00\" y1=\"50.00\" x2=\"149.00\" y2=\"50.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"55.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >4</text><text x=\"140.00\" y=\"162.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" font-style=\"italic\">O</text></svg>"
+   },
+   {
+    "name": "figB",
+    "kind": "graph",
+    "alt": "Coordinate plane with a dashed line through (0, −2) and (3, 0); the region below the line is shaded.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 292\" width=\"292\" height=\"292\"><rect x=\"0\" y=\"0\" width=\"292\" height=\"292\" fill=\"white\"/><polygon points=\"38.00,266.00 266.00,266.00 266.00,114.00\" fill=\"#cfcfcf\" stroke=\"none\" fill-opacity=\"1\"/><line x1=\"26.00\" y1=\"266.00\" x2=\"26.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"50.00\" y1=\"266.00\" x2=\"50.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"74.00\" y1=\"266.00\" x2=\"74.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"98.00\" y1=\"266.00\" x2=\"98.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"122.00\" y1=\"266.00\" x2=\"122.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"146.00\" y1=\"266.00\" x2=\"146.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"170.00\" y1=\"266.00\" x2=\"170.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"194.00\" y1=\"266.00\" x2=\"194.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"218.00\" y1=\"266.00\" x2=\"218.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"242.00\" y1=\"266.00\" x2=\"242.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"266.00\" y1=\"266.00\" x2=\"266.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"266.00\" x2=\"266.00\" y2=\"266.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"242.00\" x2=\"266.00\" y2=\"242.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"218.00\" x2=\"266.00\" y2=\"218.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"194.00\" x2=\"266.00\" y2=\"194.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"170.00\" x2=\"266.00\" y2=\"170.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"146.00\" x2=\"266.00\" y2=\"146.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"122.00\" x2=\"266.00\" y2=\"122.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"98.00\" x2=\"266.00\" y2=\"98.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"74.00\" x2=\"266.00\" y2=\"74.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"50.00\" x2=\"266.00\" y2=\"50.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"26.00\" x2=\"266.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"20.00\" y1=\"146.00\" x2=\"272.00\" y2=\"146.00\" stroke=\"black\" stroke-width=\"1.6\" /><line x1=\"146.00\" y1=\"272.00\" x2=\"146.00\" y2=\"20.00\" stroke=\"black\" stroke-width=\"1.6\" /><polygon points=\"278.00,146.00 269.00,141.50 269.00,150.50\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><polygon points=\"146.00,14.00 141.50,23.00 150.50,23.00\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><text x=\"282.00\" y=\"138.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">x</text><text x=\"159.00\" y=\"17.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">y</text><line x1=\"38.00\" y1=\"266.00\" x2=\"266.00\" y2=\"114.00\" stroke=\"black\" stroke-width=\"2.5\" stroke-dasharray=\"8 5\"/><line x1=\"50.00\" y1=\"143.00\" x2=\"50.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"50.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−4</text><line x1=\"98.00\" y1=\"143.00\" x2=\"98.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"98.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−2</text><line x1=\"194.00\" y1=\"143.00\" x2=\"194.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"189.00\" y=\"139.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >2</text><line x1=\"242.00\" y1=\"143.00\" x2=\"242.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"242.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >4</text><line x1=\"143.00\" y1=\"242.00\" x2=\"149.00\" y2=\"242.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"247.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−4</text><line x1=\"143.00\" y1=\"194.00\" x2=\"149.00\" y2=\"194.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"189.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−2</text><line x1=\"143.00\" y1=\"98.00\" x2=\"149.00\" y2=\"98.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"103.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >2</text><line x1=\"143.00\" y1=\"50.00\" x2=\"149.00\" y2=\"50.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"55.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >4</text><text x=\"140.00\" y=\"162.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" font-style=\"italic\">O</text></svg>"
+   },
+   {
+    "name": "figC",
+    "kind": "graph",
+    "alt": "Coordinate plane with a dashed line through (0, −3) and (2, 0); the region above the line is shaded.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 292\" width=\"292\" height=\"292\"><rect x=\"0\" y=\"0\" width=\"292\" height=\"292\" fill=\"white\"/><polygon points=\"26.00,266.00 114.00,266.00 266.00,38.00 266.00,26.00 26.00,26.00\" fill=\"#cfcfcf\" stroke=\"none\" fill-opacity=\"1\"/><line x1=\"26.00\" y1=\"266.00\" x2=\"26.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"50.00\" y1=\"266.00\" x2=\"50.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"74.00\" y1=\"266.00\" x2=\"74.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"98.00\" y1=\"266.00\" x2=\"98.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"122.00\" y1=\"266.00\" x2=\"122.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"146.00\" y1=\"266.00\" x2=\"146.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"170.00\" y1=\"266.00\" x2=\"170.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"194.00\" y1=\"266.00\" x2=\"194.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"218.00\" y1=\"266.00\" x2=\"218.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"242.00\" y1=\"266.00\" x2=\"242.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"266.00\" y1=\"266.00\" x2=\"266.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"266.00\" x2=\"266.00\" y2=\"266.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"242.00\" x2=\"266.00\" y2=\"242.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"218.00\" x2=\"266.00\" y2=\"218.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"194.00\" x2=\"266.00\" y2=\"194.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"170.00\" x2=\"266.00\" y2=\"170.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"146.00\" x2=\"266.00\" y2=\"146.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"122.00\" x2=\"266.00\" y2=\"122.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"98.00\" x2=\"266.00\" y2=\"98.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"74.00\" x2=\"266.00\" y2=\"74.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"50.00\" x2=\"266.00\" y2=\"50.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"26.00\" x2=\"266.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"20.00\" y1=\"146.00\" x2=\"272.00\" y2=\"146.00\" stroke=\"black\" stroke-width=\"1.6\" /><line x1=\"146.00\" y1=\"272.00\" x2=\"146.00\" y2=\"20.00\" stroke=\"black\" stroke-width=\"1.6\" /><polygon points=\"278.00,146.00 269.00,141.50 269.00,150.50\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><polygon points=\"146.00,14.00 141.50,23.00 150.50,23.00\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><text x=\"282.00\" y=\"138.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">x</text><text x=\"159.00\" y=\"17.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">y</text><line x1=\"114.00\" y1=\"266.00\" x2=\"266.00\" y2=\"38.00\" stroke=\"black\" stroke-width=\"2.5\" stroke-dasharray=\"8 5\"/><line x1=\"50.00\" y1=\"143.00\" x2=\"50.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"50.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−4</text><line x1=\"98.00\" y1=\"143.00\" x2=\"98.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"98.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−2</text><line x1=\"194.00\" y1=\"143.00\" x2=\"194.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"202.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >2</text><line x1=\"242.00\" y1=\"143.00\" x2=\"242.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"242.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >4</text><line x1=\"143.00\" y1=\"242.00\" x2=\"149.00\" y2=\"242.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"168.00\" y=\"247.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−4</text><line x1=\"143.00\" y1=\"194.00\" x2=\"149.00\" y2=\"194.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"199.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−2</text><line x1=\"143.00\" y1=\"98.00\" x2=\"149.00\" y2=\"98.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"103.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >2</text><line x1=\"143.00\" y1=\"50.00\" x2=\"149.00\" y2=\"50.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"55.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >4</text><text x=\"140.00\" y=\"162.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" font-style=\"italic\">O</text></svg>"
+   },
+   {
+    "name": "figD",
+    "kind": "graph",
+    "alt": "Coordinate plane with a dashed line through (0, −3) and (2, 0); the region below the line is shaded.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 292\" width=\"292\" height=\"292\"><rect x=\"0\" y=\"0\" width=\"292\" height=\"292\" fill=\"white\"/><polygon points=\"114.00,266.00 266.00,266.00 266.00,38.00\" fill=\"#cfcfcf\" stroke=\"none\" fill-opacity=\"1\"/><line x1=\"26.00\" y1=\"266.00\" x2=\"26.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"50.00\" y1=\"266.00\" x2=\"50.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"74.00\" y1=\"266.00\" x2=\"74.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"98.00\" y1=\"266.00\" x2=\"98.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"122.00\" y1=\"266.00\" x2=\"122.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"146.00\" y1=\"266.00\" x2=\"146.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"170.00\" y1=\"266.00\" x2=\"170.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"194.00\" y1=\"266.00\" x2=\"194.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"218.00\" y1=\"266.00\" x2=\"218.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"242.00\" y1=\"266.00\" x2=\"242.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"266.00\" y1=\"266.00\" x2=\"266.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"266.00\" x2=\"266.00\" y2=\"266.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"242.00\" x2=\"266.00\" y2=\"242.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"218.00\" x2=\"266.00\" y2=\"218.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"194.00\" x2=\"266.00\" y2=\"194.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"170.00\" x2=\"266.00\" y2=\"170.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"146.00\" x2=\"266.00\" y2=\"146.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"122.00\" x2=\"266.00\" y2=\"122.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"98.00\" x2=\"266.00\" y2=\"98.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"74.00\" x2=\"266.00\" y2=\"74.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"50.00\" x2=\"266.00\" y2=\"50.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"26.00\" x2=\"266.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"20.00\" y1=\"146.00\" x2=\"272.00\" y2=\"146.00\" stroke=\"black\" stroke-width=\"1.6\" /><line x1=\"146.00\" y1=\"272.00\" x2=\"146.00\" y2=\"20.00\" stroke=\"black\" stroke-width=\"1.6\" /><polygon points=\"278.00,146.00 269.00,141.50 269.00,150.50\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><polygon points=\"146.00,14.00 141.50,23.00 150.50,23.00\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><text x=\"282.00\" y=\"138.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">x</text><text x=\"159.00\" y=\"17.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">y</text><line x1=\"114.00\" y1=\"266.00\" x2=\"266.00\" y2=\"38.00\" stroke=\"black\" stroke-width=\"2.5\" stroke-dasharray=\"8 5\"/><line x1=\"50.00\" y1=\"143.00\" x2=\"50.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"50.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−4</text><line x1=\"98.00\" y1=\"143.00\" x2=\"98.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"98.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−2</text><line x1=\"194.00\" y1=\"143.00\" x2=\"194.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"202.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >2</text><line x1=\"242.00\" y1=\"143.00\" x2=\"242.00\" y2=\"149.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"242.00\" y=\"163.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >4</text><line x1=\"143.00\" y1=\"242.00\" x2=\"149.00\" y2=\"242.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"168.00\" y=\"247.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−4</text><line x1=\"143.00\" y1=\"194.00\" x2=\"149.00\" y2=\"194.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"199.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−2</text><line x1=\"143.00\" y1=\"98.00\" x2=\"149.00\" y2=\"98.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"103.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >2</text><line x1=\"143.00\" y1=\"50.00\" x2=\"149.00\" y2=\"50.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"140.00\" y=\"55.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >4</text><text x=\"140.00\" y=\"162.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" font-style=\"italic\">O</text></svg>"
+   }
+  ],
+  "skill": "Linear inequalities in one or two variables",
+  "difficulty": "medium",
+  "topic": "choosing the graph of a linear inequality",
+  "rationale": "Solving for y gives y > (2/3)x - 2, so the line passes through (0, -2) and (3, 0) and the region above it, which contains the origin, is shaded. B does not reverse the inequality sign, and C and D swap the intercepts."
+ },
+ {
+  "qid": "math-m2-11",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Two horizontal lines j and k with segments PQ, PS, and PR between them](new:fig1)\n\nIn the figure, line \\(j\\) is parallel to line \\(k\\). Point \\(P\\) lies on line \\(j\\), and points \\(Q\\), \\(S\\), and \\(R\\) lie on line \\(k\\). If \\(\\overline{PS}\\) bisects \\(\\angle QPR\\), what is the measure of \\(\\angle PSQ\\)?",
+  "choices": {
+   "A": "\\(31^\\circ\\)",
+   "B": "\\(62^\\circ\\)",
+   "C": "\\(79^\\circ\\)",
+   "D": "\\(101^\\circ\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Horizontal lines j (top) and k (bottom). From point P on line j, three segments go down to points Q, S, and R on line k, in that order from left to right. The angle between the left part of line j and segment PQ is marked 48 degrees, and the angle between the right part of line j and segment PR is marked 70 degrees.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 320\" width=\"470\" height=\"320\"><rect x=\"0\" y=\"0\" width=\"470\" height=\"320\" fill=\"white\"/><line x1=\"30.00\" y1=\"70.00\" x2=\"430.00\" y2=\"70.00\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"30.00\" y1=\"270.00\" x2=\"430.00\" y2=\"270.00\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"250.00\" y1=\"70.00\" x2=\"69.92\" y2=\"270.00\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"250.00\" y1=\"70.00\" x2=\"211.12\" y2=\"270.00\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"250.00\" y1=\"70.00\" x2=\"322.79\" y2=\"270.00\" stroke=\"black\" stroke-width=\"2\" /><path d=\"M 284.00 70.00 A 34 34 0 0 1 261.63 101.95\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><path d=\"M 227.25 95.27 A 34 34 0 0 1 216.00 70.00\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"306.00\" y=\"106.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" >70°</text><text x=\"192.00\" y=\"100.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" >48°</text><text x=\"250.00\" y=\"60.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">P</text><text x=\"69.92\" y=\"294.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">Q</text><text x=\"211.12\" y=\"294.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">S</text><text x=\"322.79\" y=\"294.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">R</text><text x=\"446.00\" y=\"76.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">j</text><text x=\"446.00\" y=\"276.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">k</text><circle cx=\"250.00\" cy=\"70\" r=\"3.5\" fill=\"black\"/><circle cx=\"69.92\" cy=\"270\" r=\"3.5\" fill=\"black\"/><circle cx=\"211.12\" cy=\"270\" r=\"3.5\" fill=\"black\"/><circle cx=\"322.79\" cy=\"270\" r=\"3.5\" fill=\"black\"/></svg>"
+   }
+  ],
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "hard",
+  "topic": "angle bisector drawn between two parallel lines",
+  "rationale": "Angle QPR = 180 - 48 - 70 = 62, so angle QPS = 31. By alternate interior angles, angle PQS = 48, so angle PSQ = 180 - 48 - 31 = 101. A is half of angle QPR, B is angle QPR, and C is angle PSR."
+ },
+ {
+  "qid": "math-m2-12",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A seismology survey recorded the number of small tremors on each of \\(11\\) days. For these \\(11\\) values, the minimum is \\(4\\), the median is \\(12\\), the mean is \\(14\\), and the maximum is \\(30\\). On the 12th day, \\(26\\) tremors were recorded. When the data for all \\(12\\) days are compared with the data for the first \\(11\\) days, which statement must be true?",
+  "choices": {
+   "A": "The mean and the median are both greater.",
+   "B": "The mean is greater, and the range is the same.",
+   "C": "The mean and the range are both greater.",
+   "D": "The median is greater, and the range is the same."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "hard",
+  "topic": "adding a twelfth day of tremor counts",
+  "rationale": "The new value exceeds the mean, so the mean rises (to 15), and it lies between 4 and 30, so the range stays 26. The median need not change, because the seventh value could also be 12, so A and D are not guaranteed; C is false because the range is unchanged."
+ },
+ {
+  "qid": "math-m2-13",
+  "type": "mcq",
+  "passage": null,
+  "stem": "At a glass recycling plant, sorting machine B takes \\(5\\) hours longer than sorting machine A to sort one full load of glass. Working together at their constant rates, the two machines sort one full load in \\(6\\) hours. How many hours does it take machine B to sort one full load by itself?",
+  "choices": {
+   "A": "\\(5\\)",
+   "B": "\\(10\\)",
+   "C": "\\(15\\)",
+   "D": "\\(30\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "two glass-sorting machines working together",
+  "rationale": "If A takes x hours, 1/x + 1/(x + 5) = 1/6 gives x² - 7x - 30 = 0, so x = 10 and B takes 15 hours. A is only the difference in times, B is the time for machine A, and D multiplies the difference by the combined time."
+ },
+ {
+  "qid": "math-m2-14",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The function \\(N(t)=800(8)^{\\frac{t}{7.5}}\\) models the number of cells in a bacterial culture \\(t\\) hours after the start of an experiment. According to the model, the number of cells in the culture doubles every \\(m\\) minutes. What is the value of \\(m\\)?",
+  "choices": null,
+  "key": "150",
+  "accepted": [
+   "150"
+  ],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "hard",
+  "topic": "doubling time of a bacterial culture",
+  "rationale": "Since 8 = 2³, N(t) = 800(2)^(3t/7.5) = 800(2)^(t/2.5), so the number of cells doubles every 2.5 hours, which is 150 minutes."
+ },
+ {
+  "qid": "math-m2-15",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A tent maker spends exactly \\(\\$1{,}080\\) on \\(x\\) meters of waterproof fabric and \\(y\\) meters of mesh fabric, where \\(15x+9y=1{,}080\\). The maker is comparing two plans that both satisfy this equation. The first plan uses \\(x_1\\) meters of waterproof fabric and \\(y_1\\) meters of mesh. The second plan uses \\(x_1+12\\) meters of waterproof fabric. Which expression represents the number of meters of mesh in the second plan?",
+  "choices": {
+   "A": "\\(y_1-7.2\\)",
+   "B": "\\(y_1-20\\)",
+   "C": "\\(y_1+7.2\\)",
+   "D": "\\(y_1+20\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "trading mesh for waterproof tent fabric",
+  "rationale": "The slope of the line is -15/9 = -5/3, so raising x by 12 changes y by -20. A uses the reciprocal 9/15, D has the wrong sign, and C makes both errors."
+ },
+ {
+  "qid": "math-m2-16",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A company has \\(24{,}000\\) labels on its warehouse shelves. An inspector checked a random sample of \\(500\\) of these labels. Based on the sample, it is estimated that \\(35\\%\\) of all the labels are out of date, with an associated margin of error of \\(4\\) percentage points. Which is the best estimate of the total number of the company's shelf labels that are out of date?",
+  "choices": {
+   "A": "Between \\(155\\) and \\(195\\)",
+   "B": "Between \\(8{,}064\\) and \\(8{,}736\\)",
+   "C": "Between \\(8{,}396\\) and \\(8{,}404\\)",
+   "D": "Between \\(7{,}440\\) and \\(9{,}360\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": "medium",
+  "topic": "estimating outdated warehouse shelf labels",
+  "rationale": "The percent is plausibly from 31% to 39%, and 31% and 39% of 24,000 are 7,440 and 9,360. A applies the percents to the sample, B takes 4% of 8,400 as the margin, and C uses a margin of 4 labels."
+ },
+ {
+  "qid": "math-m2-17",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In triangle \\(ABC\\), the measure of angle \\(A\\) is \\(30^\\circ\\), the measure of angle \\(C\\) is \\(45^\\circ\\), and \\(BC=6\\sqrt{2}\\). What is the length of \\(\\overline{AC}\\)?",
+  "choices": {
+   "A": "\\(6+6\\sqrt{3}\\)",
+   "B": "\\(6+2\\sqrt{3}\\)",
+   "C": "\\(6+6\\sqrt{2}\\)",
+   "D": "\\(18\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "hard",
+  "topic": "splitting a triangle into two special triangles",
+  "rationale": "The altitude from B to AC has length 6, and it splits AC into 6 (45-45-90) and 6√3 (30-60-90). B uses 6/√3 for the longer leg, C uses √2 in place of √3, and D uses the hypotenuse 12 in place of the longer leg."
+ },
+ {
+  "qid": "math-m2-18",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\[6xy-15x+8y-20\\]\n\nFor a certain value of \\(y\\), the given expression is equal to \\(0\\) for every value of \\(x\\). What is this value of \\(y\\)?",
+  "choices": null,
+  "key": "5/2",
+  "accepted": [
+   "5/2",
+   "2.5"
+  ],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "hard",
+  "topic": "value making a grouped expression always zero",
+  "rationale": "Grouping gives 3x(2y - 5) + 4(2y - 5) = (3x + 4)(2y - 5), which is 0 for every x only when 2y - 5 = 0, so y = 5/2."
+ },
+ {
+  "qid": "math-m2-19",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "![Coordinate plane showing two lines that intersect](new:fig1)\n\nThe graph of the following system of equations is shown, where \\(a\\) and \\(b\\) are constants.\n\n\\[ax+2y=8\\]\n\\[3x+by=19\\]\n\nWhat is the value of \\(a-b\\)?",
+  "choices": null,
+  "key": "9",
+  "accepted": [
+   "9"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Coordinate plane with two lines. One line falls from left to right through (0, 4) and (2, 0). The other line rises from left to right through (−2, −5) and (8, 1). The lines cross in the lower right quadrant.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 388\" width=\"388\" height=\"388\"><rect x=\"0\" y=\"0\" width=\"388\" height=\"388\" fill=\"white\"/><line x1=\"26.00\" y1=\"362.00\" x2=\"26.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"54.00\" y1=\"362.00\" x2=\"54.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"82.00\" y1=\"362.00\" x2=\"82.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"110.00\" y1=\"362.00\" x2=\"110.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"138.00\" y1=\"362.00\" x2=\"138.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"166.00\" y1=\"362.00\" x2=\"166.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"194.00\" y1=\"362.00\" x2=\"194.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"222.00\" y1=\"362.00\" x2=\"222.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"250.00\" y1=\"362.00\" x2=\"250.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"278.00\" y1=\"362.00\" x2=\"278.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"306.00\" y1=\"362.00\" x2=\"306.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"334.00\" y1=\"362.00\" x2=\"334.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"362.00\" y1=\"362.00\" x2=\"362.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"362.00\" x2=\"362.00\" y2=\"362.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"334.00\" x2=\"362.00\" y2=\"334.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"306.00\" x2=\"362.00\" y2=\"306.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"278.00\" x2=\"362.00\" y2=\"278.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"250.00\" x2=\"362.00\" y2=\"250.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"222.00\" x2=\"362.00\" y2=\"222.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"194.00\" x2=\"362.00\" y2=\"194.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"166.00\" x2=\"362.00\" y2=\"166.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"138.00\" x2=\"362.00\" y2=\"138.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"110.00\" x2=\"362.00\" y2=\"110.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"82.00\" x2=\"362.00\" y2=\"82.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"54.00\" x2=\"362.00\" y2=\"54.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"26.00\" x2=\"362.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"20.00\" y1=\"194.00\" x2=\"368.00\" y2=\"194.00\" stroke=\"black\" stroke-width=\"1.6\" /><line x1=\"110.00\" y1=\"368.00\" x2=\"110.00\" y2=\"20.00\" stroke=\"black\" stroke-width=\"1.6\" /><polygon points=\"374.00,194.00 365.00,189.50 365.00,198.50\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><polygon points=\"110.00,14.00 105.50,23.00 114.50,23.00\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><text x=\"378.00\" y=\"186.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">x</text><text x=\"123.00\" y=\"17.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">y</text><rect x=\"44.50\" y=\"199.00\" width=\"19.00\" height=\"14\" fill=\"white\"/><rect x=\"152.75\" y=\"199.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"216.75\" y=\"199.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"280.75\" y=\"201.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"328.75\" y=\"199.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"86.00\" y=\"355.00\" width=\"19.00\" height=\"14\" fill=\"white\"/><rect x=\"86.00\" y=\"310.00\" width=\"19.00\" height=\"14\" fill=\"white\"/><rect x=\"86.00\" y=\"243.00\" width=\"19.00\" height=\"14\" fill=\"white\"/><rect x=\"94.50\" y=\"131.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"93.50\" y=\"81.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"94.50\" y=\"19.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><line x1=\"82.00\" y1=\"26.00\" x2=\"250.00\" y2=\"362.00\" stroke=\"black\" stroke-width=\"2.5\" /><line x1=\"26.00\" y1=\"350.80\" x2=\"362.00\" y2=\"149.20\" stroke=\"black\" stroke-width=\"2.5\" /><line x1=\"54.00\" y1=\"191.00\" x2=\"54.00\" y2=\"197.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"54.00\" y=\"211.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−2</text><line x1=\"166.00\" y1=\"191.00\" x2=\"166.00\" y2=\"197.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"158.00\" y=\"211.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >2</text><line x1=\"222.00\" y1=\"191.00\" x2=\"222.00\" y2=\"197.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"222.00\" y=\"211.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >4</text><line x1=\"278.00\" y1=\"191.00\" x2=\"278.00\" y2=\"197.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"286.00\" y=\"213.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >6</text><line x1=\"334.00\" y1=\"191.00\" x2=\"334.00\" y2=\"197.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"334.00\" y=\"211.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >8</text><line x1=\"107.00\" y1=\"362.00\" x2=\"113.00\" y2=\"362.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"104.00\" y=\"367.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−6</text><line x1=\"107.00\" y1=\"306.00\" x2=\"113.00\" y2=\"306.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"104.00\" y=\"322.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−4</text><line x1=\"107.00\" y1=\"250.00\" x2=\"113.00\" y2=\"250.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"104.00\" y=\"255.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−2</text><line x1=\"107.00\" y1=\"138.00\" x2=\"113.00\" y2=\"138.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"104.00\" y=\"143.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >2</text><line x1=\"107.00\" y1=\"82.00\" x2=\"113.00\" y2=\"82.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"103.00\" y=\"93.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >4</text><line x1=\"107.00\" y1=\"26.00\" x2=\"113.00\" y2=\"26.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"104.00\" y=\"31.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >6</text><text x=\"104.00\" y=\"210.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" font-style=\"italic\">O</text></svg>"
+   }
+  ],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "unknown coefficients from a graphed intersection",
+  "rationale": "The lines intersect at (3, -2). Then 3a - 4 = 8 gives a = 4, and 9 - 2b = 19 gives b = -5, so a - b = 9."
+ },
+ {
+  "qid": "math-m2-20",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Circle with center O, radii OA and OC, and chords AB and BC](new:fig1)\n\nIn the figure, points \\(A\\), \\(B\\), and \\(C\\) lie on the circle with center \\(O\\), and the measure of \\(\\angle AOC\\) is \\(148^\\circ\\). What is the measure of \\(\\angle ABC\\)?",
+  "choices": {
+   "A": "\\(74^\\circ\\)",
+   "B": "\\(106^\\circ\\)",
+   "C": "\\(148^\\circ\\)",
+   "D": "\\(164^\\circ\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Circle with center O and points A, B, and C on the circle. B is on the shorter arc between A and C. Radii OA and OC and chords AB and BC are drawn. The angle AOC that opens toward B is marked 148 degrees.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 320\" width=\"340\" height=\"320\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"320\" fill=\"white\"/><circle cx=\"170\" cy=\"170\" r=\"120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"54.65\" y1=\"136.92\" x2=\"138.94\" y2=\"54.09\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"138.94\" y1=\"54.09\" x2=\"285.35\" y2=\"136.92\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"170.00\" y1=\"170.00\" x2=\"54.65\" y2=\"136.92\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"170.00\" y1=\"170.00\" x2=\"285.35\" y2=\"136.92\" stroke=\"black\" stroke-width=\"2\" /><path d=\"M 198.84 161.73 A 30 30 0 0 0 141.16 161.73\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"170.00\" y=\"132.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" >148°</text><text x=\"170.00\" y=\"192.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">O</text><text x=\"38.31\" y=\"138.24\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">A</text><text x=\"134.54\" y=\"43.67\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">B</text><text x=\"301.69\" y=\"138.24\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">C</text><circle cx=\"54.65\" cy=\"136.92\" r=\"3.5\" fill=\"black\"/><circle cx=\"138.94\" cy=\"54.09\" r=\"3.5\" fill=\"black\"/><circle cx=\"285.35\" cy=\"136.92\" r=\"3.5\" fill=\"black\"/><circle cx=\"170.00\" cy=\"170.00\" r=\"3.5\" fill=\"black\"/></svg>"
+   }
+  ],
+  "skill": "Circles",
+  "difficulty": "hard",
+  "topic": "inscribed angle that opens to major arc",
+  "rationale": "Angle ABC intercepts the major arc AC, which measures 360 - 148 = 212, so the angle is 106. A halves the minor arc, C assumes the angles are equal, and D adds 90 to 74."
+ },
+ {
+  "qid": "math-m2-21",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Coordinate plane showing a parabola that opens upward](new:fig1)\n\nThe graph of \\(y=f(x)-4\\) is shown, where \\(f\\) is a quadratic function. Which equation defines \\(f\\)?",
+  "choices": {
+   "A": "\\(f(x)=\\dfrac{1}{2}(x-2)^{2}-5\\)",
+   "B": "\\(f(x)=\\dfrac{1}{2}(x-2)^{2}-1\\)",
+   "C": "\\(f(x)=\\dfrac{1}{2}(x-2)^{2}+3\\)",
+   "D": "\\(f(x)=2(x-2)^{2}+3\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Coordinate plane with a parabola that opens upward. Points on the parabola are marked at (0, 1), (2, −1), and (4, 1), and (2, −1) is the lowest point.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 364 364\" width=\"364\" height=\"364\"><rect x=\"0\" y=\"0\" width=\"364\" height=\"364\" fill=\"white\"/><line x1=\"26.00\" y1=\"338.00\" x2=\"26.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"52.00\" y1=\"338.00\" x2=\"52.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"78.00\" y1=\"338.00\" x2=\"78.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"104.00\" y1=\"338.00\" x2=\"104.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"130.00\" y1=\"338.00\" x2=\"130.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"156.00\" y1=\"338.00\" x2=\"156.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"182.00\" y1=\"338.00\" x2=\"182.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"208.00\" y1=\"338.00\" x2=\"208.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"234.00\" y1=\"338.00\" x2=\"234.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"260.00\" y1=\"338.00\" x2=\"260.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"286.00\" y1=\"338.00\" x2=\"286.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"312.00\" y1=\"338.00\" x2=\"312.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"338.00\" y1=\"338.00\" x2=\"338.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"338.00\" x2=\"338.00\" y2=\"338.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"312.00\" x2=\"338.00\" y2=\"312.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"286.00\" x2=\"338.00\" y2=\"286.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"260.00\" x2=\"338.00\" y2=\"260.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"234.00\" x2=\"338.00\" y2=\"234.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"208.00\" x2=\"338.00\" y2=\"208.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"182.00\" x2=\"338.00\" y2=\"182.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"156.00\" x2=\"338.00\" y2=\"156.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"130.00\" x2=\"338.00\" y2=\"130.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"104.00\" x2=\"338.00\" y2=\"104.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"78.00\" x2=\"338.00\" y2=\"78.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"52.00\" x2=\"338.00\" y2=\"52.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"26.00\" y1=\"26.00\" x2=\"338.00\" y2=\"26.00\" stroke=\"#c4c4c4\" stroke-width=\"1\" /><line x1=\"20.00\" y1=\"260.00\" x2=\"344.00\" y2=\"260.00\" stroke=\"black\" stroke-width=\"1.6\" /><line x1=\"130.00\" y1=\"344.00\" x2=\"130.00\" y2=\"20.00\" stroke=\"black\" stroke-width=\"1.6\" /><polygon points=\"350.00,260.00 341.00,255.50 341.00,264.50\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><polygon points=\"130.00,14.00 125.50,23.00 134.50,23.00\" fill=\"black\" stroke=\"none\" fill-opacity=\"1\"/><text x=\"354.00\" y=\"252.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">x</text><text x=\"143.00\" y=\"17.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">y</text><rect x=\"16.50\" y=\"265.00\" width=\"19.00\" height=\"14\" fill=\"white\"/><rect x=\"68.50\" y=\"265.00\" width=\"19.00\" height=\"14\" fill=\"white\"/><rect x=\"176.75\" y=\"265.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"228.75\" y=\"265.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"280.75\" y=\"265.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"332.75\" y=\"265.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"106.00\" y=\"305.00\" width=\"19.00\" height=\"14\" fill=\"white\"/><rect x=\"136.50\" y=\"201.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"114.50\" y=\"149.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"114.50\" y=\"97.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><rect x=\"114.50\" y=\"45.00\" width=\"10.50\" height=\"14\" fill=\"white\"/><path d=\"M 65.72 26.00 L 68.63 38.84 L 71.54 51.35 L 74.45 63.54 L 77.35 75.40 L 80.26 86.94 L 83.17 98.15 L 86.07 109.04 L 88.98 119.60 L 91.89 129.84 L 94.79 139.75 L 97.70 149.34 L 100.61 158.60 L 103.51 167.54 L 106.42 176.15 L 109.33 184.44 L 112.23 192.40 L 115.14 200.04 L 118.05 207.35 L 120.96 214.34 L 123.86 221.00 L 126.77 227.34 L 129.68 233.35 L 132.58 239.04 L 135.49 244.40 L 138.40 249.44 L 141.30 254.15 L 144.21 258.54 L 147.12 262.60 L 150.02 266.34 L 152.93 269.75 L 155.84 272.84 L 158.74 275.60 L 161.65 278.04 L 164.56 280.15 L 167.47 281.94 L 170.37 283.40 L 173.28 284.54 L 176.19 285.35 L 179.09 285.84 L 182.00 286.00 L 184.91 285.84 L 187.81 285.35 L 190.72 284.54 L 193.63 283.40 L 196.53 281.94 L 199.44 280.15 L 202.35 278.04 L 205.26 275.60 L 208.16 272.84 L 211.07 269.75 L 213.98 266.34 L 216.88 262.60 L 219.79 258.54 L 222.70 254.15 L 225.60 249.44 L 228.51 244.40 L 231.42 239.04 L 234.32 233.35 L 237.23 227.34 L 240.14 221.00 L 243.04 214.34 L 245.95 207.35 L 248.86 200.04 L 251.77 192.40 L 254.67 184.44 L 257.58 176.15 L 260.49 167.54 L 263.39 158.60 L 266.30 149.34 L 269.21 139.75 L 272.11 129.84 L 275.02 119.60 L 277.93 109.04 L 280.83 98.15 L 283.74 86.94 L 286.65 75.40 L 289.55 63.54 L 292.46 51.35 L 295.37 38.84 L 298.28 26.00\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><circle cx=\"182.00\" cy=\"286.00\" r=\"4\" fill=\"black\"/><circle cx=\"130.00\" cy=\"234.00\" r=\"4\" fill=\"black\"/><circle cx=\"234.00\" cy=\"234.00\" r=\"4\" fill=\"black\"/><line x1=\"26.00\" y1=\"257.00\" x2=\"26.00\" y2=\"263.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"26.00\" y=\"277.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−4</text><line x1=\"78.00\" y1=\"257.00\" x2=\"78.00\" y2=\"263.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"78.00\" y=\"277.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >−2</text><line x1=\"182.00\" y1=\"257.00\" x2=\"182.00\" y2=\"263.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"182.00\" y=\"277.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >2</text><line x1=\"234.00\" y1=\"257.00\" x2=\"234.00\" y2=\"263.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"234.00\" y=\"277.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >4</text><line x1=\"286.00\" y1=\"257.00\" x2=\"286.00\" y2=\"263.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"286.00\" y=\"277.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >6</text><line x1=\"338.00\" y1=\"257.00\" x2=\"338.00\" y2=\"263.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"338.00\" y=\"277.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" >8</text><line x1=\"127.00\" y1=\"312.00\" x2=\"133.00\" y2=\"312.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"124.00\" y=\"317.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >−2</text><line x1=\"127.00\" y1=\"208.00\" x2=\"133.00\" y2=\"208.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"146.00\" y=\"213.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >2</text><line x1=\"127.00\" y1=\"156.00\" x2=\"133.00\" y2=\"156.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"124.00\" y=\"161.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >4</text><line x1=\"127.00\" y1=\"104.00\" x2=\"133.00\" y2=\"104.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"124.00\" y=\"109.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >6</text><line x1=\"127.00\" y1=\"52.00\" x2=\"133.00\" y2=\"52.00\" stroke=\"black\" stroke-width=\"1.4\" /><text x=\"124.00\" y=\"57.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" >8</text><text x=\"124.00\" y=\"276.00\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" font-style=\"italic\">O</text></svg>"
+   }
+  ],
+  "skill": "Nonlinear functions",
+  "difficulty": "hard",
+  "topic": "original parabola from its shifted graph",
+  "rationale": "The graph has vertex (2, -1) and passes through (4, 1), so f(x) - 4 = (1/2)(x - 2)² - 1 and f(x) = (1/2)(x - 2)² + 3. A subtracts 4 again, B is the equation of the graph shown, and D uses the reciprocal of the leading coefficient."
+ },
+ {
+  "qid": "math-m2-22",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The solutions to the equation \\(|2x-a|=b\\), where \\(a\\) and \\(b\\) are constants, are \\(-3\\) and \\(10\\). What is the value of \\(ab\\)?",
+  "choices": null,
+  "key": "91",
+  "accepted": [
+   "91"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "constants from solutions of absolute value equation",
+  "rationale": "The solutions are (a - b)/2 = -3 and (a + b)/2 = 10, so a - b = -6 and a + b = 20. Then a = 7, b = 13, and ab = 91."
+ }
+]

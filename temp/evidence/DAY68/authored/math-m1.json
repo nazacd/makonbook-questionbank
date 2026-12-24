@@ -1,0 +1,435 @@
+[
+ {
+  "qid": "math-m1-01",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The table shows the mass of mackerel, in kilograms, sold at a fish market on each of four days.\n\n| Day | Mackerel sold (kilograms) |\n|---|---|\n| Monday | 64 |\n| Tuesday | 80 |\n| Wednesday | 32 |\n| Thursday | 56 |\n\nBy what percent did the mass of mackerel sold decrease from Tuesday to Wednesday?",
+  "choices": {
+   "A": "32%",
+   "B": "40%",
+   "C": "48%",
+   "D": "60%"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Percentages",
+  "difficulty": "easy",
+  "topic": "percent decrease in mackerel sold",
+  "rationale": "The decrease is 48 out of 80, or 60%. A is Wednesday's value, B is the percent that remained, and C is the decrease in kilograms rather than a percent."
+ },
+ {
+  "qid": "math-m1-02",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\(7x + k = 3x + 20\\)\n\nIn the given equation, \\(k\\) is a constant. How many solutions does the equation have?",
+  "choices": {
+   "A": "Exactly one",
+   "B": "Exactly two",
+   "C": "Infinitely many",
+   "D": "Zero"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "topic": "one solution for any value of a constant",
+  "rationale": "The equation becomes \\(4x = 20 - k\\), which has exactly one solution for every \\(k\\). C and D require equal coefficients of \\(x\\), and a linear equation cannot have exactly two solutions (B)."
+ },
+ {
+  "qid": "math-m1-03",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Two parallel lines on a coordinate grid, labeled y = f(x) and y = g(x)](new:fig1)\n\nThe graphs of the linear functions \\(f\\) and \\(g\\) are shown in the \\(xy\\)-plane. If \\(g(x) = f(x) + k\\), where \\(k\\) is a constant, what is the value of \\(k\\)?",
+  "choices": {
+   "A": "\\(-5\\)",
+   "B": "\\(-2\\)",
+   "C": "\\(\\frac{5}{2}\\)",
+   "D": "\\(5\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Coordinate plane with x- and y-axes from −6 to 6 and grid lines at every unit. Two parallel lines slant upward from left to right. The line y = f(x) passes through (−3, −3) and (0, 3). The line y = g(x) passes through (0, −2) and (1, 0).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 440\" width=\"450\" height=\"440\"><rect x=\"0\" y=\"0\" width=\"450\" height=\"440\" fill=\"white\"/><line x1=\"28.0\" y1=\"412.0\" x2=\"28.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"412.0\" x2=\"412.0\" y2=\"412.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"412.0\" x2=\"60.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"380.0\" x2=\"412.0\" y2=\"380.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"412.0\" x2=\"92.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"348.0\" x2=\"412.0\" y2=\"348.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"124.0\" y1=\"412.0\" x2=\"124.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"316.0\" x2=\"412.0\" y2=\"316.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"156.0\" y1=\"412.0\" x2=\"156.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"284.0\" x2=\"412.0\" y2=\"284.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"188.0\" y1=\"412.0\" x2=\"188.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"252.0\" x2=\"412.0\" y2=\"252.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"412.0\" x2=\"220.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"220.0\" x2=\"412.0\" y2=\"220.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"252.0\" y1=\"412.0\" x2=\"252.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"188.0\" x2=\"412.0\" y2=\"188.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"284.0\" y1=\"412.0\" x2=\"284.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"156.0\" x2=\"412.0\" y2=\"156.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"316.0\" y1=\"412.0\" x2=\"316.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"124.0\" x2=\"412.0\" y2=\"124.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"348.0\" y1=\"412.0\" x2=\"348.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"92.0\" x2=\"412.0\" y2=\"92.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"380.0\" y1=\"412.0\" x2=\"380.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"60.0\" x2=\"412.0\" y2=\"60.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"412.0\" y1=\"412.0\" x2=\"412.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28.0\" y1=\"28.0\" x2=\"412.0\" y2=\"28.0\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.4\" y1=\"220.0\" x2=\"421.6\" y2=\"220.0\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"220.0\" y1=\"421.6\" x2=\"220.0\" y2=\"18.4\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"428.0,220.0 418.4,215.0 418.4,225.0\" fill=\"black\"/><polygon points=\"220.0,12.0 215.0,21.6 225.0,21.6\" fill=\"black\"/><text x=\"431.8\" y=\"225.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\" fill=\"black\">x</text><text x=\"229.0\" y=\"20.4\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"start\" font-style=\"italic\" fill=\"black\">y</text><rect x=\"17.0\" y=\"226.0\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"28.0\" y=\"239.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">−6</text><rect x=\"193.0\" y=\"404.0\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"213.0\" y=\"417.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\">−6</text><rect x=\"81.0\" y=\"226.0\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"92.0\" y=\"239.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">−4</text><rect x=\"193.0\" y=\"340.0\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"213.0\" y=\"353.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\">−4</text><rect x=\"145.0\" y=\"198.0\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"156.0\" y=\"211.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">−2</text><rect x=\"193.0\" y=\"276.0\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"213.0\" y=\"289.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\">−2</text><rect x=\"277.0\" y=\"226.0\" width=\"14\" height=\"16\" fill=\"white\"/><text x=\"284.0\" y=\"239.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">2</text><rect x=\"226.0\" y=\"148.0\" width=\"14\" height=\"16\" fill=\"white\"/><text x=\"228.0\" y=\"161.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"black\">2</text><rect x=\"341.0\" y=\"226.0\" width=\"14\" height=\"16\" fill=\"white\"/><text x=\"348.0\" y=\"239.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">4</text><rect x=\"201.0\" y=\"84.0\" width=\"14\" height=\"16\" fill=\"white\"/><text x=\"213.0\" y=\"97.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\">4</text><rect x=\"405.0\" y=\"226.0\" width=\"14\" height=\"16\" fill=\"white\"/><text x=\"412.0\" y=\"239.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">6</text><rect x=\"201.0\" y=\"20.0\" width=\"14\" height=\"16\" fill=\"white\"/><text x=\"213.0\" y=\"33.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\">6</text><line x1=\"76.0\" y1=\"412.0\" x2=\"268.0\" y2=\"28.0\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"156.0\" y1=\"412.0\" x2=\"348.0\" y2=\"28.0\" stroke=\"black\" stroke-width=\"3\"/><rect x=\"72.0\" y=\"114.0\" width=\"72\" height=\"21\" fill=\"white\"/><text x=\"108.0\" y=\"129.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">y = f(x)</text><rect x=\"302.4\" y=\"162.0\" width=\"72\" height=\"21\" fill=\"white\"/><text x=\"338.4\" y=\"177.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">y = g(x)</text></svg>"
+   }
+  ],
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "topic": "vertical shift between two graphed lines",
+  "rationale": "The y-intercepts are 3 and \\(-2\\), so \\(k = -2 - 3 = -5\\). B is only the y-intercept of \\(g\\), C is the horizontal distance between the lines, and D has the wrong sign."
+ },
+ {
+  "qid": "math-m1-04",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(5x^2 - 45\\)?",
+  "choices": {
+   "A": "\\(5(x - 3)^2\\)",
+   "B": "\\(5(x - 9)(x + 9)\\)",
+   "C": "\\((5x - 3)(x + 3)\\)",
+   "D": "\\(5(x - 3)(x + 3)\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "topic": "common factor then difference of squares",
+  "rationale": "\\(5x^2 - 45 = 5(x^2 - 9) = 5(x - 3)(x + 3)\\). A has a middle term, B uses 9 instead of its square root, and C loses the factor 5 in the constant term."
+ },
+ {
+  "qid": "math-m1-05",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The curtain for a puppet theater has an area of 54 square feet. What is the area of the curtain, in square yards? (1 yard = 3 feet)",
+  "choices": {
+   "A": "6",
+   "B": "18",
+   "C": "162",
+   "D": "486"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": "easy",
+  "topic": "puppet theater curtain area in square yards",
+  "rationale": "One square yard is 9 square feet, so the area is 54/9 = 6. B divides by 3, C multiplies by 3, and D multiplies by 9."
+ },
+ {
+  "qid": "math-m1-06",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In triangle \\(ABC\\), the measure of angle \\(B\\) is twice the measure of angle \\(A\\), and the measure of angle \\(C\\) is \\(20^\\circ\\) greater than the measure of angle \\(A\\). What is the measure of angle \\(A\\)?",
+  "choices": {
+   "A": "\\(40^\\circ\\)",
+   "B": "\\(45^\\circ\\)",
+   "C": "\\(60^\\circ\\)",
+   "D": "\\(80^\\circ\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "easy",
+  "topic": "triangle angles described relative to one angle",
+  "rationale": "\\(a + 2a + (a + 20) = 180\\) gives \\(a = 40\\). B ignores the extra 20 degrees, C is angle \\(C\\), and D is angle \\(B\\)."
+ },
+ {
+  "qid": "math-m1-07",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The function \\(h(d) = 9 - 0.3d\\) gives the amount of salt, in tons, remaining in a snow removal truck after it has spread salt along \\(d\\) miles of road, where \\(0 \\le d \\le 30\\). How many **pounds** of salt remain in the truck after it has spread salt along 22 miles of road? (1 ton = 2,000 pounds)",
+  "choices": null,
+  "key": "4800",
+  "accepted": [
+   "4800"
+  ],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "topic": "pounds of road salt left in truck",
+  "rationale": "\\(h(22) = 9 - 6.6 = 2.4\\) tons, and \\(2.4 \\times 2{,}000 = 4{,}800\\) pounds. Entering 2.4 leaves the answer in tons."
+ },
+ {
+  "qid": "math-m1-08",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\(3x - 2y = 17\\)\n\\(5x + 2y = 39\\)\n\nThe solution to the given system of equations is \\((x, y)\\). What is the value of \\(x + y\\)?",
+  "choices": {
+   "A": "7",
+   "B": "9",
+   "C": "14",
+   "D": "22"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "topic": "sum of variables using opposite terms",
+  "rationale": "Adding gives \\(8x = 56\\), so \\(x = 7\\), \\(y = 2\\), and \\(x + y = 9\\). A is only \\(x\\), C is the product \\(xy\\), and D is the difference of the constants."
+ },
+ {
+  "qid": "math-m1-09",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A snowblower throws snow from its chute. The function \\(h(x) = -0.2(x - 6)^2 + 9\\) models the height above the ground, in feet, of the snow when it is a horizontal distance of \\(x\\) feet from the chute. The vertex of the graph of \\(y = h(x)\\) in the \\(xy\\)-plane is \\((6, 9)\\). Which statement is the best interpretation of the vertex in this context?",
+  "choices": {
+   "A": "The snow leaves the chute at a height of 9 feet and lands 6 feet from the chute.",
+   "B": "The snow reaches a maximum height of 6 feet at a horizontal distance of 9 feet from the chute.",
+   "C": "The snow reaches a maximum height of 9 feet at a horizontal distance of 6 feet from the chute.",
+   "D": "The snow leaves the chute at a height of 6 feet and lands 9 feet from the chute."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "topic": "meaning of vertex for snowblower path",
+  "rationale": "The parabola opens downward, so the vertex gives the maximum height, 9 feet, at x = 6 feet. B switches the coordinates, and A and D treat the vertex as describing the start and end of the path."
+ },
+ {
+  "qid": "math-m1-10",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Two dot plots, one for Club X and one for Club Y](new:fig1)\n\nThe dot plots show the number of games played last week by each of the 9 members of two chess clubs, Club X and Club Y. Which statement correctly compares the means and the standard deviations of the two data sets?",
+  "choices": {
+   "A": "The mean for Club X is less than the mean for Club Y, and the standard deviation for Club X is less than the standard deviation for Club Y.",
+   "B": "The mean for Club X is equal to the mean for Club Y, and the standard deviation for Club X is less than the standard deviation for Club Y.",
+   "C": "The mean for Club X is less than the mean for Club Y, and the standard deviations for the two clubs are equal.",
+   "D": "The mean for Club X is equal to the mean for Club Y, and the standard deviations for the two clubs are equal."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Two dot plots with number lines from 0 to 10, each labeled Number of games played. Club X: 1 dot at 1, 2 dots at 2, 3 dots at 3, 2 dots at 4, 1 dot at 5. Club Y: 1 dot at 5, 2 dots at 6, 3 dots at 7, 2 dots at 8, 1 dot at 9.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 380\" width=\"480\" height=\"380\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"380\" fill=\"white\"/><text x=\"240.0\" y=\"23.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">Club X</text><line x1=\"26.0\" y1=\"135.0\" x2=\"454.0\" y2=\"135.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"130.0\" x2=\"40.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"40.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">0</text><line x1=\"80.0\" y1=\"130.0\" x2=\"80.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"80.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">1</text><line x1=\"120.0\" y1=\"130.0\" x2=\"120.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">2</text><line x1=\"160.0\" y1=\"130.0\" x2=\"160.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"160.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">3</text><line x1=\"200.0\" y1=\"130.0\" x2=\"200.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"200.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">4</text><line x1=\"240.0\" y1=\"130.0\" x2=\"240.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"240.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">5</text><line x1=\"280.0\" y1=\"130.0\" x2=\"280.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"280.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">6</text><line x1=\"320.0\" y1=\"130.0\" x2=\"320.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"320.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">7</text><line x1=\"360.0\" y1=\"130.0\" x2=\"360.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"360.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">8</text><line x1=\"400.0\" y1=\"130.0\" x2=\"400.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"400.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">9</text><line x1=\"440.0\" y1=\"130.0\" x2=\"440.0\" y2=\"140.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"440.0\" y=\"157.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">10</text><circle cx=\"80\" cy=\"118\" r=\"8\" fill=\"#333333\"/><circle cx=\"120\" cy=\"118\" r=\"8\" fill=\"#333333\"/><circle cx=\"120\" cy=\"96\" r=\"8\" fill=\"#333333\"/><circle cx=\"160\" cy=\"118\" r=\"8\" fill=\"#333333\"/><circle cx=\"160\" cy=\"96\" r=\"8\" fill=\"#333333\"/><circle cx=\"160\" cy=\"74\" r=\"8\" fill=\"#333333\"/><circle cx=\"200\" cy=\"118\" r=\"8\" fill=\"#333333\"/><circle cx=\"200\" cy=\"96\" r=\"8\" fill=\"#333333\"/><circle cx=\"240\" cy=\"118\" r=\"8\" fill=\"#333333\"/><text x=\"240.0\" y=\"179.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">Number of games played</text><text x=\"240.0\" y=\"208.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">Club Y</text><line x1=\"26.0\" y1=\"320.0\" x2=\"454.0\" y2=\"320.0\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"40.0\" y1=\"315.0\" x2=\"40.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"40.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">0</text><line x1=\"80.0\" y1=\"315.0\" x2=\"80.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"80.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">1</text><line x1=\"120.0\" y1=\"315.0\" x2=\"120.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">2</text><line x1=\"160.0\" y1=\"315.0\" x2=\"160.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"160.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">3</text><line x1=\"200.0\" y1=\"315.0\" x2=\"200.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"200.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">4</text><line x1=\"240.0\" y1=\"315.0\" x2=\"240.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"240.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">5</text><line x1=\"280.0\" y1=\"315.0\" x2=\"280.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"280.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">6</text><line x1=\"320.0\" y1=\"315.0\" x2=\"320.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"320.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">7</text><line x1=\"360.0\" y1=\"315.0\" x2=\"360.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"360.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">8</text><line x1=\"400.0\" y1=\"315.0\" x2=\"400.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"400.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">9</text><line x1=\"440.0\" y1=\"315.0\" x2=\"440.0\" y2=\"325.0\" stroke=\"black\" stroke-width=\"2\"/><text x=\"440.0\" y=\"342.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">10</text><circle cx=\"240\" cy=\"303\" r=\"8\" fill=\"#333333\"/><circle cx=\"280\" cy=\"303\" r=\"8\" fill=\"#333333\"/><circle cx=\"280\" cy=\"281\" r=\"8\" fill=\"#333333\"/><circle cx=\"320\" cy=\"303\" r=\"8\" fill=\"#333333\"/><circle cx=\"320\" cy=\"281\" r=\"8\" fill=\"#333333\"/><circle cx=\"320\" cy=\"259\" r=\"8\" fill=\"#333333\"/><circle cx=\"360\" cy=\"303\" r=\"8\" fill=\"#333333\"/><circle cx=\"360\" cy=\"281\" r=\"8\" fill=\"#333333\"/><circle cx=\"400\" cy=\"303\" r=\"8\" fill=\"#333333\"/><text x=\"240.0\" y=\"364.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">Number of games played</text></svg>"
+   }
+  ],
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "easy",
+  "topic": "mean and spread for two chess clubs",
+  "rationale": "Each value for Club Y is 4 more than a matching value for Club X, so the mean is greater (7 versus 3) but the spread is identical. A assumes greater values mean greater spread, and B and D wrongly give equal means."
+ },
+ {
+  "qid": "math-m1-11",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\(4x^2 + bx + 25 = 0\\)\n\nIn the given equation, \\(b\\) is a positive constant. If the equation has exactly one real solution, what is that solution?",
+  "choices": null,
+  "key": "-5/2",
+  "accepted": [
+   "-5/2",
+   "-2.5"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "topic": "the single root of a quadratic",
+  "rationale": "\\(b^2 - 400 = 0\\) with \\(b > 0\\) gives \\(b = 20\\), so \\((2x + 5)^2 = 0\\) and \\(x = -\\frac{5}{2}\\). Entering 20 gives \\(b\\), and 5/2 has the wrong sign."
+ },
+ {
+  "qid": "math-m1-12",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, line \\(p\\) passes through the points \\((-3, 2)\\) and \\((3, 6)\\). Which equation defines line \\(p\\)?",
+  "choices": {
+   "A": "\\(2x + 3y = 12\\)",
+   "B": "\\(3x - 2y = -13\\)",
+   "C": "\\(2x - 3y = 12\\)",
+   "D": "\\(2x - 3y = -12\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "standard form line through two points",
+  "rationale": "The slope is \\(\\frac{2}{3}\\) and the y-intercept is 4, so \\(2x - 3y = -12\\). A has the opposite slope, B uses the reciprocal slope, and C has the wrong sign on the constant."
+ },
+ {
+  "qid": "math-m1-13",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A soap maker pours \\(360\\pi\\) cubic centimeters of liquid soap into an empty mold in the shape of a right circular cylinder. The inside diameter of the mold is 12 centimeters, and the soap does not overflow. What is the depth, in centimeters, of the liquid soap in the mold?",
+  "choices": {
+   "A": "2.5",
+   "B": "10",
+   "C": "30",
+   "D": "60"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "topic": "depth of liquid soap in a mold",
+  "rationale": "The radius is 6, so \\(36\\pi h = 360\\pi\\) and \\(h = 10\\). A uses the diameter as the radius, C divides by the diameter, and D forgets to square the radius."
+ },
+ {
+  "qid": "math-m1-14",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The zeros of the polynomial function \\(p\\) are \\(-3\\), \\(0\\), and \\(\\frac{5}{2}\\). Which equation could define \\(p\\)?",
+  "choices": {
+   "A": "\\(p(x) = x(x - 3)(2x + 5)\\)",
+   "B": "\\(p(x) = (x + 3)(2x - 5)\\)",
+   "C": "\\(p(x) = x(x + 3)(5x - 2)\\)",
+   "D": "\\(p(x) = x(x + 3)(2x - 5)\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "topic": "polynomial with three given zeros",
+  "rationale": "The factors \\(x\\), \\(x + 3\\), and \\(2x - 5\\) give the three zeros. A reverses the signs, B omits the zero at 0, and C has a zero at \\(\\frac{2}{5}\\) instead of \\(\\frac{5}{2}\\)."
+ },
+ {
+  "qid": "math-m1-15",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A laundry charges customers without a membership $1.75 per pound of clothes. Customers with a membership pay a monthly fee of $24 plus $1.25 per pound of clothes. What is the least whole number of pounds of clothes per month for which the total monthly cost with a membership is less than the total monthly cost without one?",
+  "choices": {
+   "A": "49",
+   "B": "48",
+   "C": "20",
+   "D": "14"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear inequalities in one or two variables",
+  "difficulty": "medium",
+  "topic": "pounds that make laundry membership cheaper",
+  "rationale": "\\(24 + 1.25p < 1.75p\\) gives \\(p > 48\\), so the least whole number is 49. At 48 pounds the costs are equal (B); C and D compare the fee with only one of the per-pound charges."
+ },
+ {
+  "qid": "math-m1-16",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A puppet theater owns 60 puppets. Of these, 36 are shadow puppets, and the rest are either hand puppets or rod puppets. The number of hand puppets is 3 times the number of rod puppets. If one of the 60 puppets is selected at random, what is the probability that it is a hand puppet?",
+  "choices": {
+   "A": "\\(\\frac{1}{10}\\)",
+   "B": "\\(\\frac{3}{10}\\)",
+   "C": "\\(\\frac{3}{5}\\)",
+   "D": "\\(\\frac{3}{4}\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Probability and conditional probability",
+  "difficulty": "medium",
+  "topic": "choosing a hand puppet from a collection",
+  "rationale": "The other 24 puppets split into 18 hand and 6 rod puppets, so the probability is 18/60 = 3/10. A is for rod puppets, C is for shadow puppets, and D leaves out the shadow puppets from the total."
+ },
+ {
+  "qid": "math-m1-17",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "![Triangle PQR with a segment from Q to point S on side PR](new:fig1)\n\nIn the triangle shown, \\(\\overline{QS}\\) is perpendicular to \\(\\overline{PR}\\) and \\(PS = 8\\). If \\(\\tan P = \\frac{3}{4}\\) and \\(\\tan R = \\frac{2}{5}\\), what is the length of \\(\\overline{PR}\\)?",
+  "choices": null,
+  "key": "23",
+  "accepted": [
+   "23"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle PQR with side PR horizontal at the bottom and vertex Q above it. A vertical segment joins Q to point S on side PR, with a right angle marked at S. Segment PS is labeled 8.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 210\" width=\"540\" height=\"210\"><rect x=\"0\" y=\"0\" width=\"540\" height=\"210\" fill=\"white\"/><polygon points=\"40,170 200,50 500,170\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"50.0\" x2=\"200.0\" y2=\"170.0\" stroke=\"black\" stroke-width=\"2\"/><polyline points=\"213,170 213,157 200,157\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"26.0\" y=\"176.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">P</text><text x=\"514.0\" y=\"176.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">R</text><text x=\"200.0\" y=\"41.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">Q</text><text x=\"200.0\" y=\"192.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">S</text><text x=\"120.0\" y=\"192.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">8</text></svg>"
+   }
+  ],
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "medium",
+  "topic": "base of triangle from two tangents",
+  "rationale": "\\(QS = 8 \\cdot \\frac{3}{4} = 6\\), then \\(SR = 6 \\div \\frac{2}{5} = 15\\), so \\(PR = 8 + 15 = 23\\). Entering 15 gives only \\(SR\\)."
+ },
+ {
+  "qid": "math-m1-18",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(3x(2x - 5) - 2(x^2 - 4x + 1)\\)?",
+  "choices": {
+   "A": "\\(4x^2 - 23x - 2\\)",
+   "B": "\\(4x^2 - 7x - 2\\)",
+   "C": "\\(4x^2 - 7x + 2\\)",
+   "D": "\\(4x^2 - 19x + 1\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "topic": "distributing and combining quadratic terms",
+  "rationale": "Distributing gives \\(6x^2 - 15x - 2x^2 + 8x - 2 = 4x^2 - 7x - 2\\). A uses \\(-8x\\) instead of \\(+8x\\), C has the wrong sign on the constant, and D multiplies only the first term by \\(-2\\)."
+ },
+ {
+  "qid": "math-m1-19",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, the graph of \\(3kx + 2ky = 17k\\), where \\(k\\) is a nonzero constant, is a line that crosses the \\(y\\)-axis at the point \\((0, b)\\). What is the value of \\(b\\)?",
+  "choices": null,
+  "key": "17/2",
+  "accepted": [
+   "17/2",
+   "8.5"
+  ],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "y-intercept when a constant cancels",
+  "rationale": "Setting \\(x = 0\\) gives \\(2kb = 17k\\), so \\(b = \\frac{17}{2}\\) for any nonzero \\(k\\). Entering 17/3 gives the x-intercept."
+ },
+ {
+  "qid": "math-m1-20",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Circle with center O and a shaded sector AOB](new:fig1)\n\nThe circle shown has center \\(O\\), and the measure of angle \\(AOB\\) is \\(150^\\circ\\). The area of the shaded sector is \\(15\\pi\\) square inches. What is the radius, in inches, of the circle?",
+  "choices": {
+   "A": "\\(3\\)",
+   "B": "\\(\\sqrt{15}\\)",
+   "C": "\\(6\\)",
+   "D": "\\(18\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Circle with center O and points A and B on the circle. The sector bounded by radii OA and OB is shaded, and its central angle is labeled 150 degrees.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 320\" width=\"340\" height=\"320\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"320\" fill=\"white\"/><path d=\"M 170 170 L 44.43 136.35 A 130 130 0 0 1 295.57 136.35 Z\" fill=\"#cccccc\"/><circle cx=\"170\" cy=\"170\" r=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"44.4\" y2=\"136.4\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"295.6\" y2=\"136.4\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M 142.95 162.75 A 28 28 0 0 1 197.05 162.75\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"3.5\" fill=\"black\"/><text x=\"170.0\" y=\"192.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">O</text><text x=\"170.0\" y=\"133.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">150°</text><text x=\"30.4\" y=\"138.4\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">A</text><text x=\"309.6\" y=\"138.4\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">B</text></svg>"
+   }
+  ],
+  "skill": "Circles",
+  "difficulty": "medium",
+  "topic": "radius from the area of a sector",
+  "rationale": "\\(\\frac{150}{360}\\pi r^2 = 15\\pi\\) gives \\(r^2 = 36\\) and \\(r = 6\\). A halves the radius, B treats the sector as the whole circle, and D uses the arc length formula."
+ },
+ {
+  "qid": "math-m1-21",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In week 1, a laundry washed a total of 260 items, all of which were sheets or tablecloths. In week 2, the laundry washed 20% more sheets and 15% fewer tablecloths than it did in week 1, for a total of 277 sheets and tablecloths. How many sheets did the laundry wash in week 2?",
+  "choices": {
+   "A": "85",
+   "B": "160",
+   "C": "192",
+   "D": "221"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "sheets and tablecloths over two weeks",
+  "rationale": "\\(s + t = 260\\) and \\(1.2s + 0.85t = 277\\) give \\(s = 160\\), so week 2 had \\(1.2(160) = 192\\) sheets. A is the week 2 tablecloths, B is the week 1 sheets, and D takes 85% of all 260 items."
+ },
+ {
+  "qid": "math-m1-22",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, the line \\(y = 2x + c\\), where \\(c\\) is a constant, intersects the parabola \\(y = x^2 - 4x + 11\\) at two points. The \\(x\\)-coordinates of these two points differ by 4. What is the value of \\(c\\)?",
+  "choices": null,
+  "key": "6",
+  "accepted": [
+   "6"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "line cutting parabola at x-values 4 apart",
+  "rationale": "\\(x^2 - 6x + 11 - c = 0\\) has roots with sum 6 and difference 4, so they are 1 and 5; their product gives \\(11 - c = 5\\) and \\(c = 6\\). Entering 5 gives a root or the product instead."
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "In 80 seconds the car descends 8(45) = 360 meters, so the upper station is at 1370 + 360 = 1730."
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "16^(3/4) = 8, x^(8*3/4) = x^6, and y^(12*3/4) = y^9."
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "1.20 * 0.85 = 1.02, so the 2024 mass is 102% of the 2022 mass."
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "x = 8 gives sqrt(49) = 7 = 8 - 1, which is true. x = -1 gives sqrt(4) = 2, not -2, so it is extraneous."
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Parallel lines require k^2 = 144. k = -12 makes the equations equivalent (infinitely many solutions), while k = 12 gives distinct parallel lines."
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Predictions are 11, 10, 9, 8, 7, 6, so actual minus predicted is 1, -1, 0.5, 1.5, -3, 0.5. The farthest is at 50 minutes, 3 thousand less."
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "21",
+  "confidence": "high",
+  "reasoning": "Let u = 2x - 3: 7u + 5 = 3u + 33 gives u = 7, and 6x - 9 = 3u = 21."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "A(6) = 18 + 18 + 4 = 40 and A(2) = 2 + 6 + 4 = 12, so the increase is 28."
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "4000",
+  "confidence": "high",
+  "reasoning": "The height is 24000/1200 = 20. The bottom plus four sides is 1200 + 2(40)(20) + 2(30)(20) = 4000."
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The boundary 2x - 3y = 6 passes through (3, 0) and (0, -2), and (0, 0) satisfies the inequality, so the region above the dashed line is shaded."
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Angle QPR = 180 - 48 - 70 = 62, so angle QPS = 31. Angle PQS = 48 by alternate interior angles, so angle PSQ = 180 - 48 - 31 = 101."
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "26 exceeds the mean of 14, so the mean rises, and 26 lies between 4 and 30, so the range is unchanged. The median could stay at 12 if the 7th value is also 12."
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "1/a + 1/(a + 5) = 1/6 gives a^2 - 7a - 30 = 0, so a = 10 and machine B takes 15 hours."
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "150",
+  "confidence": "high",
+  "reasoning": "8^(t/7.5) = 2^(t/2.5), so the count doubles every 2.5 hours, which is 150 minutes."
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "An extra 12 meters of waterproof fabric costs 15(12) = 180, so mesh must decrease by 180/9 = 20 meters."
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The interval is 31% to 39%, and 0.31(24000) = 7440 and 0.39(24000) = 9360."
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The altitude from B to AC is 6√2 sin 45° = 6. It splits AC into 6 on the C side and 6/tan 30° = 6√3 on the A side, for a total of 6 + 6√3."
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "5/2",
+  "confidence": "high",
+  "reasoning": "The expression factors as (3x + 4)(2y - 5), which is 0 for every x when y = 5/2."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "9",
+  "confidence": "high",
+  "reasoning": "The lines intersect at (3, -2), so 3a - 4 = 8 gives a = 4 and 9 - 2b = 19 gives b = -5. Then a - b = 9."
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "B lies on the minor arc AC, so angle ABC intercepts the major arc of 360 - 148 = 212 degrees and measures 106 degrees."
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The graph has vertex (2, -1) and passes through (4, 1), so f(x) - 4 = (1/2)(x - 2)^2 - 1 and f(x) = (1/2)(x - 2)^2 + 3."
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "91",
+  "confidence": "high",
+  "reasoning": "The solutions are (a ± b)/2, so a = -3 + 10 = 7 and b = 10 - (-3) = 13. Then ab = 91."
+ }
+]
