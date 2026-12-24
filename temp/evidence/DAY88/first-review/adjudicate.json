@@ -1,0 +1,568 @@
+[
+ {
+  "qid": "english-m1-17",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice D is printed in a degraded font with parts of letters missing; its last word reads \"Brackonwet\", a place name that appears nowhere else in the question."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B stands: Wade says the texts were likely copied from a traveling minstrel's book, and the local jokes place him near Holbrooke and Radford; choice D's last word is degraded but reads as transcribed."
+ },
+ {
+  "qid": "english-m2-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: one dash sets off the closing phrase, and the pair \"not only in India but also around the world\" stays unbroken; every other choice puts punctuation inside the pair."
+ },
+ {
+  "qid": "english-m2-21",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1. The semicolon after the blank attaches the transition to the clause before it: \"The researchers did not perform this analysis on all such ungulates, ______;\". So the transition must link that clause to the previous sentence.\n2. The previous sentence says the study determined the plant ratio in \"the diets of North American ungulates\", which suggests ungulates in general.\n3. The clause says the analysis was not done on all such ungulates. That limits the previous sentence; it is not a case or example of it. \"For instance\" (A) must introduce an example, so the key fails.\n4. \"However\" (C) marks this contrast. \"Regardless\" (B) needs an obstacle that is being set aside, and there is none. \"In other words\" (D) needs a restatement, but the clause adds a limit the first sentence does not state. Only C is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is A (\"for instance;\"), but \"The researchers did not perform this analysis on all such ungulates\" qualifies the previous sentence and is not an example of it, so the answer is C (\"however;\")."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "The first sentence says the researchers analyzed diets \"of North American ungulates,\" which could suggest that they studied all of them.\n\nThe next sentence qualifies that: they did not study all such ungulates. This limiting contrast calls for \"however,\" and the clause after the semicolon says what they did instead.\n\nA is wrong: the fact that not all ungulates were studied is not an example of anything in the previous sentence.\n\nB is wrong: \"regardless\" means \"despite that,\" and nothing is being done despite an obstacle.\n\nD is wrong: the sentence does not restate the previous one; it limits it.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "Key A is wrong: the clause limits the previous sentence instead of giving an example of it, so only \"however\" (C) fits."
+ },
+ {
+  "qid": "english-m2-26",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice D, \"The statement “all bats use echolocation” is not falsifiable, while “some bats use echolocation” is falsifiable.\", belongs to a different question, so the original choice D is missing."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B stands as the only choice that states the full fifty-state requirement; choice D is a stray sentence about bats from another question, so the original D should be restored (the two duplicate issues are merged)."
+ },
+ {
+  "qid": "math-m1-01",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost: the equation is printed as \"fx = 231.20\" with exponent x/4, repaired to f(x) = 23(1.20)^(x/4) because the value must increase and the digits allow only this growth factor."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "\"the value of fx\" is printed without parentheses; repaired to f(x)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: an increase of 8 in x multiplies f(x) by 1.20^2 = 1.44, a 44% increase; the restored parentheses are the reading that fits."
+ },
+ {
+  "qid": "math-m1-02",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "\"fx = ab^x\" is printed without parentheses; repaired to f(x) = ab^x."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost in all four choices, as in \"fx = 3,1000.21^x\" and \"fx = 66,0000.79^x\"; repaired to f(x) = 3,100(0.21)^x, 3,100(0.79)^x, 66,000(0.21)^x and 66,000(0.79)^x."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: the base is 0.79 and 3,100/0.79^13 is about 66,000; the restored parentheses are the only sensible reading."
+ },
+ {
+  "qid": "math-m1-04",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost: \"y = fx\" and the points \"c, 11 and 2c, 221\" are repaired to y = f(x), (c, 11) and (2c, 221)."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, as in \"a^x - b\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: with u = a^c, u^2 - u = 210 gives u = 15 and b = 4, and the other root gives -25, which is not a choice."
+ },
+ {
+  "qid": "math-m1-06",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "36/5",
+   "7.2"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost: the equation is printed as \"5/9 5x + 9x + √(5k + 9) x - √(5k + 9) = 0\"; repaired to (5/9)(5x + 9)(x + √(5k + 9))(x − √(5k + 9)) = 0, the only factored reading that fits the printed terms and a product of solutions."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, as in \"x - √(5k + 9)\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 36/5 stands: the product of the solutions is (9/5)(5k + 9) = 81, so k = 36/5; the decimal form 7.2 is added."
+ },
+ {
+  "qid": "math-m1-09",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "17/2",
+   "8.5"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost: \"3x^2 + a2x^2 + b\" and \"3x^2 + c2x^2 + d\" are repaired to (3x^2 + a)(2x^2 + b) and (3x^2 + c)(2x^2 + d)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 17/2 stands: a = 1 and c = 15/2 solve 2t^2 - 17t + 15 = 0, so the sum is 17/2; the decimal form 8.5 is added."
+ },
+ {
+  "qid": "math-m1-11",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The point is printed as \"98\" with its parentheses and comma lost; repaired to (9, 8), and \"y = fx\" to y = f(x)."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost in all four choices, as in \"f0 = 8\"; repaired to f(0) = 8, f(8) = 9, f(9) = 0 and f(9) = 8."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: the point (9, 8) on y = f(x) means f(9) = 8, and the restored parentheses and comma are the reading the choices require."
+ },
+ {
+  "qid": "math-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "18"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost: \"gx\", \"g4 = 9\" and \"g6\" are repaired to g(x), g(4) = 9 and g(6)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 18 stands: x goes from 4 to 6, one doubling of 9."
+ },
+ {
+  "qid": "math-m1-13",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "\"y = sx\" is printed without parentheses; repaired to y = s(x)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: December 2014 is x = 12, where the line is at about 91.6, closest to 91."
+ },
+ {
+  "qid": "math-m1-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "13/5",
+   "2.6"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost: \"fx = 3x - 7\" and \"fb = 4/5\" are repaired to f(x) = 3x − 7 and f(b) = 4/5."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, as in \"3x - 7\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 13/5 stands: 3b - 7 = 4/5 gives b = 13/5; the decimal form 2.6 is added."
+ },
+ {
+  "qid": "math-m1-19",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Absolute-value bars are lost: the equation is printed as \"97 - x + 5 = 95\"; repaired to 9|7 − x| + 5 = 95, because the question asks for more than one solution and this is the only placement of the bars that matches a choice."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, as in \"97 - x + 5 = 95\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: 9|7 - x| + 5 = 95 gives x = -3 and x = 17, with sum 14, and no other placement of the lost bars gives a listed sum."
+ },
+ {
+  "qid": "math-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "\"fx = x^2 - 4x - 780\" is printed without parentheses; repaired to f(x)."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost in all four choices (\"x^2 - 4x + 195\", \"x - 2^2 + -784\", \"xx - 4 + -780\", \"x + 26x - 30\"); repaired to x^2 − 4(x + 195), (x − 2)^2 + (−784), x(x − 4) + (−780) and (x + 26)(x − 30), each of which equals the given function."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, as in \"x^2 - 4x - 780\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B stands: vertex form (x - 2)^2 + (-784) shows the minimum -784, and all four repaired choices equal the given function."
+ },
+ {
+  "qid": "math-m2-03",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The expression is printed as \"3x + 57x - 8\" with its parentheses lost, so it has no squared term and gives a + b = 60 instead of the key 32; (3x + 5)(7x - 8) = 21x² + 11x - 40 matches the key."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as short hyphens, for example \"57x - 8\"."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "The expression \\((3x + 5)(7x - 8)\\) can be written in the form \\(ax^2 + bx + c\\), where \\(a\\), \\(b\\), and \\(c\\) are constants. What is the value of \\(a + b\\)?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The printed expression \"3x + 57x - 8\" lost its parentheses and gives 60, not the key 32; the key fits (3x + 5)(7x - 8) = 21x^2 + 11x - 40, so the stem needs repair, not the key."
+ },
+ {
+  "qid": "math-m2-11",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The function notation is printed without parentheses as \"y = sx\"; it is transcribed as y = s(x) because s is stated to be a function of x."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: April 2016 is x = 12, where the line is at about 53.6, closest to 53."
+ },
+ {
+  "qid": "math-m2-15",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The ordered pairs are printed without parentheses, \"point x, y\" and choices \"0, -9\", \"0, 9\", \"-5, 0\", \"5, 0\"; they are transcribed as (x, y), (0, -9), (0, 9), (-5, 0) and (5, 0)."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as short hyphens, for example \"- 3x - 8\"; they are transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: (5, 0) satisfies 0 <= 13 and 0 >= -23, and each other point fails one inequality."
+ },
+ {
+  "qid": "math-m2-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "580.6"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The length is labeled with a script ℓ in the figure but printed as a plain italic \"l\" in the text; it is transcribed as ℓ in both."
+   },
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "The question asks for \"the surface area\" without a rounding instruction, but the exact value is irrational (about 580.61)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 580.6 stands: 128 + 16 sqrt(340) + 8 sqrt(388) is about 580.61; solver 2 found the same value and objected only to its being irrational, but 580.6 is what fits in a five-character grid-in answer."
+ },
+ {
+  "qid": "math-m2-17",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The equation is printed as \"76 - x + 3 = 73\" with the absolute-value bars lost; it is transcribed as 7|6 - x| + 3 = 73, because the question asks for the sum of more than one solution and only this placement of the bars gives a sum among the choices."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as short hyphens, for example \"6 - x\"; they are transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: 7|6 - x| + 3 = 73 gives x = -4 and x = 16, with sum 12, and no other placement of the lost bars gives a listed sum."
+ },
+ {
+  "qid": "math-m2-19",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "Function notation is printed without parentheses as \"fx = 3x - 7\" and \"fa + 1 = 2a\"; it is transcribed as f(x) = 3x - 7 and f(a) + 1 = 2a, because the other reading, f(a + 1) = 2a, gives a value that is not among the choices."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as short hyphens, for example \"3x - 7\"; they are transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: 3a - 7 + 1 = 2a gives a = 6, while the other reading, f(a + 1) = 2a, gives 4, which is not a choice."
+ },
+ {
+  "qid": "math-m2-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "Parentheses are lost in the function notation \"Bx\" and in all four choices, printed as \"Bx = 704.201.002\" followed by the exponent; they are transcribed as B(x) = 704.20(1.002) with the printed exponent, since 700 increased by 0.6% is 704.20 and a 0.2% increase is a factor of 1.002."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as short hyphens, for example \"2x - 8\"; they are transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: the balance is 704.20 at month 4 and is multiplied by 1.002 every 2 months, so the exponent is (x - 4)/2 = x/2 - 4/2."
+ },
+ {
+  "qid": "math-m2-21",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The ordered pairs are printed without parentheses, \"center at -5, 5\", \"the point 6, - 1\" and choices \"0, 11/6\", \"1, 16\", \"12, 10\", \"17, 5\"; they are transcribed with parentheses."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as short hyphens, for example \"6, - 1\"; they are transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C stands: the tangent has slope 11/6 through (6, -1), and only (12, 10) satisfies it."
+ }
+]
