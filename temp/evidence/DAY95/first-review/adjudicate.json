@@ -1,0 +1,289 @@
+[
+ {
+  "qid": "english-m1-03",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The article is on the wrong side of the blank: \"considered to be ______ a of mosque architecture\" should read \"considered to be a ______ of mosque architecture\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "A space is missing after the comma in \"Fatimid styles,will also include\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "Certain features are almost always included in the designs of mosques, like the ablution (ritual cleansing) area, which is considered to be a ______ of mosque architecture. Even mosques that exhibit elements of multiple architectural styles, such as the Al-Fattah Al-Aleem Mosque, which incorporates elements from the Islamic and Fatimid styles, will also include several of these standard features."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Features \"almost always included\" in mosque designs are a hallmark of them, so D stands; the bank misplaces the article \"a\" after the blank."
+ },
+ {
+  "qid": "english-m1-13",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_image",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The stem asks for \"data from the table\", but no table is shown, so the numbers in the choices cannot be checked and A cannot be told from D."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The table the question asks about is missing; without it A and D both support the conclusion in form, so the key D can be neither confirmed nor disproved until the table is restored."
+ },
+ {
+  "qid": "english-m1-23",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice A ends with a period, \"with great skill and artistry.\", where a comma is needed before \"resulting in his dance pieces\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice B ends with a stray \"a\": \"as well as choreographer, a\"."
+   }
+  ],
+  "proposed_fix": {
+   "choices.A": "Moreover, Cunningham incorporated his principles with great skill and artistry,",
+   "choices.B": "Specifically, Cunningham was an accomplished dancer as well as choreographer,"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Only A gives a cause (skill and artistry) for the works being received as groundbreaking artworks, so A stands; its final period and the stray \"a\" in B are typing errors."
+ },
+ {
+  "qid": "english-m2-05",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The comma is misplaced in \"as clothing became, ______ its purpose shifted\", which should read \"as clothing became ______, its purpose shifted\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "The people inhabiting the Ice Age sites now known as Shuidonggou 2 and Potočka Cave likely began wearing clothing as a defense against the cold, but Ian Gilligan et al. argue that as clothing became ______, its purpose shifted from the purely practical. Once wearing clothing turned into a widespread, familiar practice, differences in clothes could take on social and cultural significance."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "\"A widespread, familiar practice\" restates \"ubiquitous\", so C stands; the comma belongs after the blank, not before it."
+ },
+ {
+  "qid": "english-m2-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The figure image also shows the whole question text and the answer choices beside the graph, so it should be cropped to the graph and its legend."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Anna's hummingbirds reach about 800 pC against about 150 pC for honeybees, whose charge is already sufficient, so B stands; the figure issue is only about cropping and is lowered to cosmetic."
+ },
+ {
+  "qid": "english-m2-15",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The researchers caution against a conclusion the weak supplementation data cannot support, namely that supplements have \"no promise\" (C); solver 2's B is the researchers' own point, not what they caution against."
+ },
+ {
+  "qid": "english-m2-17",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key A sets off \"quindoxin\" with commas, but \"The gaseous compound\" has not been identified before, so the name reads as essential and B, without commas, is at least as defensible."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The formula in choice A is garbled: \"(CgH&N2O2)\" where the other choices have \"(C8H6N2O2)\"."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The numbers in the chemical formula \"C8H6N2O2\" are not set as subscripts."
+   }
+  ],
+  "proposed_fix": {
+   "choices.A": "compound, quindoxin (C8H6N2O2),"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Both solvers and I prefer B, because no particular gaseous compound has been identified and the name looks essential, but A's paired commas are wrong only if the name is judged restrictive, so a teacher should decide between A and B."
+ },
+ {
+  "qid": "english-m2-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The blank is missing: \"Barter economies eschew that requires\" should read \"Barter economies eschew ______ that requires\"."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice B has a hyphen where a dash is needed: \"currency-in favor of a direct trade system\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "In 19th-century Bengal, cowry shells were used as a commodity currency. By using specific goods like cowry shells as common units of exchange, commodity currency economies streamline trade, which is why they often replaced barter economies. Barter economies eschew ______ that requires what economist W.S. Jevons deems a \"double coincidence of wants\"–in other words, each trading party must want precisely what the other has.",
+   "choices.B": "currency–in favor of a direct trade system"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "\"Eschew currency in favor of a direct trade system that requires\" needs no punctuation, so C stands; the blank is missing from the text but its place after \"eschew\" is certain."
+ },
+ {
+  "qid": "english-m2-19",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The question line is missing: the choices follow directly after \"______ among their primary aims.\""
+   }
+  ],
+  "proposed_fix": {
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The singular gerund phrase \"Distinguishing ... commodities\" needs the finite singular verb \"was\", so B stands; the missing question line is lowered from blocking to content because the blank and choices still make the task clear."
+ },
+ {
+  "qid": "english-m2-24",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The title and the verb are run together: \"Konkapot Ilis exposed\" should read \"Konkapot II is exposed\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "At Storm King Art Center, an outdoor sculpture park in New York, Herbert Ferber's Konkapot II is exposed to rain, snow, heat, and humidity. ______ it remains in good condition due to its material: Ferber's sculpture is made of corrosion-resistant steel."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Good condition contrasts with exposure to harsh weather, so \"That said,\" (B) stands; the title and verb are run together in the text."
+ },
+ {
+  "qid": "english-m2-25",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Both \"Sometimes,\" and \"On the other hand,\" are defensible: the sentence contrasts with Cuba but is also a general claim about \"a former colony\" illustrated by \"an example is Sardinia\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "\"On the other hand,\" (B) marks the contrast with Cuba, but \"Sometimes,\" (A) fits the general claim about \"a former colony\" followed by \"an example is Sardinia\", and both solvers chose it, so a teacher should decide."
+ },
+ {
+  "qid": "math-m1-19",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "The bank key is blank. The dashed line passes through (0, 6) and (2, -2), so its slope is (-2 - 6)/(2 - 0) = -4 and its equation is y = -4x + 6, which rules out B and D. The remaining gray shading along the bottom edge of the grid starts at the dashed line and runs only to its right (x from about 2.6 to 6), while the area to its left is white. A point on that side, such as (4, 0), gives -4(4) + 6 = -10 and 0 > -10, so the region is y > -4x + 6, choice C. A is the unshaded side.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank gives no answer key for this question."
+   },
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The shading of \"The shaded region shown\" is almost completely washed out: only faint gray traces remain at the top and bottom edges to the right of the dashed line, so the figure should be redrawn."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The bank has no key; the boundary is y = -4x + 6 and the surviving traces of shading lie to the right of (above) the dashed line, so the answer is C; the shading issue is kept as content because the traces can still be seen."
+ }
+]
