@@ -1,0 +1,423 @@
+[
+ {
+  "qid": "math-m2-01",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The table shows the depth of the water at a reservoir's dam on three days during a dry season. The relationship between the number of days since June 1 and the depth is linear.\n\n| Days since June 1 | Depth (feet) |\n|---|---|\n| 4 | 86 |\n| 10 | 83 |\n| 24 | 76 |\n\nWhich equation gives the depth \\(d\\), in feet, of the water \\(w\\) weeks after June 1?",
+  "choices": {
+   "A": "\\(d = 86 - 3.5w\\)",
+   "B": "\\(d = 88 - 0.5w\\)",
+   "C": "\\(d = 88 - 3.5w\\)",
+   "D": "\\(d = 90 - 7w\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "topic": "reservoir depth in weeks from daily table",
+  "rationale": "The depth falls 0.5 foot per day, so it was 88 feet on June 1 and falls 3.5 feet per week. A uses the first table depth as the starting depth, B keeps the daily rate, and D uses 1 foot per day."
+ },
+ {
+  "qid": "math-m2-02",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\((2x + 5)^2 - 9y^2\\)?",
+  "choices": {
+   "A": "\\((2x + 3y + 5)(2x - 3y + 5)\\)",
+   "B": "\\((2x + 3y + 5)(2x - 3y - 5)\\)",
+   "C": "\\((2x + 9y + 5)(2x - 9y + 5)\\)",
+   "D": "\\((2x - 3y + 5)(2x - 3y + 5)\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "topic": "difference of squares with a binomial square",
+  "rationale": "With a = 2x + 5 and b = 3y, the expression is (a + b)(a − b). B changes the sign of 5 in one factor, C does not take the square root of 9, and D squares a difference instead of factoring a difference of squares."
+ },
+ {
+  "qid": "math-m2-03",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Last week, 40% of the calls received by a call center were about billing. Of the calls that were not about billing, 30% were about technical problems. If the call center received 63 calls about technical problems last week, how many calls did it receive in total last week?",
+  "choices": {
+   "A": "210",
+   "B": "350",
+   "C": "525",
+   "D": "630"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Percentages",
+  "difficulty": "medium",
+  "topic": "total calls from a nested percentage",
+  "rationale": "Technical calls are 0.30(0.60) = 0.18 of the total, and 63/0.18 = 350. A is only the number of nonbilling calls, C takes 30% of the billing calls (12%), and D subtracts the percents (10%)."
+ },
+ {
+  "qid": "math-m2-04",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[x^2 + kx + (k + 3) = 0\\]\n\nIn the given equation, \\(k\\) is a positive constant. If the equation has exactly one real solution, what is the value of \\(k\\)?",
+  "choices": {
+   "A": "\\(2\\)",
+   "B": "\\(3\\)",
+   "C": "\\(4\\)",
+   "D": "\\(6\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "topic": "constant appearing in two quadratic coefficients",
+  "rationale": "Setting k² − 4(k + 3) = 0 gives (k − 6)(k + 2) = 0, so k = 6. A drops the sign of the root −2, B solves 4k = 12, and C ignores the 3 and solves k² = 4k."
+ },
+ {
+  "qid": "math-m2-05",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[3x - 2y = -18\\]\n\n\\[5x + 4y = 14\\]\n\nThe solution to the given system of equations is \\((x, y)\\). What is the value of \\(x + y\\)?",
+  "choices": {
+   "A": "\\(-8\\)",
+   "B": "\\(-2\\)",
+   "C": "\\(4\\)",
+   "D": "\\(6\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "eliminating y after scaling one equation",
+  "rationale": "Doubling the first equation and adding gives 11x = −22, so x = −2, y = 6, and x + y = 4. A is x − y, B is x, and D is y."
+ },
+ {
+  "qid": "math-m2-06",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The scatterplot shows the age and the trunk diameter of each of 10 trees in a forest plot.\n\n![Scatterplot of trunk diameter against tree age](new:fig1)\n\nFor each tree, the average growth rate of the trunk is its diameter divided by its age. For how many of the 10 trees is this average growth rate greater than 1.5 centimeters per year?",
+  "choices": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "6"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "scatterplot",
+    "alt": "Scatterplot with age in years on the horizontal axis from 0 to 40 and trunk diameter in centimeters on the vertical axis from 0 to 60. The 10 points are (5, 10), (10, 20), (15, 20), (15, 30), (20, 25), (20, 35), (25, 45), (30, 40), (30, 50), (35, 45).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 485 415\" width=\"485\" height=\"415\"><rect x=\"0\" y=\"0\" width=\"485\" height=\"415\" fill=\"white\"/><line x1=\"75.00\" y1=\"350.00\" x2=\"75.00\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"75.00\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">0</text><line x1=\"122.50\" y1=\"350.00\" x2=\"122.50\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"122.50\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">5</text><line x1=\"170.00\" y1=\"350.00\" x2=\"170.00\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"170.00\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">10</text><line x1=\"217.50\" y1=\"350.00\" x2=\"217.50\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"217.50\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">15</text><line x1=\"265.00\" y1=\"350.00\" x2=\"265.00\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"265.00\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">20</text><line x1=\"312.50\" y1=\"350.00\" x2=\"312.50\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"312.50\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">25</text><line x1=\"360.00\" y1=\"350.00\" x2=\"360.00\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"360.00\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">30</text><line x1=\"407.50\" y1=\"350.00\" x2=\"407.50\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"407.50\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">35</text><line x1=\"455.00\" y1=\"350.00\" x2=\"455.00\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"455.00\" y=\"372.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">40</text><line x1=\"75.00\" y1=\"350.00\" x2=\"455.00\" y2=\"350.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"66.00\" y=\"355.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\">0</text><line x1=\"75.00\" y1=\"325.00\" x2=\"455.00\" y2=\"325.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"75.00\" y1=\"300.00\" x2=\"455.00\" y2=\"300.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"66.00\" y=\"305.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\">10</text><line x1=\"75.00\" y1=\"275.00\" x2=\"455.00\" y2=\"275.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"75.00\" y1=\"250.00\" x2=\"455.00\" y2=\"250.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"66.00\" y=\"255.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\">20</text><line x1=\"75.00\" y1=\"225.00\" x2=\"455.00\" y2=\"225.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"75.00\" y1=\"200.00\" x2=\"455.00\" y2=\"200.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"66.00\" y=\"205.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\">30</text><line x1=\"75.00\" y1=\"175.00\" x2=\"455.00\" y2=\"175.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"75.00\" y1=\"150.00\" x2=\"455.00\" y2=\"150.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"66.00\" y=\"155.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\">40</text><line x1=\"75.00\" y1=\"125.00\" x2=\"455.00\" y2=\"125.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"75.00\" y1=\"100.00\" x2=\"455.00\" y2=\"100.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"66.00\" y=\"105.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\">50</text><line x1=\"75.00\" y1=\"75.00\" x2=\"455.00\" y2=\"75.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"75.00\" y1=\"50.00\" x2=\"455.00\" y2=\"50.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"66.00\" y=\"55.00\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\">60</text><line x1=\"75.00\" y1=\"350.00\" x2=\"455.00\" y2=\"350.00\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"75.00\" y1=\"350.00\" x2=\"75.00\" y2=\"50.00\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"122.50\" cy=\"300.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"170.00\" cy=\"250.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"217.50\" cy=\"250.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"217.50\" cy=\"200.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"265.00\" cy=\"225.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"265.00\" cy=\"175.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"312.50\" cy=\"125.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"360.00\" cy=\"150.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"360.00\" cy=\"100.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"407.50\" cy=\"125.00\" r=\"4.5\" fill=\"black\"/><text x=\"265.00\" y=\"400.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">Age (years)</text><text x=\"24.00\" y=\"200.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" transform=\"rotate(-90 24 200)\">Trunk diameter (centimeters)</text></svg>"
+   }
+  ],
+  "skill": "Two-variable data: models and scatterplots",
+  "difficulty": "medium",
+  "topic": "average trunk growth rates of plot trees",
+  "rationale": "Six points lie above the line through the origin with slope 1.5. A counts only trees with a rate of at least 2, B counts the trees with a rate below 1.5, and C counts the trees with a diameter greater than 30 centimeters."
+ },
+ {
+  "qid": "math-m2-07",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "A street vendor paid $60 to rent a spot at a festival and bought 90 fruit cups for $1.40 each. The vendor sold some of the cups for $3.50 each and returned all of the unsold cups to the supplier for a refund of $0.50 each. If the total amount the vendor received from sales and refunds equaled the total amount the vendor paid, how many cups did the vendor sell?",
+  "choices": null,
+  "key": "47",
+  "accepted": [
+   "47"
+  ],
+  "figures": [],
+  "skill": "Linear equations in one variable",
+  "difficulty": "medium",
+  "topic": "fruit cup vendor with refunds for unsold cups",
+  "rationale": "The vendor paid 60 + 90(1.40) = 186 dollars, and 3.50n + 0.50(90 − n) = 186 gives n = 47."
+ },
+ {
+  "qid": "math-m2-08",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[h(x) = -\\frac{1}{36}(x + 6)(x - 30)\\]\n\nWater leaves an outlet valve in a reservoir's dam as a jet. The function \\(h\\) gives the height, in feet, of the jet above the river at a horizontal distance of \\(x\\) feet from the valve, where \\(0 \\le x \\le 30\\). What is the maximum height, in feet, of the jet above the river?",
+  "choices": {
+   "A": "\\(9\\)",
+   "B": "\\(12\\)",
+   "C": "\\(18\\)",
+   "D": "\\(30\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "topic": "peak of a water jet from a dam",
+  "rationale": "The vertex is halfway between the zeros −6 and 30, at x = 12, and h(12) = 9. B is the horizontal distance at the peak, C is half the distance between the zeros, and D is the distance at which the jet reaches the river."
+ },
+ {
+  "qid": "math-m2-09",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The interior surface area of a spherical helium tank is \\(324\\pi\\) square feet. The interior volume of the tank is \\(k\\pi\\) cubic feet, where \\(k\\) is a constant. What is the value of \\(k\\)? (The surface area of a sphere with radius \\(r\\) is \\(4\\pi r^2\\).)",
+  "choices": null,
+  "key": "972",
+  "accepted": [
+   "972"
+  ],
+  "figures": [],
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "topic": "helium tank volume from its surface area",
+  "rationale": "From 4πr² = 324π, r = 9, and the volume is (4/3)π(9³) = 972π."
+ },
+ {
+  "qid": "math-m2-10",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The table shows the time an agent at a call center spends on each call of two types and the number of calls of each type the agent has completed so far today.\n\n| Call type | Minutes per call | Calls completed so far |\n|---|---|---|\n| Billing | 6 | 20 |\n| Technical | 15 | 8 |\n\nThe agent can spend at most 7 hours on calls today. Which inequality represents the numbers of additional billing calls, \\(x\\), and additional technical calls, \\(y\\), the agent can complete today?",
+  "choices": {
+   "A": "\\(20x + 8y \\le 180\\)",
+   "B": "\\(6x + 15y \\le 420\\)",
+   "C": "\\(6x + 15y \\ge 180\\)",
+   "D": "\\(6x + 15y \\le 180\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear inequalities in one or two variables",
+  "difficulty": "medium",
+  "topic": "call time left in an agent's day",
+  "rationale": "The agent has used 6(20) + 15(8) = 240 of 420 minutes, so at most 180 minutes remain. A uses the completed calls as coefficients, B ignores the time already used, and C reverses the inequality."
+ },
+ {
+  "qid": "math-m2-11",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Three lines that all pass through point O](new:fig1)\n\nNote: Figure not drawn to scale.\n\nIn the figure, lines \\(AD\\), \\(BE\\), and \\(CF\\) intersect at point \\(O\\). What is the measure of angle \\(AOC\\)?",
+  "choices": {
+   "A": "\\(70^\\circ\\)",
+   "B": "\\(110^\\circ\\)",
+   "C": "\\(140^\\circ\\)",
+   "D": "\\(150^\\circ\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Lines AD, BE, and CF intersect at point O. Going counterclockwise around O, the labeled endpoints are A, B, C, D, E, F. Angle AOB is labeled (2x − 10) degrees, angle EOF is labeled (5x − 20) degrees, and angle FOA is labeled (3x + 10) degrees.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 380\" width=\"480\" height=\"380\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"380\" fill=\"white\"/><line x1=\"395.00\" y1=\"190.00\" x2=\"85.00\" y2=\"190.00\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"339.63\" y1=\"71.26\" x2=\"140.37\" y2=\"308.74\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"174.49\" y1=\"49.52\" x2=\"305.51\" y2=\"330.48\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"395.00\" cy=\"190.00\" r=\"3.5\" fill=\"black\"/><text x=\"414.00\" y=\"196.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">A</text><circle cx=\"339.63\" cy=\"71.26\" r=\"3.5\" fill=\"black\"/><text x=\"351.85\" y=\"62.71\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"174.49\" cy=\"49.52\" r=\"3.5\" fill=\"black\"/><text x=\"166.46\" y=\"38.30\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">C</text><circle cx=\"85.00\" cy=\"190.00\" r=\"3.5\" fill=\"black\"/><text x=\"66.00\" y=\"196.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">D</text><circle cx=\"140.37\" cy=\"308.74\" r=\"3.5\" fill=\"black\"/><text x=\"128.15\" y=\"329.29\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">E</text><circle cx=\"305.51\" cy=\"330.48\" r=\"3.5\" fill=\"black\"/><text x=\"313.54\" y=\"353.70\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">F</text><circle cx=\"240.00\" cy=\"190.00\" r=\"3.5\" fill=\"black\"/><text x=\"221.34\" y=\"184.34\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"314.32\" y=\"161.35\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">(2<tspan font-style=\"italic\">x</tspan> − 10)°</text><text x=\"226.95\" y=\"295.14\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">(5<tspan font-style=\"italic\">x</tspan> − 20)°</text><text x=\"309.16\" y=\"240.06\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">(3<tspan font-style=\"italic\">x</tspan> + 10)°</text></svg>"
+   }
+  ],
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "hard",
+  "topic": "three lines crossing at one point",
+  "rationale": "Angle BOC is vertical to angle EOF, so (2x − 10) + (5x − 20) + (3x + 10) = 180 and x = 20; angle AOC is 30° + 80° = 110°. A is angle FOA, C doubles angle FOA, and D adds angles EOF and FOA."
+ },
+ {
+  "qid": "math-m2-12",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The numbers of oak saplings in five of the seven plots in a forest study are listed.\n\n\\[8,\\ 11,\\ 12,\\ 15,\\ 19\\]\n\nFor all seven plots, the mean number of oak saplings is 14 and the range is 14. What is the greatest number of oak saplings in any of the seven plots?",
+  "choices": {
+   "A": "11",
+   "B": "14",
+   "C": "19",
+   "D": "22"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "hard",
+  "topic": "oak sapling counts in two unlisted plots",
+  "rationale": "The two unlisted counts total 98 − 65 = 33. Since 33 is odd, they cannot themselves be the minimum and maximum 14 apart, and a new minimum of 5 would force a count of 28, so the maximum is 8 + 14 = 22 (with 11). A is the other unlisted count, B is the mean and range, and C is the greatest listed count."
+ },
+ {
+  "qid": "math-m2-13",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the *xy*-plane, the line \\(y = 2x + k\\), where \\(k\\) is a constant, intersects the parabola \\(y = x^2 - 6x + 11\\) at two points. Which expression represents the *y*-coordinate of the midpoint of the segment that joins these two points?",
+  "choices": {
+   "A": "\\(k + 6\\)",
+   "B": "\\(k + 8\\)",
+   "C": "\\(k + 16\\)",
+   "D": "\\(2k + 16\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "midpoint of a chord of a parabola",
+  "rationale": "The x-coordinates satisfy x² − 8x + 11 − k = 0, so their sum is 8 and the midpoint has x = 4 and y = k + 8. A uses the x-coordinate of the vertex, C uses the sum 8 as the x-coordinate, and D is the sum of the two y-coordinates."
+ },
+ {
+  "qid": "math-m2-14",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = 2x^3 - 30x^2 + cx\\), where \\(c\\) is a constant. The function has three distinct zeros, and the greatest zero is 4 times the second-greatest zero. What is the value of \\(c\\)?",
+  "choices": null,
+  "key": "72",
+  "accepted": [
+   "72"
+  ],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "hard",
+  "topic": "cubic whose zeros have a given ratio",
+  "rationale": "Factoring gives 2x(x² − 15x + c/2). The nonzero zeros add to 15 and are in the ratio 4 to 1, so they are 3 and 12, c/2 = 36, and c = 72."
+ },
+ {
+  "qid": "math-m2-15",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A vendor used 270 cubic feet of helium to fill \\(x\\) packs of small balloons and \\(y\\) large balloons. Each pack contains 12 small balloons, and each small balloon was filled with the same amount of helium. The equation \\(6x + 1.8y = 270\\) represents this situation. Based on the coefficient 6 in this equation, which statement is true?",
+  "choices": {
+   "A": "The vendor used 0.5 cubic foot of helium for each small balloon.",
+   "B": "The vendor used 6 cubic feet of helium for each small balloon.",
+   "C": "The vendor used 6 cubic feet of helium for all of the small balloons.",
+   "D": "The vendor filled 6 packs of small balloons for each large balloon."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "helium used per pack of small balloons",
+  "rationale": "The coefficient 6 is the cubic feet of helium per pack, and a pack has 12 balloons, so each small balloon took 6/12 = 0.5 cubic foot. B confuses a pack with a balloon, C confuses the rate per pack with the total 6x, and D treats the coefficient as a ratio of counts."
+ },
+ {
+  "qid": "math-m2-16",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A manufacturer made 6,000 gears in one month. Based on a random sample of these gears, an inspector estimated that 8% of the 6,000 gears need to be reground, with an associated margin of error of 1.5 percentage points. Based on this estimate and margin of error, which of the following is the most plausible value for the number of the 6,000 gears that need to be reground?",
+  "choices": {
+   "A": "360",
+   "B": "540",
+   "C": "600",
+   "D": "660"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": "medium",
+  "topic": "gears that need to be reground",
+  "rationale": "The plausible interval is 6.5% to 9.5% of 6,000, or 390 to 570, which contains only 540. A (6%) is below the interval, and C (10%) and D (11%) are above it."
+ },
+ {
+  "qid": "math-m2-17",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Circle centered at the origin with triangle AOP](new:fig1)\n\nIn the *xy*-plane, points \\(A(10, 0)\\) and \\(P\\) lie on a circle with center \\(O(0, 0)\\), as shown. The measure of angle \\(AOP\\) is \\(\\frac{2\\pi}{3}\\) radians. What is the area of triangle \\(AOP\\)?",
+  "choices": {
+   "A": "\\(25\\)",
+   "B": "\\(25\\sqrt{2}\\)",
+   "C": "\\(25\\sqrt{3}\\)",
+   "D": "\\(50\\sqrt{3}\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Circle centered at the origin O of the xy-plane. Point A is where the circle meets the positive x-axis, and point P is on the circle in the second quadrant. Segments OA, OP, and AP form a triangle, and angle AOP is labeled 2π/3.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 385\" width=\"420\" height=\"385\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"385\" fill=\"white\"/><circle cx=\"210\" cy=\"190\" r=\"140\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"18.00\" y1=\"190.00\" x2=\"402.00\" y2=\"190.00\" stroke=\"#555555\" stroke-width=\"1.5\"/><line x1=\"210.00\" y1=\"372.00\" x2=\"210.00\" y2=\"12.00\" stroke=\"#555555\" stroke-width=\"1.5\"/><text x=\"400.00\" y=\"210.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">x</text><text x=\"224.00\" y=\"22.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">y</text><line x1=\"210.00\" y1=\"190.00\" x2=\"350.00\" y2=\"190.00\" stroke=\"black\" stroke-width=\"2.5\"/><line x1=\"210.00\" y1=\"190.00\" x2=\"140.00\" y2=\"68.76\" stroke=\"black\" stroke-width=\"2.5\"/><line x1=\"350.00\" y1=\"190.00\" x2=\"140.00\" y2=\"68.76\" stroke=\"black\" stroke-width=\"2.5\"/><circle cx=\"350.00\" cy=\"190.00\" r=\"4.5\" fill=\"black\"/><circle cx=\"140.00\" cy=\"68.76\" r=\"4.5\" fill=\"black\"/><circle cx=\"210.00\" cy=\"190.00\" r=\"3.5\" fill=\"black\"/><path d=\"M 240.00 190.00 A 30 30 0 0 0 195.00 164.02\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"196.00\" y=\"210.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"364.00\" y=\"181.00\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"128.00\" y=\"59.76\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"254.00\" y=\"170.00\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">2π/3</text></svg>"
+   }
+  ],
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "hard",
+  "topic": "triangle formed by two radii of circle",
+  "rationale": "The height from P to the x-axis is 10 sin(π/3) = 5√3, so the area is (1/2)(10)(5√3) = 25√3. A uses a height of 5, B uses a 45° reference angle, and D omits the factor 1/2."
+ },
+ {
+  "qid": "math-m2-18",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The expression \\(\\sqrt{75x^3} + 2x\\sqrt{48x} - \\sqrt{27x^3}\\) is equivalent to \\(kx\\sqrt{3x}\\) for all \\(x > 0\\), where \\(k\\) is a constant. What is the value of \\(k\\)?",
+  "choices": null,
+  "key": "10",
+  "accepted": [
+   "10"
+  ],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "hard",
+  "topic": "combining like radical terms with a variable",
+  "rationale": "The terms simplify to 5x√(3x) + 8x√(3x) − 3x√(3x) = 10x√(3x)."
+ },
+ {
+  "qid": "math-m2-19",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "A sound studio charges one hourly rate for recording and a different hourly rate for mixing. A band paid $560 for 5 hours of recording and 4 hours of mixing. If the band had instead used 4 hours of recording and 5 hours of mixing, it would have paid $520. At these rates, what is the total charge, in dollars, for 3 hours of recording and 2 hours of mixing?",
+  "choices": null,
+  "key": "320",
+  "accepted": [
+   "320"
+  ],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "studio recording and mixing charges",
+  "rationale": "Solving 5r + 4m = 560 and 4r + 5m = 520 gives r = 80 and m = 40, so 3r + 2m = 320."
+ },
+ {
+  "qid": "math-m2-20",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the *xy*-plane, the line \\(4x + 6y = 48\\) intersects the *x*-axis at point \\(P\\) and the *y*-axis at point \\(Q\\). Segment \\(PQ\\) is a diameter of a circle. Which equation represents this circle?",
+  "choices": {
+   "A": "\\((x - 6)^2 + (y - 4)^2 = 52\\)",
+   "B": "\\((x - 6)^2 + (y - 4)^2 = 208\\)",
+   "C": "\\((x + 6)^2 + (y + 4)^2 = 52\\)",
+   "D": "\\((x - 12)^2 + (y - 8)^2 = 208\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Circles",
+  "difficulty": "hard",
+  "topic": "circle with diameter between a line's intercepts",
+  "rationale": "P is (12, 0) and Q is (0, 8), so the center is (6, 4) and the radius squared is 36 + 16 = 52. B uses the diameter squared, C has the wrong signs, and D uses the intercepts as the center and the diameter as the radius."
+ },
+ {
+  "qid": "math-m2-21",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = ax^2 + bx + 3\\), where \\(a\\) and \\(b\\) are constants. If \\(f(2) = 15\\) and \\(f(-2) = 7\\), what is the value of \\(f(4)\\)?",
+  "choices": {
+   "A": "\\(19\\)",
+   "B": "\\(27\\)",
+   "C": "\\(43\\)",
+   "D": "\\(75\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "hard",
+  "topic": "quadratic value from two opposite inputs",
+  "rationale": "The conditions give 4a + 2b = 12 and 4a − 2b = 4, so a = 2, b = 2, and f(4) = 43. A assumes the function is linear, B is f(−4), and D squares 2x instead of x."
+ },
+ {
+  "qid": "math-m2-22",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\[\\sqrt{2x + k} = x - 4\\]\n\nIn the given equation, \\(k\\) is a constant. Squaring both sides of the equation gives a quadratic equation with two solutions. One of these solutions, \\(x = 1\\), is not a solution to the given equation. What is the solution to the given equation?",
+  "choices": null,
+  "key": "9",
+  "accepted": [
+   "9"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "finding valid root from an extraneous one",
+  "rationale": "Substituting x = 1 in (x − 4)² = 2x + k gives k = 7. Then x² − 10x + 9 = 0, so the other root is 9, and √25 = 5 confirms it."
+ }
+]
