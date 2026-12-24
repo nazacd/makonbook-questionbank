@@ -1,0 +1,429 @@
+[
+ {
+  "qid": "english-m1-07",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The right edge of the scan clips the end of the question line, '...in the text as a whole?'."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C stands: the negligible cost is why the authors still see value in messaging with small effects, and the transcription matches the scan."
+ },
+ {
+  "qid": "english-m1-09",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The left edge of the scan clips the first letters of some passage lines ('onservationists', 'ocesses', 'ith'), but every word can be restored with certainty."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: the text makes a general claim about nature-based initiatives and uses the logjams as its example; the clipped letters are certain from context, so that issue is only cosmetic."
+ },
+ {
+  "qid": "english-m1-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The right edge of the scan clips line ends in the choices: 'and' in A and 'it' in D."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: only A speaks to durability (flexible and strong materials), and the transcription matches the scan."
+ },
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The bars and legend keys for \"El Salvador (CAFTA-DR)\" and \"Morocco (MAFTA)\" both appear solid black, so they can be told apart only by their order."
+   },
+   {
+    "kind": "other",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The figure crop includes a stray line of passage text at the bottom: \"countries in free trade agreements (FTAs)—agreements am\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: Morocco's growth rate fell from about 20% before the FTA to about 5% after it, and the bar order matches the legend, so the graph can still be read."
+ },
+ {
+  "qid": "english-m1-19",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": {
+   "choices": {
+    "A": "cinema; and to Moree,",
+    "B": "cinema: and to Moree,"
+   }
+  },
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "content",
+    "source": "question",
+    "detail": "The mark after 'cinema' in choices A and B cannot be told apart in the scan (colon or semicolon); the semicolon was assigned to A because the key is A, and a teacher should confirm it against a clearer copy."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": "The sentence lists three destinations: \"to Wellington, where...; to Walgett, where...; and to Moree, where....\"\n\nEach item contains its own comma, so the items are separated by semicolons. The first two are already separated that way, so \"cinema; and to Moree,\" is needed. The comma after \"Moree\" sets off the \"where\" clause.\n\n- B: A colon cannot separate items in a list.\n- C: A comma does not match the semicolon used between the first two items, and there is no comma after \"Moree.\"\n- D: The semicolon is in the wrong place: it splits \"to Moree\" from the clause that describes it.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "Key A kept: the correct answer must be the semicolon version, but the scan is too coarse to show whether A or B has the semicolon, so the key is not disproved; the transcription's guess is swapped to agree with the key."
+ },
+ {
+  "qid": "english-m1-22",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: the last sentence concedes that Alhena's brightness, unlike that of distant Shaula, is likely due to its closeness, which \"Granted\" signals and the other choices do not."
+ },
+ {
+  "qid": "english-m1-27",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1. The goal is to present the conclusion of Wang and colleagues' 2016 study. 2. The notes state what they determined: \"the dogs first acquired these mutations by interbreeding with Tibetan wolves around 24,000 years ago.\" 3. A states exactly this. 4. C says only that wolves can withstand hypoxic conditions; the notes never report this as a finding, and C omits the interbreeding and the origin of the mutations. 5. B gives only the shared mutations and D only what the mutations do (wrongly giving both effects to HBB), so A is the only choice that meets the goal.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "Key C does not give the study's conclusion; the notes say the dogs acquired the mutations by interbreeding with Tibetan wolves, which is A."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Choice B says 'EPSA1' where the notes say 'EPAS1'."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A",
+   "choices.B": "Both Tibetan mastiffs and Tibetan wolves have mutations in their EPAS1 and HBB genes, which prevent excess hemoglobin production and boost hemoglobin's oxygen-carrying ability, respectively."
+  },
+  "explanation": "The goal is to present the conclusion of Wang and colleagues' study.\n\nThe notes say they determined that the dogs first acquired the mutations by interbreeding with Tibetan wolves around 24,000 years ago. Choice A states that conclusion.\n\n- B: It reports the shared mutations but not what Wang and colleagues concluded about their origin.\n- C: It says only that wolves can also withstand low oxygen, which is not the stated conclusion.\n- D: It describes the mutations, wrongly gives both effects to the HBB gene, and omits the conclusion.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "Key C does not give the study's conclusion; the notes say the dogs acquired the mutations by interbreeding with Tibetan wolves, which is A."
+ },
+ {
+  "qid": "english-m2-01",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1. \"On the other hand\" contrasts the blank with \"words used mainly in specialized or academic publications,\" so the blank must mean ordinary, in general use. 2. The example \"way,\" a very commonly used noun in standard English, confirms this. 3. \"Conventional\" has this meaning. 4. \"Accidental\" means happening by chance, which gives no contrast with specialized words and does not describe \"way.\" 5. \"Trivial\" (unimportant) and \"profound\" (deep) also fail the contrast.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "Key A (\"accidental\") fails the contrast with specialized or academic words; only B (\"conventional\") fits."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The parentheses contrast the blank with words used mainly in specialized or academic publications, which are poorly represented.\n\nSo the corpora measure the frequency of ordinary, commonly used words, such as \"way\" in standard English. \"Conventional\" fits.\n\n- A: \"Accidental\" words is not a meaningful category and does not contrast with specialized words.\n- C: \"Trivial\" means unimportant, which is not the opposite of specialized.\n- D: \"Profound\" means deep in meaning, which does not fit common words such as \"way.\"\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "Key A (\"accidental\") fails the contrast with specialized or academic words; only B (\"conventional\") fits."
+ },
+ {
+  "qid": "english-m2-03",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1. \"Preclude claims of the event's ______\" means the analysis ruled out what the blank names. 2. The same analysis confirmed the signal at over 99% confidence. 3. Such a result supports the event's probability, so it cannot rule it out; B contradicts the sentence. 4. It does rule out claims that the signal was uncertain, that is, its \"ambiguity\" (C). 5. \"Inconspicuousness\" concerns how noticeable the event was, not whether the signal was real, and \"discretion\" does not apply to an event.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "Key B (\"probability\") contradicts the sentence, since over 99% confidence supports probability rather than ruling it out; only C (\"ambiguity\") fits."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "Skeptics had argued that gravitational waves would be too faint to detect.\n\nThe statistical analysis confirmed the signal with over 99% confidence, so it ruled out claims that the event was uncertain or open to other readings, that is, claims of its \"ambiguity.\"\n\n- A: \"Inconspicuousness\" means being hard to notice; statistical confidence in a recorded signal addresses whether it is real, not how noticeable the event was.\n- B: Claims of the event's \"probability\" would not be something a confirmation needs to rule out.\n- D: \"Discretion\" means caution or freedom to decide, which an event cannot have.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "Key B (\"probability\") contradicts the sentence, since over 99% confidence supports probability rather than ruling it out; only C (\"ambiguity\") fits."
+ },
+ {
+  "qid": "english-m2-06",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1. The point must be supported by both texts. 2. Text 1: his characters \"discuss ideas rather than emotions.\" Text 2: most of Foundation \"consists of people discussing science and politics\" and we learn little about the characters' lives. Both support A. 3. B: Text 1 says nothing about individuals and history, and Text 2 only reports this as one of Asimov's points without calling it correct. 4. C contradicts Text 1, which itself calls the style \"mediocre.\" 5. D: neither text compares the two novels.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "Key B has no support in Text 1, and Text 2 only reports the idea as Asimov's; both texts support A."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "Text 1 says that Asimov's characters \"discuss ideas rather than emotions.\"\n\nText 2 agrees that much of *Foundation* is people discussing science and politics, with little about their lives. Both accept that his characters can focus on intellectual matters.\n\n- B: Only Text 2 mentions that individuals don't matter on a large timescale, and it presents this as Asimov's point; Text 1 says nothing about it.\n- C: Text 1 itself criticizes Asimov's style, so its author would not agree that the criticism is unfair.\n- D: Neither text compares how representative the two novels are.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "Key B has no support in Text 1, and Text 2 only reports the idea as Asimov's; both texts support A."
+ },
+ {
+  "qid": "english-m2-11",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The top of the graph is scrolled out of view, so any title above the \"90\" line is not shown; the axis, labels and legend are complete."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: in Region 1 the share for GDP per capita growth fell from about 38% to 26%, which under the proposal suggests declining efficiency; it rose in Region 2, which rules out B, and the graph gives no data for A or C."
+ },
+ {
+  "qid": "english-m2-13",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1. The text defines anterior as head. 2. Anterior genes were active across the entire sea star body, and posterior genes only at the edges, so the body is mostly head-like and shows no trunk pattern. 3. This overturns the earlier view that sea stars evolved a \"headless layout,\" which is what B says. 4. C claims that the edge-limited posterior genes are \"primarily responsible\" for a layout that sets sea stars apart from other echinoderms; the text reports no cause of the shape and no comparison with other echinoderms, and it says echinoderms are \"usually starlike,\" which contradicts the claimed distinction. 5. A denies the \"known bilateral origin,\" and D contradicts the use of the worm's markers as corresponding ones.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "Key C has no support and conflicts with the text, which calls echinoderms \"usually starlike\"; head-gene activity across the whole body points to B."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "Sea stars were thought to have evolved a headless body plan from a bilateral ancestor.\n\nBut the researchers found anterior (head) genes active across the whole body, with only some posterior genes at the edges. This suggests that a sea star's body is mostly head and lacks a trunk, not that it lost its head.\n\n- A: The findings do not challenge the bilateral origin of sea stars.\n- C: The results point to anterior genes being active everywhere, and nothing compares sea stars with other echinoderms.\n- D: The researchers used the acorn worm's markers to identify regions in the sea star, and the text reports no lack of correspondence.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "Key C has no support and conflicts with the text, which calls echinoderms \"usually starlike\"; head-gene activity across the whole body points to B."
+ },
+ {
+  "qid": "english-m2-21",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B stands: \"In sum\" introduces the overall total of the parades just mentioned, while the other choices signal restatement, contrast or result, none of which fits."
+ },
+ {
+  "qid": "english-m2-24",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "The goal is to explain the 50 Completers challenge to a new audience. Step 1: by the notes, that means saying that 50 Completers are those who reach the highest points in all fifty US states. Step 2: C never mentions the 50 Completers and states no requirement; it recommends joining the club and reports what one hiker did, so it does not accomplish the goal. Step 3: A names 50 Completers but gives only two peaks and omits the fifty-state requirement; D reports one hiker's feat and never mentions the 50 Completers. Step 4: only B names the 50 Completers and states the requirement, so B is the only choice that meets the goal.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"C\", which never mentions the \"50 Completers\" the question asks to explain; only B does so and states the requirement."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The goal is to explain the 50 Completers challenge to someone who does not know it.\n\nChoice B states what a person must do, reach the highest point in all fifty states, to be counted among the 50 Completers of the Highpointers Club.\n\n- A: It names two peaks but never says that all fifty states' highest points are required.\n- C: It invites readers to join the club but never mentions the 50 Completers.\n- D: It reports one hiker's achievement and does not explain the challenge.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "Key C fails the stated goal because it never mentions the 50 Completers or states what the challenge requires; only B does both."
+ },
+ {
+  "qid": "english-m2-27",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "The goal is to contrast intaglio and relief printing. Step 1: by the notes, the two differ in where the ink goes: carved grooves in intaglio, raised uncarved portions in relief. Step 2: A says only that Chittaprosad used relief rather than intaglio for The Appeal and gives no difference between the techniques, so it fails the goal. Step 3: B states a similarity and contradicts the notes, since relief ink does not go on the grooves. Step 4: D presents stamping onto paper as distinctive of intaglio, but the notes say both techniques do this. Step 5: C states the actual difference accurately, so only C is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"A\", which gives no difference between intaglio and relief printing; only C contrasts them accurately."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "The goal is to contrast intaglio and relief printing.\n\nChoice C states the key difference: intaglio ink goes into the carved grooves, while relief ink goes on the raised, uncarved portions.\n\n- A: It says which technique Chittaprosad used but not how the two differ.\n- B: It describes a similarity and wrongly says that both apply ink to grooves.\n- D: Stamping onto paper is common to both methods, so this is not a real contrast.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "Key A says only which technique one work used and gives no difference between the two; C alone states the contrast accurately."
+ },
+ {
+  "qid": "math-m1-03",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 61 stands: the scan reads 7x^3 + 5, and 7(8) + 5 = 61."
+ },
+ {
+  "qid": "math-m1-07",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B stands: the scan matches the transcription, and a 1/24 power is the 24th root."
+ },
+ {
+  "qid": "math-m1-08",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "No key was supplied. In the original image the x-axis is labeled 1, 2, 3, 4 and the y-axis 5 to 30. The line passes through about (0, 27.5) and (2, 15), so its slope is about (15 - 27.5)/(2 - 0) = -6.25. This is closest to -6 (choice A); -1/6 is far too small in size, and 1/6 and 6 have the wrong sign.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent; the graph gives a slope of about -6.25, so the answer is A, \"-6\"."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The line falls from left to right, so its slope is negative.\n\nThe line passes through about \\((0, 27.5)\\) and \\((2, 15)\\).\n\n\\[\\frac{15 - 27.5}{2 - 0} = -6.25\\]\n\nOf the choices, \\(-6\\) is closest.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The bank has no key, and the graph gives a slope of about -6.25, so the answer is A; the missing_info issue is dropped because the original image shows the whole x-axis with labels 1 to 4 (the cropped figure must include them)."
+ },
+ {
+  "qid": "math-m2-13",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "35",
+   "36",
+   "37"
+  ],
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key 36 is valid, but the zeros are 16 or 17 and 19 or 20, so 35 and 37 are also correct and must be accepted."
+ },
+ {
+  "qid": "math-m2-21",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "Every choice equals 32(3)^(x/2). Multiplying by 27 = 3^3 requires (1/2)c = 3, so c = 6 and 1/c = 1/6. A shows the coefficient 1/2, C shows 1/4 and D shows 1/3 inside the parentheses. Only B, 32(3^3)^((1/6)x), shows 1/6.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"A\", which shows 1/2 as the coefficient of x, but c = 6, so 1/c = 1/6, shown only in B."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "If \\(f(x)\\) is multiplied by 27 each time \\(x\\) increases by \\(c\\), then \\(f(x)\\) can be written as \\(f(x) = k(27)^{\\frac{1}{c}x}\\), where \\(k\\) is a constant.\n\nAll four choices are equal to \\(32(3)^{\\frac{1}{2}x}\\). The value is multiplied by \\(27 = 3^3\\) when \\(\\frac{1}{2}x\\) increases by 3, so \\(c = 6\\) and \\(\\frac{1}{c} = \\frac{1}{6}\\).\n\nChoice B, \\(f(x) = 32\\left(3^3\\right)^{\\frac{1}{6}x}\\), is \\(32(27)^{\\frac{1}{6}x}\\) and shows \\(\\frac{1}{6}\\) as the coefficient of \\(x\\).\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "Key A shows the coefficient 1/2, but f grows by a factor of 27 when x increases by 6, so 1/c = 1/6, which only B displays."
+ },
+ {
+  "qid": "math-m2-22",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "f(-5) = f(1) puts the axis of symmetry at x = (-5 + 1)/2 = -2. The axis is also x = -2/(2a) = -1/a, so a = 1/2 and II (a >= 1) is false. Then k = f(-2) = (1/2)(4) - 4 + c = c - 2, so k < 0 means only c < 2. For example, c = 1 gives k = -1 < 0 with c > 0, so I need not be true. Neither statement must be true: D.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is \"B\" (II only), but f(-5) = f(1) forces a = 1/2, so \"a ≥ 1\" is false."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "Since \\(f(-5) = f(1)\\), the axis of symmetry is halfway between \\(-5\\) and \\(1\\), so \\(h = -2\\).\n\nFor \\(f(x) = ax^2 + 2x + c\\), the vertex is at \\(x = -\\frac{2}{2a} = -\\frac{1}{a}\\). So \\(-\\frac{1}{a} = -2\\), and \\(a = \\frac{1}{2}\\). Statement II is false.\n\nThen \\(k = f(-2) = \\frac{1}{2}(4) - 4 + c = c - 2\\).\n\nSince \\(k < 0\\), \\(c < 2\\). This does not require \\(c < 0\\); for example, \\(c = 1\\) works. So statement I need not be true.\n\nNeither statement must be true.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "Key B fails because a must be 1/2, and I need not hold because k < 0 gives only c < 2, so the answer is D."
+ }
+]
