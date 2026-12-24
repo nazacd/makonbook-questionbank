@@ -1,0 +1,42 @@
+[
+ {
+  "qid": "english-m2-24",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The Dewar flask is a container that keeps liquids cold.\n- It was developed in 1892 by James Dewar, a scientist from Scotland.\n- The flask has two walls with a near vacuum between them.\n- The near vacuum slows the transfer of heat.\n- Containers based on Dewar’s design were later sold for use in homes.",
+   "stem": "The student wants to explain how a Dewar flask keeps a liquid cold. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices.A": "The near vacuum between a Dewar flask’s two walls slows the transfer of heat to the liquid inside.",
+   "choices.B": "The Dewar flask is named for James Dewar, the scientist from Scotland who developed it.",
+   "choices.C": "The Dewar flask was developed in 1892, and containers based on its design were later sold for use in homes.",
+   "choices.D": "A Dewar flask, developed by the scientist James Dewar, is a container that keeps liquids cold.",
+   "explanation": "The goal is to explain *how* the flask keeps a liquid cold. Choice A gives the mechanism: the near vacuum between the walls slows the transfer of heat.\n\n- **B** is wrong: it tells who the flask is named for, not how it works.\n- **C** is wrong: it gives the flask's history.\n- **D** is wrong: it says that the flask keeps liquids cold but not how.\n\n**Answer:** A"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY43/english-m1-27. The new question is a note-synthesis item on the Dewar flask.",
+  "check": "Only A states the mechanism (near vacuum slows heat transfer); B and C give background, D gives the purpose without the way it works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-14",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Some owners of old pipe organs have replaced worn leather parts with synthetic ones, expecting the substitutes to last longer. To test this expectation, technicians installed leather parts and synthetic parts throughout a single organ and examined them after fifteen years. Overall, the two kinds of parts had worn out at nearly the same rate. The technicians noticed, however, that parts of both kinds near the building’s heating vents had failed early, while parts of both kinds far from the vents remained in good condition. These observations suggest that ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices.A": "synthetic parts are a better choice than leather parts for organs that are rarely played.",
+   "choices.B": "a part’s location may affect how long the part lasts more than the part’s material does.",
+   "choices.C": "leather parts tend to last longer than synthetic parts when both are placed near a source of heat.",
+   "choices.D": "the organ would have needed fewer repairs if all of its parts had been made of leather.",
+   "explanation": "The two materials wore out at nearly the same rate, so material made little difference. Position did make a difference: parts near the heating vents failed early, whatever they were made of. The logical conclusion is that location matters more than material.\n\n- **A** is wrong: the test says nothing about how often an organ is played.\n- **C** is wrong: parts of both kinds near the vents failed early.\n- **D** is wrong: leather wore out about as fast as the synthetic material.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY40/english-m2-12. The new question is an inference item on organ parts.",
+  "check": "Equal wear by material and unequal wear by position support only B; A brings in playing time, C and D contradict the equal rates.",
+  "confidence": "high"
+ }
+]
