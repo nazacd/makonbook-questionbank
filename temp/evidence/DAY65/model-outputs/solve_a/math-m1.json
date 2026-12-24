@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "(300 - 240)/240 = 0.25, so the increase is 25%."
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Multiplying by 12 gives 8x - 3x = 120, so x = 24."
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "0.4 km per minute is 24 km per hour, and 15 km were already ridden, so d(h) = 24h + 15."
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The numerator factors as (x + 5)(x - 2), so the quotient is x + 5."
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "2 ounces per second is 120 ounces per minute, and 120/16 = 7.5 pounds per minute."
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Since AB = AC, angles B and C are both 71 degrees, so angle A = 180 - 142 = 38 degrees."
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "-7/2",
+  "confidence": "high",
+  "reasoning": "f(0) = 4 - (5/6)(9) = 4 - 7.5 = -3.5."
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "60 + 20b = 24 + 29b gives 9b = 36, so b = 4."
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "f(0) = 4 and each value is 5 times the previous one, so f(x) = 4(5)^x."
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The median is the 13th value; 5 values are 1 and the next 9 (6th through 14th) are 2, so the median is 2."
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "21",
+  "confidence": "high",
+  "reasoning": "With r rows, r(2r + 5) = 168 gives r = 8 as the positive solution, so each row has 2(8) + 5 = 21 trees."
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "k = 5(4) - 2(3) = 14; setting x = 0 gives -2y = 14, so y = -7."
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The rectangle's area is 96 and the semicircle has radius 4, so its area is (1/2)(16)pi = 8pi; the total is 96 + 8pi."
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The graph starts at (-4, -1) and passes through (0, 1), so it is y = sqrt(x + 4) - 1. Adding 2 gives f(x) = sqrt(x + 4) + 1."
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "72 <= 18 + 6t <= 120 gives 54 <= 6t <= 102, so 9 <= t <= 17."
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "n/(n + 42) = 2/5 gives 5n = 2n + 84, so n = 28."
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "27",
+  "confidence": "high",
+  "reasoning": "The square's side is 9, so a triangle's perimeter is 9 + 9 + 9sqrt(2) = 18 + 9sqrt(2), and a + b = 27."
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "2x^3 - 5x^2 - 12x = x(2x + 3)(x - 4), so 2x + 3 is a factor."
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "21/2",
+  "confidence": "high",
+  "reasoning": "The slope of the line is 7/4, so y increases by 6(7/4) = 10.5."
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The radius to (5, -1) has slope -3/4, and the tangent is perpendicular to it, so its slope is 4/3."
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Adding the equations gives x = p/2 + 2, and substituting gives y = -p/4 - 3, so x - y = 3p/4 + 5."
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "14",
+  "confidence": "high",
+  "reasoning": "(x + 2y)^2 = x^2 + 4y^2 + 4xy = 100 + 96 = 196, and x + 2y is positive, so it equals 14."
+ }
+]
