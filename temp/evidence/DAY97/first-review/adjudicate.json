@@ -1,0 +1,247 @@
+[
+ {
+  "qid": "english-m1-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The top of the graph title is cut off: only the lower edge of a line that seems to read “for Three Land Use Capability Classes” and the line “in the Chorotega Region, Costa Rica” are visible."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: in 1986 the three classes read about 20, 27 and 37 hectares, all between 0 and 50; the two reports of the cut-off graph title were merged into one."
+ },
+ {
+  "qid": "english-m2-08",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: Text 2's model covers only ties inside one's social network, so it omits the strangers whose benefit Text 1 demonstrates; the transcription matches the image."
+ },
+ {
+  "qid": "english-m2-12",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "The bank key is blank. The claim says the relationship is much more strained than it once was, so the quotation must show both a better past and a strained present. A does: \"our former friendship\" names a friendship that is over, while the professor sends Vanya out of the room. B says Vanya was never thanked, \"neither in my youth nor now\", which is a constant grievance, not a change. C is only a present complaint about the professor. D is the professor's complaint to Helena about the household. Only A fits.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The claim is that the relationship is now more strained *than it once was*, so the quotation must show a change.\n\nIn A, the professor asks Vanya to leave and appeals to “our former friendship,” which shows that they were once friends and now are at odds.\n\n- B is wrong: Vanya says he was never thanked, “neither in my youth nor now,” which shows no change.\n- C is wrong: it shows present irritation but nothing about the past.\n- D is wrong: it shows the professor’s complaint about the household, not a change in the relationship.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The bank has no key; A is the only quotation that shows the relationship was once better, through \"our former friendship\"."
+ },
+ {
+  "qid": "english-m2-13",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "The bank key is blank. The hypothesis is that WC-NP accumulation in A. aquaticus can replace sampling of vertebrates such as P. perezi, which requires that one predict the other. B says uptake rates differ in a way not well understood, so frog levels cannot be inferred from water lice. A concerns harmful effects, not accumulation levels. C concerns other nanoparticles, and both species still accumulate WC-NPs. D says individuals vary little within each species, which makes measurements more consistent and does not weaken the proxy. Only B weakens it.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The hypothesis is that WC-NP build-up in water lice could stand in for build-up in vertebrates such as frogs.\n\nA proxy works only if one can predict the other from it. If the two take up the particles at rates that differ in a poorly understood way, results from water lice cannot reliably tell us about frogs.\n\n- A is wrong: fewer harmful effects on water lice does not stop their accumulation from tracking that of frogs.\n- C is wrong: which other particles each species accumulates does not matter for WC-NPs.\n- D is wrong: low variation between individuals would make the proxy more reliable.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "The bank has no key; B is the only finding that undermines using water lice as a proxy for frogs."
+ },
+ {
+  "qid": "math-m1-01",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B stands: the perimeter is x + y + y = x + 2y = 47; the transcription matches the image."
+ },
+ {
+  "qid": "math-m1-05",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner PDF does not contain this question."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The question is not in the partner PDF, so there is nothing to answer; the second missing_info entry only repeated the first and was dropped. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-13",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The top of the graph is cut off just above y = 300, so the upper end of the curve and the top of the y-axis are not visible."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B stands: x is the molecular weight and y is the boiling point, and the point is neither the minimum nor the maximum; the two reports of the cut-off graph top were merged into one."
+ },
+ {
+  "qid": "math-m1-14",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner PDF does not contain this question."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The question is not in the partner PDF, so there is nothing to answer; the second missing_info entry only repeated the first and was dropped. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C stands: -21 ≤ 5(5) - 21 = 4 is true and the other three points fail; the transcription matches the image."
+ },
+ {
+  "qid": "math-m1-17",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Partner key absent"
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The question text is not in the image: it shows only the lower part of one answer graph and the graph for choice C."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice A is not in the image."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice B is cut off: its letter and the top of its graph (above about y = 13) are not visible."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice D is not in the image."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The image has no question text and only choice C is complete, so it cannot be answered; the last missing_info entry only repeated the others and was dropped. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m2-07",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: s(58) = 32 means about 32 grams remain after 58 years; the transcription matches the image."
+ },
+ {
+  "qid": "math-m2-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: the total is 40 / 0.25 = 160 and 35% of 160 is 56; the transcription matches the image."
+ }
+]

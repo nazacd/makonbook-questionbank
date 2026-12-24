@@ -1,0 +1,682 @@
+[
+ {
+  "qid": "english-m1-03",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "The paper shade of a lantern does more than decorate a room. Because the paper scatters light in many directions, it can ______ the harsh glare of a bare bulb, filling the room with an even, gentle glow.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices.A": "imitate",
+   "choices.B": "announce",
+   "choices.C": "soften",
+   "choices.D": "multiply",
+   "explanation": "The paper scatters the light, and the result is “an even, gentle glow” instead of a “harsh glare.”\n\nSo the paper must *soften* the glare, or make it less harsh.\n\n- A is wrong: *imitate* means copy, but the glow is unlike the glare.\n- B is wrong: *announce* means make known, which does not explain how the light becomes gentle.\n- D is wrong: *multiply* means increase, the opposite of what the paper does to the glare.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY40/english-m1-04.",
+  "check": "Only soften fits a change from harsh glare to gentle glow.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-05",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "For generations, barges have carried wheat from eastern Oregon down the Columbia River. Their shape makes them well suited to the job. A barge has a wide, flat bottom that spreads its weight over a large area, so it does not sink as deep into the water as a narrow boat with the same load would. Its long, boxy body also leaves plenty of room for grain. Most barges do not even carry engines; instead, a single towboat can push several of them at once.",
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices.A": "To argue that barges should replace trucks as the main way of moving wheat",
+   "choices.B": "To describe how the crews of barges learn to do their jobs",
+   "choices.C": "To explain how the design of barges makes them useful for carrying cargo",
+   "choices.D": "To compare the barges on the Columbia River with those on other rivers",
+   "explanation": "The text says that the shape of barges “makes them well suited to the job” of carrying wheat. It then gives the details: a flat bottom, a boxy body with room for grain, and no engine because a towboat pushes several at once.\n\nIts purpose is to explain how the design of barges makes them useful for carrying cargo.\n\n- A is wrong: the text never mentions trucks or says what should be done.\n- B is wrong: the text says nothing about crews or their training.\n- D is wrong: no other river is mentioned.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY80/english-m2-06.",
+  "check": "Every detail concerns how barge design suits cargo carrying; A, B and D name things absent from the text.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-09",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "The following text is from an original short story. Ingrid has left a busy hotel kitchen to work as the cook on a river barge.\n\nFor the first week Ingrid quarreled with the barge’s pace. She would finish the breakfast dishes, step out on deck, and find on the bank the same red barn that had been there when she lit the stove. At the hotel she had judged a day by how much of it was behind her at noon. But on the eighth morning she looked at the barn—another barn, surely, though just as red—and saw a heron on the peak of its roof and, below, a boy trying to stand on one leg as the bird did, and she stayed at the rail with the dish towel in her hands until both had slipped from sight. It seemed to her then that the river had never been slow; it had only been waiting for her to look up.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices.A": "Ingrid misses the company of her former coworkers and doubts that she will ever feel at home on the barge.",
+   "choices.B": "Ingrid discovers that cooking on the barge demands more of her time than cooking at the hotel did.",
+   "choices.C": "Ingrid worries that the slow progress of the barge will prevent her from completing her daily work.",
+   "choices.D": "Ingrid, who is impatient with the barge’s slow pace at first, comes to appreciate what that pace allows her to notice.",
+   "explanation": "At first Ingrid “quarreled with the barge’s pace.” On the eighth morning she stops to watch a heron and a boy, and she decides that the river “had only been waiting for her to look up.”\n\nThe text shows her moving from impatience to an appreciation of what she can see at this slow pace.\n\n- A is wrong: the text never mentions coworkers or any doubt about belonging on the barge.\n- B is wrong: the text compares how she judged time in the two places, not how much time the cooking takes.\n- C is wrong: she finishes the breakfast dishes and has time to stand on deck; she does not worry about her work.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY49/english-m1-10.",
+  "check": "The shift from quarreling with the pace to watching at the rail supports only D.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-10",
+  "kinds": [
+   "redrawn",
+   "restored"
+  ],
+  "changes": {
+   "passage": "![Line graph of mean forest patch size in hectares in 1960, 1979, 1986, and 2000 for land use capability classes VI, VII, and VIII in the Chorotega region, Costa Rica](new:fig1)\n\nTo understand the extent of deforestation in the Chorotega region of Costa Rica, Juan Pablo Arroyo-Mora and colleagues used historical aerial photography and remote sensing data to track changes in the annual mean size of forest patches across different land use capability classes (categories that indicate possible uses of forest land). Due to the Chorotega region’s climate, various types of forested areas were converted to cattle pasture as rising international meat prices drove a cattle ranching boom in the 1960s and 1970s. By 1986, mean forest patch sizes had dropped considerably. In that year, they were between ______"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Line graph of mean forest patch size in hectares in 1960, 1979, 1986, and 2000. Class VIII: about 127, 125, 37, 61. Class VI: about 67, 77, 20, 35. Class VII: about 76, 87, 27, 49.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 510\" width=\"560\" height=\"510\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"510\" fill=\"#ffffff\"/><text x=\"280.0\" y=\"22\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Annual Mean Forest Patch Size for</text><text x=\"280.0\" y=\"42\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Three Land Use Capability Classes</text><text x=\"280.0\" y=\"62\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">in the Chorotega Region, Costa Rica</text><line x1=\"75\" y1=\"348.0\" x2=\"540\" y2=\"348.0\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"70\" y=\"353.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">0</text><line x1=\"75\" y1=\"304.67\" x2=\"540\" y2=\"304.67\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"309.67\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">25</text><line x1=\"75\" y1=\"261.33\" x2=\"540\" y2=\"261.33\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"266.33\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">50</text><line x1=\"75\" y1=\"218.0\" x2=\"540\" y2=\"218.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"223.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">75</text><line x1=\"75\" y1=\"174.67\" x2=\"540\" y2=\"174.67\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"179.67\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">100</text><line x1=\"75\" y1=\"131.33\" x2=\"540\" y2=\"131.33\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"136.33\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">125</text><line x1=\"75\" y1=\"88.0\" x2=\"540\" y2=\"88.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"93.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">150</text><line x1=\"80\" y1=\"88\" x2=\"80\" y2=\"348\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"137.5\" y1=\"88\" x2=\"137.5\" y2=\"348\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"137.5\" y=\"369\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">1960</text><line x1=\"252.5\" y1=\"88\" x2=\"252.5\" y2=\"348\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"252.5\" y=\"369\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">1979</text><line x1=\"367.5\" y1=\"88\" x2=\"367.5\" y2=\"348\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"367.5\" y=\"369\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">1986</text><line x1=\"482.5\" y1=\"88\" x2=\"482.5\" y2=\"348\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"482.5\" y=\"369\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">2000</text><text x=\"310.0\" y=\"394\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Year</text><text x=\"22\" y=\"218.0\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 22 218.0)\">Mean patch size (hectares)</text><polyline points=\"137.5,127.87 252.5,131.33 367.5,283.87 482.5,242.27\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.4\" /><polyline points=\"137.5,231.87 252.5,214.53 367.5,313.33 482.5,287.33\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.4\" stroke-dasharray=\"10 6\"/><polyline points=\"137.5,216.27 252.5,197.2 367.5,301.2 482.5,263.07\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.4\" stroke-dasharray=\"2 5\"/><path d=\"M137.5 119.87 L130.0 133.87 L145.0 133.87 Z\" fill=\"#111\"/><path d=\"M252.5 123.33000000000001 L245.0 137.33 L260.0 137.33 Z\" fill=\"#111\"/><path d=\"M367.5 275.87 L360.0 289.87 L375.0 289.87 Z\" fill=\"#111\"/><path d=\"M482.5 234.27 L475.0 248.27 L490.0 248.27 Z\" fill=\"#111\"/><rect x=\"131.5\" y=\"225.87\" width=\"12\" height=\"12\" fill=\"#aaaaaa\" stroke=\"#111\" stroke-width=\"1.8\"/><rect x=\"246.5\" y=\"208.53\" width=\"12\" height=\"12\" fill=\"#aaaaaa\" stroke=\"#111\" stroke-width=\"1.8\"/><rect x=\"361.5\" y=\"307.33\" width=\"12\" height=\"12\" fill=\"#aaaaaa\" stroke=\"#111\" stroke-width=\"1.8\"/><rect x=\"476.5\" y=\"281.33\" width=\"12\" height=\"12\" fill=\"#aaaaaa\" stroke=\"#111\" stroke-width=\"1.8\"/><circle cx=\"137.5\" cy=\"216.27\" r=\"6\" fill=\"#ffffff\" stroke=\"#111\" stroke-width=\"1.8\"/><circle cx=\"252.5\" cy=\"197.2\" r=\"6\" fill=\"#ffffff\" stroke=\"#111\" stroke-width=\"1.8\"/><circle cx=\"367.5\" cy=\"301.2\" r=\"6\" fill=\"#ffffff\" stroke=\"#111\" stroke-width=\"1.8\"/><circle cx=\"482.5\" cy=\"263.07\" r=\"6\" fill=\"#ffffff\" stroke=\"#111\" stroke-width=\"1.8\"/><rect x=\"50\" y=\"410\" width=\"460\" height=\"88\" fill=\"none\" stroke=\"#111\"/><line x1=\"62\" y1=\"428\" x2=\"118\" y2=\"428\" stroke=\"#111\" stroke-width=\"2.4\" /><path d=\"M90 420 L82.5 434 L97.5 434 Z\" fill=\"#111\"/><text x=\"130\" y=\"433\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\">Class VIII (cannot be used for commercial crops)</text><line x1=\"62\" y1=\"454\" x2=\"118\" y2=\"454\" stroke=\"#111\" stroke-width=\"2.4\" stroke-dasharray=\"10 6\"/><rect x=\"84\" y=\"448\" width=\"12\" height=\"12\" fill=\"#aaaaaa\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"130\" y=\"459\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\">Class VI (severe limitations on use for crops)</text><line x1=\"62\" y1=\"480\" x2=\"118\" y2=\"480\" stroke=\"#111\" stroke-width=\"2.4\" stroke-dasharray=\"2 5\"/><circle cx=\"90\" cy=\"480\" r=\"6\" fill=\"#ffffff\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"130\" y=\"485\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\">Class VII (very severe limitations on use for crops)</text></svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the graph; the first words of its title were cut off in the scan and were restored as “Annual Mean Forest Patch Size for Three Land Use Capability Classes.”",
+  "check": "In 1986 the three values are about 20, 27, and 37 hectares, so only D (0 to 50) works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-11",
+  "kinds": [
+   "invented",
+   "redrawn"
+  ],
+  "changes": {
+   "passage": "![Bar graph of the number of globe, star, and fish paper lanterns made at workshops in March, June, and September](new:fig1)\n\nThe arts center in the town of Alder Cove held three paper lantern workshops in one year. At each workshop, every participant chose to make a globe, a star, or a fish. When the organizers counted the finished lanterns, they noticed that the number of lanterns of one shape increased from each workshop to the next: participants made ______",
+   "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+   "choices.A": "35 globe lanterns in March, 20 in June, and 15 in September.",
+   "choices.B": "10 star lanterns in March, 25 in June, and 40 in September.",
+   "choices.C": "15 fish lanterns in March, 30 in June, and 20 in September.",
+   "choices.D": "15 fish lanterns in March, 20 in June, and 30 in September.",
+   "explanation": "The statement needs a shape whose number increased from March to June and again from June to September.\n\nThe bars for star lanterns show 10, then 25, then 40, so that number rose each time.\n\n- A is wrong: these globe values match the graph, but they decrease.\n- C is wrong: these fish values match the graph, but the number falls from June to September.\n- D is wrong: these values do not match the graph, which shows 30 fish lanterns in June and 20 in September.\n\n**Answer:** B"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar graph of paper lanterns made at three workshops, by shape. March: globe 35, star 10, fish 15. June: globe 20, star 25, fish 30. September: globe 15, star 40, fish 20.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 444\" width=\"560\" height=\"444\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"444\" fill=\"#ffffff\"/><text x=\"280.0\" y=\"22\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Paper Lanterns Made at Three</text><text x=\"280.0\" y=\"42\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Workshops in Alder Cove, by Shape</text><line x1=\"75\" y1=\"338.0\" x2=\"540\" y2=\"338.0\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"70\" y=\"343.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">0</text><line x1=\"75\" y1=\"308.0\" x2=\"540\" y2=\"308.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"313.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">5</text><line x1=\"75\" y1=\"278.0\" x2=\"540\" y2=\"278.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"283.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">10</text><line x1=\"75\" y1=\"248.0\" x2=\"540\" y2=\"248.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"253.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">15</text><line x1=\"75\" y1=\"218.0\" x2=\"540\" y2=\"218.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"223.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">20</text><line x1=\"75\" y1=\"188.0\" x2=\"540\" y2=\"188.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"193.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">25</text><line x1=\"75\" y1=\"158.0\" x2=\"540\" y2=\"158.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"163.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">30</text><line x1=\"75\" y1=\"128.0\" x2=\"540\" y2=\"128.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"133.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">35</text><line x1=\"75\" y1=\"98.0\" x2=\"540\" y2=\"98.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"103.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">40</text><line x1=\"75\" y1=\"68.0\" x2=\"540\" y2=\"68.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"73.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">45</text><line x1=\"80\" y1=\"68\" x2=\"80\" y2=\"338\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"156.67\" y=\"359\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">March</text><text x=\"310.0\" y=\"359\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">June</text><text x=\"463.33\" y=\"359\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">September</text><text x=\"310.0\" y=\"384\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Workshop</text><text x=\"22\" y=\"203.0\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 22 203.0)\">Number of lanterns made</text><rect x=\"95.34\" y=\"128.0\" width=\"40.89\" height=\"210.0\" fill=\"#666666\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"136.23\" y=\"278.0\" width=\"40.89\" height=\"60.0\" fill=\"#dddddd\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"177.11\" y=\"248.0\" width=\"40.89\" height=\"90.0\" fill=\"#111111\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"248.67\" y=\"218.0\" width=\"40.89\" height=\"120.0\" fill=\"#666666\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"289.56\" y=\"188.0\" width=\"40.89\" height=\"150.0\" fill=\"#dddddd\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"330.44\" y=\"158.0\" width=\"40.89\" height=\"180.0\" fill=\"#111111\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"402.0\" y=\"248.0\" width=\"40.89\" height=\"90.0\" fill=\"#666666\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"442.89\" y=\"98.0\" width=\"40.89\" height=\"240.0\" fill=\"#dddddd\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"483.77\" y=\"218.0\" width=\"40.89\" height=\"120.0\" fill=\"#111111\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"138.5\" y=\"400\" width=\"275\" height=\"32\" fill=\"none\" stroke=\"#111\"/><rect x=\"150.5\" y=\"409\" width=\"14\" height=\"14\" fill=\"#666666\" stroke=\"#111\"/><text x=\"171.5\" y=\"421\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\">globe</text><rect x=\"245.5\" y=\"409\" width=\"14\" height=\"14\" fill=\"#dddddd\" stroke=\"#111\"/><text x=\"266.5\" y=\"421\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\">star</text><rect x=\"331.5\" y=\"409\" width=\"14\" height=\"14\" fill=\"#111111\" stroke=\"#111\"/><text x=\"352.5\" y=\"421\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\">fish</text></svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY86/english-m1-12.",
+  "check": "Star 10, 25, 40 is the only series that rises twice and matches the graph.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-12",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "choices.A": "New Caledonian nautilids tend to migrate upward to warmer water immediately after hatching, whereas Fijian nautilids do not."
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Corrected “New Caledonia nautilids” to “New Caledonian nautilids” in choice A.",
+  "check": "Only B undermines the assumption that a shallower site near New Caledonia must be warmer than a deeper one near Fiji.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-14",
+  "kinds": [
+   "corrected"
+  ],
+  "changes": {
+   "passage": "Rudolf Cesaretti et al. conducted an analysis of historical urban scaling trends circa 1300 CE in Western Europe, focusing on agglomeration patterns within medieval settlements. They examined settlements in urban systems across Western Europe, with groupings based on regionally distinct political structures, economic focuses, and spatial constraints—including the aristocratically controlled city-state of Parma in northern Italy, merchant-controlled city-states like Goerlitz in Germany, the wool-trading centers of Lincoln and Canterbury in England, and prime trade-fair towns like Troyes in France. A prevalent trend emerged: as a city’s total settled area increased, so did population density in its core urban areas. This finding implies that ______"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Added the missing hyphen in “merchant-controlled.”",
+  "check": "The same trend across very different regions implies those differences had limited effect: only A.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-15",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Few birds can walk headfirst down a tree trunk, but the nuthatch does so with ease. Holding on to the bark with ______ strong claws, the small bird searches for insects that birds climbing upward may have missed.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices.A": "it’s",
+   "choices.B": "their",
+   "choices.C": "its",
+   "choices.D": "they’re",
+   "explanation": "The claws belong to “the small bird,” the nuthatch, which is singular. The blank needs a singular possessive: *its*.\n\n- A is wrong: *it’s* means “it is.”\n- B is wrong: *their* is plural, but “the small bird” is singular.\n- D is wrong: *they’re* means “they are.”\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY23/english-m2-21.",
+  "check": "Singular possessive its agrees with the small bird; the others are plural or contractions.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-19",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "The night market in the Flemish town of Oudeveer opens at dusk, when some sixty merchants switch on the lights strung above their stalls. Seen from the town’s bell tower, the ______ look like a second set of streets laid over the first.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices.A": "merchant’s rows of lights",
+   "choices.B": "merchants rows of lights",
+   "choices.C": "merchants’ row’s of lights",
+   "choices.D": "merchants’ rows of lights",
+   "explanation": "The lights belong to some sixty merchants, so the plural possessive *merchants’* is needed. The rows do not possess anything, so *rows* is a simple plural, which also agrees with the verb “look.”\n\n- A is wrong: *merchant’s* is a singular possessive, but there are about sixty merchants.\n- B is wrong: *merchants* lacks the apostrophe needed to show possession.\n- C is wrong: *row’s* is a singular possessive, but a plural noun is needed.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY80/english-m2-17.",
+  "check": "Sixty merchants own the rows: plural possessive plus plain plural, only D.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-21",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Eurasian nuthatches usually nest in a hole that already exists in a tree or wall rather than digging one of their own. A ready-made hole, though, may be wide enough to let in larger birds that would take over the nest. ______ the female nuthatch plasters mud around the entrance until the opening is just big enough for a nuthatch to squeeze through.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices.A": "Accordingly,",
+   "choices.B": "Nevertheless,",
+   "choices.C": "For instance,",
+   "choices.D": "Similarly,",
+   "explanation": "The second sentence states a problem: larger birds may get in through a wide opening. The third sentence tells what the female does because of that problem: she makes the opening smaller.\n\n*Accordingly,* signals an action taken in response to what was just said.\n\n- B is wrong: *Nevertheless* signals a contrast, but narrowing the opening is the expected response to the danger.\n- C is wrong: *For instance* introduces an example, but plastering is not an example of larger birds taking over.\n- D is wrong: *Similarly* links two like things, but the danger and the response to it are not alike.\n\n**Answer:** A"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY58/english-m2-22.",
+  "check": "Problem then response: only Accordingly fits.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m1-26",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- A rain gauge measures how much rain falls at a given place.\n- In a tipping-bucket gauge, rain fills a small bucket that tips over each time it holds a set amount.\n- An electronic device records each tip.\n- In a weighing gauge, rain collects in a container that sits on a scale.\n- An electronic device records changes in the container’s weight.",
+   "stem": "The student wants to emphasize a similarity between tipping-bucket gauges and weighing gauges. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices.A": "In a tipping-bucket gauge, a small bucket tips over each time it holds a set amount of rain.",
+   "choices.B": "Rain gauges, which come in more than one type, measure how much rain falls at a given place.",
+   "choices.C": "While a tipping-bucket gauge tracks the tips of a small bucket, a weighing gauge tracks changes in a container’s weight.",
+   "choices.D": "Tipping-bucket gauges and weighing gauges both use electronic devices to record information about rainfall.",
+   "explanation": "The goal is to emphasize a similarity between the two types of gauges.\n\nD says what they share: both use electronic devices to record information about rainfall.\n\n- A is wrong: it mentions only the tipping-bucket gauge.\n- B is wrong: it describes rain gauges in general and names neither type.\n- C is wrong: it emphasizes a difference in what the two gauges track.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY25/english-m1-23.",
+  "check": "D is the only choice naming both types and a shared feature.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-01",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "When a toll road opened alongside the free road through the Serrin Valley, critics predicted that drivers would soon refuse to pay and return to the older route. Records from the toll road’s first two years did not ______ this prediction: the number of paying drivers rose steadily, while traffic on the free road declined.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices.A": "elicit",
+   "choices.B": "substantiate",
+   "choices.C": "circumvent",
+   "choices.D": "postpone",
+   "explanation": "Critics predicted that drivers would leave the toll road. The records show the opposite: paying drivers increased and traffic on the free road fell.\n\nSo the records did not *substantiate* the prediction, that is, did not support it with evidence.\n\n- A is wrong: *elicit* means draw out, but the prediction was made before the records existed, and the details after the colon concern whether it was accurate.\n- C is wrong: *circumvent* means get around or avoid, which records do not do to a prediction.\n- D is wrong: *postpone* means delay, but the text is about whether the prediction came true, not when it was made.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY43/english-m2-01.",
+  "check": "The data after the colon contradict the prediction, so the records failed to substantiate it.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-06",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "A rain gauge may look like a simple cup, but it does not always catch all the rain that it should. When wind blows over the top of a gauge, the moving air can carry raindrops past the opening, and the gauge then shows less rain than actually fell. For this reason, observers in windy places sometimes surround a gauge with a ring of metal slats. The slats slow the wind near the opening, so more of the drops fall in.",
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices.A": "To argue that rain gauges should be replaced with more modern instruments",
+   "choices.B": "To describe how the design of rain gauges has changed over several centuries",
+   "choices.C": "To explain why rain gauges may give inaccurate readings and present a way to reduce the problem",
+   "choices.D": "To compare the amount of rain that falls in windy places with the amount that falls in calm places",
+   "explanation": "The text first explains a problem: wind can carry drops past the opening, so a gauge shows less rain than fell. It then presents a way to reduce the problem: a ring of metal slats that slows the wind.\n\n- A is wrong: the text never says that gauges should be replaced.\n- B is wrong: the text gives no history of the gauge’s design.\n- D is wrong: the text discusses how much rain a gauge catches in wind, not how much falls in different places.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY7/english-m2-05.",
+  "check": "Problem plus remedy matches only C.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-08",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "Fine as is: the text matches the scan and the key is the only supported answer.",
+  "check": "The model includes only ties within one's network and omits strangers, whose benefit Text 1 shows: only A.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-11",
+  "kinds": [
+   "invented",
+   "redrawn"
+  ],
+  "changes": {
+   "passage": "![Bar graph of the percentage of daily vehicles passing during peak hours at the North, Bridge, and South Gates before and after a toll change](new:fig1)\n\nHoping to persuade drivers to travel at less busy times, officials in the valley town of Sangdar began charging a higher toll during peak hours at the town’s three toll gates. To evaluate the change, they determined what percentage of each gate’s daily vehicles passed through during peak hours, both before and after the change. Assuming that the total number of vehicles passing through the South Gate each day was twice as great after the change as before it, the graph indicates that ______",
+   "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+   "choices.A": "fewer vehicles passed through the South Gate during peak hours each day after the change than before it.",
+   "choices.B": "more vehicles passed through the South Gate during peak hours each day after the change than before it.",
+   "choices.C": "more vehicles passed through the North Gate during peak hours each day than through the Bridge Gate, both before and after the change.",
+   "choices.D": "the percentage of daily vehicles passing during peak hours decreased by more percentage points at the South Gate than at the Bridge Gate.",
+   "explanation": "The graph shows percentages, so the number of vehicles depends on the daily total as well.\n\nSuppose 100 vehicles a day passed through the South Gate before the change. Then 50% of 100, or 50, passed during peak hours. After the change the total is 200, and 30% of 200 is 60. So more vehicles passed during peak hours, although the percentage fell.\n\n- A is wrong: the percentage fell, but because the total doubled, the number rose.\n- C is wrong: the North Gate’s percentages are higher, but the totals for the North and Bridge Gates are not given, so the numbers of vehicles cannot be compared.\n- D is wrong: the decrease was 20 percentage points at the South Gate (50 to 30) but 25 at the Bridge Gate (45 to 20).\n\n**Answer:** B"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar graph of the percentage of daily vehicles passing during peak hours at three toll gates. North Gate: 60 before the change, 50 after. Bridge Gate: 45 before, 20 after. South Gate: 50 before, 30 after.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 444\" width=\"560\" height=\"444\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"444\" fill=\"#ffffff\"/><text x=\"280.0\" y=\"22\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Percentage of Daily Vehicles Passing during</text><text x=\"280.0\" y=\"42\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Peak Hours, before and after Toll Change</text><line x1=\"75\" y1=\"338.0\" x2=\"540\" y2=\"338.0\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"70\" y=\"343.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">0</text><line x1=\"75\" y1=\"299.43\" x2=\"540\" y2=\"299.43\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"304.43\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">10</text><line x1=\"75\" y1=\"260.86\" x2=\"540\" y2=\"260.86\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"265.86\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">20</text><line x1=\"75\" y1=\"222.29\" x2=\"540\" y2=\"222.29\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"227.29\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">30</text><line x1=\"75\" y1=\"183.71\" x2=\"540\" y2=\"183.71\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"188.71\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">40</text><line x1=\"75\" y1=\"145.14\" x2=\"540\" y2=\"145.14\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"150.14\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">50</text><line x1=\"75\" y1=\"106.57\" x2=\"540\" y2=\"106.57\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"111.57\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">60</text><line x1=\"75\" y1=\"68.0\" x2=\"540\" y2=\"68.0\" stroke=\"#aaaaaa\" stroke-width=\"1\"/><text x=\"70\" y=\"73.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">70</text><line x1=\"80\" y1=\"68\" x2=\"80\" y2=\"338\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"156.67\" y=\"359\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">North Gate</text><text x=\"310.0\" y=\"359\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Bridge Gate</text><text x=\"463.33\" y=\"359\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">South Gate</text><text x=\"310.0\" y=\"384\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Toll gate</text><text x=\"22\" y=\"203.0\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 22 203.0)\">Percentage of daily vehicles</text><rect x=\"114.67\" y=\"106.57\" width=\"42\" height=\"231.43\" fill=\"#666666\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"156.67\" y=\"145.14\" width=\"42\" height=\"192.86\" fill=\"#dddddd\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"268.0\" y=\"164.43\" width=\"42\" height=\"173.57\" fill=\"#666666\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"310.0\" y=\"260.86\" width=\"42\" height=\"77.14\" fill=\"#dddddd\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"421.33\" y=\"145.14\" width=\"42\" height=\"192.86\" fill=\"#666666\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"463.33\" y=\"222.29\" width=\"42\" height=\"115.71\" fill=\"#dddddd\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"109.5\" y=\"400\" width=\"333\" height=\"32\" fill=\"none\" stroke=\"#111\"/><rect x=\"121.5\" y=\"409\" width=\"14\" height=\"14\" fill=\"#666666\" stroke=\"#111\"/><text x=\"142.5\" y=\"421\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\">before change</text><rect x=\"288.5\" y=\"409\" width=\"14\" height=\"14\" fill=\"#dddddd\" stroke=\"#111\"/><text x=\"309.5\" y=\"421\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\">after change</text></svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY40/english-m2-10.",
+  "check": "0.50T before versus 0.30(2T) = 0.60T after, so B; D fails (20 < 25) and C lacks totals.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-12",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "Fine as is: the text matches the scan, and the key A confirmed by the review (the source had none) is right.",
+  "check": "Only A shows both a better past (“our former friendship”) and present strain.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-13",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "A wind harp is a stringed instrument that sounds when air flows across its strings. On a small volcanic island, an instrument maker built two wind harps to the same plan and placed one on an open ridge and the other beside the harbor. Over the following year, the ridge harp sounded for far more hours than the harbor harp did, even though instruments at the two sites recorded the same average wind speed. Noting that buildings near the harbor break the wind into short gusts, whereas wind on the ridge blows evenly, the maker hypothesized that the difference in how long the harps sounded was caused by a difference in the steadiness of the wind.",
+   "stem": "Which finding, if true, would most directly weaken the maker’s hypothesis?",
+   "choices.A": "During a week when the wind blew evenly at both sites, the two harps sounded for about the same number of hours.",
+   "choices.B": "After the harps traded places for a year, the harp now beside the harbor sounded for far more hours than the harp now on the ridge did.",
+   "choices.C": "The ridge harp sounded for fewer hours in months when the wind on the ridge was unusually gusty than it did in other months.",
+   "choices.D": "Whenever both harps were sounding, the tones of the harbor harp were louder than those of the ridge harp.",
+   "explanation": "The hypothesis says that the site’s wind, steady on the ridge and gusty at the harbor, caused the difference in sounding time. If so, whichever harp stands on the ridge should sound longer.\n\nB reports the opposite: after the trade, the harp in the gusty harbor sounded far longer. The advantage moved with the harp and not with the steady wind, which suggests that a difference between the harps themselves was the cause.\n\n- A is wrong: when the wind was equally steady, the difference disappeared, which supports the hypothesis.\n- C is wrong: gustier wind went with fewer hours of sound, which also supports the hypothesis.\n- D is wrong: the hypothesis is about how long the harps sounded, not how loud they were.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY10/english-m2-12.",
+  "check": "B shows the longer sounding follows the instrument, not the steady wind; A and C support; D is irrelevant.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-24",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "Some ice cream carts are kept cold with ordinary ice, which leaves a pool of water behind as it melts. Dry ice, ______ turns directly from a solid into a gas, so it leaves the inside of a cart dry.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices.A": "for example,",
+   "choices.B": "therefore,",
+   "choices.C": "by contrast,",
+   "choices.D": "similarly,",
+   "explanation": "Ordinary ice leaves water behind, but dry ice leaves none. The sentence points out a difference.\n\n*By contrast,* signals that difference.\n\n- A is wrong: dry ice is not an example of ordinary ice.\n- B is wrong: the behavior of dry ice is not a result of the melting of ordinary ice.\n- D is wrong: *similarly* signals a likeness, but the two kinds of ice behave differently.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY80/english-m2-23.",
+  "check": "Pool of water versus dry cart is a contrast: only C.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-25",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- A wind harp is a stringed instrument that is played by the wind.\n- It is also called an Aeolian harp, after Aeolus, the keeper of the winds in Greek mythology.\n- When air moves across the strings, they vibrate and produce sound.\n- Small wind harps are often placed in open windows.",
+   "stem": "The student wants to explain how a wind harp produces sound. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices.A": "The wind harp is also called an Aeolian harp, after Aeolus, the keeper of the winds in Greek mythology.",
+   "choices.B": "A wind harp produces sound when moving air causes its strings to vibrate.",
+   "choices.C": "Wind harps are stringed instruments, and small ones are often placed in open windows.",
+   "choices.D": "Known also as the Aeolian harp, the wind harp is a stringed instrument.",
+   "explanation": "The goal is to explain how a wind harp produces sound.\n\nB gives the process: moving air makes the strings vibrate, and this produces sound.\n\n- A is wrong: it explains only where the name comes from.\n- C is wrong: it tells where small wind harps are placed, not how they sound.\n- D is wrong: it gives another name and the type of instrument but no process.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY3/english-m1-26.",
+  "check": "Only B states the mechanism.",
+  "confidence": "high"
+ },
+ {
+  "qid": "english-m2-26",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Ilda Tavares sells ice cream from a cart in the island town of Porto Falua.\n- She started her business in 2019.\n- Her cart is attached to the front of a bicycle.\n- She sells coconut, papaya, and tamarind ice cream.",
+   "stem": "The student wants to specify the flavors of ice cream that Tavares sells. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices.A": "Ilda Tavares has been selling ice cream in Porto Falua since 2019.",
+   "choices.B": "Tavares sells several flavors of ice cream from a cart attached to a bicycle.",
+   "choices.C": "The ice cream that Tavares sells comes in coconut, papaya, and tamarind flavors.",
+   "choices.D": "In the island town of Porto Falua, Ilda Tavares runs an ice cream cart.",
+   "explanation": "The goal is to specify the flavors that Tavares sells.\n\nC names all three: coconut, papaya, and tamarind.\n\n- A is wrong: it tells when she started, not what flavors she sells.\n- B is wrong: it mentions “several flavors” but does not say which ones.\n- D is wrong: it tells where she works and mentions no flavors.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY80/english-m1-25.",
+  "check": "Only C names the flavors.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-01",
+  "kinds": [
+   "redrawn"
+  ],
+  "changes": {
+   "stem": "![Triangle with its two slanted sides each labeled y and its base labeled x. Note: Figure not drawn to scale.](new:fig1)\n\nThe triangle shown has one side with a length of \\(x\\) inches and two sides each with a length of \\(y\\) inches. The perimeter of the triangle is 47 inches. Which equation represents this situation?"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle with its two slanted sides each labeled y and its base labeled x. Note: Figure not drawn to scale.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 300\" width=\"320\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"300\" fill=\"#ffffff\"/><path d=\"M160 20 L70 225 L250 225 Z\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\" stroke-linejoin=\"miter\"/><text x=\"101\" y=\"118\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">y</text><text x=\"219\" y=\"118\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">y</text><text x=\"160\" y=\"248\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">x</text><text x=\"160\" y=\"285\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">Note: Figure not drawn to scale.</text></svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the triangle as a clean figure; the text is unchanged.",
+  "check": "The perimeter is x + y + y = 47, so x + 2y = 47; only B matches.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-05",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "A vending machine has 6 shelves, and each shelf held the same number of bottles of juice. After 5 bottles were sold from each shelf, a total of 102 bottles of juice remained in the machine. How many bottles of juice did each shelf hold before any bottles were sold?",
+   "choices.A": "12",
+   "choices.B": "17",
+   "choices.C": "22",
+   "choices.D": "107",
+   "explanation": "Let \\(n\\) be the number of bottles each shelf held at first. After the sales, each of the 6 shelves holds \\(n - 5\\) bottles, so \\(6(n - 5) = 102\\).\n\nDividing by 6 gives \\(n - 5 = 17\\), so \\(n = 22\\).\n\nChoice B is the number of bottles left on each shelf, and choice A subtracts 5 from that number instead of adding it. Choice D adds 5 to the total of 102 without dividing by 6.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "The source page for this question is missing from the partner PDF, so a new question was written for this slot.",
+  "check": "6(22 − 5) = 102; the other choices give 42, 72 and 612. Only C works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-12",
+  "kinds": [
+   "redrawn"
+  ],
+  "changes": {
+   "stem": "![Right triangle CAE with its right angle at E. Point B lies on side AC, point D lies on side CE, and segment BD meets CE at a right angle at D. Note: Figure not drawn to scale.](new:fig1)\n\nIn the figure shown, triangle \\(CAE\\) is similar to triangle \\(CBD\\). The measure of angle \\(CBD\\) is \\(57^\\circ\\), and \\(AE = 21(BD)\\). What is the measure of angle \\(CAE\\)?"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Right triangle CAE with its right angle at E. Point B lies on side AC, point D lies on side CE, and segment BD meets CE at a right angle at D. Note: Figure not drawn to scale.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"320\" height=\"315\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"315\" fill=\"#ffffff\"/><path d=\"M200 30 L50 240 L200 240 Z\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\" stroke-linejoin=\"miter\"/><path d=\"M114.29 150 L200 150\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\" stroke-linejoin=\"miter\"/><path d=\"M186 150 L186 136 L200 136\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"miter\"/><path d=\"M186 240 L186 226 L200 226\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"miter\"/><text x=\"206\" y=\"24\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">C</text><text x=\"100.28571428571429\" y=\"152\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">B</text><text x=\"216\" y=\"156\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">D</text><text x=\"38\" y=\"258\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">A</text><text x=\"208\" y=\"260\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">E</text><text x=\"160\" y=\"300\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">Note: Figure not drawn to scale.</text></svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the similar right triangles as a clean figure; the text is unchanged.",
+  "check": "Angle CAE corresponds to angle CBD, so it is 57 degrees; the side ratio does not matter. Only C works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-13",
+  "kinds": [
+   "redrawn"
+  ],
+  "changes": {
+   "stem": "![Graph of an increasing curve in the xy-plane, with x from 0 to about 290 and y from −200 to 350. The curve starts near y = −175 close to the y-axis, crosses the x-axis between 50 and 75, and rises to about y = 335 at x = 280. One point is marked on the curve near x = 140, y = 170.](new:fig1)\n\nThe graph shows the estimated boiling point \\(y\\), in degrees Celsius, of a straight-chain alkane with a molecular weight of \\(x\\) grams per mole, where \\(1 \\le x \\le 280\\). Which statement is the best interpretation of the point \\((141.32, 172.26)\\)?"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of an increasing curve in the xy-plane, with x from 0 to about 290 and y from −200 to 350. The curve starts near y = −175 close to the y-axis, crosses the x-axis between 50 and 75, and rises to about y = 335 at x = 280. One point is marked on the curve near x = 140, y = 170.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-16 0 476 470\" width=\"476\" height=\"470\">\n<rect x=\"-16\" y=\"0\" width=\"476\" height=\"470\" fill=\"#ffffff\"/>\n<line x1=\"34.0\" y1=\"436.0\" x2=\"34.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"67.79\" y1=\"436.0\" x2=\"67.79\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"101.59\" y1=\"436.0\" x2=\"101.59\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"135.38\" y1=\"436.0\" x2=\"135.38\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"169.17\" y1=\"436.0\" x2=\"169.17\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"202.97\" y1=\"436.0\" x2=\"202.97\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"236.76\" y1=\"436.0\" x2=\"236.76\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"270.55\" y1=\"436.0\" x2=\"270.55\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"304.34\" y1=\"436.0\" x2=\"304.34\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"338.14\" y1=\"436.0\" x2=\"338.14\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"371.93\" y1=\"436.0\" x2=\"371.93\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"405.72\" y1=\"436.0\" x2=\"405.72\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"436.0\" x2=\"426.0\" y2=\"436.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"417.55\" x2=\"426.0\" y2=\"417.55\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"399.09\" x2=\"426.0\" y2=\"399.09\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"380.64\" x2=\"426.0\" y2=\"380.64\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"362.18\" x2=\"426.0\" y2=\"362.18\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"343.73\" x2=\"426.0\" y2=\"343.73\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"325.27\" x2=\"426.0\" y2=\"325.27\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"306.82\" x2=\"426.0\" y2=\"306.82\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"288.36\" x2=\"426.0\" y2=\"288.36\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"269.91\" x2=\"426.0\" y2=\"269.91\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"251.45\" x2=\"426.0\" y2=\"251.45\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"233.0\" x2=\"426.0\" y2=\"233.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"214.55\" x2=\"426.0\" y2=\"214.55\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"196.09\" x2=\"426.0\" y2=\"196.09\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"177.64\" x2=\"426.0\" y2=\"177.64\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"159.18\" x2=\"426.0\" y2=\"159.18\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"140.73\" x2=\"426.0\" y2=\"140.73\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"122.27\" x2=\"426.0\" y2=\"122.27\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"103.82\" x2=\"426.0\" y2=\"103.82\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"85.36\" x2=\"426.0\" y2=\"85.36\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"66.91\" x2=\"426.0\" y2=\"66.91\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"48.45\" x2=\"426.0\" y2=\"48.45\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"30.0\" x2=\"426.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"288.36\" x2=\"438.0\" y2=\"288.36\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<line x1=\"34.0\" y1=\"448.0\" x2=\"34.0\" y2=\"18.0\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<path d=\"M443.0 288.36 L434.0 283.86 L434.0 292.86 Z\" fill=\"#111\"/>\n<path d=\"M34.0 13.0 L29.5 22.0 L38.5 22.0 Z\" fill=\"#111\"/>\n<text x=\"450.0\" y=\"293.36\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">x</text>\n<text x=\"48.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">y</text>\n<line x1=\"101.59\" y1=\"285.36\" x2=\"101.59\" y2=\"292.36\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"92.59\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">50</text>\n<text x=\"92.59\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">50</text>\n<line x1=\"169.17\" y1=\"285.36\" x2=\"169.17\" y2=\"292.36\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"169.17\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">100</text>\n<text x=\"169.17\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">100</text>\n<line x1=\"236.76\" y1=\"285.36\" x2=\"236.76\" y2=\"292.36\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"236.76\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">150</text>\n<text x=\"236.76\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">150</text>\n<line x1=\"304.34\" y1=\"285.36\" x2=\"304.34\" y2=\"292.36\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"304.34\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">200</text>\n<text x=\"304.34\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">200</text>\n<line x1=\"371.93\" y1=\"285.36\" x2=\"371.93\" y2=\"292.36\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"371.93\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">250</text>\n<text x=\"371.93\" y=\"307.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">250</text>\n<line x1=\"30.0\" y1=\"436.0\" x2=\"37.0\" y2=\"436.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"441.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−200</text>\n<text x=\"26.0\" y=\"441.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">−200</text>\n<line x1=\"30.0\" y1=\"399.09\" x2=\"37.0\" y2=\"399.09\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"404.09\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−150</text>\n<text x=\"26.0\" y=\"404.09\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">−150</text>\n<line x1=\"30.0\" y1=\"362.18\" x2=\"37.0\" y2=\"362.18\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"367.18\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−100</text>\n<text x=\"26.0\" y=\"367.18\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">−100</text>\n<line x1=\"30.0\" y1=\"325.27\" x2=\"37.0\" y2=\"325.27\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"330.27\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−50</text>\n<text x=\"26.0\" y=\"330.27\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">−50</text>\n<line x1=\"30.0\" y1=\"251.45\" x2=\"37.0\" y2=\"251.45\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"256.45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">50</text>\n<text x=\"26.0\" y=\"256.45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">50</text>\n<line x1=\"30.0\" y1=\"214.55\" x2=\"37.0\" y2=\"214.55\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"219.55\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">100</text>\n<text x=\"26.0\" y=\"219.55\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">100</text>\n<line x1=\"30.0\" y1=\"177.64\" x2=\"37.0\" y2=\"177.64\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"182.64\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">150</text>\n<text x=\"26.0\" y=\"182.64\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">150</text>\n<line x1=\"30.0\" y1=\"140.73\" x2=\"37.0\" y2=\"140.73\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"145.73\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">200</text>\n<text x=\"26.0\" y=\"145.73\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">200</text>\n<line x1=\"30.0\" y1=\"103.82\" x2=\"37.0\" y2=\"103.82\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"108.82\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">250</text>\n<text x=\"26.0\" y=\"108.82\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">250</text>\n<line x1=\"30.0\" y1=\"66.91\" x2=\"37.0\" y2=\"66.91\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"71.91\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">300</text>\n<text x=\"26.0\" y=\"71.91\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">300</text>\n<line x1=\"30.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"35.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">350</text>\n<text x=\"26.0\" y=\"35.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">350</text>\n<text x=\"27.0\" y=\"305.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">O</text>\n<text x=\"27.0\" y=\"305.36\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">O</text>\n<path d=\"M35.35 417.49 L36.29 415.88 L37.24 414.28 L38.18 412.68 L39.12 411.08 L40.07 409.48 L41.01 407.89 L41.95 406.3 L42.89 404.72 L43.84 403.13 L44.78 401.56 L45.72 399.98 L46.67 398.41 L47.61 396.84 L48.55 395.27 L49.49 393.71 L50.44 392.15 L51.38 390.6 L52.32 389.05 L53.27 387.5 L54.21 385.95 L55.15 384.41 L56.09 382.87 L57.04 381.34 L57.98 379.81 L58.92 378.28 L59.87 376.75 L60.81 375.23 L61.75 373.71 L62.69 372.2 L63.64 370.69 L64.58 369.18 L65.52 367.67 L66.47 366.17 L67.41 364.67 L68.35 363.18 L69.29 361.69 L70.24 360.2 L71.18 358.71 L72.12 357.23 L73.06 355.75 L74.01 354.28 L74.95 352.81 L75.89 351.34 L76.84 349.87 L77.78 348.41 L78.72 346.95 L79.66 345.5 L80.61 344.05 L81.55 342.6 L82.49 341.15 L83.44 339.71 L84.38 338.27 L85.32 336.84 L86.26 335.41 L87.21 333.98 L88.15 332.56 L89.09 331.13 L90.04 329.72 L90.98 328.3 L91.92 326.89 L92.86 325.48 L93.81 324.08 L94.75 322.68 L95.69 321.28 L96.64 319.88 L97.58 318.49 L98.52 317.1 L99.46 315.72 L100.41 314.34 L101.35 312.96 L102.29 311.59 L103.24 310.21 L104.18 308.85 L105.12 307.48 L106.06 306.12 L107.01 304.76 L107.95 303.41 L108.89 302.06 L109.84 300.71 L110.78 299.36 L111.72 298.02 L112.66 296.69 L113.61 295.35 L114.55 294.02 L115.49 292.69 L116.43 291.37 L117.38 290.05 L118.32 288.73 L119.26 287.42 L120.21 286.1 L121.15 284.8 L122.09 283.49 L123.03 282.19 L123.98 280.89 L124.92 279.6 L125.86 278.31 L126.81 277.02 L127.75 275.74 L128.69 274.46 L129.63 273.18 L130.58 271.9 L131.52 270.63 L132.46 269.37 L133.41 268.1 L134.35 266.84 L135.29 265.58 L136.23 264.33 L137.18 263.08 L138.12 261.83 L139.06 260.59 L140.01 259.35 L140.95 258.11 L141.89 256.87 L142.83 255.64 L143.78 254.42 L144.72 253.19 L145.66 251.97 L146.61 250.75 L147.55 249.54 L148.49 248.33 L149.43 247.12 L150.38 245.92 L151.32 244.72 L152.26 243.52 L153.21 242.33 L154.15 241.14 L155.09 239.95 L156.03 238.76 L156.98 237.58 L157.92 236.41 L158.86 235.23 L159.8 234.06 L160.75 232.89 L161.69 231.73 L162.63 230.57 L163.58 229.41 L164.52 228.26 L165.46 227.11 L166.4 225.96 L167.35 224.82 L168.29 223.68 L169.23 222.54 L170.18 221.41 L171.12 220.28 L172.06 219.15 L173.0 218.03 L173.95 216.91 L174.89 215.79 L175.83 214.67 L176.78 213.56 L177.72 212.46 L178.66 211.35 L179.6 210.25 L180.55 209.16 L181.49 208.06 L182.43 206.97 L183.38 205.89 L184.32 204.8 L185.26 203.72 L186.2 202.65 L187.15 201.57 L188.09 200.5 L189.03 199.43 L189.98 198.37 L190.92 197.31 L191.86 196.25 L192.8 195.2 L193.75 194.15 L194.69 193.1 L195.63 192.06 L196.58 191.02 L197.52 189.98 L198.46 188.95 L199.4 187.92 L200.35 186.89 L201.29 185.87 L202.23 184.85 L203.18 183.83 L204.12 182.82 L205.06 181.81 L206.0 180.8 L206.95 179.8 L207.89 178.8 L208.83 177.8 L209.77 176.81 L210.72 175.82 L211.66 174.83 L212.6 173.85 L213.55 172.87 L214.49 171.89 L215.43 170.92 L216.37 169.95 L217.32 168.98 L218.26 168.02 L219.2 167.06 L220.15 166.11 L221.09 165.15 L222.03 164.2 L222.97 163.26 L223.92 162.31 L224.86 161.37 L225.8 160.44 L226.75 159.5 L227.69 158.57 L228.63 157.65 L229.57 156.72 L230.52 155.81 L231.46 154.89 L232.4 153.98 L233.35 153.07 L234.29 152.16 L235.23 151.26 L236.17 150.36 L237.12 149.46 L238.06 148.57 L239.0 147.68 L239.95 146.79 L240.89 145.91 L241.83 145.03 L242.77 144.15 L243.72 143.28 L244.66 142.41 L245.6 141.55 L246.55 140.68 L247.49 139.82 L248.43 138.97 L249.37 138.11 L250.32 137.27 L251.26 136.42 L252.2 135.58 L253.14 134.74 L254.09 133.9 L255.03 133.07 L255.97 132.24 L256.92 131.41 L257.86 130.59 L258.8 129.77 L259.74 128.95 L260.69 128.14 L261.63 127.33 L262.57 126.53 L263.52 125.72 L264.46 124.93 L265.4 124.13 L266.34 123.34 L267.29 122.55 L268.23 121.76 L269.17 120.98 L270.12 120.2 L271.06 119.42 L272.0 118.65 L272.94 117.88 L273.89 117.12 L274.83 116.35 L275.77 115.6 L276.72 114.84 L277.66 114.09 L278.6 113.34 L279.54 112.59 L280.49 111.85 L281.43 111.11 L282.37 110.38 L283.32 109.64 L284.26 108.91 L285.2 108.19 L286.14 107.47 L287.09 106.75 L288.03 106.03 L288.97 105.32 L289.92 104.61 L290.86 103.9 L291.8 103.2 L292.74 102.5 L293.69 101.81 L294.63 101.12 L295.57 100.43 L296.51 99.74 L297.46 99.06 L298.4 98.38 L299.34 97.7 L300.29 97.03 L301.23 96.36 L302.17 95.7 L303.11 95.04 L304.06 94.38 L305.0 93.72 L305.94 93.07 L306.89 92.42 L307.83 91.78 L308.77 91.13 L309.71 90.5 L310.66 89.86 L311.6 89.23 L312.54 88.6 L313.49 87.97 L314.43 87.35 L315.37 86.73 L316.31 86.12 L317.26 85.51 L318.2 84.9 L319.14 84.29 L320.09 83.69 L321.03 83.09 L321.97 82.5 L322.91 81.9 L323.86 81.32 L324.8 80.73 L325.74 80.15 L326.69 79.57 L327.63 79.0 L328.57 78.42 L329.51 77.86 L330.46 77.29 L331.4 76.73 L332.34 76.17 L333.29 75.62 L334.23 75.06 L335.17 74.52 L336.11 73.97 L337.06 73.43 L338.0 72.89 L338.94 72.36 L339.89 71.82 L340.83 71.3 L341.77 70.77 L342.71 70.25 L343.66 69.73 L344.6 69.22 L345.54 68.7 L346.48 68.2 L347.43 67.69 L348.37 67.19 L349.31 66.69 L350.26 66.2 L351.2 65.7 L352.14 65.22 L353.08 64.73 L354.03 64.25 L354.97 63.77 L355.91 63.3 L356.86 62.83 L357.8 62.36 L358.74 61.89 L359.68 61.43 L360.63 60.97 L361.57 60.52 L362.51 60.07 L363.46 59.62 L364.4 59.17 L365.34 58.73 L366.28 58.3 L367.23 57.86 L368.17 57.43 L369.11 57.0 L370.06 56.58 L371.0 56.16 L371.94 55.74 L372.88 55.32 L373.83 54.91 L374.77 54.5 L375.71 54.1 L376.66 53.7 L377.6 53.3 L378.54 52.91 L379.48 52.51 L380.43 52.13 L381.37 51.74 L382.31 51.36 L383.26 50.98 L384.2 50.61 L385.14 50.24 L386.08 49.87 L387.03 49.51 L387.97 49.14 L388.91 48.79 L389.85 48.43 L390.8 48.08 L391.74 47.73 L392.68 47.39 L393.63 47.05 L394.57 46.71 L395.51 46.38 L396.45 46.05 L397.4 45.72 L398.34 45.39 L399.28 45.07 L400.23 44.76 L401.17 44.44 L402.11 44.13 L403.05 43.82 L404.0 43.52 L404.94 43.22 L405.88 42.92 L406.83 42.63 L407.77 42.34 L408.71 42.05 L409.65 41.76 L410.6 41.48 L411.54 41.21 L412.48 40.93\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<circle cx=\"225.03\" cy=\"161.2\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n</svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the graph with a complete top edge (y-axis up to 350), because the scan is cut off just above y = 300; the marked point and the text are unchanged.",
+  "check": "x is the molecular weight and y the estimated boiling point, so (141.32, 172.26) is a weight of 141.32 with a boiling point of 172.26; the curve rises throughout, so it is no extreme. Only B works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-14",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "The function \\(m(x) = x(96 - 0.2x)\\) gives the estimated total mass, in kilograms, of the lemons harvested in one season from a section of a grove planted with \\(x\\) lemon trees, where \\(0 \\le x \\le 480\\). According to the function, how many lemon trees should be planted in this section for the estimated total mass of the harvested lemons to be as great as possible?",
+   "choices.A": "96",
+   "choices.B": "240",
+   "choices.C": "480",
+   "choices.D": "11,520",
+   "explanation": "The graph of \\(m\\) is a parabola that opens downward, so its maximum is at the vertex, halfway between the zeros of the function.\n\nThe zeros are \\(x = 0\\) and the solution of \\(96 - 0.2x = 0\\), which is \\(x = 480\\). Halfway between them is \\(x = \\frac{0 + 480}{2} = 240\\).\n\nChoice C is a zero of the function, and choice D is the greatest estimated mass, \\(m(240) = 11{,}520\\) kilograms, not the number of trees. Choice A is only the constant inside the parentheses.\n\n**Answer:** B"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "The source page for this question is missing from the partner PDF, so a new question was written for this slot.",
+  "check": "The zeros are 0 and 480, so the maximum is at x = 240, where m = 11,520; m(96) = 7,372.8 and m(480) = 0 are smaller, and 11,520 is outside the domain. Only B works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-16",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change: the text matches the scan and the key is right.",
+  "check": "Only (5, −21) works: −21 ≤ 4; the other points give −21 ≤ −46, 21 ≤ −21 and 21 ≤ 9, all false.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-17",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "During a test at a subway station, an engineer walks along a moving escalator that is 36 meters long. The steps of the escalator move at a constant speed, and the engineer always walks at the same speed relative to the steps. Walking in the direction in which the steps move, the engineer travels the length of the escalator in 18 seconds. Walking in the opposite direction, the engineer travels the length of the escalator in 45 seconds. What is the engineer’s walking speed relative to the steps, in meters per second?",
+   "choices.A": "0.6",
+   "choices.B": "0.8",
+   "choices.C": "1.4",
+   "choices.D": "2.0",
+   "key": "C",
+   "explanation": "Let \\(w\\) be the engineer’s walking speed relative to the steps and \\(s\\) be the speed of the steps, both in meters per second.\n\nIn the direction of the steps, the speeds add: \\(w + s = \\frac{36}{18} = 2\\). In the opposite direction, they subtract: \\(w - s = \\frac{36}{45} = 0.8\\).\n\nAdding the equations gives \\(2w = 2.8\\), so \\(w = 1.4\\).\n\nChoice A is the speed of the steps, \\(s = 0.6\\). Choices B and D are the engineer’s total speeds in the two directions.\n\n**Answer:** C"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "The scan lacks the question text and most of the choices, so a new question was written for this slot with the planned skill and difficulty; key C was chosen because the source has no key.",
+  "check": "w + s = 2 and w − s = 0.8 give w = 1.4 and s = 0.6; 36/(1.4 + 0.6) = 18 and 36/(1.4 − 0.6) = 45. Only C works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-21",
+  "kinds": [
+   "redrawn"
+  ],
+  "changes": {
+   "stem": "![Right triangle representing a ramp: the hypotenuse is labeled length of the ramp, the vertical leg is labeled height of the ramp, the horizontal leg is labeled x, and the angle between the hypotenuse and the horizontal leg is labeled θ. Note: Figure not drawn to scale.](new:fig1)\n\nAccording to a US law, ramps for use by the general public must form an angle with level ground such that \\(\\tan \\theta \\le \\frac{1}{12}\\). If the ramp in the figure conforms to this law and has a height of 29.1 inches, what is the least possible value of \\(x\\), in inches?"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Right triangle representing a ramp: the hypotenuse is labeled length of the ramp, the vertical leg is labeled height of the ramp, the horizontal leg is labeled x, and the angle between the hypotenuse and the horizontal leg is labeled θ. Note: Figure not drawn to scale.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" width=\"560\" height=\"240\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"240\" fill=\"#ffffff\"/><path d=\"M30 150 L450 150 L450 55 Z\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\" stroke-linejoin=\"miter\"/><path d=\"M434 150 L434 134 L450 134\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"miter\"/><text x=\"232\" y=\"45\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">length of</text><text x=\"232\" y=\"66\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">the ramp</text><text x=\"462\" y=\"85\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#111\">height</text><text x=\"462\" y=\"107\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#111\">of the</text><text x=\"462\" y=\"129\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"start\" fill=\"#111\">ramp</text><text x=\"150\" y=\"144\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">θ</text><text x=\"240\" y=\"176\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">x</text><text x=\"280\" y=\"220\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">Note: Figure not drawn to scale.</text></svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the ramp triangle as a clean figure; the text is unchanged.",
+  "check": "tan θ = 29.1/x ≤ 1/12 gives x ≥ 349.2, so the least value is 349.2.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-22",
+  "kinds": [
+   "redrawn"
+  ],
+  "changes": {
+   "stem": "![Graph of an increasing exponential curve in the xy-plane, with x from −4 to 4 and y from −6 to 10. The curve levels off near y = −4 on the left and passes through marked points at (0, −3) and (1, 1).](new:fig1)\n\nThe equation of the graph shown is \\(y = a^x + b\\), where \\(a\\) and \\(b\\) are constants. What is the value of \\(a - b\\)?"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of an increasing exponential curve in the xy-plane, with x from −4 to 4 and y from −6 to 10. The curve levels off near y = −4 on the left and passes through marked points at (0, −3) and (1, 1).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 460\" width=\"460\" height=\"460\">\n<rect x=\"0\" y=\"0\" width=\"460\" height=\"460\" fill=\"#ffffff\"/>\n<line x1=\"34.0\" y1=\"426.0\" x2=\"34.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"83.0\" y1=\"426.0\" x2=\"83.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"132.0\" y1=\"426.0\" x2=\"132.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"181.0\" y1=\"426.0\" x2=\"181.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"230.0\" y1=\"426.0\" x2=\"230.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"279.0\" y1=\"426.0\" x2=\"279.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"328.0\" y1=\"426.0\" x2=\"328.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"377.0\" y1=\"426.0\" x2=\"377.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"426.0\" y1=\"426.0\" x2=\"426.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"426.0\" x2=\"426.0\" y2=\"426.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"401.25\" x2=\"426.0\" y2=\"401.25\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"376.5\" x2=\"426.0\" y2=\"376.5\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"351.75\" x2=\"426.0\" y2=\"351.75\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"327.0\" x2=\"426.0\" y2=\"327.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"302.25\" x2=\"426.0\" y2=\"302.25\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"277.5\" x2=\"426.0\" y2=\"277.5\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"252.75\" x2=\"426.0\" y2=\"252.75\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"228.0\" x2=\"426.0\" y2=\"228.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"203.25\" x2=\"426.0\" y2=\"203.25\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"178.5\" x2=\"426.0\" y2=\"178.5\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"153.75\" x2=\"426.0\" y2=\"153.75\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"129.0\" x2=\"426.0\" y2=\"129.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"104.25\" x2=\"426.0\" y2=\"104.25\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"79.5\" x2=\"426.0\" y2=\"79.5\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"54.75\" x2=\"426.0\" y2=\"54.75\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"30.0\" x2=\"426.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"22.0\" y1=\"277.5\" x2=\"438.0\" y2=\"277.5\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<line x1=\"230.0\" y1=\"438.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<path d=\"M443.0 277.5 L434.0 273.0 L434.0 282.0 Z\" fill=\"#111\"/>\n<path d=\"M230.0 13.0 L225.5 22.0 L234.5 22.0 Z\" fill=\"#111\"/>\n<text x=\"450.0\" y=\"282.5\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">x</text>\n<text x=\"244.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">y</text>\n<line x1=\"34.0\" y1=\"274.5\" x2=\"34.0\" y2=\"281.5\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"34.0\" y=\"296.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−4</text>\n<text x=\"34.0\" y=\"296.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">−4</text>\n<line x1=\"132.0\" y1=\"274.5\" x2=\"132.0\" y2=\"281.5\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"132.0\" y=\"296.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−2</text>\n<text x=\"132.0\" y=\"296.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">−2</text>\n<line x1=\"328.0\" y1=\"274.5\" x2=\"328.0\" y2=\"281.5\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"328.0\" y=\"296.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">2</text>\n<text x=\"328.0\" y=\"296.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">2</text>\n<line x1=\"426.0\" y1=\"274.5\" x2=\"426.0\" y2=\"281.5\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"426.0\" y=\"296.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">4</text>\n<text x=\"426.0\" y=\"296.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">4</text>\n<line x1=\"226.0\" y1=\"426.0\" x2=\"233.0\" y2=\"426.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"222.0\" y=\"431.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−6</text>\n<text x=\"222.0\" y=\"431.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">−6</text>\n<line x1=\"226.0\" y1=\"376.5\" x2=\"233.0\" y2=\"376.5\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"222.0\" y=\"381.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−4</text>\n<text x=\"222.0\" y=\"381.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">−4</text>\n<line x1=\"226.0\" y1=\"327.0\" x2=\"233.0\" y2=\"327.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"222.0\" y=\"332.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">−2</text>\n<text x=\"222.0\" y=\"332.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">−2</text>\n<line x1=\"226.0\" y1=\"228.0\" x2=\"233.0\" y2=\"228.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"222.0\" y=\"233.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">2</text>\n<text x=\"222.0\" y=\"233.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">2</text>\n<line x1=\"226.0\" y1=\"178.5\" x2=\"233.0\" y2=\"178.5\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"222.0\" y=\"183.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">4</text>\n<text x=\"222.0\" y=\"183.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">4</text>\n<line x1=\"226.0\" y1=\"129.0\" x2=\"233.0\" y2=\"129.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"222.0\" y=\"134.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">6</text>\n<text x=\"222.0\" y=\"134.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">6</text>\n<line x1=\"226.0\" y1=\"79.5\" x2=\"233.0\" y2=\"79.5\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"222.0\" y=\"84.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">8</text>\n<text x=\"222.0\" y=\"84.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">8</text>\n<line x1=\"226.0\" y1=\"30.0\" x2=\"233.0\" y2=\"30.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"222.0\" y=\"35.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">10</text>\n<text x=\"222.0\" y=\"35.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">10</text>\n<text x=\"223.0\" y=\"294.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">O</text>\n<text x=\"223.0\" y=\"294.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">O</text>\n<path d=\"M34.0 376.46 L34.69 376.46 L35.38 376.46 L36.07 376.46 L36.76 376.46 L37.45 376.46 L38.15 376.45 L38.84 376.45 L39.53 376.45 L40.22 376.45 L40.91 376.45 L41.6 376.45 L42.29 376.45 L42.98 376.45 L43.67 376.45 L44.36 376.44 L45.05 376.44 L45.74 376.44 L46.44 376.44 L47.13 376.44 L47.82 376.44 L48.51 376.44 L49.2 376.43 L49.89 376.43 L50.58 376.43 L51.27 376.43 L51.96 376.43 L52.65 376.43 L53.34 376.43 L54.04 376.42 L54.73 376.42 L55.42 376.42 L56.11 376.42 L56.8 376.42 L57.49 376.41 L58.18 376.41 L58.87 376.41 L59.56 376.41 L60.25 376.41 L60.94 376.4 L61.63 376.4 L62.33 376.4 L63.02 376.4 L63.71 376.39 L64.4 376.39 L65.09 376.39 L65.78 376.39 L66.47 376.38 L67.16 376.38 L67.85 376.38 L68.54 376.38 L69.23 376.37 L69.93 376.37 L70.62 376.37 L71.31 376.37 L72.0 376.36 L72.69 376.36 L73.38 376.36 L74.07 376.35 L74.76 376.35 L75.45 376.35 L76.14 376.34 L76.83 376.34 L77.52 376.33 L78.22 376.33 L78.91 376.33 L79.6 376.32 L80.29 376.32 L80.98 376.31 L81.67 376.31 L82.36 376.31 L83.05 376.3 L83.74 376.3 L84.43 376.29 L85.12 376.29 L85.82 376.28 L86.51 376.28 L87.2 376.27 L87.89 376.27 L88.58 376.26 L89.27 376.26 L89.96 376.25 L90.65 376.25 L91.34 376.24 L92.03 376.23 L92.72 376.23 L93.41 376.22 L94.11 376.21 L94.8 376.21 L95.49 376.2 L96.18 376.19 L96.87 376.19 L97.56 376.18 L98.25 376.17 L98.94 376.17 L99.63 376.16 L100.32 376.15 L101.01 376.14 L101.71 376.13 L102.4 376.13 L103.09 376.12 L103.78 376.11 L104.47 376.1 L105.16 376.09 L105.85 376.08 L106.54 376.07 L107.23 376.06 L107.92 376.05 L108.61 376.04 L109.3 376.03 L110.0 376.02 L110.69 376.01 L111.38 376.0 L112.07 375.99 L112.76 375.97 L113.45 375.96 L114.14 375.95 L114.83 375.94 L115.52 375.92 L116.21 375.91 L116.9 375.9 L117.6 375.88 L118.29 375.87 L118.98 375.85 L119.67 375.84 L120.36 375.82 L121.05 375.81 L121.74 375.79 L122.43 375.78 L123.12 375.76 L123.81 375.74 L124.5 375.73 L125.19 375.71 L125.89 375.69 L126.58 375.67 L127.27 375.65 L127.96 375.63 L128.65 375.61 L129.34 375.59 L130.03 375.57 L130.72 375.55 L131.41 375.53 L132.1 375.51 L132.79 375.48 L133.48 375.46 L134.18 375.44 L134.87 375.41 L135.56 375.39 L136.25 375.36 L136.94 375.34 L137.63 375.31 L138.32 375.28 L139.01 375.25 L139.7 375.22 L140.39 375.2 L141.08 375.17 L141.78 375.14 L142.47 375.1 L143.16 375.07 L143.85 375.04 L144.54 375.01 L145.23 374.97 L145.92 374.94 L146.61 374.9 L147.3 374.86 L147.99 374.83 L148.68 374.79 L149.37 374.75 L150.07 374.71 L150.76 374.67 L151.45 374.62 L152.14 374.58 L152.83 374.54 L153.52 374.49 L154.21 374.45 L154.9 374.4 L155.59 374.35 L156.28 374.3 L156.97 374.25 L157.67 374.2 L158.36 374.15 L159.05 374.09 L159.74 374.04 L160.43 373.98 L161.12 373.92 L161.81 373.86 L162.5 373.8 L163.19 373.74 L163.88 373.68 L164.57 373.61 L165.26 373.55 L165.96 373.48 L166.65 373.41 L167.34 373.34 L168.03 373.27 L168.72 373.19 L169.41 373.12 L170.1 373.04 L170.79 372.96 L171.48 372.88 L172.17 372.8 L172.86 372.71 L173.56 372.62 L174.25 372.53 L174.94 372.44 L175.63 372.35 L176.32 372.26 L177.01 372.16 L177.7 372.06 L178.39 371.96 L179.08 371.85 L179.77 371.75 L180.46 371.64 L181.15 371.52 L181.85 371.41 L182.54 371.29 L183.23 371.17 L183.92 371.05 L184.61 370.93 L185.3 370.8 L185.99 370.67 L186.68 370.53 L187.37 370.4 L188.06 370.26 L188.75 370.11 L189.45 369.97 L190.14 369.82 L190.83 369.66 L191.52 369.51 L192.21 369.35 L192.9 369.18 L193.59 369.01 L194.28 368.84 L194.97 368.67 L195.66 368.49 L196.35 368.3 L197.04 368.12 L197.74 367.92 L198.43 367.73 L199.12 367.52 L199.81 367.32 L200.5 367.11 L201.19 366.89 L201.88 366.67 L202.57 366.45 L203.26 366.22 L203.95 365.98 L204.64 365.74 L205.34 365.49 L206.03 365.24 L206.72 364.98 L207.41 364.72 L208.1 364.45 L208.79 364.17 L209.48 363.89 L210.17 363.6 L210.86 363.3 L211.55 363.0 L212.24 362.69 L212.93 362.37 L213.63 362.05 L214.32 361.71 L215.01 361.37 L215.7 361.03 L216.39 360.67 L217.08 360.31 L217.77 359.94 L218.46 359.56 L219.15 359.17 L219.84 358.77 L220.53 358.36 L221.23 357.95 L221.92 357.52 L222.61 357.09 L223.3 356.64 L223.99 356.18 L224.68 355.72 L225.37 355.24 L226.06 354.75 L226.75 354.25 L227.44 353.74 L228.13 353.22 L228.82 352.69 L229.52 352.14 L230.21 351.58 L230.9 351.01 L231.59 350.42 L232.28 349.83 L232.97 349.21 L233.66 348.59 L234.35 347.95 L235.04 347.29 L235.73 346.62 L236.42 345.94 L237.12 345.23 L237.81 344.52 L238.5 343.78 L239.19 343.03 L239.88 342.26 L240.57 341.48 L241.26 340.67 L241.95 339.85 L242.64 339.01 L243.33 338.15 L244.02 337.27 L244.71 336.37 L245.41 335.45 L246.1 334.51 L246.79 333.54 L247.48 332.56 L248.17 331.55 L248.86 330.52 L249.55 329.46 L250.24 328.38 L250.93 327.28 L251.62 326.15 L252.31 324.99 L253.01 323.81 L253.7 322.6 L254.39 321.36 L255.08 320.1 L255.77 318.8 L256.46 317.48 L257.15 316.12 L257.84 314.74 L258.53 313.32 L259.22 311.87 L259.91 310.39 L260.6 308.87 L261.3 307.32 L261.99 305.73 L262.68 304.11 L263.37 302.44 L264.06 300.74 L264.75 299.01 L265.44 297.23 L266.13 295.41 L266.82 293.55 L267.51 291.64 L268.2 289.69 L268.9 287.7 L269.59 285.66 L270.28 283.58 L270.97 281.45 L271.66 279.27 L272.35 277.03 L273.04 274.75 L273.73 272.42 L274.42 270.03 L275.11 267.58 L275.8 265.08 L276.49 262.53 L277.19 259.91 L277.88 257.23 L278.57 254.5 L279.26 251.7 L279.95 248.83 L280.64 245.9 L281.33 242.9 L282.02 239.84 L282.71 236.7 L283.4 233.49 L284.09 230.21 L284.79 226.85 L285.48 223.42 L286.17 219.91 L286.86 216.31 L287.55 212.63 L288.24 208.87 L288.93 205.03 L289.62 201.09 L290.31 197.06 L291.0 192.95 L291.69 188.73 L292.38 184.42 L293.08 180.02 L293.77 175.51 L294.46 170.89 L295.15 166.17 L295.84 161.35 L296.53 156.41 L297.22 151.36 L297.91 146.19 L298.6 140.9 L299.29 135.5 L299.98 129.97 L300.68 124.31 L301.37 118.52 L302.06 112.6 L302.75 106.54 L303.44 100.34 L304.13 94.01 L304.82 87.52 L305.51 80.89 L306.2 74.11 L306.89 67.17 L307.58 60.07 L308.27 52.8 L308.97 45.37 L309.66 37.77 L310.35 30.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<circle cx=\"230.0\" cy=\"351.75\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"279.0\" cy=\"252.75\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n</svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the exponential graph as a clean figure; the text is unchanged.",
+  "check": "(0, −3) gives b = −4 and (1, 1) gives a = 5, so a − b = 9.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-03",
+  "kinds": [
+   "redrawn"
+  ],
+  "changes": {
+   "stem": "![Graph of a decreasing curve with Time (seconds) from 0 to 4 on the horizontal axis and Potential difference (volts) from 0 to 20 on the vertical axis. The curve starts at (0, 16) and falls toward 0, passing through about (1, 5.3), (2, 1.8), and (3, 0.6).](new:fig1)\n\nThe potential difference across a capacitor in an electric circuit is initially 16 volts and decreases with time, as shown in the graph. Which of the following is closest to the time, in seconds, from the initial measurement at which the potential difference across the capacitor is 15% of its initial value?"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of a decreasing curve with Time (seconds) from 0 to 4 on the horizontal axis and Potential difference (volts) from 0 to 20 on the vertical axis. The curve starts at (0, 16) and falls toward 0, passing through about (1, 5.3), (2, 1.8), and (3, 0.6).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 440\" width=\"480\" height=\"440\">\n<rect x=\"0\" y=\"0\" width=\"480\" height=\"440\" fill=\"#ffffff\"/>\n<line x1=\"78.0\" y1=\"378.0\" x2=\"78.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"121.81\" y1=\"378.0\" x2=\"121.81\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"165.62\" y1=\"378.0\" x2=\"165.62\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"209.43\" y1=\"378.0\" x2=\"209.43\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"253.24\" y1=\"378.0\" x2=\"253.24\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"297.05\" y1=\"378.0\" x2=\"297.05\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"340.86\" y1=\"378.0\" x2=\"340.86\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"384.67\" y1=\"378.0\" x2=\"384.67\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"428.48\" y1=\"378.0\" x2=\"428.48\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"378.0\" x2=\"446.0\" y2=\"378.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"344.86\" x2=\"446.0\" y2=\"344.86\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"311.71\" x2=\"446.0\" y2=\"311.71\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"278.57\" x2=\"446.0\" y2=\"278.57\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"245.43\" x2=\"446.0\" y2=\"245.43\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"212.29\" x2=\"446.0\" y2=\"212.29\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"179.14\" x2=\"446.0\" y2=\"179.14\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"146.0\" x2=\"446.0\" y2=\"146.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"112.86\" x2=\"446.0\" y2=\"112.86\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"79.71\" x2=\"446.0\" y2=\"79.71\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"46.57\" x2=\"446.0\" y2=\"46.57\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"78.0\" y1=\"378.0\" x2=\"446.0\" y2=\"378.0\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<line x1=\"78.0\" y1=\"378.0\" x2=\"78.0\" y2=\"30.0\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<line x1=\"78.0\" y1=\"375.0\" x2=\"78.0\" y2=\"382.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"78.0\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">0</text>\n<text x=\"78.0\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">0</text>\n<line x1=\"165.62\" y1=\"375.0\" x2=\"165.62\" y2=\"382.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"165.62\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">1</text>\n<text x=\"165.62\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">1</text>\n<line x1=\"253.24\" y1=\"375.0\" x2=\"253.24\" y2=\"382.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"253.24\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">2</text>\n<text x=\"253.24\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">2</text>\n<line x1=\"340.86\" y1=\"375.0\" x2=\"340.86\" y2=\"382.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"340.86\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">3</text>\n<text x=\"340.86\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">3</text>\n<line x1=\"428.48\" y1=\"375.0\" x2=\"428.48\" y2=\"382.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"428.48\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">4</text>\n<text x=\"428.48\" y=\"397.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">4</text>\n<line x1=\"74.0\" y1=\"378.0\" x2=\"81.0\" y2=\"378.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"383.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">0</text>\n<text x=\"70.0\" y=\"383.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">0</text>\n<line x1=\"74.0\" y1=\"344.86\" x2=\"81.0\" y2=\"344.86\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"349.86\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">2</text>\n<text x=\"70.0\" y=\"349.86\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">2</text>\n<line x1=\"74.0\" y1=\"311.71\" x2=\"81.0\" y2=\"311.71\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"316.71\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">4</text>\n<text x=\"70.0\" y=\"316.71\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">4</text>\n<line x1=\"74.0\" y1=\"278.57\" x2=\"81.0\" y2=\"278.57\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"283.57\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">6</text>\n<text x=\"70.0\" y=\"283.57\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">6</text>\n<line x1=\"74.0\" y1=\"245.43\" x2=\"81.0\" y2=\"245.43\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"250.43\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">8</text>\n<text x=\"70.0\" y=\"250.43\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">8</text>\n<line x1=\"74.0\" y1=\"212.29\" x2=\"81.0\" y2=\"212.29\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"217.29\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">10</text>\n<text x=\"70.0\" y=\"217.29\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">10</text>\n<line x1=\"74.0\" y1=\"179.14\" x2=\"81.0\" y2=\"179.14\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"184.14\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">12</text>\n<text x=\"70.0\" y=\"184.14\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">12</text>\n<line x1=\"74.0\" y1=\"146.0\" x2=\"81.0\" y2=\"146.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"151.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">14</text>\n<text x=\"70.0\" y=\"151.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">14</text>\n<line x1=\"74.0\" y1=\"112.86\" x2=\"81.0\" y2=\"112.86\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"117.86\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">16</text>\n<text x=\"70.0\" y=\"117.86\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">16</text>\n<line x1=\"74.0\" y1=\"79.71\" x2=\"81.0\" y2=\"79.71\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"84.71\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">18</text>\n<text x=\"70.0\" y=\"84.71\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">18</text>\n<line x1=\"74.0\" y1=\"46.57\" x2=\"81.0\" y2=\"46.57\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"70.0\" y=\"51.57\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">20</text>\n<text x=\"70.0\" y=\"51.57\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">20</text>\n<text x=\"262.0\" y=\"426\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Time (seconds)</text>\n<text x=\"18\" y=\"204.0\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 18 204.0)\">Potential difference (volts)</text>\n<path d=\"M78.0 112.86 L78.92 115.93 L79.84 118.96 L80.76 121.96 L81.68 124.93 L82.6 127.86 L83.52 130.76 L84.44 133.62 L85.36 136.45 L86.28 139.25 L87.2 142.01 L88.12 144.75 L89.04 147.45 L89.96 150.12 L90.88 152.76 L91.8 155.36 L92.72 157.94 L93.64 160.49 L94.56 163.01 L95.48 165.5 L96.4 167.96 L97.32 170.39 L98.24 172.8 L99.16 175.18 L100.08 177.52 L101.0 179.85 L101.92 182.14 L102.84 184.41 L103.76 186.65 L104.68 188.87 L105.6 191.06 L106.52 193.22 L107.44 195.36 L108.36 197.48 L109.28 199.57 L110.2 201.64 L111.12 203.68 L112.04 205.7 L112.96 207.69 L113.88 209.66 L114.8 211.61 L115.72 213.54 L116.64 215.45 L117.56 217.33 L118.48 219.19 L119.4 221.03 L120.32 222.85 L121.24 224.64 L122.16 226.42 L123.08 228.17 L124.0 229.91 L124.92 231.63 L125.84 233.32 L126.76 235.0 L127.68 236.65 L128.6 238.29 L129.52 239.91 L130.44 241.51 L131.36 243.09 L132.28 244.65 L133.2 246.19 L134.12 247.72 L135.04 249.23 L135.96 250.72 L136.88 252.19 L137.8 253.65 L138.72 255.09 L139.64 256.52 L140.56 257.92 L141.48 259.31 L142.4 260.69 L143.32 262.05 L144.24 263.39 L145.16 264.72 L146.08 266.03 L147.0 267.33 L147.92 268.61 L148.84 269.87 L149.76 271.13 L150.68 272.36 L151.6 273.59 L152.52 274.8 L153.44 275.99 L154.36 277.17 L155.28 278.34 L156.2 279.5 L157.12 280.64 L158.04 281.76 L158.96 282.88 L159.88 283.98 L160.8 285.07 L161.72 286.14 L162.64 287.21 L163.56 288.26 L164.48 289.3 L165.4 290.33 L166.32 291.34 L167.24 292.35 L168.16 293.34 L169.08 294.32 L170.0 295.29 L170.92 296.25 L171.84 297.19 L172.76 298.13 L173.68 299.05 L174.6 299.97 L175.52 300.87 L176.44 301.76 L177.36 302.65 L178.28 303.52 L179.2 304.38 L180.12 305.24 L181.04 306.08 L181.96 306.91 L182.88 307.73 L183.8 308.55 L184.72 309.35 L185.64 310.15 L186.56 310.93 L187.48 311.71 L188.4 312.48 L189.32 313.24 L190.24 313.99 L191.16 314.73 L192.08 315.46 L193.0 316.19 L193.92 316.9 L194.84 317.61 L195.76 318.31 L196.68 319.0 L197.6 319.68 L198.52 320.36 L199.44 321.03 L200.36 321.69 L201.28 322.34 L202.2 322.98 L203.12 323.62 L204.04 324.25 L204.96 324.87 L205.88 325.49 L206.8 326.1 L207.72 326.7 L208.64 327.29 L209.56 327.88 L210.48 328.46 L211.4 329.03 L212.32 329.6 L213.24 330.16 L214.16 330.71 L215.08 331.26 L216.0 331.8 L216.92 332.34 L217.84 332.87 L218.76 333.39 L219.68 333.91 L220.6 334.42 L221.52 334.92 L222.44 335.42 L223.36 335.91 L224.28 336.4 L225.2 336.88 L226.12 337.36 L227.04 337.83 L227.96 338.29 L228.88 338.75 L229.8 339.21 L230.72 339.66 L231.64 340.1 L232.56 340.54 L233.48 340.98 L234.4 341.4 L235.32 341.83 L236.24 342.25 L237.16 342.66 L238.08 343.07 L239.0 343.47 L239.92 343.87 L240.84 344.27 L241.76 344.66 L242.68 345.05 L243.6 345.43 L244.52 345.81 L245.44 346.18 L246.36 346.55 L247.28 346.91 L248.2 347.27 L249.12 347.63 L250.04 347.98 L250.96 348.33 L251.88 348.67 L252.8 349.01 L253.72 349.35 L254.64 349.68 L255.56 350.01 L256.48 350.33 L257.4 350.65 L258.32 350.97 L259.24 351.28 L260.16 351.59 L261.08 351.9 L262.0 352.2 L262.92 352.5 L263.84 352.79 L264.76 353.08 L265.68 353.37 L266.6 353.66 L267.52 353.94 L268.44 354.22 L269.36 354.49 L270.28 354.77 L271.2 355.03 L272.12 355.3 L273.04 355.56 L273.96 355.82 L274.88 356.08 L275.8 356.33 L276.72 356.59 L277.64 356.83 L278.56 357.08 L279.48 357.32 L280.4 357.56 L281.32 357.8 L282.24 358.03 L283.16 358.26 L284.08 358.49 L285.0 358.72 L285.92 358.94 L286.84 359.16 L287.76 359.38 L288.68 359.59 L289.6 359.81 L290.52 360.02 L291.44 360.23 L292.36 360.43 L293.28 360.64 L294.2 360.84 L295.12 361.04 L296.04 361.23 L296.96 361.43 L297.88 361.62 L298.8 361.81 L299.72 362.0 L300.64 362.18 L301.56 362.36 L302.48 362.55 L303.4 362.72 L304.32 362.9 L305.24 363.08 L306.16 363.25 L307.08 363.42 L308.0 363.59 L308.92 363.76 L309.84 363.92 L310.76 364.08 L311.68 364.24 L312.6 364.4 L313.52 364.56 L314.44 364.72 L315.36 364.87 L316.28 365.02 L317.2 365.17 L318.12 365.32 L319.04 365.47 L319.96 365.61 L320.88 365.76 L321.8 365.9 L322.72 366.04 L323.64 366.18 L324.56 366.31 L325.48 366.45 L326.4 366.58 L327.32 366.72 L328.24 366.85 L329.16 366.98 L330.08 367.1 L331.0 367.23 L331.92 367.35 L332.84 367.48 L333.76 367.6 L334.68 367.72 L335.6 367.84 L336.52 367.96 L337.44 368.07 L338.36 368.19 L339.28 368.3 L340.2 368.41 L341.12 368.52 L342.04 368.63 L342.96 368.74 L343.88 368.85 L344.8 368.96 L345.72 369.06 L346.64 369.16 L347.56 369.27 L348.48 369.37 L349.4 369.47 L350.32 369.57 L351.24 369.66 L352.16 369.76 L353.08 369.86 L354.0 369.95 L354.92 370.04 L355.84 370.14 L356.76 370.23 L357.68 370.32 L358.6 370.41 L359.52 370.49 L360.44 370.58 L361.36 370.67 L362.28 370.75 L363.2 370.84 L364.12 370.92 L365.04 371.0 L365.96 371.08 L366.88 371.16 L367.8 371.24 L368.72 371.32 L369.64 371.4 L370.56 371.47 L371.48 371.55 L372.4 371.62 L373.32 371.7 L374.24 371.77 L375.16 371.84 L376.08 371.91 L377.0 371.98 L377.92 372.05 L378.84 372.12 L379.76 372.19 L380.68 372.26 L381.6 372.32 L382.52 372.39 L383.44 372.46 L384.36 372.52 L385.28 372.58 L386.2 372.65 L387.12 372.71 L388.04 372.77 L388.96 372.83 L389.88 372.89 L390.8 372.95 L391.72 373.01 L392.64 373.07 L393.56 373.12 L394.48 373.18 L395.4 373.23 L396.32 373.29 L397.24 373.34 L398.16 373.4 L399.08 373.45 L400.0 373.5 L400.92 373.56 L401.84 373.61 L402.76 373.66 L403.68 373.71 L404.6 373.76 L405.52 373.81 L406.44 373.86 L407.36 373.9 L408.28 373.95 L409.2 374.0 L410.12 374.04 L411.04 374.09 L411.96 374.14 L412.88 374.18 L413.8 374.23 L414.72 374.27 L415.64 374.31 L416.56 374.35 L417.48 374.4 L418.4 374.44 L419.32 374.48 L420.24 374.52 L421.16 374.56 L422.08 374.6 L423.0 374.64 L423.92 374.68 L424.84 374.72 L425.76 374.76 L426.68 374.79 L427.6 374.83 L428.52 374.87 L429.44 374.9 L430.36 374.94 L431.28 374.97 L432.2 375.01 L433.12 375.04 L434.04 375.08 L434.96 375.11 L435.88 375.15 L436.8 375.18 L437.72 375.21 L438.64 375.24 L439.56 375.28 L440.48 375.31 L441.4 375.34 L442.32 375.37 L443.24 375.4 L444.16 375.43 L445.08 375.46 L446.0 375.49\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n</svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the graph as a clean figure; the text is unchanged.",
+  "check": "15% of 16 is 2.4 volts, which the curve reaches between 1.5 and 2 seconds; only 1.71 lies there, so C.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-04",
+  "kinds": [
+   "redrawn"
+  ],
+  "changes": {
+   "stem": "![Scatterplot in the xy-plane, with x from 0 to 50 and y from 0 to 60, showing 12 data points with a decreasing trend and a line of best fit drawn from about (9, 47) to (40, 20).](new:fig1)\n\nThe scatterplot shows the relationship between two variables, \\(x\\) and \\(y\\), for data set A. A line of best fit for the data is also shown. Data set B is created by subtracting 9 units from the value of \\(y\\) for each data point from data set A. Which of the following is closest to the \\(y\\)-coordinate of the \\(y\\)-intercept of the line of best fit for data set B?"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "scatterplot",
+    "alt": "Scatterplot in the xy-plane, with x from 0 to 50 and y from 0 to 60, showing 12 data points with a decreasing trend and a line of best fit drawn from about (9, 47) to (40, 20).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\">\n<rect x=\"0\" y=\"0\" width=\"440\" height=\"440\" fill=\"#ffffff\"/>\n<line x1=\"34.0\" y1=\"406.0\" x2=\"34.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"71.2\" y1=\"406.0\" x2=\"71.2\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"108.4\" y1=\"406.0\" x2=\"108.4\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"145.6\" y1=\"406.0\" x2=\"145.6\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"182.8\" y1=\"406.0\" x2=\"182.8\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"220.0\" y1=\"406.0\" x2=\"220.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"257.2\" y1=\"406.0\" x2=\"257.2\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"294.4\" y1=\"406.0\" x2=\"294.4\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"331.6\" y1=\"406.0\" x2=\"331.6\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"368.8\" y1=\"406.0\" x2=\"368.8\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"406.0\" y1=\"406.0\" x2=\"406.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"406.0\" x2=\"406.0\" y2=\"406.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"374.67\" x2=\"406.0\" y2=\"374.67\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"343.33\" x2=\"406.0\" y2=\"343.33\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"312.0\" x2=\"406.0\" y2=\"312.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"280.67\" x2=\"406.0\" y2=\"280.67\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"249.33\" x2=\"406.0\" y2=\"249.33\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"218.0\" x2=\"406.0\" y2=\"218.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"186.67\" x2=\"406.0\" y2=\"186.67\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"155.33\" x2=\"406.0\" y2=\"155.33\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"124.0\" x2=\"406.0\" y2=\"124.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"92.67\" x2=\"406.0\" y2=\"92.67\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"61.33\" x2=\"406.0\" y2=\"61.33\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"30.0\" x2=\"406.0\" y2=\"30.0\" stroke=\"#bbbbbb\" stroke-width=\"1\"/>\n<line x1=\"34.0\" y1=\"406.0\" x2=\"418.0\" y2=\"406.0\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<line x1=\"34.0\" y1=\"406.0\" x2=\"34.0\" y2=\"18.0\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<path d=\"M423.0 406.0 L414.0 401.5 L414.0 410.5 Z\" fill=\"#111\"/>\n<path d=\"M34.0 13.0 L29.5 22.0 L38.5 22.0 Z\" fill=\"#111\"/>\n<text x=\"430.0\" y=\"411.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">x</text>\n<text x=\"48.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">y</text>\n<line x1=\"145.6\" y1=\"403.0\" x2=\"145.6\" y2=\"410.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"145.6\" y=\"425.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">15</text>\n<text x=\"145.6\" y=\"425.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">15</text>\n<line x1=\"257.2\" y1=\"403.0\" x2=\"257.2\" y2=\"410.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"257.2\" y=\"425.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">30</text>\n<text x=\"257.2\" y=\"425.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">30</text>\n<line x1=\"368.8\" y1=\"403.0\" x2=\"368.8\" y2=\"410.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"368.8\" y=\"425.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">45</text>\n<text x=\"368.8\" y=\"425.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">45</text>\n<line x1=\"30.0\" y1=\"312.0\" x2=\"37.0\" y2=\"312.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"317.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">15</text>\n<text x=\"26.0\" y=\"317.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">15</text>\n<line x1=\"30.0\" y1=\"218.0\" x2=\"37.0\" y2=\"218.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"223.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">30</text>\n<text x=\"26.0\" y=\"223.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">30</text>\n<line x1=\"30.0\" y1=\"124.0\" x2=\"37.0\" y2=\"124.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"129.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">45</text>\n<text x=\"26.0\" y=\"129.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">45</text>\n<line x1=\"30.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#111\" stroke-width=\"1.5\"/>\n<text x=\"26.0\" y=\"35.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">60</text>\n<text x=\"26.0\" y=\"35.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">60</text>\n<text x=\"27.0\" y=\"423.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#ffffff\" stroke=\"#ffffff\" stroke-width=\"4\">O</text>\n<text x=\"27.0\" y=\"423.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">O</text>\n<path d=\"M100.96 112.93 L331.6 281.36\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n<circle cx=\"115.84\" cy=\"124.0\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"130.72\" cy=\"121.49\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"138.16\" cy=\"132.15\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"153.04\" cy=\"152.83\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"149.32\" cy=\"161.6\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"197.68\" cy=\"199.2\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"227.44\" cy=\"212.36\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"257.2\" cy=\"213.61\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"272.08\" cy=\"253.72\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"286.96\" cy=\"249.33\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"301.84\" cy=\"222.39\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n<circle cx=\"316.72\" cy=\"277.53\" r=\"4.5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.8\"/>\n</svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the scatterplot and its line of best fit as a clean figure; the text is unchanged.",
+  "check": "The line has a y-intercept of about 54.6; moving it down 9 gives about 45.6, so only A is close.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-07",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change: the text matches the scan and the key is right.",
+  "check": "s(58) = 128(0.5)^2 = 32 is the mass that remains after 58 years, so only A; the decrease is 96 grams, so B is false.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-11",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "A carver made a wooden figurehead for the bow of a ship. The carver spent \\(\\frac{1}{3}\\) of the total working time shaping the wood, \\(\\frac{1}{4}\\) of the total working time sanding it, and the remaining 35 hours painting it. What was the total working time, in hours?",
+   "choices.A": "49",
+   "choices.B": "60",
+   "choices.C": "70",
+   "choices.D": "84",
+   "explanation": "Let \\(t\\) be the total working time, in hours. Then \\(\\frac{1}{3}t + \\frac{1}{4}t + 35 = t\\).\n\nShaping and sanding together took \\(\\frac{7}{12}t\\), so \\(35 = \\frac{5}{12}t\\) and \\(t = 35 \\cdot \\frac{12}{5} = 84\\).\n\nChoice A is the time spent on shaping and sanding only. Choice B treats 35 hours as \\(\\frac{7}{12}\\) of the total. Choice C takes \\(\\frac{1}{4}\\) of the time left after shaping instead of \\(\\frac{1}{4}\\) of the total.\n\n**Answer:** D"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY31/math-m1-19.",
+  "check": "84/3 + 84/4 + 35 = 28 + 21 + 35 = 84; for 49, 60 and 70 the remaining 5/12 is not 35. Only D works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-12",
+  "kinds": [],
+  "changes": {},
+  "figures": [],
+  "needs_person": null,
+  "note": "No change: the text matches the scan and the key is right.",
+  "check": "The total is 40/0.25 = 160 and 35% of 160 is 56, so only D.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-16",
+  "kinds": [
+   "redrawn",
+   "corrected"
+  ],
+  "changes": {
+   "stem": "![Shaded rectangle labeled pool inside a larger rectangle. The region between the rectangles is labeled concrete path, and its width is marked x ft at the top and at the left side. Note: Figure not drawn to scale.](new:fig1)\n\nThe figure shows a rectangular pool surrounded by a concrete path that is \\(x\\) feet (ft) wide on all sides. The pool is 21 ft long and 13 ft wide. The area of the concrete path is \\(240\\text{ ft}^2\\). What is the value of \\(x\\)?"
+  },
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Shaded rectangle labeled pool inside a larger rectangle. The region between the rectangles is labeled concrete path, and its width is marked x ft at the top and at the left side. Note: Figure not drawn to scale.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 390\" width=\"460\" height=\"390\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"390\" fill=\"#ffffff\"/><path d=\"M30 20 H430 V330 H30 Z\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\" stroke-linejoin=\"miter\"/><path d=\"M80 70 H380 V280 H80 Z\" fill=\"#bdbdbd\" stroke=\"#111\" stroke-width=\"2.2\" stroke-linejoin=\"miter\"/><text x=\"230\" y=\"181\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">pool</text><text x=\"210\" y=\"51\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">concrete path</text><path d=\"M335 22 V68\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"miter\"/><path d=\"M335 21 L331 30 L339 30 Z\" fill=\"#111\"/><path d=\"M335 69 L339 60 L331 60 Z\" fill=\"#111\"/><text x=\"343\" y=\"51\" font-family=\"sans-serif\" font-size=\"17\" fill=\"#111\"><tspan font-style=\"italic\">x</tspan> ft</text><path d=\"M32 188 H78\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"miter\"/><path d=\"M31 188 L40 184 L40 192 Z\" fill=\"#111\"/><path d=\"M79 188 L70 192 L70 184 Z\" fill=\"#111\"/><text x=\"55\" y=\"176\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\"><tspan font-style=\"italic\">x</tspan> ft</text><text x=\"230\" y=\"370\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">Note: Figure not drawn to scale.</text></svg>"
+   }
+  ],
+  "needs_person": null,
+  "note": "Redrew the pool figure and removed the second \"Note: Figure not drawn to scale.\" from the text, since the figure already carries it.",
+  "check": "(21 + 2x)(13 + 2x) − 273 = 240 gives (x + 20)(x − 3) = 0, so x = 3; only A works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-18",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "To stop a peat fire from spreading, a fire crew uses two pumps to fill an empty trench with water. The first pump adds 35 liters of water per minute. The second pump, which adds 60 liters of water per minute, is turned on 12 minutes after the first pump. From the moment the first pump is turned on, 8 liters of water per minute soak into the ground. Both pumps then run without stopping. If the trench must hold at least 5,400 liters of water, what is the least whole number of minutes after the first pump is turned on at which the trench holds enough water?",
+   "accepted": [
+    "71"
+   ],
+   "explanation": "Let \\(t\\) be the number of minutes after the first pump is turned on, where \\(t \\ge 12\\). The first pump has added \\(35t\\) liters, the second pump has added \\(60(t - 12)\\) liters, and \\(8t\\) liters have soaked into the ground.\n\nThe trench holds enough water when \\(35t + 60(t - 12) - 8t \\ge 5{,}400\\).\n\nThis simplifies to \\(87t - 720 \\ge 5{,}400\\), so \\(87t \\ge 6{,}120\\) and \\(t \\ge 70.34\\ldots\\)\n\nThe least whole number of minutes is 71.\n\n**Answer:** 71"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: duplicated DAY71/math-m2-14.",
+  "check": "At 70 minutes the trench holds 87(70) − 720 = 5,370 liters, and at 71 minutes 5,457 liters, so the answer is 71.",
+  "confidence": "high"
+ }
+]
