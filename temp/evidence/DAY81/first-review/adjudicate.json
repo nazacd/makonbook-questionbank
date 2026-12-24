@@ -1,0 +1,129 @@
+[
+ {
+  "qid": "english-m1-03",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "1) \"The human body has three types of muscle tissue\" is a complete independent clause, and \"smooth, cardiac, and skeletal\" is the list naming those three types. 2) A list placed after a complete clause to specify it must be set off by punctuation such as a colon. 3) Key C gives \"three types of muscle tissue smooth, cardiac, and skeletal,\" with nothing between the clause and the list, which is a punctuation error in every style guide. 4) A (\"tissue and smooth, cardiac, and skeletal\") joins the types to \"tissue\" as if they were additional items. 5) D leaves \"Smooth cardiac, and skeletal.\" as a fragment with no verb. 6) Only B, \"muscle tissue: smooth, cardiac, and skeletal,\" is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is C (\"tissue smooth,\"), but a colon is needed to introduce the list, so the answer is B (\"tissue: smooth,\")."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The words before the list, *The human body has three types of muscle tissue*, form a complete clause. The words after it name those three types.\n\nA colon is the right mark to introduce a list that explains a complete clause: *three types of muscle tissue: smooth, cardiac, and skeletal*.\n\n- A is wrong: *muscle tissue and smooth, cardiac, and skeletal* joins the types to *muscle tissue* as if they were extra items.\n- C is wrong: with no punctuation after *tissue*, the list runs into the clause.\n- D is wrong: the period leaves *Smooth cardiac, and skeletal* as a fragment with no verb.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "Key C runs the list into the complete clause with no punctuation; only B, with a colon, is correct."
+ },
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The transcription matches the image, and only B contrasts pleading for exiles from \"far-distant shores\" with suffering \"around your own doors.\""
+ },
+ {
+  "qid": "english-m1-13",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "No partner key is printed; The assertion to be completed is cut off and there is no key; B contradicts the graph, but A, C and D all fit the data, so C is only a likely guess (duplicate issues merged).",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The bank has no key for this question."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The passage is cut off after \"Due to the Chorotega region’s\", so the assertion to be completed is not shown."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "C",
+  "reason": "The assertion to be completed is cut off and there is no key; B contradicts the graph, but A, C and D all fit the data, so C is only a likely guess (duplicate issues merged). (Adjudicator verdict: unsolvable. A working answer letter was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "english-m1-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "The stem asks for \"the most logical transition\", but the choices differ only in apostrophes, so it should ask about the conventions of Standard English."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B is right because both nouns are plain plurals, but the stem wrongly asks about a transition and should be the Standard English conventions stem."
+ },
+ {
+  "qid": "english-m1-27",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1) The stated goal is to emphasize the location of the school. 2) In key C, the main clause is \"The architect ... was Edward Larrabee Barnes\": its subject is the architect and its point is his identity. \"In Deer Isle, Maine\" is only a phrase inside the modifier of \"architect,\" so C emphasizes the designer and fails the goal. 3) B and D never mention the location. 4) In A, the whole point of the sentence is where the school is: to see it, people \"will have to travel to Deer Isle, Maine.\" Only A meets the goal.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is C, which emphasizes the architect, but the stem asks to emphasize the location, which only A (\"will have to travel to Deer Isle, Maine\") does."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The goal is to emphasize where the school is.\n\nChoice A makes the place the point of the sentence: anyone who wants to see the school must travel to Deer Isle, Maine.\n\n- B is wrong: it never mentions the location.\n- C is wrong: it mentions Deer Isle only in passing; the sentence emphasizes who the architect was.\n- D is wrong: it never mentions the location.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "Key C states who the architect was and mentions the place only in passing; A is the only choice that emphasizes the location."
+ },
+ {
+  "qid": "math-m1-01",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The screenshot is cut off below choice C \"(0, -4)\", so choice D is not shown, and none of A, B or C is the correct point (0, -6)."
+   }
+  ],
+  "proposed_fix": {
+   "choices.D": "\\((0, -6)\\)"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The line crosses the y-axis at (0, -6), which is not A, B or C; choice D is cut off, and since the key is D it must be (0, -6) (duplicate issues merged)."
+ }
+]
