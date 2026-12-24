@@ -1,0 +1,423 @@
+[
+ {
+  "qid": "math-m2-01",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The graph of the linear function \\(f\\) in the xy-plane passes through the points \\((-3, 14)\\) and \\((5, -2)\\). If \\(a\\) is a constant, which expression is equivalent to \\(f(a + 1)\\)?",
+  "choices": {
+   "A": "\\(-2a + 6\\)",
+   "B": "\\(-2a + 8\\)",
+   "C": "\\(-2a + 9\\)",
+   "D": "\\(-2a + 10\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "topic": "linear function evaluated at a shifted input",
+  "rationale": "The slope is -2 and f(x) = -2x + 8, so f(a + 1) = -2(a + 1) + 8 = -2a + 6. B is f(a), C is f(a) + 1, and D adds 2 instead of subtracting it."
+ },
+ {
+  "qid": "math-m2-02",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(\\frac{3}{x - 2} + \\frac{5}{x + 6}\\), where \\(x > 2\\)?",
+  "choices": {
+   "A": "\\(\\frac{8}{2x + 4}\\)",
+   "B": "\\(\\frac{8x + 8}{(x - 2)(x + 6)}\\)",
+   "C": "\\(\\frac{8x + 4}{(x - 2)(x + 6)}\\)",
+   "D": "\\(\\frac{8x + 28}{(x - 2)(x + 6)}\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "topic": "sum of two rational expressions",
+  "rationale": "The numerator is 3(x + 6) + 5(x - 2) = 8x + 8. A adds numerators and denominators, C fails to distribute 3 and 5 to the constants, and D uses +10 in place of -10."
+ },
+ {
+  "qid": "math-m2-03",
+  "type": "mcq",
+  "passage": null,
+  "stem": "On a certain day, 40% of the visitors to a museum entered with a membership card. The other 450 visitors that day bought tickets. What was the total number of visitors to the museum that day?",
+  "choices": {
+   "A": "300",
+   "B": "630",
+   "C": "750",
+   "D": "1,125"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Percentages",
+  "difficulty": "medium",
+  "topic": "total museum visitors from ticket buyers",
+  "rationale": "Ticket buyers are 60% of the total, so the total is 450/0.6 = 750. A is the number of members, B is 450 increased by 40%, and D divides 450 by 0.4."
+ },
+ {
+  "qid": "math-m2-04",
+  "type": "mcq",
+  "passage": null,
+  "stem": "What are all the solutions to the equation \\(4|2x - 3| - 7 = 29\\)?",
+  "choices": {
+   "A": "\\(6\\) only",
+   "B": "\\(-3\\) and \\(6\\)",
+   "C": "\\(-6\\) and \\(3\\)",
+   "D": "\\(-6\\) and \\(6\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "topic": "solutions of an absolute value equation",
+  "rationale": "The equation gives |2x - 3| = 9, so 2x - 3 = 9 or 2x - 3 = -9, and x = 6 or x = -3. A drops the negative case, C reverses both signs, and D assumes that the solutions are opposites."
+ },
+ {
+  "qid": "math-m2-05",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A wool dyer combines a solution that is 4% dye by volume with a solution that is 12% dye by volume to make 64 liters of a solution that is 7% dye by volume. How many liters of the 12% solution does the dyer use?",
+  "choices": {
+   "A": "4.48",
+   "B": "16",
+   "C": "24",
+   "D": "40"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "mixing dye solutions for wool",
+  "rationale": "If x + y = 64 and 0.04x + 0.12y = 4.48, then 0.08y = 1.92 and y = 24. A is the liters of pure dye, B is the difference between the two amounts, and D is the amount of the 4% solution."
+ },
+ {
+  "qid": "math-m2-06",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The scatterplot shows the current, \\(y\\), in amperes, flowing into a battery \\(x\\) hours after the final stage of charging began.\n\n![Scatterplot of charging current and time](new:fig1)\n\nWhich equation is the most appropriate model for the data shown?",
+  "choices": {
+   "A": "\\(y = 0.7(8)^x\\)",
+   "B": "\\(y = 8(0.7)^x\\)",
+   "C": "\\(y = 8(1.7)^x\\)",
+   "D": "\\(y = 8 - 0.7x\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "scatterplot",
+    "alt": "Scatterplot of current in amperes against time in hours. Approximate points: (0, 8.1), (1, 5.5), (2, 4), (3, 2.7), (4, 2), (5, 1.3), (6, 1).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 392\" width=\"520\" height=\"392\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"392\" fill=\"white\"/><line x1=\"75\" y1=\"330\" x2=\"75\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"75\" y=\"350\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >0</text><line x1=\"135\" y1=\"330\" x2=\"135\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"135\" y=\"350\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >1</text><line x1=\"195\" y1=\"330\" x2=\"195\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"195\" y=\"350\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >2</text><line x1=\"255\" y1=\"330\" x2=\"255\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"255\" y=\"350\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >3</text><line x1=\"315\" y1=\"330\" x2=\"315\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"315\" y=\"350\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >4</text><line x1=\"375\" y1=\"330\" x2=\"375\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"375\" y=\"350\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >5</text><line x1=\"435\" y1=\"330\" x2=\"435\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"435\" y=\"350\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >6</text><line x1=\"495\" y1=\"330\" x2=\"495\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"495\" y=\"350\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >7</text><line x1=\"75\" y1=\"330\" x2=\"495\" y2=\"330\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"66\" y=\"335\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >0</text><line x1=\"75\" y1=\"300\" x2=\"495\" y2=\"300\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"75\" y1=\"270\" x2=\"495\" y2=\"270\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"66\" y=\"275\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >2</text><line x1=\"75\" y1=\"240\" x2=\"495\" y2=\"240\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"75\" y1=\"210\" x2=\"495\" y2=\"210\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"66\" y=\"215\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >4</text><line x1=\"75\" y1=\"180\" x2=\"495\" y2=\"180\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"75\" y1=\"150\" x2=\"495\" y2=\"150\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"66\" y=\"155\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >6</text><line x1=\"75\" y1=\"120\" x2=\"495\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"75\" y1=\"90\" x2=\"495\" y2=\"90\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"66\" y=\"95\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >8</text><line x1=\"75\" y1=\"60\" x2=\"495\" y2=\"60\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"75\" y1=\"30\" x2=\"495\" y2=\"30\" stroke=\"#ccc\" stroke-width=\"1\" /><text x=\"66\" y=\"35\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >10</text><line x1=\"75\" y1=\"330\" x2=\"495\" y2=\"330\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"75\" y1=\"330\" x2=\"75\" y2=\"30\" stroke=\"#222\" stroke-width=\"2\" /><circle cx=\"75\" cy=\"87\" r=\"5\" fill=\"black\"/><circle cx=\"135\" cy=\"165\" r=\"5\" fill=\"black\"/><circle cx=\"195\" cy=\"210\" r=\"5\" fill=\"black\"/><circle cx=\"255\" cy=\"249\" r=\"5\" fill=\"black\"/><circle cx=\"315\" cy=\"270\" r=\"5\" fill=\"black\"/><circle cx=\"375\" cy=\"291\" r=\"5\" fill=\"black\"/><circle cx=\"435\" cy=\"300\" r=\"5\" fill=\"black\"/><text x=\"285\" y=\"378\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >Time (hours)</text><text x=\"28\" y=\"180\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" transform=\"rotate(-90 28 180)\">Current (amperes)</text></svg>"
+   }
+  ],
+  "skill": "Two-variable data: models and scatterplots",
+  "difficulty": "medium",
+  "topic": "model for tapering battery charging current",
+  "rationale": "The current starts near 8 and falls by a nearly constant factor of about 0.7 each hour, so B fits. A swaps the initial value and the factor, C grows, and D is linear and predicts 3.8 at x = 6, where the data show about 1."
+ },
+ {
+  "qid": "math-m2-07",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "An ice rink spends $620 per day on fixed costs plus $1.50 for each skater. Each day, the rink receives $60 from a sponsor plus $9.50 in admission from each skater. For how many skaters in a day is the total amount the rink receives equal to the total amount it spends?",
+  "choices": null,
+  "key": "70",
+  "accepted": [
+   "70"
+  ],
+  "figures": [],
+  "skill": "Linear equations in one variable",
+  "difficulty": "medium",
+  "topic": "ice rink daily break-even point",
+  "rationale": "60 + 9.5n = 620 + 1.5n gives 8n = 560, so n = 70."
+ },
+ {
+  "qid": "math-m2-08",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The graph of a quadratic function is shown.\n\n![Graph of a parabola in the xy-plane](new:fig1)\n\nWhich equation could define the function?",
+  "choices": {
+   "A": "\\(y = -\\frac{1}{2}(x + 4)(x - 2)\\)",
+   "B": "\\(y = -\\frac{1}{2}(x - 4)(x + 2)\\)",
+   "C": "\\(y = -(x + 4)(x - 2)\\)",
+   "D": "\\(y = \\frac{1}{2}(x + 4)(x - 2)\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "A parabola that opens downward in the xy-plane, with marked points at (-4, 0), (0, 4), and (2, 0).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 390\" width=\"400\" height=\"390\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"390\" fill=\"white\"/><line x1=\"30\" y1=\"364\" x2=\"30\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"66\" y1=\"364\" x2=\"66\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"102\" y1=\"364\" x2=\"102\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"138\" y1=\"364\" x2=\"138\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"174\" y1=\"364\" x2=\"174\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"210\" y1=\"364\" x2=\"210\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"246\" y1=\"364\" x2=\"246\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"282\" y1=\"364\" x2=\"282\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"318\" y1=\"364\" x2=\"318\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"354\" y1=\"364\" x2=\"354\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"364\" x2=\"354\" y2=\"364\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"328\" x2=\"354\" y2=\"328\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"292\" x2=\"354\" y2=\"292\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"256\" x2=\"354\" y2=\"256\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"220\" x2=\"354\" y2=\"220\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"184\" x2=\"354\" y2=\"184\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"148\" x2=\"354\" y2=\"148\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"112\" x2=\"354\" y2=\"112\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"76\" x2=\"354\" y2=\"76\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"30\" y1=\"40\" x2=\"354\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\" /><line x1=\"22\" y1=\"220\" x2=\"366\" y2=\"220\" stroke=\"#222\" stroke-width=\"2\" /><line x1=\"210\" y1=\"372\" x2=\"210\" y2=\"28\" stroke=\"#222\" stroke-width=\"2\" /><path d=\"M372 220l-9 -5v10z M210 22l-5 9h10z\" fill=\"#222\"/><text x=\"382\" y=\"225\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">x</text><text x=\"226\" y=\"30\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" font-style=\"italic\">y</text><line x1=\"66\" y1=\"216\" x2=\"66\" y2=\"224\" stroke=\"#222\" stroke-width=\"1.5\" /><rect x=\"35\" y=\"227\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"46\" y=\"240\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >−4</text><line x1=\"138\" y1=\"216\" x2=\"138\" y2=\"224\" stroke=\"#222\" stroke-width=\"1.5\" /><rect x=\"127\" y=\"227\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"138\" y=\"240\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >−2</text><line x1=\"282\" y1=\"216\" x2=\"282\" y2=\"224\" stroke=\"#222\" stroke-width=\"1.5\" /><rect x=\"292.5\" y=\"227\" width=\"13\" height=\"16\" fill=\"white\"/><text x=\"299\" y=\"240\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >2</text><line x1=\"354\" y1=\"216\" x2=\"354\" y2=\"224\" stroke=\"#222\" stroke-width=\"1.5\" /><rect x=\"347.5\" y=\"227\" width=\"13\" height=\"16\" fill=\"white\"/><text x=\"354\" y=\"240\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >4</text><line x1=\"206\" y1=\"364\" x2=\"214\" y2=\"364\" stroke=\"#222\" stroke-width=\"1.5\" /><rect x=\"181\" y=\"356\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"201\" y=\"369\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >−4</text><line x1=\"206\" y1=\"292\" x2=\"214\" y2=\"292\" stroke=\"#222\" stroke-width=\"1.5\" /><rect x=\"181\" y=\"284\" width=\"22\" height=\"16\" fill=\"white\"/><text x=\"201\" y=\"297\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >−2</text><line x1=\"206\" y1=\"148\" x2=\"214\" y2=\"148\" stroke=\"#222\" stroke-width=\"1.5\" /><rect x=\"190\" y=\"140\" width=\"13\" height=\"16\" fill=\"white\"/><text x=\"201\" y=\"153\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >2</text><line x1=\"206\" y1=\"76\" x2=\"214\" y2=\"76\" stroke=\"#222\" stroke-width=\"1.5\" /><rect x=\"190\" y=\"73\" width=\"13\" height=\"16\" fill=\"white\"/><text x=\"201\" y=\"86\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >4</text><path d=\"M30.00 346.00 L33.60 331.78 L37.20 317.92 L40.80 304.42 L44.40 291.28 L48.00 278.50 L51.60 266.08 L55.20 254.02 L58.80 242.32 L62.40 230.98 L66.00 220.00 L69.60 209.38 L73.20 199.12 L76.80 189.22 L80.40 179.68 L84.00 170.50 L87.60 161.68 L91.20 153.22 L94.80 145.12 L98.40 137.38 L102.00 130.00 L105.60 122.98 L109.20 116.32 L112.80 110.02 L116.40 104.08 L120.00 98.50 L123.60 93.28 L127.20 88.42 L130.80 83.92 L134.40 79.78 L138.00 76.00 L141.60 72.58 L145.20 69.52 L148.80 66.82 L152.40 64.48 L156.00 62.50 L159.60 60.88 L163.20 59.62 L166.80 58.72 L170.40 58.18 L174.00 58.00 L177.60 58.18 L181.20 58.72 L184.80 59.62 L188.40 60.88 L192.00 62.50 L195.60 64.48 L199.20 66.82 L202.80 69.52 L206.40 72.58 L210.00 76.00 L213.60 79.78 L217.20 83.92 L220.80 88.42 L224.40 93.28 L228.00 98.50 L231.60 104.08 L235.20 110.02 L238.80 116.32 L242.40 122.98 L246.00 130.00 L249.60 137.38 L253.20 145.12 L256.80 153.22 L260.40 161.68 L264.00 170.50 L267.60 179.68 L271.20 189.22 L274.80 199.12 L278.40 209.38 L282.00 220.00 L285.60 230.98 L289.20 242.32 L292.80 254.02 L296.40 266.08 L300.00 278.50 L303.60 291.28 L307.20 304.42 L310.80 317.92 L314.40 331.78 L318.00 346.00\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><circle cx=\"66\" cy=\"220\" r=\"4.5\" fill=\"black\"/><circle cx=\"210\" cy=\"76\" r=\"4.5\" fill=\"black\"/><circle cx=\"282\" cy=\"220\" r=\"4.5\" fill=\"black\"/></svg>"
+   }
+  ],
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "topic": "quadratic equation from intercepts on graph",
+  "rationale": "The zeros are -4 and 2, and a(4)(-2) = 4 gives a = -1/2. B has zeros 4 and -2, C has y-intercept 8, and D opens upward."
+ },
+ {
+  "qid": "math-m2-09",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "A trough at a water treatment plant has the shape of a right triangular prism, as shown. Each end is an isosceles triangle with side lengths 2.5 meters, 2.5 meters, and 3 meters, and the trough is 14 meters long.\n\n![Trough in the shape of a triangular prism](new:fig1)\n\nWhat is the volume, in cubic meters, of the trough?\n\nNote: Figure not drawn to scale.",
+  "choices": null,
+  "key": "42",
+  "accepted": [
+   "42"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "A trough shaped like a right triangular prism. Each triangular end has a horizontal top side of 3 meters and two slanted sides of 2.5 meters. The trough is 14 meters long.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 260\" width=\"530\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"530\" height=\"260\" fill=\"white\"/><line x1=\"80\" y1=\"110\" x2=\"260\" y2=\"110\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"260\" y1=\"110\" x2=\"170\" y2=\"230\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"170\" y1=\"230\" x2=\"80\" y2=\"110\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"80\" y1=\"110\" x2=\"320\" y2=\"50\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"260\" y1=\"110\" x2=\"500\" y2=\"50\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"170\" y1=\"230\" x2=\"410\" y2=\"170\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"320\" y1=\"50\" x2=\"500\" y2=\"50\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"500\" y1=\"50\" x2=\"410\" y2=\"170\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"320\" y1=\"50\" x2=\"410\" y2=\"170\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"170\" y=\"132\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" >3 m</text><text x=\"112\" y=\"188\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"black\" >2.5 m</text><text x=\"226\" y=\"190\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" >2.5 m</text><text x=\"300\" y=\"226\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"black\" >14 m</text></svg>"
+   }
+  ],
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "topic": "volume of a treatment plant trough",
+  "rationale": "The height of the triangle is sqrt(2.5^2 - 1.5^2) = 2, so its area is 3 and the volume is 3(14) = 42."
+ },
+ {
+  "qid": "math-m2-10",
+  "type": "mcq",
+  "passage": null,
+  "stem": "| \\(x\\) | \\(y\\) |\n|---|---|\n| \\(-1\\) | \\(-6\\) |\n| \\(0\\) | \\(-4\\) |\n| \\(2\\) | \\(0\\) |\n| \\(5\\) | \\(9\\) |\n\nAll of the ordered pairs \\((x, y)\\) in the table are solutions to which inequality?",
+  "choices": {
+   "A": "\\(y < 2x - 5\\)",
+   "B": "\\(y < 3x - 5\\)",
+   "C": "\\(y > 3x - 5\\)",
+   "D": "\\(y > 2x - 5\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear inequalities in one or two variables",
+  "difficulty": "medium",
+  "topic": "linear inequality satisfied by table values",
+  "rationale": "The values of 2x - 5 are -7, -5, -1, and 5, each less than the matching y. A reverses the symbol and fails for every pair, B fails at (-1, -6), and C fails at (2, 0) because 0 is not greater than 1."
+ },
+ {
+  "qid": "math-m2-11",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The side lengths of a triangle are \\(8\\), \\(2x + 1\\), and \\(x + 11\\), where \\(x\\) is a constant. Which inequality represents all possible values of \\(x\\)?",
+  "choices": {
+   "A": "\\(x > 2\\)",
+   "B": "\\(0 < x < 18\\)",
+   "C": "\\(2 \\le x \\le 18\\)",
+   "D": "\\(2 < x < 18\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "hard",
+  "topic": "possible values in a triangle's side lengths",
+  "rationale": "8 + (2x + 1) > x + 11 gives x > 2, and 8 + (x + 11) > 2x + 1 gives x < 18; the third condition holds for all such x. A omits the upper bound, B omits the lower bound of 2, and C allows degenerate triangles at the endpoints."
+ },
+ {
+  "qid": "math-m2-12",
+  "type": "mcq",
+  "passage": null,
+  "stem": "| Seats in row | Number of rows |\n|---|---|\n| 18 | 4 |\n| 22 | 6 |\n| 26 | \\(n\\) |\n| 32 | 3 |\n\nThe table shows the distribution of the numbers of seats in the rows of a theater, where \\(n\\) is a constant. If the mean number of seats per row is 24, what is the value of \\(n\\)?",
+  "choices": {
+   "A": "6",
+   "B": "12",
+   "C": "13",
+   "D": "19"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "hard",
+  "topic": "missing frequency for theater row sizes",
+  "rationale": "(300 + 26n)/(13 + n) = 24 gives 2n = 12, so n = 6. B stops at 2n = 12, C is the number of other rows, and D is the total number of rows."
+ },
+ {
+  "qid": "math-m2-13",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the equation \\(5x^2 - 4kx + 3k = 0\\), \\(k\\) is a constant. The sum of the solutions to the equation is 2 greater than the product of the solutions. What is the value of \\(k\\)?",
+  "choices": {
+   "A": "\\(-\\frac{10}{7}\\)",
+   "B": "\\(2\\)",
+   "C": "\\(10\\)",
+   "D": "\\(40\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "constant from sum and product of roots",
+  "rationale": "The sum is 4k/5 and the product is 3k/5, so k/5 = 2 and k = 10. A uses -4k/5 for the sum, B omits the division by 5, and D is the value of 4k."
+ },
+ {
+  "qid": "math-m2-14",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The function \\(H(m) = 60(1.1)^{\\frac{m}{4}}\\) models the number of hours of observing time requested at a telescope each month, where \\(m\\) is the number of months after the telescope opened. According to the model, the number of hours requested increases by \\(p\\%\\) every year. What is the value of \\(p\\)?",
+  "choices": null,
+  "key": "33.1",
+  "accepted": [
+   "33.1"
+  ],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "hard",
+  "topic": "yearly growth in telescope time requests",
+  "rationale": "A year is 12 months, so the yearly factor is 1.1^(12/4) = 1.1^3 = 1.331, an increase of 33.1%."
+ },
+ {
+  "qid": "math-m2-15",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the xy-plane, line \\(k\\) is defined by \\(5x - 2y = c\\), where \\(c\\) is a constant, and passes through the point \\((4, -5)\\). Line \\(j\\) is the result of translating line \\(k\\) down 5 units. What is the x-intercept of line \\(j\\)?",
+  "choices": {
+   "A": "\\((1, 0)\\)",
+   "B": "\\((4, 0)\\)",
+   "C": "\\((6, 0)\\)",
+   "D": "\\((8, 0)\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "x-intercept of a vertically translated line",
+  "rationale": "c = 20 + 10 = 30, and line j is 5x - 2(y + 5) = 30, so y = 0 gives x = 8. A subtracts 5 from the x-intercept of line k, B translates up 5 units, and C is the x-intercept of line k."
+ },
+ {
+  "qid": "math-m2-16",
+  "type": "mcq",
+  "passage": null,
+  "stem": "From a random sample of 150 members of an ice rink, a manager estimated that 62% of all the members prefer evening sessions, with an associated margin of error of 8%. If the manager repeats the survey the same way with a random sample of 600 members of the rink, which result is most likely?",
+  "choices": {
+   "A": "The sample percent will be exactly 62%, because the population is the same.",
+   "B": "The margin of error will be 8%, because the survey method is the same.",
+   "C": "The margin of error will be greater than 8%, because the sample is larger.",
+   "D": "The margin of error will be less than 8%, because the sample is larger."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": "medium",
+  "topic": "sample size and margin of error at rink",
+  "rationale": "A larger random sample usually gives a more precise estimate, so the margin of error shrinks. A ignores variation between samples, B ignores the effect of sample size, and C reverses that effect."
+ },
+ {
+  "qid": "math-m2-17",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In triangle \\(ABC\\), the measure of angle \\(A\\) is \\(\\frac{\\pi}{6}\\) radians and the measure of angle \\(C\\) is \\(\\frac{\\pi}{2}\\) radians. The perimeter of the triangle is \\(18 + 6\\sqrt{3}\\). What is the length of side \\(AC\\)?",
+  "choices": {
+   "A": "\\(6\\)",
+   "B": "\\(6\\sqrt{3}\\)",
+   "C": "\\(12\\)",
+   "D": "\\(12\\sqrt{3}\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "hard",
+  "topic": "special right triangle with radian angles",
+  "rationale": "With BC = s, AC = s*sqrt(3) and AB = 2s, so s(3 + sqrt(3)) = 18 + 6*sqrt(3) and s = 6; AC = 6*sqrt(3). A is BC, C is the hypotenuse AB, and D doubles AC."
+ },
+ {
+  "qid": "math-m2-18",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The equation \\((x^2 + ax + c)(2x + 5) = 2x^3 + 11x^2 + bx - 15\\) is true for all values of \\(x\\), where \\(a\\), \\(b\\), and \\(c\\) are constants. What is the value of \\(b\\)?",
+  "choices": null,
+  "key": "9",
+  "accepted": [
+   "9"
+  ],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "hard",
+  "topic": "coefficient in a product of polynomials",
+  "rationale": "5c = -15 gives c = -3, 5 + 2a = 11 gives a = 3, and b = 5a + 2c = 15 - 6 = 9."
+ },
+ {
+  "qid": "math-m2-19",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\[\\frac{1}{2}x - \\frac{2}{3}y = \\frac{5}{2}\\]\n\n\\[ax - 8y = b\\]\n\nIn the given system of equations, \\(a\\) and \\(b\\) are constants. If the system has infinitely many solutions, what is the value of \\(a + b\\)?",
+  "choices": null,
+  "key": "36",
+  "accepted": [
+   "36"
+  ],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "constants giving infinitely many solutions",
+  "rationale": "The second equation must be 12 times the first, so a = 6, b = 30, and a + b = 36."
+ },
+ {
+  "qid": "math-m2-20",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the xy-plane, the points \\((-3, 7)\\) and \\((5, 3)\\) are the endpoints of a diameter of a circle. Which equation represents the circle?",
+  "choices": {
+   "A": "\\((x - 1)^2 + (y - 5)^2 = 20\\)",
+   "B": "\\((x - 1)^2 + (y - 5)^2 = 80\\)",
+   "C": "\\((x + 1)^2 + (y + 5)^2 = 20\\)",
+   "D": "\\((x + 1)^2 + (y + 5)^2 = 80\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Circles",
+  "difficulty": "hard",
+  "topic": "circle equation from endpoints of a diameter",
+  "rationale": "The center is (1, 5) and the squared radius is 4^2 + 2^2 = 20. B uses the squared diameter, C has the wrong signs for the center, and D makes both errors."
+ },
+ {
+  "qid": "math-m2-21",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = x^2 - 10x + 31\\), and the function \\(g\\) is defined by \\(g(x) = 3f(x + 2) - 1\\). At which point does the graph of \\(y = g(x)\\) in the xy-plane reach its minimum?",
+  "choices": {
+   "A": "\\((3, 5)\\)",
+   "B": "\\((3, 15)\\)",
+   "C": "\\((3, 17)\\)",
+   "D": "\\((7, 17)\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "hard",
+  "topic": "minimum of a shifted and stretched parabola",
+  "rationale": "f(x) = (x - 5)^2 + 6 has its minimum at (5, 6), so g has its minimum at x = 3 with value 3(6) - 1 = 17. A omits the factor 3, B subtracts 1 before multiplying, and D shifts right instead of left."
+ },
+ {
+  "qid": "math-m2-22",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "In the equation \\(2x^2 - 5x + c = 3x - 1\\), \\(c\\) is an integer constant. If the equation has no real solution, what is the least possible value of \\(c\\)?",
+  "choices": null,
+  "key": "8",
+  "accepted": [
+   "8"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "least constant giving no real solution",
+  "rationale": "Rewriting gives 2x^2 - 8x + (c + 1) = 0, and 64 - 8(c + 1) < 0 gives c > 7, so the least integer is 8."
+ }
+]
