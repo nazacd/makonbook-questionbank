@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "math-m2-07",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In \\(f(t) = 40{,}000(2)^{\\frac{t}{410}}\\), the initial number of bacteria is 40,000 and the base of the exponent is 2.\n\nThe population doubles each time the exponent \\(\\frac{t}{410}\\) increases by 1, because that multiplies the number of bacteria by one more factor of 2.\n\nSet \\(\\frac{t}{410} = 1\\), which gives \\(t = 410\\). So the population doubles every 410 minutes.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-08",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Both terms in the numerator have the factor \\(x-8\\), so factor it out:\n\n\\[3x(x-8) - 9(x-8) = (3x-9)(x-8)\\]\n\nFactor the denominator: \\(2x - 16 = 2(x-8)\\).\n\nSince \\(x > 8\\), \\(x-8\\) is not 0, so it can be canceled:\n\n\\[\\frac{(3x-9)(x-8)}{2(x-8)} = \\frac{3x-9}{2}\\]\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Clear the fractions by multiplying both sides of the equation by \\(12xyz\\), which is positive:\n\n\\[3z + 12x^2y^2z^2 = 4x\\]\n\nSubtract \\(3z\\) from both sides:\n\n\\[12x^2y^2z^2 = 4x - 3z\\]\n\nDivide both sides by \\(12x^2z^2\\):\n\n\\[y^2 = \\frac{4x-3z}{12x^2z^2}\\]\n\nSince \\(y\\) is positive, take the positive square root:\n\n\\[y = \\sqrt{\\frac{4x-3z}{12x^2z^2}}\\]\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

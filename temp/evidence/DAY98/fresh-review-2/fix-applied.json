@@ -1,0 +1,50 @@
+[
+ {
+  "qid": "math-m2-07",
+  "kinds": [
+   "restored"
+  ],
+  "changes": {
+   "stem": "The function \\(f(t) = 40{,}000(2)^{\\frac{t}{410}}\\) gives the number of bacteria in a population \\(t\\) minutes after an initial observation. How much time, in minutes, does it take for the number of bacteria in the population to double?"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Restored the exponent t/410, which is almost invisible on the scan (only faint marks like \"410\" remain); the printed choice 410 and the question confirm it.",
+  "check": "The population doubles when t/410 = 1, so t = 410, choice B only.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-08",
+  "kinds": [
+   "restored"
+  ],
+  "changes": {
+   "choices.A": "\\(\\frac{x-3}{2}\\)",
+   "choices.B": "\\(\\frac{3x-9}{2}\\)",
+   "choices.C": "\\(\\frac{3x^2-9x-16}{2x-16}\\)",
+   "choices.D": "\\(\\frac{3x^2-9x-96}{2x-16}\\)"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Restored the four faded choices: B is certain from the algebra, A, C and D are the closest clean reading of the visible remains.",
+  "check": "(x-8)(3x-9)/(2(x-8)) = (3x-9)/2; at x = 10 the choices give 3.5, 10.5, 48.5 and 28.5, so only B matches 10.5.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-17",
+  "kinds": [
+   "restored"
+  ],
+  "changes": {
+   "choices.A": "\\(\\frac{4x-3z}{12x^2z^2}\\)",
+   "choices.B": "\\(\\sqrt{\\frac{4x-3z}{12x^2z^2}}\\)",
+   "choices.C": "\\(\\frac{1}{3xz^2-4x^2z}\\)",
+   "choices.D": "\\(\\sqrt{\\frac{1}{3xz^2-4x^2z}}\\)"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Restored the badly faded choices: B is certain from the algebra, A, C and D are the closest clean reading of the visible remains.",
+  "check": "Multiplying by 12xyz gives 3z + 12x^2y^2z^2 = 4x, so y is the positive root of (4x-3z)/(12x^2z^2), only choice B.",
+  "confidence": "high"
+ }
+]
