@@ -1,0 +1,63 @@
+[
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Only B keeps the magnifying glass present while removing its usefulness, which directly supports the claim that its mere presence draws visitors."
+ },
+ {
+  "qid": "english-m1-14",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Changing the water supply did not change the week of leaf drop, but lengthening the days delayed it by two months, so only B follows."
+ },
+ {
+  "qid": "english-m1-17",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "\"Fishmongers\" is a plain plural subject and \"crates\" a plain plural object, so A, with no apostrophes, is the only correct choice."
+ },
+ {
+  "qid": "english-m2-23",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice D is also defensible: the restorers left the panel \"exactly as they had found it\" in a repaired ballroom, so \"The blackened wood is, as a result, the least attractive thing in the room\" is a logical cause-and-effect reading, and \"Even so\" still follows naturally."
+   }
+  ],
+  "proposed_fix": {
+   "choices.D": "similarly,"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key B (a concession answered by \"Even so\") works, but D \"as a result,\" also fits because leaving the panel unrepaired is why it is the least attractive thing in the restored room; replacing D with \"similarly,\" would leave B as the only answer."
+ }
+]

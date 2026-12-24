@@ -1,0 +1,156 @@
+[
+ {
+  "qid": "english-m2-01",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "The bank key is blank, so it cannot stand. \"Though\" sets what little direct control \"may seem to\" do against the finding that these states do deploy effective counterinflationary policies, so the blank must mean \"limit\". A (hamper) means exactly that. B (extort) means to obtain by force and cannot take \"ability\" here. C (underscore) means to emphasize, which gives no contrast. D (impugn) means to attack something as false or dishonest; having little control limits an ability, it does not accuse it.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner key has no answer for this question."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The bank has no key; A (hamper) is the only choice that fits, as both solvers also found."
+ },
+ {
+  "qid": "english-m2-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "The passage says \"blueshifts indicating longer wavelengths ... redshifts shorter wavelengths\", which is reversed: blueshifts indicate shorter wavelengths and redshifts longer ones."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "As the exoplanet 81 Ceti b orbits a star 330 light-years from Earth, the exoplanet’s gravity causes the star to wobble. In 2008, astronomers ______ this wobble through shifts in the color of the star’s spectral light—blueshifts indicating shorter wavelengths and movement toward the observer, redshifts longer wavelengths and movement away—deduced that the fluctuation was caused by the gravitational force of a previously undetected exoplanet."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is right because \"deduced\" is the main verb and the blank needs a participle, but the passage has the wavelength facts for blueshift and redshift reversed."
+ },
+ {
+  "qid": "english-m2-24",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "The bank key is blank, so it cannot stand. Sentence 1 makes a specific claim: many trompe l'oeil paintings work by showing quotidian (everyday) things as if placed on top of the canvas. Sentence 2 describes a painting that differs on both points: the sight is \"extraordinary\", not quotidian, and the man appears to come \"from within the picture frame\", not to lie on top of the canvas. C (for instance) and D (specifically) would need the portrait to be a case or a closer statement of the sentence 1 claim, which the text contradicts. A (fittingly) would need the portrait to suit that claim, and it does not. Only B (by contrast) matches the two oppositions.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner key has no answer for this question."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The first sentence says that many trompe l'oeil paintings show \"quotidian\" (everyday) things as if they were placed **on top of** the canvas.\n\nVan Houbraken's portrait is different in two ways. It shows an \"extraordinary\" sight, not an everyday one, and the man seems to come out **from within** the frame. The second sentence therefore contrasts with the first, so \"by contrast\" fits.\n\n- **A** is wrong: \"fittingly\" would mean the portrait suits the pattern just described, but it departs from it.\n- **C** is wrong: \"for instance\" would make the portrait an example of everyday things placed on top of the canvas, and it is not one.\n- **D** is wrong: \"specifically\" would introduce a more exact statement of the first sentence, but the second sentence describes something different.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "The bank has no key and the solvers split between B and C; B is right because the portrait differs from the described paintings on both points (everyday/extraordinary, on top of/from within), so the drafted explanation for C is replaced."
+ },
+ {
+  "qid": "math-m1-04",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice B prints as \"41  41x^2 + 1\", with a gap where the parentheses should be."
+   }
+  ],
+  "proposed_fix": {
+   "choices.B": "\\(41(41x^2 + 1)\\)"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is right because 41x^2 + 41 = 41(x^2 + 1); choice B lost its parentheses in print but is wrong with or without them."
+ },
+ {
+  "qid": "math-m1-17",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "\\((2x + 9)^2 - (x - 7) = 4x^2 + 36x + 81 - x + 7 = 4x^2 + 35x + 88\\), which is B. Check at \\(x = 0\\): the expression is \\(81 + 7 = 88\\), while key A gives 74. C and D have the wrong \\(x\\) term.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is A (4x^2 + 35x + 74), but the expression equals 4x^2 + 35x + 88, choice B."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A comes from a sign error (81 - 7 instead of 81 + 7); the correct expression is B."
+ },
+ {
+  "qid": "math-m2-19",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "Data set A in order: 0, 0, 4, 4, 5, 5, 6, 6, 7, 8, 17. The median is the 6th of 11 values, 5. Data set B: 0, 0, 4, 4, 5, 5, 6, 6, 7, 8. The median is the average of the 5th and 6th values, (5 + 5)/2 = 5. The medians are equal, which is C. The table gives all the data, so D is false, and A and B are false because 5 = 5.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is D (not enough information), but the table gives every value and both medians equal 5, choice C."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D is wrong because the table lists every value; both medians are 5, so C is correct."
+ },
+ {
+  "qid": "math-m2-20",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "\\(\\tan(D) = \\tan(A) = \\sqrt{3}\\), and the right angle is at \\(F\\), so \\(EF = DF \\cdot \\tan(D) = 53\\sqrt{3}\\). Then \\(DE = \\sqrt{53^2 + (53\\sqrt{3})^2} = \\sqrt{4 \\cdot 53^2} = 106\\), which is D. Key C, \\(53\\sqrt{3}\\), is \\(EF\\), not \\(DE\\). Choices A and B are less than or equal to leg \\(DF = 53\\), so neither can be the hypotenuse.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is C (53√3), which is the length of EF; the length of DE is 106, choice D."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C is the length of leg EF; the question asks for hypotenuse DE, which is 106, choice D."
+ }
+]
