@@ -5,20 +5,20 @@ Source: `621521.pdf`, 2024 Aug US-B (100 pages). 98 of 98 slots filled (27 + 27 
 | | green | yellow | red |
 |---|---:|---:|---:|
 | First review | 89 | 3 | 6 |
-| Final | 2 | 96 | 0 |
+| Final | 0 | 98 | 0 |
 
 Every yellow item carries a complete `fix` with no pending change, so it can be approved in bulk. Nothing here has been imported or approved.
 
 ## Answers
 
-Partner key confirmed on 2 items.
+Partner key confirmed on 0 items.
 
 ## Source gaps
 
-- This PDF combines the forms of DAY34 and DAY35: 96 of the 98 questions repeat an older test and were replaced, so DAY76 is mostly AI-written. Only math-m2-14 and math-m2-17 (same problem types with other numbers) are kept.
+- This PDF combines the forms of DAY34 and DAY35: all 98 questions repeat an older test and were replaced, so DAY76 is entirely AI-written.
 - The printed key disagrees with the verified answer on 6 questions; the verified answer was used.
 
-## Duplicates replaced (96)
+## Duplicates replaced (98)
 
 - english-m1-01 repeated DAY34/english-m1-01: Identical text and question; same answer choices; same correct answer (Possible). Text match 100%..
 - english-m1-02 repeated DAY34/english-m1-02: Identical text and question; same answer choices; same correct answer (commended). Text match 100%..
@@ -116,6 +116,8 @@ Partner key confirmed on 2 items.
 - math-m2-20 repeated DAY35/math-m2-20: Identical problem with the same numbers; same correct answer (155). Text match 100%..
 - math-m2-21 repeated DAY35/math-m2-21: Identical problem with the same numbers; same answer choices; same correct answer (II only). Text match 100%..
 - math-m2-22 repeated DAY35/math-m2-22: Identical problem with the same numbers; same answer choices; same correct answer (11). Text match 99%..
+- math-m2-14 repeated DAY35/math-m2-14: Identical problem with the same numbers; same answer choices; same correct answer (405/4).
+- math-m2-17 repeated DAY35/math-m2-17: Identical problem with the same numbers; same correct answer (3.1205).
 
 The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.
 
@@ -142,12 +144,12 @@ DAY76 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY76
-98 questions: green 2, yellow 96, red 0 | key_correct 98
+98 questions: green 0, yellow 98, red 0 | key_correct 98
 check: ok (DAY76/questions.jsonl)
 exit 0
 
 $ python3 parallel.py verify DAY76
-DAY76 Counter({'yellow': 96, 'green': 2})
+DAY76 Counter({'yellow': 98})
 exit 0
 
 makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
@@ -246,9 +248,10 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **Math M2 #11 (csv 621521087)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-11. New question on the percent concentration of a diluted solution.
 - **Math M2 #12 (csv 621521088)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-12. New question on interpreting a zero of a quadratic function.
 - **Math M2 #13 (csv 621521089)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-13. New question on a rational equation that leads to a quadratic.
+- **Math M2 #14 (csv 621521090)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-14.
 - **Math M2 #15 (csv 621521091)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-15. New question on finding a value of an exponential function from two given values.
 - **Math M2 #16 (csv 621521092)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-16.
-- **Math M2 #17 (csv 621521093)** (green, corrected, high): The exact area 3.1205 has more digits than the answer box holds, so the truncated form 3.120 is accepted as well as the rounded form 3.121.
+- **Math M2 #17 (csv 621521093)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-17.
 - **Math M2 #18 (csv 621521094)** (yellow, invented, redrawn, high): Replaced: duplicated DAY35/math-m2-18.
 - **Math M2 #19 (csv 621521095)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-19.
 - **Math M2 #20 (csv 621521096)** (yellow, invented, high): Replaced: duplicated DAY35/math-m2-20.
