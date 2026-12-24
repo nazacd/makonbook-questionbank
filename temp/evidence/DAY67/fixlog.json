@@ -1,0 +1,34 @@
+{
+ "math-m1-06": [
+  {
+   "kinds": [
+    "corrected"
+   ],
+   "changes": {
+    "choices": {
+     "A": "24",
+     "B": "26",
+     "C": "28",
+     "D": "30"
+    },
+    "topic": "similar right triangles with complementary angle labels"
+   },
+   "needs_person": null,
+   "note": "The drawn side lengths did not agree exactly with the drawn angles; replaced by right triangles with consistent measures.",
+   "check": "Angle B = 90 - x = angle E, so the triangles are similar and EF = 20 x 18/12 = 30.",
+   "confidence": "high"
+  }
+ ],
+ "math-m1-09": [
+  {
+   "kinds": [
+    "corrected"
+   ],
+   "changes": {},
+   "needs_person": null,
+   "note": "Moved the x-axis label for -4 next to its tick mark.",
+   "check": "The curve crosses at -4, -1 and 3, so x + 1 is a factor.",
+   "confidence": "high"
+  }
+ ]
+}

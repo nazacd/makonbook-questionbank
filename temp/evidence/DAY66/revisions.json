@@ -1,0 +1,249 @@
+{
+ "english-m1-13": [
+  {
+   "reason": "Replaced: the draft repeated DAY64 english-m1-13 (clinic reminders by age group).",
+   "before": {
+    "qid": "english-m1-13",
+    "type": "mcq",
+    "passage": "![Bar graph of missed appointments by reminder type and age group](new:fig1)\n\nMissed appointments cost health clinics time that could go to other patients. One city's clinics tried several kinds of reminders and recorded the percentage of appointments that patients in two age groups went on to miss. The clinics' director concluded that no single kind of reminder works best for everyone.",
+    "stem": "Which choice best describes data from the graph that support the director's conclusion?",
+    "choices": {
+     "A": "Patients in both age groups missed fewer appointments when they received a phone call than when they received no reminder.",
+     "B": "Patients under age 40 missed the fewest appointments with text messages, while patients age 60 and over missed the fewest with phone calls.",
+     "C": "Patients under age 40 missed 22 percent of appointments after receiving a letter, close to the 24 percent they missed with no reminder.",
+     "D": "Patients age 60 and over missed a smaller percentage of appointments than patients under age 40 did with every kind of reminder."
+    },
+    "key": "B",
+    "accepted": [],
+    "figures": [
+     {
+      "name": "fig1",
+      "kind": "chart",
+      "alt": "Bar graph of percent of appointments missed, under age 40 then age 60 and over. No reminder: 24, 22. Letter: 22, 14. Text message: 11, 17. Phone call: 15, 9.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 440\" width=\"600\" height=\"440\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"440\" fill=\"#ffffff\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#222222\"><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-size=\"17\">Missed Appointments by Reminder Type and Patient Age</text><line x1=\"80\" y1=\"330\" x2=\"560\" y2=\"330\" stroke=\"#222222\" stroke-width=\"1\"/><text x=\"71\" y=\"335\" text-anchor=\"end\">0</text><line x1=\"80\" y1=\"285\" x2=\"560\" y2=\"285\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"71\" y=\"290\" text-anchor=\"end\">5</text><line x1=\"80\" y1=\"240\" x2=\"560\" y2=\"240\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"71\" y=\"245\" text-anchor=\"end\">10</text><line x1=\"80\" y1=\"195\" x2=\"560\" y2=\"195\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"71\" y=\"200\" text-anchor=\"end\">15</text><line x1=\"80\" y1=\"150\" x2=\"560\" y2=\"150\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"71\" y=\"155\" text-anchor=\"end\">20</text><line x1=\"80\" y1=\"105\" x2=\"560\" y2=\"105\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"71\" y=\"110\" text-anchor=\"end\">25</text><line x1=\"80\" y1=\"60\" x2=\"560\" y2=\"60\" stroke=\"#cccccc\" stroke-width=\"1\"/><text x=\"71\" y=\"65\" text-anchor=\"end\">30</text><rect x=\"104\" y=\"114\" width=\"36\" height=\"216\" fill=\"#444444\" stroke=\"#222222\"/><rect x=\"110\" y=\"94\" width=\"24\" height=\"18\" fill=\"#ffffff\"/><text x=\"122\" y=\"108\" text-anchor=\"middle\" font-size=\"14\">24</text><rect x=\"140\" y=\"132\" width=\"36\" height=\"198\" fill=\"#c4c4c4\" stroke=\"#222222\"/><rect x=\"146\" y=\"112\" width=\"24\" height=\"18\" fill=\"#ffffff\"/><text x=\"158\" y=\"126\" text-anchor=\"middle\" font-size=\"14\">22</text><text x=\"140\" y=\"352\" text-anchor=\"middle\">No reminder</text><rect x=\"224\" y=\"132\" width=\"36\" height=\"198\" fill=\"#444444\" stroke=\"#222222\"/><rect x=\"230\" y=\"112\" width=\"24\" height=\"18\" fill=\"#ffffff\"/><text x=\"242\" y=\"126\" text-anchor=\"middle\" font-size=\"14\">22</text><rect x=\"260\" y=\"204\" width=\"36\" height=\"126\" fill=\"#c4c4c4\" stroke=\"#222222\"/><rect x=\"266\" y=\"184\" width=\"24\" height=\"18\" fill=\"#ffffff\"/><text x=\"278\" y=\"198\" text-anchor=\"middle\" font-size=\"14\">14</text><text x=\"260\" y=\"352\" text-anchor=\"middle\">Letter</text><rect x=\"344\" y=\"231\" width=\"36\" height=\"99\" fill=\"#444444\" stroke=\"#222222\"/><rect x=\"350\" y=\"211\" width=\"24\" height=\"18\" fill=\"#ffffff\"/><text x=\"362\" y=\"225\" text-anchor=\"middle\" font-size=\"14\">11</text><rect x=\"380\" y=\"177\" width=\"36\" height=\"153\" fill=\"#c4c4c4\" stroke=\"#222222\"/><rect x=\"386\" y=\"157\" width=\"24\" height=\"18\" fill=\"#ffffff\"/><text x=\"398\" y=\"171\" text-anchor=\"middle\" font-size=\"14\">17</text><text x=\"380\" y=\"352\" text-anchor=\"middle\">Text message</text><rect x=\"464\" y=\"195\" width=\"36\" height=\"135\" fill=\"#444444\" stroke=\"#222222\"/><rect x=\"470\" y=\"175\" width=\"24\" height=\"18\" fill=\"#ffffff\"/><text x=\"482\" y=\"189\" text-anchor=\"middle\" font-size=\"14\">15</text><rect x=\"500\" y=\"249\" width=\"36\" height=\"81\" fill=\"#c4c4c4\" stroke=\"#222222\"/><rect x=\"506\" y=\"229\" width=\"24\" height=\"18\" fill=\"#ffffff\"/><text x=\"518\" y=\"243\" text-anchor=\"middle\" font-size=\"14\">9</text><text x=\"500\" y=\"352\" text-anchor=\"middle\">Phone call</text><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"330\" stroke=\"#222222\"/><text x=\"320\" y=\"382\" text-anchor=\"middle\">Type of reminder</text><text x=\"28\" y=\"195\" text-anchor=\"middle\" transform=\"rotate(-90 28 195)\">Appointments missed (percent)</text><rect x=\"165\" y=\"403\" width=\"16\" height=\"16\" fill=\"#444444\" stroke=\"#222222\"/><text x=\"188\" y=\"416\">Under age 40</text><rect x=\"335\" y=\"403\" width=\"16\" height=\"16\" fill=\"#c4c4c4\" stroke=\"#222222\"/><text x=\"358\" y=\"416\">Age 60 and over</text></g></svg>"
+     }
+    ],
+    "skill": "Command of Evidence (Quantitative)",
+    "difficulty": "medium",
+    "topic": "appointment reminders for two age groups",
+    "rationale": "The conclusion requires that the best reminder differ between groups: text messages (11%) for younger patients and phone calls (9%) for older ones. The first and third are true but do not show this, and the fourth is false for text messages (17% versus 11%)."
+   }
+  }
+ ],
+ "english-m1-03": [
+  {
+   "reason": "Replaced: the draft shared a topic with DAY64 english-m1-03.",
+   "before": {
+    "qid": "english-m1-03",
+    "type": "mcq",
+    "passage": "People often picture a painter working alone, responsible for every stroke. Notes written in the margins of some manuscripts made for the Mughal emperor Akbar ______ that picture. For a single page, such a note may credit one artist with the design, another with the coloring, and a third with the faces.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": {
+     "A": "undercut",
+     "B": "inspire",
+     "C": "typify",
+     "D": "echo"
+    },
+    "key": "A",
+    "accepted": [],
+    "figures": [],
+    "skill": "Words in Context",
+    "difficulty": "medium",
+    "topic": "shared labor on Mughal manuscript pages",
+    "rationale": "Notes crediting several artists for one page weaken the idea of the lone painter. The other choices would have the notes produce, exemplify, or repeat that idea."
+   }
+  }
+ ],
+ "english-m1-19": [
+  {
+   "reason": "Replaced: the draft shared a topic with DAY64 english-m1-26.",
+   "before": {
+    "qid": "english-m1-19",
+    "type": "mcq",
+    "passage": "During the Second World War, a factory in Fort William, Ontario, turned out more than a thousand Hawker Hurricane fighter planes. Canadian aeronautical ______ oversaw the work, and her designs included equipment that let the planes operate in cold weather.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": {
+     "A": "engineer, Elsie MacGill",
+     "B": "engineer, Elsie MacGill,",
+     "C": "engineer Elsie MacGill",
+     "D": "engineer Elsie MacGill,"
+    },
+    "key": "C",
+    "accepted": [],
+    "figures": [],
+    "skill": "Boundaries",
+    "difficulty": "medium",
+    "topic": "Elsie MacGill and fighter plane production",
+    "rationale": "A title placed directly before a name takes no comma, and no comma may separate the subject from its verb 'oversaw.' Each other choice adds at least one unneeded comma."
+   }
+  }
+ ],
+ "english-m1-23": [
+  {
+   "reason": "Replaced: the draft shared a topic with DAY64 english-m1-12.",
+   "before": {
+    "qid": "english-m1-23",
+    "type": "mcq",
+    "passage": "A dead tree that topples into a stream may look like something to clear away, but it can be a great help to the animals living there. ______ a trunk lying across the current can slow the water and form a deep, quiet pool where young fish find shelter.",
+    "stem": "Which choice completes the text with the most logical transition?",
+    "choices": {
+     "A": "However,",
+     "B": "Otherwise,",
+     "C": "Similarly,",
+     "D": "For example,"
+    },
+    "key": "D",
+    "accepted": [],
+    "figures": [],
+    "skill": "Transitions",
+    "difficulty": "easy",
+    "topic": "fallen trees as stream habitat",
+    "rationale": "The pool formed by a trunk is an instance of a fallen tree helping animals. It does not contrast with that claim, state a consequence of its being untrue, or draw a comparison."
+   }
+  }
+ ],
+ "english-m2-03": [
+  {
+   "reason": "Replaced: the draft shared a topic with DAY64 english-m2-12.",
+   "before": {
+    "qid": "english-m2-03",
+    "type": "mcq",
+    "passage": "Viewers rarely notice the hundreds of cuts in a conventional film, and editors who work in this tradition take that inattention as a compliment, not a slight. A cut timed to coincide with an actor's turn of the head, for example, is meant to be ______, its artifice absorbed by the very motion it interrupts.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": {
+     "A": "arbitrary",
+     "B": "unobtrusive",
+     "C": "emphatic",
+     "D": "provisional"
+    },
+    "key": "B",
+    "accepted": [],
+    "figures": [],
+    "skill": "Words in Context",
+    "difficulty": "hard",
+    "topic": "cuts hidden in an actor's movement",
+    "rationale": "Editors want the cut to go unnoticed, so 'unobtrusive' fits. The cut is deliberately timed, not arbitrary; 'emphatic' reverses the sense; and nothing suggests the cut is temporary."
+   }
+  }
+ ],
+ "english-m2-09": [
+  {
+   "reason": "Replaced: the draft shared a topic with DAY64 english-m2-15.",
+   "before": {
+    "qid": "english-m2-09",
+    "type": "mcq",
+    "passage": "Visitors to historic buildings are sometimes told that old windowpanes are thicker at the bottom because glass slowly flows downward. At ordinary temperatures, however, glass is far too stiff for any such flow to be noticeable, even over many centuries. The unevenness dates from the day the panes were made. Glassmakers often spun molten glass into a broad disk that varied in thickness and then cut panes from it. Some old panes, in fact, are thickest at the side or the top.",
+    "stem": "Which choice best states the main idea of the text?",
+    "choices": {
+     "A": "Glassmakers of earlier centuries deliberately made windowpanes thicker at the bottom than at the top.",
+     "B": "Glass flows downward more slowly in old windowpanes than visitors to historic buildings tend to believe.",
+     "C": "Spinning molten glass into a disk was the most reliable way to make windowpanes of even thickness.",
+     "D": "The uneven thickness of old windowpanes is a result of how they were made, not of glass flowing over time."
+    },
+    "key": "D",
+    "accepted": [],
+    "figures": [],
+    "skill": "Central Ideas and Details",
+    "difficulty": "medium",
+    "topic": "why old window panes are uneven",
+    "rationale": "The text rejects the flow story and traces the unevenness to manufacture. It does not say bottom-heavy panes were intended, accept noticeable flow, or say spinning gave even panes."
+   }
+  }
+ ],
+ "english-m2-19": [
+  {
+   "reason": "Replaced: the draft shared a topic with DAY64 english-m2-01.",
+   "before": {
+    "qid": "english-m2-19",
+    "type": "mcq",
+    "passage": "Artisans who decorated the walls of Byzantine churches pressed small cubes of colored and gilded glass into wet plaster by hand. The placement of the cubes, which sit at slightly different angles, ______ light in many directions, so that the surface of a mosaic seems to shimmer as a viewer walks past.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": {
+     "A": "scatters",
+     "B": "scatter",
+     "C": "are scattering",
+     "D": "have scattered"
+    },
+    "key": "A",
+    "accepted": [],
+    "figures": [],
+    "skill": "Form, Structure, and Sense",
+    "difficulty": "medium",
+    "topic": "angled glass cubes in Byzantine mosaics",
+    "rationale": "The subject is the singular noun 'placement', which takes 'scatters'. The other forms are plural, agreeing wrongly with 'cubes' or 'angles'."
+   }
+  }
+ ],
+ "english-m2-21": [
+  {
+   "reason": "Replaced: the draft shared a topic with DAY64 english-m2-14.",
+   "before": {
+    "qid": "english-m2-21",
+    "type": "mcq",
+    "passage": "A robotic hand made of rigid parts must have precise information about the shape and position of an object before it can grasp that object safely. Fitted with silicone fingers that bend around whatever they touch, ______",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": {
+     "A": "a ripe tomato can be lifted by a soft gripper without any bruising.",
+     "B": "there is little danger of a soft gripper bruising a ripe tomato.",
+     "C": "a soft gripper can lift a ripe tomato without bruising it.",
+     "D": "a soft gripper's handling of a ripe tomato leaves no bruises."
+    },
+    "key": "C",
+    "accepted": [],
+    "figures": [],
+    "skill": "Form, Structure, and Sense",
+    "difficulty": "hard",
+    "topic": "robotic gripper with soft fingers",
+    "rationale": "The opening modifier must describe the noun that follows it, and the gripper is what is fitted with silicone fingers. The others attach the modifier to a tomato, to 'there', or to the gripper's 'handling'."
+   }
+  }
+ ],
+ "english-m2-01": [
+  {
+   "reason": "Replaced: the draft shared its topic, reasoning and answer word with DAY64 english-m2-02.",
+   "before": {
+    "qid": "english-m2-01",
+    "type": "mcq",
+    "passage": "When small type is printed at high speed on absorbent paper, ink tends to spread into the tight corners where a letter's strokes meet, leaving the letter looking clotted. To ______ this tendency, designers of some typefaces for telephone directories cut small notches into those corners. The spreading ink fills the notches, and the printed letters come out looking crisp.",
+    "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+    "choices": {
+     "A": "simulate",
+     "B": "counteract",
+     "C": "accelerate",
+     "D": "investigate"
+    },
+    "key": "B",
+    "accepted": [],
+    "figures": [],
+    "skill": "Words in Context",
+    "difficulty": "medium",
+    "topic": "ink traps in small printed type",
+    "rationale": "The notches offset the effect of spreading ink, so 'counteract' fits. The designers are not imitating, speeding up, or studying the spread; they are correcting for it."
+   }
+  }
+ ],
+ "math-m1-09": [
+  {
+   "reason": "Replaced: the draft was close to DAY49 math-m1-17 in form and wording.",
+   "before": {
+    "qid": "math-m1-09",
+    "type": "mcq",
+    "passage": null,
+    "stem": "The function \\(f\\) is defined by \\(f(x)=2x^2-5x+3\\). What is the value of \\(f(-3)\\)?",
+    "choices": {
+     "A": "0",
+     "B": "6",
+     "C": "36",
+     "D": "54"
+    },
+    "key": "C",
+    "accepted": [],
+    "figures": [],
+    "skill": "Nonlinear functions",
+    "difficulty": "easy",
+    "topic": "quadratic function at a negative input",
+    "rationale": "f(-3) = 18 + 15 + 3 = 36. A makes the squared term negative, B uses -15 for the middle term, and D squares the product 2(-3)."
+   }
+  }
+ ]
+}

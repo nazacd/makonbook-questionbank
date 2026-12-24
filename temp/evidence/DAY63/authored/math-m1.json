@@ -1,0 +1,437 @@
+[
+ {
+  "qid": "math-m1-01",
+  "type": "mcq",
+  "passage": null,
+  "stem": "At the end of the season, a shop reduced the price of a kayak paddle set by 28%. The reduced price is $252. What was the price, in dollars, of the paddle set before the reduction?",
+  "choices": {
+   "A": "181.44",
+   "B": "280",
+   "C": "322.56",
+   "D": "350"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Percentages",
+  "difficulty": "easy",
+  "topic": "original price after a percent decrease",
+  "rationale": "The reduced price is 72% of the original, so 252/0.72 = 350. A takes 28% off again, B adds 28 dollars, and C adds 28% of the reduced price."
+ },
+ {
+  "qid": "math-m1-02",
+  "type": "mcq",
+  "passage": null,
+  "stem": "What value of \\(x\\) is the solution to the equation \\(4(x+3)-7=2x+19\\)?",
+  "choices": {
+   "A": "\\(7\\)",
+   "B": "\\(\\frac{23}{2}\\)",
+   "C": "\\(12\\)",
+   "D": "\\(14\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "topic": "solving a linear equation with parentheses",
+  "rationale": "4x + 5 = 2x + 19 gives 2x = 14 and x = 7. B fails to distribute the 4 to the 3, C adds 5 to 19 instead of subtracting, and D stops at 2x = 14."
+ },
+ {
+  "qid": "math-m1-03",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A valve on a cistern is opened, and water drains out. The graph shows the volume of water \\(y\\), in liters, remaining in the cistern \\(x\\) hours after the valve is opened.\n\n![Line graph of volume versus time](new:fig1)\n\nWhich statement is the best interpretation of the slope of the line in this context?",
+  "choices": {
+   "A": "The volume of water in the cistern decreases by 8 liters each hour.",
+   "B": "The volume of water in the cistern decreases by 60 liters each hour.",
+   "C": "The volume of water in the cistern decreases by 480 liters each hour.",
+   "D": "The volume of water in the cistern is 60 liters when the valve is opened."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Line graph. Horizontal axis: time in hours, from 0 to 9. Vertical axis: volume of water in liters, from 0 to 540 in steps of 60. The line falls from the point (0, 480) to the point (8, 0).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 435\" width=\"480\" height=\"435\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"435\" fill=\"#fff\"/><line x1=\"123.0\" y1=\"375.0\" x2=\"123.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"161.0\" y1=\"375.0\" x2=\"161.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"199.0\" y1=\"375.0\" x2=\"199.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"237.0\" y1=\"375.0\" x2=\"237.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"275.0\" y1=\"375.0\" x2=\"275.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"313.0\" y1=\"375.0\" x2=\"313.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"351.0\" y1=\"375.0\" x2=\"351.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"389.0\" y1=\"375.0\" x2=\"389.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"427.0\" y1=\"375.0\" x2=\"427.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"339.0\" x2=\"427.0\" y2=\"339.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"303.0\" x2=\"427.0\" y2=\"303.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"267.0\" x2=\"427.0\" y2=\"267.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"231.0\" x2=\"427.0\" y2=\"231.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"195.0\" x2=\"427.0\" y2=\"195.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"159.0\" x2=\"427.0\" y2=\"159.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"123.0\" x2=\"427.0\" y2=\"123.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"87.0\" x2=\"427.0\" y2=\"87.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"51.0\" x2=\"427.0\" y2=\"51.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"85.0\" y1=\"375.0\" x2=\"445.0\" y2=\"375.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"85.0\" y1=\"375.0\" x2=\"85.0\" y2=\"33.0\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"453.0,375.0 442.0,370.0 442.0,380.0\" fill=\"#000\"/><polygon points=\"85.0,25.0 80.0,36.0 90.0,36.0\" fill=\"#000\"/><text x=\"123.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">1</text><text x=\"161.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">2</text><text x=\"199.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">3</text><text x=\"237.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">4</text><text x=\"275.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">5</text><text x=\"313.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">6</text><text x=\"351.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">7</text><text x=\"389.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">8</text><text x=\"427.0\" y=\"395.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">9</text><text x=\"77.0\" y=\"344.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">60</text><text x=\"77.0\" y=\"308.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">120</text><text x=\"77.0\" y=\"272.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">180</text><text x=\"77.0\" y=\"236.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">240</text><text x=\"77.0\" y=\"200.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">300</text><text x=\"77.0\" y=\"164.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">360</text><text x=\"77.0\" y=\"128.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">420</text><text x=\"77.0\" y=\"92.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">480</text><text x=\"77.0\" y=\"56.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">540</text><text x=\"77.0\" y=\"393.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">0</text><text x=\"256.0\" y=\"420.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">Time (hours)</text><text x=\"22.0\" y=\"213.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" transform=\"rotate(-90 22 213.0)\">Volume of water (liters)</text><line x1=\"85.0\" y1=\"87.0\" x2=\"389.0\" y2=\"375.0\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"457.0\" y=\"365.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">x</text><text x=\"101.0\" y=\"37.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">y</text></svg>"
+   }
+  ],
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "topic": "interpreting slope of a draining cistern",
+  "rationale": "The line falls from 480 to 0 over 8 hours, a slope of -60 liters per hour. A uses the x-intercept, C uses the y-intercept, and D treats the rate as the starting volume."
+ },
+ {
+  "qid": "math-m1-04",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(36x^2-121y^2\\)?",
+  "choices": {
+   "A": "\\((6x-11y)(6x-11y)\\)",
+   "B": "\\((6x+11y)(6x+11y)\\)",
+   "C": "\\((36x-11y)(x+11y)\\)",
+   "D": "\\((6x-11y)(6x+11y)\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "topic": "factoring a difference of squares",
+  "rationale": "(6x)^2 - (11y)^2 factors as (6x - 11y)(6x + 11y). A and B are perfect squares with a middle term and a positive last term, and C also produces an xy-term."
+ },
+ {
+  "qid": "math-m1-05",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A drip irrigation line delivers 54 gallons of water in 12 hours. If the line delivers water at a constant rate, how many gallons does it deliver in 7 hours?",
+  "choices": {
+   "A": "31.5",
+   "B": "42",
+   "C": "49",
+   "D": "61"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": "easy",
+  "topic": "constant rate of water delivery",
+  "rationale": "The rate is 54/12 = 4.5 gallons per hour, and 4.5(7) = 31.5. B subtracts 12 from 54, C subtracts the 5-hour difference from 54, and D adds 7 to 54."
+ },
+ {
+  "qid": "math-m1-06",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the figure, point \\(R\\) lies on line segment \\(PS\\).\n\n![Triangle PQR with side PR extended to S](new:fig1)\n\nNote: Figure not drawn to scale.\n\nWhat is the measure of angle \\(PQR\\)?",
+  "choices": {
+   "A": "47°",
+   "B": "62°",
+   "C": "71°",
+   "D": "133°"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle PQR with base PR extended past R to point S. Angle QPR is labeled 47 degrees, and angle QRS, outside the triangle, is labeled 118 degrees.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 275\" width=\"500\" height=\"275\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"275\" fill=\"#fff\"/><line x1=\"50.0\" y1=\"230.0\" x2=\"450.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"230.0\" x2=\"228.3\" y2=\"38.8\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"330.0\" y1=\"230.0\" x2=\"228.3\" y2=\"38.8\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"450.0\" cy=\"230.0\" r=\"4.5\" fill=\"#000\"/><path d=\"M 80.00 230.00 A 30 30 0 0 0 70.46 208.06\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><path d=\"M 356.00 230.00 A 26 26 0 0 0 317.79 207.04\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"100.0\" y=\"215.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">47°</text><text x=\"372.0\" y=\"202.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">118°</text><text x=\"44.0\" y=\"254.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">P</text><text x=\"228.3\" y=\"28.8\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">Q</text><text x=\"330.0\" y=\"254.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">R</text><text x=\"450.0\" y=\"254.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">S</text></svg>"
+   }
+  ],
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "easy",
+  "topic": "triangle angle with an exterior angle given",
+  "rationale": "Angle PRQ is 180 - 118 = 62 degrees, so angle PQR is 180 - 47 - 62 = 71 degrees. A assumes two equal angles, B is angle PRQ, and D is 180 - 47."
+ },
+ {
+  "qid": "math-m1-07",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "For the linear function \\(f\\), \\(f(2)=5\\) and \\(f(8)=14\\). What is the value of \\(f(15)\\)?",
+  "choices": null,
+  "key": "49/2",
+  "accepted": [
+   "49/2",
+   "24.5"
+  ],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "topic": "evaluating a linear function from two values",
+  "rationale": "The slope is (14 - 5)/(8 - 2) = 3/2, so f(15) = 14 + 7(3/2) = 24.5."
+ },
+ {
+  "qid": "math-m1-08",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[3x+4y=10\\]\n\n\\[5x-4y=38\\]\n\nThe solution to the given system of equations is \\((x,y)\\). What is the value of \\(x+y\\)?",
+  "choices": {
+   "A": "\\(4\\)",
+   "B": "\\(6\\)",
+   "C": "\\(8\\)",
+   "D": "\\(48\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "topic": "solving a system by elimination",
+  "rationale": "Adding gives 8x = 48, so x = 6, y = -2, and x + y = 4. B is x alone, C is x - y, and D is the sum of the right-hand sides."
+ },
+ {
+  "qid": "math-m1-09",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A patch of seagrass covers an area of 40 square meters. A biologist predicts that the area of the patch will increase by 15% each month. Which function \\(A\\) models the predicted area, in square meters, of the patch \\(t\\) months from now?",
+  "choices": {
+   "A": "\\(A(t)=40(0.15)^t\\)",
+   "B": "\\(A(t)=40(0.85)^t\\)",
+   "C": "\\(A(t)=40(1.15)^t\\)",
+   "D": "\\(A(t)=1.15(40)^t\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "topic": "exponential model for monthly percent growth",
+  "rationale": "A 15% increase multiplies the area by 1.15 each month, starting from 40. A uses only the percent as the factor, B models a 15% decrease, and D swaps the initial value and the factor."
+ },
+ {
+  "qid": "math-m1-10",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A team measured 20 fish from a lake. The mean length of the 12 trout measured is 25 centimeters, and the mean length of the 8 perch measured is 20 centimeters. What is the mean length, in centimeters, of all 20 fish?",
+  "choices": {
+   "A": "22.5",
+   "B": "23",
+   "C": "25",
+   "D": "45"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "easy",
+  "topic": "mean of two combined groups",
+  "rationale": "The total length is 12(25) + 8(20) = 460, and 460/20 = 23. A averages the two means without weighting, C is the trout mean alone, and D adds the two means."
+ },
+ {
+  "qid": "math-m1-11",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "What is the positive solution to the equation \\(4x^2+12x=27\\)?",
+  "choices": null,
+  "key": "3/2",
+  "accepted": [
+   "3/2",
+   "1.5"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "topic": "positive solution of a factorable quadratic",
+  "rationale": "4x^2 + 12x - 27 = (2x - 3)(2x + 9), so the solutions are 3/2 and -9/2; the positive one is 3/2."
+ },
+ {
+  "qid": "math-m1-12",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Line \\(\\ell\\) is shown in the *xy*-plane.\n\n![Line in the xy-plane with two points marked](new:fig1)\n\nLine \\(k\\) (not shown) is perpendicular to line \\(\\ell\\) and passes through the origin. Which equation defines line \\(k\\)?",
+  "choices": {
+   "A": "\\(y=-\\frac{4}{3}x\\)",
+   "B": "\\(y=-\\frac{3}{4}x\\)",
+   "C": "\\(y=\\frac{4}{3}x\\)",
+   "D": "\\(y=\\frac{3}{4}x\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Coordinate plane with both axes from −6 to 6 and grid lines every 1 unit. Line ℓ falls from left to right through marked points at (−4, 4) and (4, −2).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 430\" width=\"430\" height=\"430\"><rect x=\"0\" y=\"0\" width=\"430\" height=\"430\" fill=\"#fff\"/><line x1=\"35.0\" y1=\"395.0\" x2=\"35.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"65.0\" y1=\"395.0\" x2=\"65.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"95.0\" y1=\"395.0\" x2=\"95.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"125.0\" y1=\"395.0\" x2=\"125.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"155.0\" y1=\"395.0\" x2=\"155.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"185.0\" y1=\"395.0\" x2=\"185.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"245.0\" y1=\"395.0\" x2=\"245.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"275.0\" y1=\"395.0\" x2=\"275.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"305.0\" y1=\"395.0\" x2=\"305.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"335.0\" y1=\"395.0\" x2=\"335.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"365.0\" y1=\"395.0\" x2=\"365.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"395.0\" y1=\"395.0\" x2=\"395.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"395.0\" x2=\"395.0\" y2=\"395.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"365.0\" x2=\"395.0\" y2=\"365.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"335.0\" x2=\"395.0\" y2=\"335.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"305.0\" x2=\"395.0\" y2=\"305.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"275.0\" x2=\"395.0\" y2=\"275.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"245.0\" x2=\"395.0\" y2=\"245.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"185.0\" x2=\"395.0\" y2=\"185.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"155.0\" x2=\"395.0\" y2=\"155.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"125.0\" x2=\"395.0\" y2=\"125.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"95.0\" x2=\"395.0\" y2=\"95.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"65.0\" x2=\"395.0\" y2=\"65.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"35.0\" y1=\"35.0\" x2=\"395.0\" y2=\"35.0\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"19.0\" y1=\"215.0\" x2=\"411.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"215.0\" y1=\"19.0\" x2=\"215.0\" y2=\"411.0\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"419.0,215.0 408.0,220.0 408.0,210.0\" fill=\"#000\"/><polygon points=\"11.0,215.0 22.0,210.0 22.0,220.0\" fill=\"#000\"/><polygon points=\"215.0,419.0 220.0,408.0 210.0,408.0\" fill=\"#000\"/><polygon points=\"215.0,11.0 210.0,22.0 220.0,22.0\" fill=\"#000\"/><rect x=\"25.0\" y=\"220.0\" width=\"20\" height=\"15\" fill=\"#fff\"/><text x=\"35.0\" y=\"233.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">−6</text><rect x=\"189.0\" y=\"387.0\" width=\"20\" height=\"15\" fill=\"#fff\"/><text x=\"208.0\" y=\"400.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">−6</text><rect x=\"115.0\" y=\"220.0\" width=\"20\" height=\"15\" fill=\"#fff\"/><text x=\"125.0\" y=\"233.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">−3</text><rect x=\"189.0\" y=\"297.0\" width=\"20\" height=\"15\" fill=\"#fff\"/><text x=\"208.0\" y=\"310.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">−3</text><rect x=\"295.0\" y=\"220.0\" width=\"20\" height=\"15\" fill=\"#fff\"/><text x=\"305.0\" y=\"233.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">3</text><rect x=\"189.0\" y=\"117.0\" width=\"20\" height=\"15\" fill=\"#fff\"/><text x=\"208.0\" y=\"130.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">3</text><rect x=\"385.0\" y=\"220.0\" width=\"20\" height=\"15\" fill=\"#fff\"/><text x=\"395.0\" y=\"233.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">6</text><rect x=\"189.0\" y=\"27.0\" width=\"20\" height=\"15\" fill=\"#fff\"/><text x=\"208.0\" y=\"40.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\">6</text><text x=\"208.0\" y=\"232.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#000\" font-style=\"italic\">O</text><text x=\"415.0\" y=\"205.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">x</text><text x=\"229.0\" y=\"23.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">y</text><line x1=\"35.0\" y1=\"50.0\" x2=\"395.0\" y2=\"320.0\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"95.0\" cy=\"95.0\" r=\"4.5\" fill=\"#000\"/><circle cx=\"335.0\" cy=\"275.0\" r=\"4.5\" fill=\"#000\"/><text x=\"380.0\" y=\"294.8\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#000\">ℓ</text></svg>"
+   }
+  ],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "equation of a perpendicular line from graph",
+  "rationale": "Line ℓ passes through (-4, 4) and (4, -2), so its slope is -3/4 and the perpendicular slope is 4/3. A forgets to change the sign, B is parallel to ℓ, and D changes the sign without taking the reciprocal."
+ },
+ {
+  "qid": "math-m1-13",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A storage tank has the shape of a right circular cylinder with an inside diameter of 12 feet and an inside height of 15 feet. The tank stands upright on its circular base and is filled with water to a depth of 9 feet. What is the volume, in cubic feet, of the water in the tank?",
+  "choices": {
+   "A": "\\(108\\pi\\)",
+   "B": "\\(216\\pi\\)",
+   "C": "\\(324\\pi\\)",
+   "D": "\\(1{,}296\\pi\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "topic": "volume of water in a cylindrical tank",
+  "rationale": "The radius is 6, so the volume is π(6^2)(9) = 324π. A multiplies the diameter by the depth without squaring the radius, B is the volume of the empty part, and D uses the diameter as the radius."
+ },
+ {
+  "qid": "math-m1-14",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A ball is launched upward from a platform. The function \\(h(t)=-5t^2+30t+8\\) models the height of the ball above the ground, in meters, \\(t\\) seconds after it is launched. According to the model, what is the maximum height, in meters, of the ball above the ground?",
+  "choices": {
+   "A": "3",
+   "B": "8",
+   "C": "45",
+   "D": "53"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "topic": "maximum height from a quadratic model",
+  "rationale": "The maximum is at t = -30/(2(-5)) = 3, and h(3) = -45 + 90 + 8 = 53. A is the time of the maximum, B is the launch height, and C omits the launch height."
+ },
+ {
+  "qid": "math-m1-15",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A community garden will buy \\(s\\) bags of soil for $7 each and \\(t\\) trays of seedlings for $11 each. The seller also charges one delivery fee of $25 for the whole order. If the garden can spend no more than $300 in total, including the delivery fee, which inequality represents this situation?",
+  "choices": {
+   "A": "\\(7s+11t\\le 325\\)",
+   "B": "\\(7s+11t\\ge 275\\)",
+   "C": "\\(11s+7t\\le 275\\)",
+   "D": "\\(7s+11t\\le 275\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear inequalities in one or two variables",
+  "difficulty": "medium",
+  "topic": "inequality for a budget with a fee",
+  "rationale": "7s + 11t + 25 ≤ 300 simplifies to 7s + 11t ≤ 275. A adds the fee to the budget, B reverses the inequality, and C swaps the two prices."
+ },
+ {
+  "qid": "math-m1-16",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The table summarizes the 110 volunteers at a park cleanup by age group and assigned task.\n\n| Task | Teen | Adult | Total |\n|---|---|---|---|\n| Trail repair | 18 | 42 | 60 |\n| Planting | 30 | 20 | 50 |\n| Total | 48 | 62 | 110 |\n\nOne of the volunteers assigned to trail repair will be selected at random. What is the probability that the selected volunteer is an adult?",
+  "choices": {
+   "A": "\\(\\frac{7}{10}\\)",
+   "B": "\\(\\frac{21}{31}\\)",
+   "C": "\\(\\frac{31}{55}\\)",
+   "D": "\\(\\frac{21}{55}\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Probability and conditional probability",
+  "difficulty": "medium",
+  "topic": "conditional probability from a two-way table",
+  "rationale": "Of the 60 trail repair volunteers, 42 are adults, so the probability is 42/60 = 7/10. B divides by all adults, C is the fraction of all volunteers who are adults, and D divides 42 by all volunteers."
+ },
+ {
+  "qid": "math-m1-17",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "In triangle \\(JKL\\), angle \\(K\\) is a right angle and \\(\\sin J=\\frac{3}{5}\\). What is the value of \\(\\cos J+\\cos L\\)?",
+  "choices": null,
+  "key": "7/5",
+  "accepted": [
+   "7/5",
+   "1.4"
+  ],
+  "figures": [],
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "medium",
+  "topic": "sine and cosine of complementary angles",
+  "rationale": "Angles J and L are complementary, so cos L = sin J = 3/5, and cos J = 4/5 because J is acute. The sum is 7/5."
+ },
+ {
+  "qid": "math-m1-18",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\((5x^2y-3xy^2+4xy)-(2x^2y-7xy^2-xy)\\)?",
+  "choices": {
+   "A": "\\(3x^2y-10xy^2+3xy\\)",
+   "B": "\\(3x^2y+4xy^2+5xy\\)",
+   "C": "\\(3x^2y+4xy^2+3xy\\)",
+   "D": "\\(7x^2y-10xy^2+3xy\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "topic": "subtracting polynomials in two variables",
+  "rationale": "Distributing the subtraction gives 3x^2y + (-3 + 7)xy^2 + (4 + 1)xy. A changes the sign of only the first term, C misses the sign change on the last term, and D adds the polynomials."
+ },
+ {
+  "qid": "math-m1-19",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "In the *xy*-plane, line \\(m\\) passes through the points \\((1,6)\\) and \\((5,-4)\\). Line \\(m\\) crosses the *x*-axis at the point \\((c,0)\\). What is the value of \\(c\\)?",
+  "choices": null,
+  "key": "17/5",
+  "accepted": [
+   "17/5",
+   "3.4"
+  ],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "x-intercept of line through two points",
+  "rationale": "The slope is -10/4 = -5/2, so 0 - 6 = (-5/2)(c - 1), which gives c = 1 + 12/5 = 17/5."
+ },
+ {
+  "qid": "math-m1-20",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The figure shows a circle with center \\(O\\). Points \\(A\\) and \\(B\\) lie on the circle.\n\n![Circle with center O and radii OA and OB](new:fig1)\n\nNote: Figure not drawn to scale.\n\nWhat is the length, in centimeters, of minor arc \\(AB\\)?",
+  "choices": {
+   "A": "\\(2\\pi\\)",
+   "B": "\\(4\\pi\\)",
+   "C": "\\(14\\pi\\)",
+   "D": "\\(18\\pi\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Circle with center O and radii OA and OB. Radius OB is labeled 9 cm, and angle AOB is labeled 80 degrees.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"340\" height=\"340\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"340\" fill=\"#fff\"/><circle cx=\"170\" cy=\"170\" r=\"125\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"127.2\" y2=\"52.5\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"278.3\" y2=\"107.5\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"170.0\" cy=\"170.0\" r=\"4.5\" fill=\"#000\"/><circle cx=\"127.2\" cy=\"52.5\" r=\"4.5\" fill=\"#000\"/><circle cx=\"278.3\" cy=\"107.5\" r=\"4.5\" fill=\"#000\"/><path d=\"M 194.25 156.00 A 28 28 0 0 0 160.42 143.69\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"187.1\" y=\"129.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">80°</text><text x=\"238.0\" y=\"164.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\">9 cm</text><text x=\"160.0\" y=\"192.0\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">O</text><text x=\"121.1\" y=\"39.6\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">A</text><text x=\"295.8\" y=\"104.5\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#000\" font-style=\"italic\">B</text></svg>"
+   }
+  ],
+  "skill": "Circles",
+  "difficulty": "medium",
+  "topic": "length of a minor arc",
+  "rationale": "The arc is 80/360 = 2/9 of the circumference 18π, which is 4π. A uses πr in place of 2πr, C is the major arc, and D is the whole circumference."
+ },
+ {
+  "qid": "math-m1-21",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A pottery studio ships its work in identical crates. An empty crate has a mass of 1.8 kilograms. A crate packed with 6 identical bowls and 3 identical vases has a total mass of 9.6 kilograms, including the crate. A crate packed with 4 of these bowls and 5 of these vases has a total mass of 10.6 kilograms, including the crate. What is the mass, in kilograms, of one bowl?",
+  "choices": {
+   "A": "0.7",
+   "B": "0.9",
+   "C": "1.2",
+   "D": "1.4"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "system for masses of packed items",
+  "rationale": "Without the crate, 6b + 3v = 7.8 and 4b + 5v = 8.8, so b = 0.7 and v = 1.2. B is the bowl mass found without subtracting the crate, C is the mass of a vase, and D is the vase mass found without subtracting the crate."
+ },
+ {
+  "qid": "math-m1-22",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\[3x(x-4)=kx-27\\]\n\nIn the given equation, \\(k\\) is a positive constant. If the equation has exactly one real solution, what is the value of \\(k\\)?",
+  "choices": null,
+  "key": "6",
+  "accepted": [
+   "6"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "constant giving a quadratic one solution",
+  "rationale": "3x^2 - (12 + k)x + 27 = 0 has one solution when (12 + k)^2 = 4(3)(27) = 324, so k = 6 or k = -30; only 6 is positive."
+ }
+]

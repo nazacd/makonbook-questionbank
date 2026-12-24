@@ -1,0 +1,428 @@
+[
+ {
+  "qid": "math-m1-01",
+  "type": "mcq",
+  "passage": null,
+  "stem": "An orchard had 240 pear trees last year. This year, the orchard has 300 pear trees. The number of pear trees this year is what percent greater than the number of pear trees last year?",
+  "choices": {
+   "A": "25%",
+   "B": "60%",
+   "C": "80%",
+   "D": "125%"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Percentages",
+  "difficulty": "easy",
+  "topic": "percent increase in number of pear trees",
+  "rationale": "The increase is 60, and 60/240 = 25%. B is the increase in trees, C is 240 as a percent of 300, and D is 300 as a percent of 240."
+ },
+ {
+  "qid": "math-m1-02",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[\\frac{2x}{3} - \\frac{x}{4} = 10\\]\n\nWhat value of \\(x\\) is the solution to the given equation?",
+  "choices": {
+   "A": "\\(2\\)",
+   "B": "\\(24\\)",
+   "C": "\\(50\\)",
+   "D": "\\(120\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "topic": "solving equation with two fractional terms",
+  "rationale": "Multiplying both sides by 12 gives 8x - 3x = 120, so x = 24. A leaves the right side unmultiplied, C multiplies 10 by 5, and D forgets to divide 120 by 5."
+ },
+ {
+  "qid": "math-m1-03",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A cyclist has already ridden 15 kilometers this week. The cyclist then begins a ride at a constant speed of 0.4 kilometer per minute. Which function gives the total distance \\(d(h)\\), in kilometers, the cyclist will have ridden this week \\(h\\) hours after beginning this ride?",
+  "choices": {
+   "A": "\\(d(h) = 0.4h + 15\\)",
+   "B": "\\(d(h) = 15h + 24\\)",
+   "C": "\\(d(h) = 24h + 15\\)",
+   "D": "\\(d(h) = 24h + 900\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "topic": "weekly cycling distance with minutes to hours",
+  "rationale": "The speed is 0.4(60) = 24 kilometers per hour, added to 15 kilometers. A does not convert the rate, B switches the rate and starting value, and D wrongly multiplies the starting distance by 60."
+ },
+ {
+  "qid": "math-m1-04",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(\\frac{x^2 + 3x - 10}{x - 2}\\), where \\(x \\neq 2\\)?",
+  "choices": {
+   "A": "\\(x - 5\\)",
+   "B": "\\(x - 2\\)",
+   "C": "\\(x + 2\\)",
+   "D": "\\(x + 5\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "topic": "canceling a factor in a rational expression",
+  "rationale": "The numerator factors as (x - 2)(x + 5), so the quotient is x + 5. A has a sign error in factoring, B keeps the canceled factor, and C keeps that factor with the wrong sign."
+ },
+ {
+  "qid": "math-m1-05",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Honey drains from a beekeeper's extractor at a constant rate of 2 ounces per second. What is this rate, in pounds per minute? (1 pound = 16 ounces)",
+  "choices": {
+   "A": "7.5",
+   "B": "32",
+   "C": "120",
+   "D": "1,920"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": "easy",
+  "topic": "converting honey flow rate to pounds per minute",
+  "rationale": "2(60) = 120 ounces per minute, and 120/16 = 7.5 pounds per minute. B multiplies by 16 and ignores the time conversion, C is ounces per minute, and D multiplies by 16 instead of dividing."
+ },
+ {
+  "qid": "math-m1-06",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Triangle ABC with equal marks on two sides and one angle labeled](new:fig1)\n\nIn triangle \\(ABC\\) shown, \\(AB = AC\\) and the measure of angle \\(B\\) is \\(71^\\circ\\). What is the measure of angle \\(A\\)?\n\nNote: Figure not drawn to scale.",
+  "choices": {
+   "A": "\\(38^\\circ\\)",
+   "B": "\\(71^\\circ\\)",
+   "C": "\\(109^\\circ\\)",
+   "D": "\\(142^\\circ\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle A B C with A at the top and base B C. Sides A B and A C have matching tick marks. The angle at B is labeled 71 degrees.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 370\" width=\"320\" height=\"370\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"370\" fill=\"white\"/><path d=\"M160 82.49 L60 330 L260 330 Z\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"102.583\" y1=\"203.249\" x2=\"117.417\" y2=\"209.243\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"202.583\" y1=\"209.243\" x2=\"217.417\" y2=\"203.249\" stroke=\"black\" stroke-width=\"2\"/><text x=\"160\" y=\"72.4913\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">A</text><text x=\"46\" y=\"348\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">B</text><text x=\"274\" y=\"348\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\" fill=\"black\">C</text><path d=\"M90 330 A30 30 0 0 0 71.24 302.18\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"96\" y=\"312\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"start\" fill=\"black\">71°</text></svg>"
+   }
+  ],
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "easy",
+  "topic": "vertex angle of an isosceles triangle",
+  "rationale": "Angles B and C both measure 71 degrees, so angle A is 180 - 142 = 38 degrees. B treats A as a base angle, C is 180 - 71, and D is the sum of the base angles."
+ },
+ {
+  "qid": "math-m1-07",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "For the linear function \\(f\\), the graph of \\(y = f(x)\\) in the xy-plane has a slope of \\(\\frac{5}{6}\\), and \\(f(9) = 4\\). What is the value of \\(f(0)\\)?",
+  "choices": null,
+  "key": "-3.5",
+  "accepted": [
+   "-3.5",
+   "-7/2"
+  ],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "topic": "finding f(0) from slope and a point",
+  "rationale": "f(0) = 4 - (5/6)(9) = 4 - 7.5 = -3.5."
+ },
+ {
+  "qid": "math-m1-08",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Print shop P charges a setup fee of $60 plus $20 for each banner. Print shop Q charges a setup fee of $24 plus $29 for each banner. For what number of banners is the total charge at the two print shops the same?",
+  "choices": {
+   "A": "\\(3\\)",
+   "B": "\\(4\\)",
+   "C": "\\(9\\)",
+   "D": "\\(36\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "topic": "two print shops with equal banner charges",
+  "rationale": "60 + 20n = 24 + 29n gives 36 = 9n, so n = 4. A is 60/20, C is the difference in the prices per banner, and D is the difference in the setup fees."
+ },
+ {
+  "qid": "math-m1-09",
+  "type": "mcq",
+  "passage": null,
+  "stem": "| \\(x\\) | \\(f(x)\\) |\n|---|---|\n| 0 | 4 |\n| 1 | 20 |\n| 2 | 100 |\n| 3 | 500 |\n\nThe table shows four values of \\(x\\) and their corresponding values of \\(f(x)\\) for the exponential function \\(f\\). Which equation defines \\(f\\)?",
+  "choices": {
+   "A": "\\(f(x) = 16x + 4\\)",
+   "B": "\\(f(x) = 5(4)^x\\)",
+   "C": "\\(f(x) = 4(5)^x\\)",
+   "D": "\\(f(x) = 20(5)^x\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "topic": "exponential function from a table of values",
+  "rationale": "f(0) = 4 and each value is 5 times the previous one, so f(x) = 4(5)^x. A is linear and fits only the first two rows, B switches the initial value and the growth factor, and D uses f(1) as the initial value."
+ },
+ {
+  "qid": "math-m1-10",
+  "type": "mcq",
+  "passage": null,
+  "stem": "| Number of hives | Number of beekeepers |\n|---|---|\n| 1 | 5 |\n| 2 | 9 |\n| 3 | 4 |\n| 4 | 4 |\n| 5 | 3 |\n\nThe frequency table summarizes the number of hives kept by each of the 25 beekeepers in a club. What is the median number of hives kept by these beekeepers?",
+  "choices": {
+   "A": "\\(2\\)",
+   "B": "\\(3\\)",
+   "C": "\\(4\\)",
+   "D": "\\(5\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "easy",
+  "topic": "median number of hives from frequency table",
+  "rationale": "The median is the 13th value in order; 5 beekeepers keep 1 hive and the next 9 keep 2, so it is 2. B is the middle of the listed hive numbers, C is the median of the frequencies, and D is the mean of the frequencies."
+ },
+ {
+  "qid": "math-m1-11",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "The apple trees in a section of an orchard are planted in rows, with the same number of trees in each row. The number of trees in each row is 5 more than twice the number of rows. If there are 168 apple trees in this section, how many trees are in each row?",
+  "choices": null,
+  "key": "21",
+  "accepted": [
+   "21"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "topic": "rows of trees giving a quadratic equation",
+  "rationale": "With r rows, r(2r + 5) = 168 gives (2r + 21)(r - 8) = 0, so r = 8 and each row has 2(8) + 5 = 21 trees."
+ },
+ {
+  "qid": "math-m1-12",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the xy-plane, the graph of \\(5x - 2y = k\\), where \\(k\\) is a constant, passes through the point \\((4, 3)\\). What is the y-coordinate of the y-intercept of the graph?",
+  "choices": {
+   "A": "\\(-14\\)",
+   "B": "\\(-13\\)",
+   "C": "\\(-7\\)",
+   "D": "\\(7\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "y-intercept after finding an unknown constant",
+  "rationale": "k = 5(4) - 2(3) = 14, and setting x = 0 gives y = -7. A is -k, B uses k = 20 + 6 = 26, and D drops the negative sign."
+ },
+ {
+  "qid": "math-m1-13",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Outline of a stage made of a rectangle and a semicircle](new:fig1)\n\nThe figure shows the floor of a choir's stage, which consists of a rectangle and a semicircle. The rectangle is 12 feet long and 8 feet wide, and one of its 8-foot sides is the diameter of the semicircle. What is the area, in square feet, of the stage floor?",
+  "choices": {
+   "A": "\\(32 + 4\\pi\\)",
+   "B": "\\(32 + 8\\pi\\)",
+   "C": "\\(96 + 4\\pi\\)",
+   "D": "\\(96 + 8\\pi\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "A rectangle labeled 12 feet on its top side and 8 feet on its left side, with a semicircle attached to its right side. A dashed segment marks the shared side.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"300\" fill=\"white\"/><path d=\"M370 50 L70 50 L70 250 L370 250 A100 100 0 0 0 370 50\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"370\" y1=\"50\" x2=\"370\" y2=\"250\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><text x=\"220\" y=\"36\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"black\">12 ft</text><text x=\"60\" y=\"156\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"end\" fill=\"black\">8 ft</text><path d=\"M82 50 L82 62 L70 62\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><path d=\"M82 250 L82 238 L70 238\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><path d=\"M358 50 L358 62 L370 62\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><path d=\"M358 250 L358 238 L370 238\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/></svg>"
+   }
+  ],
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "topic": "area of a rectangle with a semicircle",
+  "rationale": "The rectangle's area is 96 and the semicircle's is (1/2)(pi)(4^2) = 8pi. A is the perimeter, B adds three rectangle sides to the semicircle's area, and C uses the semicircle's arc length instead of its area."
+ },
+ {
+  "qid": "math-m1-14",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Graph of a curve in the xy-plane](new:fig1)\n\nThe graph of \\(y = f(x) - 2\\) is shown in the xy-plane. Which equation could define the function \\(f\\)?",
+  "choices": {
+   "A": "\\(f(x) = \\sqrt{x + 4} + 1\\)",
+   "B": "\\(f(x) = \\sqrt{x + 4} - 1\\)",
+   "C": "\\(f(x) = \\sqrt{x + 4} - 3\\)",
+   "D": "\\(f(x) = \\sqrt{x - 4} + 1\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "A curve in the xy-plane that starts at a closed endpoint at (negative 4, negative 1) and rises to the right, less and less steeply, through (negative 3, 0), (0, 1), and (5, 2).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 370\" width=\"510\" height=\"370\"><rect x=\"0\" y=\"0\" width=\"510\" height=\"370\" fill=\"white\"/><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"76\" y1=\"40\" x2=\"76\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"112\" y1=\"40\" x2=\"112\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"148\" y1=\"40\" x2=\"148\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"184\" y1=\"40\" x2=\"184\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"256\" y1=\"40\" x2=\"256\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"292\" y1=\"40\" x2=\"292\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"328\" y1=\"40\" x2=\"328\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"364\" y1=\"40\" x2=\"364\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"400\" y1=\"40\" x2=\"400\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"436\" y1=\"40\" x2=\"436\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"472\" y1=\"40\" x2=\"472\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"328\" x2=\"472\" y2=\"328\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"292\" x2=\"472\" y2=\"292\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"256\" x2=\"472\" y2=\"256\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"220\" x2=\"472\" y2=\"220\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"184\" x2=\"472\" y2=\"184\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"148\" x2=\"472\" y2=\"148\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"112\" x2=\"472\" y2=\"112\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"76\" x2=\"472\" y2=\"76\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"40\" y1=\"40\" x2=\"472\" y2=\"40\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"28\" y1=\"184\" x2=\"484\" y2=\"184\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"256\" y1=\"28\" x2=\"256\" y2=\"340\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M488 184 L478 179 L478 189 Z\" fill=\"black\"/><path d=\"M24 184 L34 189 L34 179 Z\" fill=\"black\"/><path d=\"M256 24 L261 34 L251 34 Z\" fill=\"black\"/><path d=\"M256 344 L251 334 L261 334 Z\" fill=\"black\"/><text x=\"40\" y=\"202\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">−6</text><text x=\"100\" y=\"202\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">−4</text><text x=\"184\" y=\"202\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"328\" y=\"202\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"400\" y=\"202\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"472\" y=\"202\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">6</text><text x=\"250\" y=\"333\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">−4</text><text x=\"250\" y=\"261\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">−2</text><text x=\"250\" y=\"117\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">2</text><text x=\"250\" y=\"45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">4</text><text x=\"250\" y=\"201\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"black\" stroke=\"white\" stroke-width=\"4\" paint-order=\"stroke\">O</text><text x=\"492\" y=\"190\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"start\" font-style=\"italic\" fill=\"black\">x</text><text x=\"270\" y=\"26\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"start\" font-style=\"italic\" fill=\"black\">y</text><path d=\"M112.00 220.00 L112.10 218.10 L112.40 216.21 L112.90 214.31 L113.60 212.41 L114.50 210.51 L115.60 208.62 L116.90 206.72 L118.40 204.82 L120.10 202.92 L122.00 201.03 L124.10 199.13 L126.40 197.23 L128.90 195.33 L131.60 193.44 L134.50 191.54 L137.60 189.64 L140.90 187.74 L144.40 185.85 L148.10 183.95 L152.00 182.05 L156.10 180.16 L160.40 178.26 L164.90 176.36 L169.60 174.46 L174.50 172.57 L179.60 170.67 L184.90 168.77 L190.40 166.87 L196.10 164.98 L202.00 163.08 L208.10 161.18 L214.40 159.28 L220.90 157.39 L227.60 155.49 L234.50 153.59 L241.60 151.69 L248.90 149.80 L256.40 147.90 L264.10 146.00 L272.00 144.11 L280.10 142.21 L288.40 140.31 L296.90 138.41 L305.60 136.52 L314.50 134.62 L323.60 132.72 L332.90 130.82 L342.40 128.93 L352.10 127.03 L362.00 125.13 L372.10 123.23 L382.40 121.34 L392.90 119.44 L403.60 117.54 L414.50 115.64 L425.60 113.75 L436.90 111.85 L448.40 109.95 L460.10 108.06 L472.00 106.16\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><circle cx=\"112\" cy=\"220\" r=\"4.5\" fill=\"black\"/></svg>"
+   }
+  ],
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "topic": "radical function from a translated graph",
+  "rationale": "The graph shown is y = sqrt(x + 4) - 1, so f(x) is 2 greater: sqrt(x + 4) + 1. B is the graph shown, C shifts it down 2 instead of up, and D has the wrong horizontal shift."
+ },
+ {
+  "qid": "math-m1-15",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A ferry is carrying 18 tons of freight and will also carry trucks that each weigh 6 tons. The combined weight of the freight and the trucks must be at least 72 tons and at most 120 tons. Which inequality represents all possible numbers of trucks, \\(t\\), that the ferry can carry?",
+  "choices": {
+   "A": "\\(15 \\leq t \\leq 23\\)",
+   "B": "\\(12 \\leq t \\leq 20\\)",
+   "C": "\\(9 \\leq t \\leq 17\\)",
+   "D": "\\(3 \\leq t \\leq 5\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear inequalities in one or two variables",
+  "difficulty": "medium",
+  "topic": "ferry load between two weight limits",
+  "rationale": "72 <= 18 + 6t <= 120 gives 54 <= 6t <= 102, so 9 <= t <= 17. A adds 18 instead of subtracting, B ignores the freight, and D divides the limits by 18 + 6."
+ },
+ {
+  "qid": "math-m1-16",
+  "type": "mcq",
+  "passage": null,
+  "stem": "| | Reads music | Does not read music |\n|---|---|---|\n| Youth choir | \\(n\\) | 18 |\n| Adult choir | 42 | 12 |\n\nThe table shows the numbers of singers in two choirs, grouped by choir and by whether they read music. No singer belongs to both choirs. If one of the singers who read music is selected at random, the probability that the singer is in the youth choir is \\(\\frac{2}{5}\\). What is the value of \\(n\\)?",
+  "choices": {
+   "A": "\\(12\\)",
+   "B": "\\(28\\)",
+   "C": "\\(48\\)",
+   "D": "\\(63\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Probability and conditional probability",
+  "difficulty": "medium",
+  "topic": "missing count of singers who read music",
+  "rationale": "n/(n + 42) = 2/5 gives 5n = 2n + 84, so n = 28. A uses the youth choir row as the group, C uses all the singers as the group, and D inverts the ratio of youth to adult singers."
+ },
+ {
+  "qid": "math-m1-17",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "A square tile is cut along a diagonal into two congruent triangles. The length of the diagonal is \\(9\\sqrt{2}\\) centimeters. The perimeter, in centimeters, of one of the triangles can be written as \\(a + b\\sqrt{2}\\), where \\(a\\) and \\(b\\) are integers. What is the value of \\(a + b\\)?",
+  "choices": null,
+  "key": "27",
+  "accepted": [
+   "27"
+  ],
+  "figures": [],
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "medium",
+  "topic": "perimeter of a square tile cut diagonally",
+  "rationale": "Each leg is 9 centimeters, so the perimeter is 18 + 9sqrt(2) and a + b = 18 + 9 = 27."
+ },
+ {
+  "qid": "math-m1-18",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is a factor of \\(2x^3 - 5x^2 - 12x\\)?",
+  "choices": {
+   "A": "\\(x + 4\\)",
+   "B": "\\(2x + 3\\)",
+   "C": "\\(2x - 3\\)",
+   "D": "\\(x - 3\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "topic": "linear factor of a cubic polynomial",
+  "rationale": "2x^3 - 5x^2 - 12x = x(2x + 3)(x - 4). A and C reverse the sign in an actual factor, and D uses the 3 from 2x + 3 as if it were a zero."
+ },
+ {
+  "qid": "math-m1-19",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\[7x - 4y = 15\\]\n\nFor the given equation, when the value of \\(x\\) increases by 6, by how much does the value of \\(y\\) increase?",
+  "choices": null,
+  "key": "10.5",
+  "accepted": [
+   "10.5",
+   "21/2"
+  ],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "change in y for a given change in x",
+  "rationale": "The slope is 7/4, so y increases by (7/4)(6) = 10.5."
+ },
+ {
+  "qid": "math-m1-20",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the xy-plane, a circle has its center at \\((1, 2)\\). Line \\(\\ell\\) is tangent to the circle at the point \\((5, -1)\\). What is the slope of line \\(\\ell\\)?",
+  "choices": {
+   "A": "\\(-\\frac{4}{3}\\)",
+   "B": "\\(-\\frac{3}{4}\\)",
+   "C": "\\(\\frac{3}{4}\\)",
+   "D": "\\(\\frac{4}{3}\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Circles",
+  "difficulty": "medium",
+  "topic": "slope of a tangent line to a circle",
+  "rationale": "The radius to the point of tangency has slope (-1 - 2)/(5 - 1) = -3/4, and the tangent is perpendicular to it, so its slope is 4/3. A takes only the reciprocal, B is the slope of the radius, and C takes only the opposite."
+ },
+ {
+  "qid": "math-m1-21",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[3x + 2y = p\\]\n\\[5x - 2y = 3p + 16\\]\n\nIn the given system of equations, \\(p\\) is a constant. If the solution to the system is \\((x, y)\\), which expression represents \\(x - y\\) in terms of \\(p\\)?",
+  "choices": {
+   "A": "\\(\\frac{p}{4} - 1\\)",
+   "B": "\\(\\frac{p}{2} + 2\\)",
+   "C": "\\(\\frac{3p}{4} - 1\\)",
+   "D": "\\(\\frac{3p}{4} + 5\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "difference of system solutions in terms of constant",
+  "rationale": "Adding the equations gives x = p/2 + 2, then y = -p/4 - 3, so x - y = 3p/4 + 5. A is x + y, B is x alone, and C fails to distribute the subtraction to the constant term of y."
+ },
+ {
+  "qid": "math-m1-22",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\[x^2 + 4y^2 = 100\\]\n\\[xy = 24\\]\n\nIf \\((x, y)\\) is a solution to the given system of equations, where \\(x > 0\\) and \\(y > 0\\), what is the value of \\(x + 2y\\)?",
+  "choices": null,
+  "key": "14",
+  "accepted": [
+   "14"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "nonlinear system using a perfect square",
+  "rationale": "(x + 2y)^2 = x^2 + 4y^2 + 4xy = 100 + 96 = 196, so x + 2y = 14 because x and y are positive."
+ }
+]

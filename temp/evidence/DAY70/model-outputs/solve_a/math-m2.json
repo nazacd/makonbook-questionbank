@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The slope is (83-86)/(10-4) = -0.5 foot per day, or -3.5 feet per week, and the depth on June 1 is 86 + 4(0.5) = 88."
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Difference of squares: (2x+5)^2 - (3y)^2 = (2x+5+3y)(2x+5-3y)."
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Technical calls are 0.30(0.60) = 0.18 of the total, and 63/0.18 = 350."
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The discriminant is k^2 - 4(k+3) = 0, so (k-6)(k+2) = 0, and the positive value is 6."
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Doubling the first equation and adding gives 11x = -22, so x = -2 and y = 6. The sum is 4."
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Points with diameter/age above 1.5 are (5,10), (10,20), (15,30), (20,35), (25,45) and (30,50). That is 6 trees."
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "47",
+  "confidence": "high",
+  "reasoning": "The vendor paid 60 + 90(1.40) = 186. Solving 3.5s + 0.5(90 - s) = 186 gives 3s = 141, so s = 47."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The vertex is midway between the zeros, at x = 12, and h(12) = -(1/36)(18)(-18) = 9."
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "972",
+  "confidence": "high",
+  "reasoning": "4r^2 = 324 gives r = 9, and the volume is (4/3)(729)pi = 972pi."
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The agent has used 6(20) + 15(8) = 240 of 420 minutes, leaving 180, so 6x + 15y <= 180."
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Angles BOA, AOF and FOE form a straight line, so 10x - 20 = 180 and x = 20. Angle AOF is 70 degrees, and angle AOC is its supplement, 110 degrees."
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The two missing values sum to 98 - 65 = 33. With a range of 14, the only whole-number possibility is minimum 8 and maximum 22, with the other value 11."
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Setting the equations equal gives x^2 - 8x + 11 - k = 0, so the midpoint has x = 4. It lies on the line, so y = 2(4) + k = k + 8."
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "72",
+  "confidence": "high",
+  "reasoning": "The nonzero zeros sum to 15 and are r and 4r, so r = 3 and the zeros are 3 and 12. Their product c/2 = 36 gives c = 72."
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The coefficient 6 is the cubic feet of helium per pack of 12 small balloons, so each small balloon used 6/12 = 0.5 cubic foot."
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The plausible interval is 6.5% to 9.5% of 6,000, or 390 to 570, and only 540 is in it."
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The area is (1/2)(10)(10)sin(2pi/3) = 25 sqrt(3)."
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "10",
+  "confidence": "high",
+  "reasoning": "The terms simplify to 5x sqrt(3x) + 8x sqrt(3x) - 3x sqrt(3x) = 10x sqrt(3x)."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "320",
+  "confidence": "high",
+  "reasoning": "5r + 4m = 560 and 4r + 5m = 520 give r + m = 120 and r - m = 40, so r = 80 and m = 40. Then 3(80) + 2(40) = 320."
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "P is (12, 0) and Q is (0, 8), so the center is (6, 4) and the radius squared is 36 + 16 = 52."
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "4a + 2b = 12 and 4a - 2b = 4 give a = 2 and b = 2, so f(4) = 32 + 8 + 3 = 43."
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "9",
+  "confidence": "high",
+  "reasoning": "Substituting x = 1 in 2x + k = (x-4)^2 gives k = 7, so x^2 - 10x + 9 = 0 and the other root is 9. It checks: sqrt(25) = 5 = 9 - 4."
+ }
+]

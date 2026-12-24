@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The slope is -0.5 ft per day and d = 88 at day 0; with 7w days this gives d = 88 - 3.5w."
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Difference of squares: (2x+5-3y)(2x+5+3y)."
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Technical calls are 30% of 60%, or 18%, of all calls; 63/0.18 = 350."
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Zero discriminant gives k^2 - 4k - 12 = 0, so the positive root is k = 6."
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Solving the system gives x = -2 and y = 6, so x + y = 4."
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Diameter/age exceeds 1.5 for (5,10), (10,20), (15,30), (20,35), (25,45) and (30,50), which is 6 trees."
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "47",
+  "confidence": "high",
+  "reasoning": "Paid 60 + 126 = 186; 3.5n + 0.5(90 - n) = 186 gives n = 47."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The vertex is at x = 12, where h = -(1/36)(18)(-18) = 9."
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "972",
+  "confidence": "high",
+  "reasoning": "4*pi*r^2 = 324*pi gives r = 9, and the volume is (4/3)*pi*729 = 972*pi."
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The limit is 420 minutes and 240 are already used, so 6x + 15y <= 180."
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The three marked angles make a straight angle, so 10x - 20 = 180 and x = 20; angle AOF is 70 degrees and AOC = 180 - 70 = 110."
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The two missing counts sum to 98 - 65 = 33; with range 14 they are 11 and 22."
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "x^2 - 8x + 11 - k = 0 has root sum 8, so the midpoint has x = 4 and y = 8 + k."
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "72",
+  "confidence": "high",
+  "reasoning": "The nonzero zeros r and 4r of 2x^2 - 30x + c sum to 15, so they are 3 and 12 and c = 2*36 = 72."
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "6 cubic feet per pack of 12 balloons is 0.5 cubic foot per small balloon."
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The plausible interval is 6.5% to 9.5% of 6000, or 390 to 570, which contains only 540."
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Area = (1/2)(10)(10) sin(2*pi/3) = 25*sqrt(3)."
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "10",
+  "confidence": "high",
+  "reasoning": "The terms simplify to (5 + 8 - 3)x*sqrt(3x)."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "320",
+  "confidence": "high",
+  "reasoning": "Solving 5r + 4m = 560 and 4r + 5m = 520 gives r = 80 and m = 40, so 3r + 2m = 320."
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "P = (12,0) and Q = (0,8), so the center is (6,4) and r^2 = 52."
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The two conditions give a = 2 and b = 2, so f(4) = 43."
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "9",
+  "confidence": "high",
+  "reasoning": "x = 1 satisfies the squared equation, so k = 7; x^2 - 10x + 9 = 0 leaves x = 9."
+ }
+]

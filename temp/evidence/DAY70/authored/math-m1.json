@@ -1,0 +1,443 @@
+[
+ {
+  "qid": "math-m1-01",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A quilt guild has 140 members. Each member quilts either by hand or by machine, but not both, and 80 of the members quilt by hand. If 35% of the members who quilt by machine also teach classes, how many members who quilt by machine also teach classes?",
+  "choices": {
+   "A": "21",
+   "B": "28",
+   "C": "39",
+   "D": "49"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Percentages",
+  "difficulty": "easy",
+  "topic": "machine quilters who teach guild classes",
+  "rationale": "There are 140 − 80 = 60 machine quilters, and 35% of 60 is 21. 28 is 35% of the 80 hand quilters, 39 is the number of machine quilters who do not teach, and 49 is 35% of all 140 members."
+ },
+ {
+  "qid": "math-m1-02",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[kx + 9 = 3(4x + 3) - 5x\\]\n\nIn the given equation, \\(k\\) is a constant. If the equation has infinitely many solutions, what is the value of \\(k\\)?",
+  "choices": {
+   "A": "\\(-7\\)",
+   "B": "\\(-1\\)",
+   "C": "\\(7\\)",
+   "D": "\\(12\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "topic": "coefficient matching after combining like terms",
+  "rationale": "The right side simplifies to 7x + 9, so k = 7. −7 has a sign error, −1 comes from not distributing the 3 to 4x (4 − 5), and 12 ignores the term −5x."
+ },
+ {
+  "qid": "math-m1-03",
+  "type": "mcq",
+  "passage": null,
+  "stem": "On a model railroad layout, a section of track rises at a constant rate. The linear function \\(f\\) gives the height \\(f(x)\\), in inches, of the track above the table at a horizontal distance of \\(x\\) feet from the station. If \\(f(4) = 3\\) and \\(f(16) = 6\\), what is the value of \\(f(24)\\)?",
+  "choices": {
+   "A": "\\(2\\)",
+   "B": "\\(6\\)",
+   "C": "\\(8\\)",
+   "D": "\\(9\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "topic": "height of rising model railroad track",
+  "rationale": "The slope is (6 − 3)/(16 − 4) = 1/4, so f(24) = 6 + 8(1/4) = 8. 2 is only the increase from x = 16 to x = 24, 6 is 24(1/4) without the starting height, and 9 treats height as proportional to distance (6/16 = 9/24)."
+ },
+ {
+  "qid": "math-m1-04",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(\\frac{6x^3 + 15x^2}{3x^2}\\), where \\(x \\neq 0\\)?",
+  "choices": {
+   "A": "\\(2x + 15\\)",
+   "B": "\\(2x + 5\\)",
+   "C": "\\(3x + 12\\)",
+   "D": "\\(7x\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "topic": "dividing a binomial by a monomial",
+  "rationale": "Dividing each term by 3x² gives 2x + 5. 2x + 15 does not divide 15 by 3, 3x + 12 subtracts 3 from the coefficients instead of dividing, and 7x combines the unlike terms 2x and 5."
+ },
+ {
+  "qid": "math-m1-05",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A customer at a paddle rental shop paddles a kayak 2,100 meters in 35 minutes at a constant speed. At this speed, how many meters does the customer paddle in 50 minutes?",
+  "choices": {
+   "A": "1,470",
+   "B": "1,750",
+   "C": "2,115",
+   "D": "3,000"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": "easy",
+  "topic": "kayak distance at a constant speed",
+  "rationale": "The speed is 2,100/35 = 60 meters per minute, and 60(50) = 3,000. 1,470 multiplies by 35/50 instead of 50/35, 1,750 is 35(50), and 2,115 adds the 15 extra minutes to the distance."
+ },
+ {
+  "qid": "math-m1-06",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Triangle ABC with two sides marked congruent and two angles labeled](new:fig1)\n\nNote: Figure not drawn to scale.\n\nIn triangle \\(ABC\\), \\(AB = AC\\). What is the value of \\(x\\)?",
+  "choices": {
+   "A": "\\(18\\)",
+   "B": "\\(52\\)",
+   "C": "\\(54\\)",
+   "D": "\\(64\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle ABC with vertex A at the top and base BC. Sides AB and AC have matching tick marks. Angle B is labeled (3x + 10) degrees and angle C is labeled 64 degrees.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 310\" width=\"320\" height=\"310\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"310\" fill=\"#fff\"/><polygon points=\"160,64.9696 60,270 260,270\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"117.19\" y1=\"170.992\" x2=\"102.81\" y2=\"163.978\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"217.19\" y1=\"163.978\" x2=\"202.81\" y2=\"170.992\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160\" y=\"54.9696\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">A</text><text x=\"44\" y=\"284\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">B</text><text x=\"276\" y=\"284\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">C</text><text x=\"82\" y=\"262\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\">(3<tspan font-style=\"italic\">x</tspan> + 10)°</text><text x=\"243\" y=\"262\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">64°</text></svg>"
+   }
+  ],
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "easy",
+  "topic": "base angles written with a variable",
+  "rationale": "Angles B and C are opposite equal sides, so 3x + 10 = 64 and x = 18. 52 is the measure of angle A in degrees, 54 is 3x, and 64 is the measure of angle B in degrees."
+ },
+ {
+  "qid": "math-m1-07",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "A dog groomer uses a linear function to estimate the total time, in minutes, needed to groom a dog based on the weight of the dog, in pounds. The estimate is the sum of a fixed setup time, which is the same for every dog, and an amount of time that is proportional to the weight of the dog. The estimate is 45 minutes for a 20-pound dog and 63 minutes for a 50-pound dog. What is the fixed setup time, in minutes, used in the estimate?",
+  "choices": null,
+  "key": "33",
+  "accepted": [
+   "33"
+  ],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "topic": "fixed setup time for dog grooming",
+  "rationale": "The slope is (63 − 45)/(50 − 20) = 0.6 minute per pound, so the fixed time is 45 − 0.6(20) = 33 minutes."
+ },
+ {
+  "qid": "math-m1-08",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Parking garage A charges an entry fee of $9.00 plus $2.00 per hour. Parking garage B charges an entry fee of $3.00 plus $3.50 per hour. For a certain number of hours, the total charge is the same at both garages. What is this total charge?",
+  "choices": {
+   "A": "$14.00",
+   "B": "$17.00",
+   "C": "$25.00",
+   "D": "$31.00"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "topic": "equal total charge at two parking garages",
+  "rationale": "Setting 9 + 2h = 3 + 3.5h gives h = 4, and the charge is 9 + 2(4) = 17 dollars. $14.00 leaves out the entry fee at garage B; $25.00 and $31.00 come from adding the entry fees to get h = 8 and then using garage A or garage B."
+ },
+ {
+  "qid": "math-m1-09",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = 4\\sqrt{x + 9} - 3\\). What is the value of \\(f(16)\\)?",
+  "choices": {
+   "A": "\\(2\\)",
+   "B": "\\(8\\)",
+   "C": "\\(13\\)",
+   "D": "\\(17\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "topic": "evaluating a square root function",
+  "rationale": "f(16) = 4√25 − 3 = 17. 2 omits the factor 4, 8 subtracts 3 before multiplying by 4, and 13 uses √16 and ignores the 9."
+ },
+ {
+  "qid": "math-m1-10",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A company packs granola into bags on two packing lines. The box plots summarize the masses, in grams, of the bags in a sample from each line.\n\n![Box plots of granola bag masses for line P and line Q](new:fig1)\n\nWhich statement best compares the two samples?",
+  "choices": {
+   "A": "The median mass for line P is less than the median mass for line Q, and the range for line P is greater than the range for line Q.",
+   "B": "The median mass for line P is less than the median mass for line Q, and the range for line P is less than the range for line Q.",
+   "C": "The median mass for line P is greater than the median mass for line Q, and the range for line P is greater than the range for line Q.",
+   "D": "The median mass for line P is greater than the median mass for line Q, and the range for line P is less than the range for line Q."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Two box plots of mass, in grams. Line P: minimum 342, first quartile 346, median 350, third quartile 354, maximum 360. Line Q: minimum 344, first quartile 350, median 354, third quartile 356, maximum 358.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 630 255\" width=\"630\" height=\"255\"><rect x=\"0\" y=\"0\" width=\"630\" height=\"255\" fill=\"#fff\"/><line x1=\"154\" y1=\"55\" x2=\"242\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"418\" y1=\"55\" x2=\"550\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"154\" y1=\"45\" x2=\"154\" y2=\"65\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"550\" y1=\"45\" x2=\"550\" y2=\"65\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"242\" y=\"35\" width=\"176\" height=\"40\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"330\" y1=\"35\" x2=\"330\" y2=\"75\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"60\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"start\">Line P</text><line x1=\"198\" y1=\"125\" x2=\"330\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"462\" y1=\"125\" x2=\"506\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"198\" y1=\"115\" x2=\"198\" y2=\"135\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"506\" y1=\"115\" x2=\"506\" y2=\"135\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"330\" y=\"105\" width=\"132\" height=\"40\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"418\" y1=\"105\" x2=\"418\" y2=\"145\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"20\" y=\"130\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"start\">Line Q</text><line x1=\"110\" y1=\"180\" x2=\"594\" y2=\"180\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"110\" y1=\"180\" x2=\"110\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"110\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">340</text><line x1=\"154\" y1=\"180\" x2=\"154\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"154\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">342</text><line x1=\"198\" y1=\"180\" x2=\"198\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"198\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">344</text><line x1=\"242\" y1=\"180\" x2=\"242\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"242\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">346</text><line x1=\"286\" y1=\"180\" x2=\"286\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"286\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">348</text><line x1=\"330\" y1=\"180\" x2=\"330\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"330\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">350</text><line x1=\"374\" y1=\"180\" x2=\"374\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"374\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">352</text><line x1=\"418\" y1=\"180\" x2=\"418\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"418\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">354</text><line x1=\"462\" y1=\"180\" x2=\"462\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"462\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">356</text><line x1=\"506\" y1=\"180\" x2=\"506\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"506\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">358</text><line x1=\"550\" y1=\"180\" x2=\"550\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"550\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">360</text><line x1=\"594\" y1=\"180\" x2=\"594\" y2=\"188\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"594\" y=\"207\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\">362</text><text x=\"352\" y=\"237\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">Mass (grams)</text></svg>"
+   }
+  ],
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "easy",
+  "topic": "granola bag masses from two packing lines",
+  "rationale": "The medians are 350 for P and 354 for Q, and the ranges are 360 − 342 = 18 for P and 358 − 344 = 14 for Q. Each other choice reverses the comparison of the medians, of the ranges, or of both."
+ },
+ {
+  "qid": "math-m1-11",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\[x^2 - y^2 = 57\\]\n\n\\[x - y = 3\\]\n\nThe solution to the given system of equations is \\((x, y)\\). What is the value of \\(x\\)?",
+  "choices": null,
+  "key": "11",
+  "accepted": [
+   "11"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "topic": "hyperbola and line with one intersection",
+  "rationale": "Since x² − y² = (x − y)(x + y), x + y = 57/3 = 19. Adding x − y = 3 gives 2x = 22, so x = 11."
+ },
+ {
+  "qid": "math-m1-12",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, line \\(p\\) is defined by the equation \\(y + 6 = -\\frac{3}{4}(x - 20)\\). If line \\(p\\) crosses the \\(x\\)-axis at the point \\((k, 0)\\), what is the value of \\(k\\)?",
+  "choices": {
+   "A": "\\(-28\\)",
+   "B": "\\(-12\\)",
+   "C": "\\(9\\)",
+   "D": "\\(12\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "x-intercept from point-slope form",
+  "rationale": "Substituting y = 0 gives 6 = −(3/4)(k − 20), so k − 20 = −8 and k = 12. −28 uses k + 20 in place of k − 20, −12 has the wrong sign, and 9 is the y-coordinate of the y-intercept."
+ },
+ {
+  "qid": "math-m1-13",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The shaded region in the figure represents a wall on which a mural will be painted. The wall is a rectangle with a triangle on top, and the unshaded rectangle is a doorway that will not be painted.\n\n![Wall shaped like a rectangle with a triangle on top and a doorway at the bottom](new:fig1)\n\nWhat is the area, in square feet, of the shaded region?",
+  "choices": {
+   "A": "296",
+   "B": "324",
+   "C": "352",
+   "D": "380"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "A shaded wall made of a rectangle 24 feet wide and 10 feet high with a triangle on top. The highest point of the wall is 17 feet above the base. An unshaded rectangular doorway 4 feet wide and 7 feet high is at the bottom of the wall.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 350\" width=\"520\" height=\"350\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"350\" fill=\"#fff\"/><polygon points=\"90,290 426,290 426,150 258,52 90,150\" fill=\"#e4e4e4\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"230,290 286,290 286,192 230,192\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"150\" x2=\"426\" y2=\"150\" stroke=\"#444\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><text x=\"258\" y=\"184\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">4 ft</text><text x=\"294\" y=\"246\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"start\">7 ft</text><text x=\"78\" y=\"225\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\">10 ft</text><line x1=\"461\" y1=\"290\" x2=\"461\" y2=\"52\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"455\" y1=\"290\" x2=\"467\" y2=\"290\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"455\" y1=\"52\" x2=\"467\" y2=\"52\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"471\" y=\"176\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"start\">17 ft</text><line x1=\"90\" y1=\"312\" x2=\"426\" y2=\"312\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"306\" x2=\"90\" y2=\"318\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"426\" y1=\"306\" x2=\"426\" y2=\"318\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"258\" y=\"334\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">24 ft</text></svg>"
+   }
+  ],
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "topic": "mural wall with a gable and doorway",
+  "rationale": "The rectangle is 24(10) = 240, the triangle has height 17 − 10 = 7 and area (1/2)(24)(7) = 84, and the doorway is 4(7) = 28, so the area is 240 + 84 − 28 = 296. 324 does not subtract the doorway, 352 adds it, and 380 omits the 1/2 for the triangle."
+ },
+ {
+  "qid": "math-m1-14",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The number of monthly passes sold by a parking garage increased exponentially, growing by the same percent each year. The garage sold 500 monthly passes in its first year and 720 monthly passes in its third year. According to this pattern, how many monthly passes did the garage sell in its fourth year?",
+  "choices": {
+   "A": "764",
+   "B": "820",
+   "C": "830",
+   "D": "864"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "topic": "parking garage monthly passes growing yearly",
+  "rationale": "Over two years the factor is 720/500 = 1.44, so the yearly factor is 1.2 and the fourth-year number is 720(1.2) = 864. 764 adds 44 to 720, 820 adds 20% of the original 500, and 830 assumes linear growth of 110 per year."
+ },
+ {
+  "qid": "math-m1-15",
+  "type": "mcq",
+  "passage": null,
+  "stem": "At a quilt guild’s sewing day, a member will make quilt blocks one at a time. Each block takes 35 minutes to sew and then 5 minutes to press before the next block is started. The sewing day lasts 7.5 hours, and the member will take a total of 45 minutes of breaks. What is the greatest number of blocks the member can finish sewing and pressing during the sewing day?",
+  "choices": {
+   "A": "10",
+   "B": "11",
+   "C": "12",
+   "D": "13"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear inequalities in one or two variables",
+  "difficulty": "medium",
+  "topic": "quilt blocks finished in limited time",
+  "rationale": "The inequality 40n + 45 ≤ 450 gives n ≤ 10.125, so the greatest number is 10. 11 ignores the breaks or the pressing time (or rounds up), 12 ignores both, and 13 ignores both and rounds up."
+ },
+ {
+  "qid": "math-m1-16",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The table shows the relative frequencies of the lengths of all the paddleboard rentals at a shop last month. One of the relative frequencies is not shown.\n\n| Length of rental | Relative frequency |\n|---|---|\n| 1 hour or less | 0.35 |\n| More than 1 hour but not more than 2 hours | 0.40 |\n| More than 2 hours but not more than 3 hours | |\n| More than 3 hours | 0.10 |\n\nIf one of the rentals that lasted more than 2 hours is selected at random, what is the probability that it lasted more than 3 hours?",
+  "choices": {
+   "A": "\\(\\frac{1}{10}\\)",
+   "B": "\\(\\frac{2}{5}\\)",
+   "C": "\\(\\frac{3}{5}\\)",
+   "D": "\\(\\frac{2}{3}\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Probability and conditional probability",
+  "difficulty": "medium",
+  "topic": "lengths of paddleboard rentals",
+  "rationale": "The relative frequency of rentals over 2 hours is 1 − 0.35 − 0.40 = 0.25, so the probability is 0.10/0.25 = 2/5. 1/10 is out of all rentals, 3/5 is the probability of the complement, and 2/3 divides 0.10 by the missing value 0.15."
+ },
+ {
+  "qid": "math-m1-17",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "![Triangle ABC with segment BD perpendicular to side AC](new:fig1)\n\nNote: Figure not drawn to scale.\n\nIn the figure, \\(\\overline{BD}\\) is perpendicular to \\(\\overline{AC}\\). What is the value of \\(\\tan C\\)?",
+  "choices": null,
+  "key": "3/4",
+  "accepted": [
+   "3/4",
+   "0.75",
+   ".75"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle ABC with base AC and point D on AC. Segment BD is perpendicular to AC. AB is labeled 17, AD is labeled 8, and DC is labeled 20.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 315\" width=\"520\" height=\"315\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"315\" fill=\"#fff\"/><polygon points=\"50,275 170,50 470,275\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170\" y1=\"275\" x2=\"170\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"185\" y1=\"275\" x2=\"185\" y2=\"260\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"185\" y1=\"260\" x2=\"170\" y2=\"260\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"36\" y=\"290\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">A</text><text x=\"170\" y=\"40\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">B</text><text x=\"484\" y=\"290\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">C</text><text x=\"170\" y=\"297\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">D</text><text x=\"98\" y=\"157\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\">17</text><text x=\"110\" y=\"297\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">8</text><text x=\"320\" y=\"297\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\">20</text></svg>"
+   }
+  ],
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "medium",
+  "topic": "tangent using a shared triangle height",
+  "rationale": "In right triangle ABD, BD = √(17² − 8²) = 15. In right triangle BDC, tan C = BD/DC = 15/20 = 3/4."
+ },
+ {
+  "qid": "math-m1-18",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which of the following is a factor of \\(6x^2 - 7xy - 20y^2\\)?",
+  "choices": {
+   "A": "\\(2x + 5y\\)",
+   "B": "\\(3x - 4y\\)",
+   "C": "\\(3x + 4y\\)",
+   "D": "\\(6x - 5y\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "topic": "factoring a trinomial in two variables",
+  "rationale": "6x² − 7xy − 20y² = (2x − 5y)(3x + 4y). 2x + 5y and 3x − 4y come from the factorization of 6x² + 7xy − 20y², and 6x − 5y would need the other factor x + 4y, which gives a middle term of 19xy."
+ },
+ {
+  "qid": "math-m1-19",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "![Graph of line ℓ in the xy-plane with two marked points](new:fig1)\n\nThe graph of line \\(\\ell\\) is shown in the \\(xy\\)-plane. Line \\(m\\) (not shown) is parallel to line \\(\\ell\\) and passes through the points \\((-2, 1)\\) and \\((6, c)\\), where \\(c\\) is a constant. What is the value of \\(c\\)?",
+  "choices": null,
+  "key": "13",
+  "accepted": [
+   "13"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Line ℓ in the xy-plane rising from left to right. Marked points on the line are at (0, −3) and (4, 3).",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\" width=\"400\" height=\"400\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"400\" fill=\"#fff\"/><line x1=\"22\" y1=\"376\" x2=\"22\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"376\" x2=\"358\" y2=\"376\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"50\" y1=\"376\" x2=\"50\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"348\" x2=\"358\" y2=\"348\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"78\" y1=\"376\" x2=\"78\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"320\" x2=\"358\" y2=\"320\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"106\" y1=\"376\" x2=\"106\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"292\" x2=\"358\" y2=\"292\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"134\" y1=\"376\" x2=\"134\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"264\" x2=\"358\" y2=\"264\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"162\" y1=\"376\" x2=\"162\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"236\" x2=\"358\" y2=\"236\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"190\" y1=\"376\" x2=\"190\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"208\" x2=\"358\" y2=\"208\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"218\" y1=\"376\" x2=\"218\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"180\" x2=\"358\" y2=\"180\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"246\" y1=\"376\" x2=\"246\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"152\" x2=\"358\" y2=\"152\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"274\" y1=\"376\" x2=\"274\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"124\" x2=\"358\" y2=\"124\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"302\" y1=\"376\" x2=\"302\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"96\" x2=\"358\" y2=\"96\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"330\" y1=\"376\" x2=\"330\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"68\" x2=\"358\" y2=\"68\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"358\" y1=\"376\" x2=\"358\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"22\" y1=\"40\" x2=\"358\" y2=\"40\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"13.6\" y1=\"208\" x2=\"366.4\" y2=\"208\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190\" y1=\"384.4\" x2=\"190\" y2=\"31.6\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"374.4,208 364.4,203 364.4,213\" fill=\"#000\"/><polygon points=\"190,23.6 185,33.6 195,33.6\" fill=\"#000\"/><line x1=\"134\" y1=\"376\" x2=\"358\" y2=\"40\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"12.0\" y=\"214\" width=\"20\" height=\"14\" fill=\"#fff\"/><text x=\"22\" y=\"226\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−6</text><rect x=\"165\" y=\"369\" width=\"20\" height=\"14\" fill=\"#fff\"/><text x=\"184\" y=\"381\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">−6</text><rect x=\"68.0\" y=\"214\" width=\"20\" height=\"14\" fill=\"#fff\"/><text x=\"78\" y=\"226\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−4</text><rect x=\"200.0\" y=\"313\" width=\"20\" height=\"14\" fill=\"#fff\"/><text x=\"210\" y=\"325\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−4</text><rect x=\"124.0\" y=\"214\" width=\"20\" height=\"14\" fill=\"#fff\"/><text x=\"134\" y=\"226\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−2</text><rect x=\"165\" y=\"257\" width=\"20\" height=\"14\" fill=\"#fff\"/><text x=\"184\" y=\"269\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">−2</text><rect x=\"249.5\" y=\"214\" width=\"11\" height=\"14\" fill=\"#fff\"/><text x=\"255\" y=\"226\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">2</text><rect x=\"174\" y=\"145\" width=\"11\" height=\"14\" fill=\"#fff\"/><text x=\"184\" y=\"157\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">2</text><rect x=\"296.5\" y=\"214\" width=\"11\" height=\"14\" fill=\"#fff\"/><text x=\"302\" y=\"226\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">4</text><rect x=\"174\" y=\"89\" width=\"11\" height=\"14\" fill=\"#fff\"/><text x=\"184\" y=\"101\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">4</text><rect x=\"352.5\" y=\"214\" width=\"11\" height=\"14\" fill=\"#fff\"/><text x=\"358\" y=\"226\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">6</text><rect x=\"174\" y=\"33\" width=\"11\" height=\"14\" fill=\"#fff\"/><text x=\"184\" y=\"45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">6</text><rect x=\"174\" y=\"214\" width=\"11\" height=\"14\" fill=\"#fff\"/><text x=\"184\" y=\"226\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">O</text><circle cx=\"190\" cy=\"292\" r=\"4.5\" fill=\"#000\"/><circle cx=\"302\" cy=\"124\" r=\"4.5\" fill=\"#000\"/><text x=\"384.4\" y=\"213\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"190\" y=\"17.6\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-style=\"italic\">y</text><text x=\"321.6\" y=\"64.4\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"end\" font-style=\"italic\">ℓ</text></svg>"
+   }
+  ],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "unknown coordinate on a parallel line",
+  "rationale": "Line ℓ passes through (0, −3) and (4, 3), so both slopes are 3/2. Then c = 1 + (3/2)(6 − (−2)) = 13."
+ },
+ {
+  "qid": "math-m1-20",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A circle in the \\(xy\\)-plane has its center at \\((2, -1)\\) and passes through the point \\((7, 11)\\). Which of the following points lies outside the circle?",
+  "choices": {
+   "A": "\\((14, 4)\\)",
+   "B": "\\((-8, 7)\\)",
+   "C": "\\((11, 9)\\)",
+   "D": "\\((2, -14)\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Circles",
+  "difficulty": "medium",
+  "topic": "comparing point distances with a radius",
+  "rationale": "The squared radius is 5² + 12² = 169. For (11, 9) the squared distance from the center is 9² + 10² = 181 > 169, so it is outside. (14, 4) and (2, −14) have squared distance 169 and lie on the circle, and (−8, 7) has squared distance 164 and lies inside."
+ },
+ {
+  "qid": "math-m1-21",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\[8x - 2y = a\\]\n\n\\[x + 3y = b + 4\\]\n\nIn the given system of equations, \\(a\\) and \\(b\\) are constants. The solution to the system is \\((x, y)\\), where \\(y = 3x\\). Which equation expresses \\(b\\) in terms of \\(a\\)?",
+  "choices": {
+   "A": "\\(b = \\frac{3}{11}a - 4\\)",
+   "B": "\\(b = 5a - 4\\)",
+   "C": "\\(b = 5a + 4\\)",
+   "D": "\\(b = 10a - 4\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "relating constants through a known solution ratio",
+  "rationale": "Substituting y = 3x gives 2x = a and 10x = b + 4, so b + 4 = 5a and b = 5a − 4. (3/11)a − 4 uses x = 3y, 5a + 4 has a sign error when 4 is moved, and 10a − 4 uses x = a instead of x = a/2."
+ },
+ {
+  "qid": "math-m1-22",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\[x^2 - (2a + 15)x + a^2 + 15a = 0\\]\n\nIn the given equation, \\(a\\) is a constant. The equation has two distinct solutions, and the greater solution is 7 times the lesser solution. What is the value of \\(a\\)?",
+  "choices": null,
+  "key": "5/2",
+  "accepted": [
+   "5/2",
+   "2.5"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "factoring a quadratic with a constant",
+  "rationale": "The equation factors as (x − a)(x − (a + 15)) = 0, so the solutions are a and a + 15. Since a + 15 is greater, a + 15 = 7a and a = 5/2."
+ }
+]

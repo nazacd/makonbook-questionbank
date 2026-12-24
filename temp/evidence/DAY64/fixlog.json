@@ -1,0 +1,79 @@
+{
+ "english-m2-26": [
+  {
+   "kinds": [
+    "corrected"
+   ],
+   "changes": {
+    "choices.D": "The water in a qanat comes from beneath higher land, and the system, which was developed in ancient Iran, has also been used in North Africa."
+   },
+   "needs_person": null,
+   "note": "Choice D made a false claim about the word 'qanat' in other regions; it now restates only the notes.",
+   "check": "Only A explains how the water moves (sloping tunnel plus gravity); D gives the source and history but not the delivery.",
+   "confidence": "high"
+  }
+ ],
+ "english-m2-20": [
+  {
+   "kinds": [
+    "corrected"
+   ],
+   "changes": {
+    "passage": "The clasps found on many medieval books—metal fittings that held the covers shut and kept the parchment leaves, which respond to changes in humidity, from swelling and ______ more than mere decoration.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": {
+     "A": "buckling, were",
+     "B": "buckling—were",
+     "C": "buckling were",
+     "D": "buckling; were"
+    },
+    "topic": "clasps on medieval book covers",
+    "rationale": "The dash that opens the interrupting description must be matched by a dash that closes it before the main verb \"were.\" A comma, no punctuation, or a semicolon leaves the opening dash unpaired."
+   },
+   "needs_person": null,
+   "note": "Replaced: the draft shared a topic with DAY64 english-m1-23.",
+   "check": "The main clause is \"The clasps ... were more than mere decoration,\" so the description between them needs a dash on both sides. Only B supplies the closing dash.",
+   "confidence": "high"
+  }
+ ],
+ "math-m1-02": [
+  {
+   "kinds": [
+    "corrected"
+   ],
+   "changes": {
+    "stem": "For what value of \\(c\\) is every real number \\(x\\) a solution to the equation \\(3(2x-5)=6x+c\\)?",
+    "choices": {
+     "A": "\\(-15\\)",
+     "B": "\\(-5\\)",
+     "C": "\\(5\\)",
+     "D": "\\(15\\)"
+    },
+    "topic": "constant that makes an identity"
+   },
+   "needs_person": null,
+   "note": "Replaced: the draft was a near copy of DAY36 math-m1-10, with the same coefficient and answer.",
+   "check": "The left side expands to 6x - 15, so the sides are identical only when c = -15.",
+   "confidence": "high"
+  },
+  {
+   "kinds": [
+    "corrected"
+   ],
+   "changes": {
+    "stem": "When 9 is subtracted from 4 times a number, the result is 15 more than the number. What is the number?",
+    "choices": {
+     "A": "8",
+     "B": "12",
+     "C": "24",
+     "D": "40"
+    },
+    "topic": "finding a number from a verbal equation"
+   },
+   "needs_person": null,
+   "note": "Replaced again: the first replacement had the same structure and answer as DAY66 math-m1-02.",
+   "check": "4n - 9 = n + 15 gives 3n = 24, so n = 8; 24 is the value of 3n.",
+   "confidence": "high"
+  }
+ ]
+}

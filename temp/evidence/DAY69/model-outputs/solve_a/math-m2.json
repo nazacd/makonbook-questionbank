@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The slope is 2.5 feet per volt, so a 2-volt increase gives a rise of 2(2.5) = 5 feet."
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "(6x^2 - 7x - 20) - (x^2 - 6x + 9) = 5x^2 - x - 29."
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "28 + x = 0.48(80 + x) gives 0.52x = 10.4, so x = 20."
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The roots sum to 3, so the other root is (3 - sqrt5)/2. Their product is (9 - 5)/4 = 1 = c/2, so c = 2."
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Substituting x = 14 - 3y gives y = 3 and x = 5, so 3x - 2y = 15 - 6 = 9."
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Among the panels aged 5 to 10 years, only the points at ages 6 and 9 lie above the line."
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "27",
+  "confidence": "high",
+  "reasoning": "5n = (3n + 12) + 30 gives n = 21, so the greatest integer is n + 6 = 27."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The graph crosses at x = -3, touches at x = 1, and has y-intercept 3. (x + 3)(x - 1)^2 gives 3 at x = 0, while choice D gives 9."
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "320",
+  "confidence": "high",
+  "reasoning": "The radius is 8 and the slant height is 17, so the height is 15 and the volume is (1/3)(64)(15)pi = 320pi."
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "At most 240 in total means p + t <= 240, and at least 3 times as much topcoat as primer means t >= 3p."
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "By the exterior angle theorem, angle BEC = (ACD - ABC)/2 = BAC/2, so angle BAC = 68 degrees."
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The original maximum is 248. A range of 45 requires a new minimum of 248 - 45 = 203 or a new maximum of 212 + 45 = 257."
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Completing the square gives A + 4w^2 = (x + 2w)^2, and since x is positive, x = sqrt(A + 4w^2) - 2w."
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "1.5",
+  "confidence": "high",
+  "reasoning": "12(5 - h) = 4(9 - h) gives h = 3 and k = 24, so f(19) = 24/16 = 1.5."
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Line m has slope -2/3, so line n has slope 3/2 = -6/k, which gives k = -4."
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Results generalize to the population that was randomly sampled: all barley seed packets placed in this seed bank before 2005."
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "sin B = AC/AB = 15/17, so the sides are in ratio 8:15:17 with sum 40. The scale factor is 3, and DF corresponds to AC, so DF = 45."
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "30",
+  "confidence": "high",
+  "reasoning": "2(x^2 + 11x + 18) = 2(x + 5.5)^2 - 24.5, so b + c = 5.5 + 24.5 = 30."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "29",
+  "confidence": "high",
+  "reasoning": "40s + 60a = 1760 and s - 3 = 2(a + 3) give a = 10 and s = 29."
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The major arc angle is 13pi/9, so the difference in arc lengths is (8pi/9)r = 16pi, giving r = 18."
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The output is multiplied by 8 for each increase of 3 in x, so the base is 2. Then f(1) = k requires an initial value of k/2."
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "30",
+  "confidence": "high",
+  "reasoning": "240/n - 240/(n + 2) = 10 gives n(n + 2) = 48, so n = 6 and each of the 8 people paid $30."
+ }
+]

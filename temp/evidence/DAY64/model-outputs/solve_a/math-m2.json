@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The graph gives f(x) = -x/2 + 4. Then g(x) = f(x+2) - 5 = -x/2 - 2."
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Expanding gives 6x^3 + 8x^2 - 15x - 20."
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "1.3(1 - p/100) = 0.78, so 1 - p/100 = 0.6 and p = 40."
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "No real solutions requires b^2 < 4(4)(9) = 144, so |b| < 12. Only 10 qualifies."
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Subtracting the second equation from the first gives 3x - 2y = 27 - 16 = 11."
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The line goes from (0, 9) to (50, 6.5), so the slope is -2.5/50 = -0.05 kilogram per week."
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "17",
+  "confidence": "high",
+  "reasoning": "Let u = 3x + 2: 7u - 5 = 4u + 22 gives u = 9, so 3x + 10 = u + 8 = 17."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "f has vertex (3, -8). Shifting left 5 and down 4 gives (-2, -12)."
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "189",
+  "confidence": "high",
+  "reasoning": "The radius is 9, so V = (1/3)(81)(7)pi = 189pi."
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The dashed line is y = (3/4)x - 2 with shading above, so y > (3/4)x - 2, which is 3x - 4y < 8."
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Let angle Q = a. Then angle QPS = a, and angle PSR = 2a = angle R. So a + 2a + 105 = 180, a = 25, and angle R = 50."
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The mean is 91/7 = 13. Adding 13 moves the median from 12 to 12.5, and adding a value at the mean reduces the standard deviation."
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The equation simplifies to 3x^2 - 10x + 2 = 0, so x = (10 ± sqrt(76))/6 = (5 ± sqrt(19))/3."
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "21",
+  "confidence": "high",
+  "reasoning": "The graph crosses at x = -1 and touches at x = 3, so f(x) = a(x+1)(x-3)^2. f(0) = 9a = 3 gives a = 1/3, and f(6) = (1/3)(7)(9) = 21."
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The slope is -8/(2p) = -2/3, so p = 6. The line through (6, 9) is 2x + 3y = 12 + 27 = 39."
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The margin of error gives a plausible range for the population mean, 122 ± 6, not for individual trees."
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "In right triangle ACD, AC = 6/sin 30° = 12. Then AB = 12/cos 30° = 8sqrt(3)."
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "23",
+  "confidence": "high",
+  "reasoning": "(2x - 5)^2 = 4x^2 - 20x + 25, so b = 5 and c = 7 - 25 = -18, giving b - c = 23."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "2.5",
+  "confidence": "high",
+  "reasoning": "p + 1 = 2p - 5 gives p = 6, so the point is (6, 7). Then 6a + 21 = 36 and a = 2.5."
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "OA = OC = OB makes angle ACB = 22 + 39 = 61 degrees, and the central angle AOB is twice that, 122 degrees."
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "f(0) = b/(-4) = 3 gives b = -12, and 6a + b = 0 gives a = 2. So f(5) = (10 - 12)/1 = -2."
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "14",
+  "confidence": "high",
+  "reasoning": "2tw - 5w = 7t + 3 gives t = (5w + 3)/(2w - 7), so a + b + c = 5 + 2 + 7 = 14."
+ }
+]

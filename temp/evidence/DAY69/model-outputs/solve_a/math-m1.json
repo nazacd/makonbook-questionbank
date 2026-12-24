@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "(800-320)/320 = 480/320 = 1.5, or 150% greater."
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "5x-14 = 3x-6, so 2x = 8 and x = 4."
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The line passes through (0,20) and (8,0), so the slope is -20/8 = -5/2 and the y-intercept is 20."
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The sum is (x^2+8x+16)/(x+4) = (x+4)^2/(x+4) = x+4."
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "k = w/c = 420/30 = 14."
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Triangles ABC and DEC are similar, with AC = 8 corresponding to DC = 12, so DE = 10(12/8) = 15."
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "148",
+  "confidence": "high",
+  "reasoning": "The rate is (128-83)/(100-40) = 0.75 dollars per mile, and the fixed charge is 83-30 = 53. Then (164-53)/0.75 = 148."
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "9b + 15(20-b) = 210 gives 6b = 90, so b = 15."
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "There are four 15-second periods per minute, so in t minutes the amplitude halves 4t times."
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The median of 21 values is the 11th. Cumulative counts are 2, 5, 10, 14, so the 11th value is 6."
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "13/2",
+  "confidence": "high",
+  "reasoning": "Expanding gives 2x^2 - 13x + 12 = 0, whose discriminant is positive, so the sum of the solutions is 13/2."
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Slope = (7-5k-7)/(3k-k) = -5k/(2k) = -5/2."
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The area ratio is 27/12 = 9/4, so the length ratio is 3/2 and the side is 40(3/2) = 60."
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "f has its minimum at the midpoint of -2 and 8, x = 3. g shifts f left 4, so its minimum is at x = -1."
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Subtracting 5 gives -12 < -3x <= 6; dividing by -3 reverses the signs, giving -2 <= x < 4."
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Marked coins: 24 from press A and 48 from press B, so the probability is 24/72 = 1/3."
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "26",
+  "confidence": "high",
+  "reasoning": "The perpendicular from B to DC forms a 45-45-90 triangle with hypotenuse 6√2 and legs 6, so AD = 6 and DC = 7+6 = 13. Then n = 7+6+13 = 26."
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "(3x-4)(2x+3)+5 = 6x^2 + x - 12 + 5, so c = -7."
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "9",
+  "confidence": "high",
+  "reasoning": "Six fewer large rolls frees 6(375) = 2250 mL, which develops 2250/250 = 9 more small rolls."
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "OT is perpendicular to PT, so OP = √(8^2+15^2) = 17. Q is on the far side of O, so PQ = 17+8 = 25."
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Infinitely many solutions requires k/4 = 9/k = 15/10. This gives k = 6; k = -6 gives parallel lines with no solution."
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "11",
+  "confidence": "high",
+  "reasoning": "Setting the equations equal gives x^2+(b-3)x+9 = 0, which has no real solution when (b-3)^2 < 36, so -3 < b < 9. That includes 11 integers, -2 through 8."
+ }
+]

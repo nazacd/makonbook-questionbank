@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The y-intercept is 5 and the slope is (17-11)/(8-4)=3/2."
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Difference of squares twice: (9x^2+4)(9x^2-4)=(9x^2+4)(3x+2)(3x-2)."
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Iron oxide is 0.08(300)+0.20(100)=44 g out of 400 g, which is 11%."
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The equation factors as (2x+7)(x-5)=0, so p=5 and q=-7/2; the difference is 17/2."
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Adding the equations gives 10x+10y=100, so x+y=10."
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The line is y=30-4x, predicting 18 at x=3; the actual value is 22, so the residual is 4."
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "50",
+  "confidence": "high",
+  "reasoning": "5n=34+2((n+2)+(n+4)) gives 5n=4n+46, so n=46 and the largest integer is 50."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The growth factor is 1.5 per 4 years, so the exponent is t/4."
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "121.5",
+  "confidence": "high",
+  "reasoning": "The radius is 4.5, so k=(4/3)(4.5)^3=121.5."
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "At most 90 cars gives x+y<=90, and at least 7,200 tons gives 70x+100y>=7200."
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Vertical angles give 5x-y=3x+2y, and the linear pair gives (5x-y)+(x+y)=6x=180, so x=30 (y=20)."
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Adding a constant doesn't change the range, and the conversion scales it by 1.8: 12(1.8)=21.6."
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Discriminant zero: 144-4k(k+5)=0, so k^2+5k-36=0 and the positive solution is k=4."
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "43",
+  "confidence": "high",
+  "reasoning": "Symmetry puts the vertex at t=4, so b=16 and h(4)=-32+64+11=43."
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The slope is -6/4=-3/2, so 3x+2y is constant and equals 3k+26."
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The interval 64% plus or minus 4% applies to the population sampled: cardholders who borrowed at least one item in March."
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Triangles PST and PRQ are similar, so angle PST equals angle R; PQ=10 and tan R=10/24=5/12."
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "15",
+  "confidence": "high",
+  "reasoning": "The x-coefficient gives 5k-3=27, so k=6; then a=12-3=9, c=-18+12=-6, and a-c=15."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "27",
+  "confidence": "high",
+  "reasoning": "5n+3b=171 and 4(n+4)+6(b+6)=286, i.e. 4n+6b=234, give n=18 and b=27."
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Arc length is proportional to angle: 150(36/40)=135 degrees = 3pi/4 radians."
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The zeros of f are -5, 1 and 7/2; shifting right 3 gives -2, 4 and 13/2, whose sum is 17/2."
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "20",
+  "confidence": "high",
+  "reasoning": "The line passes through (-1,-1), so y=3x+2; x^2-5x-6=0 gives the other x=6 and y=20."
+ }
+]

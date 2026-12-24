@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "f(m) = 45 + 6(m - 10) = 6m - 15."
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "(x-5)(x+5)/(6x) * 3x^2/(x+5) = x(x-5)/2."
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The shredded cotton is 21% of the total and cotton is 60% of the total, so 0.21/0.60 = 35%."
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "360/x - 360/(x+3) = 4 gives x(x+3) = 270, so x = 15 (24 trips versus 20 trips)."
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Plan R costs 60 + 8(15) = 180, so 15 + 15s = 180 and s = 11."
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The points fall from about 28.4 at x = 0.5 to about 1.8 at x = 5, a slope near -6 with a y-intercept near 32."
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "26",
+  "confidence": "high",
+  "reasoning": "75 + 14c = 75 + 85 + 45 + 9c gives 5c = 130, so c = 26."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The concentration is multiplied by 2/3 every 2 hours, so the exponent is t/2, and the initial value is 72/(2/3) = 108."
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "2.4",
+  "confidence": "high",
+  "reasoning": "Volume = 27/2.5 = 10.8 cubic meters, and 10.8/(3 * 1.5) = 2.4."
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The origin satisfies both inequalities (0 < 6 and 0 < 2), and it lies in the region labeled Q."
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The similarity ratio is 9/15 = 3/5, so triangle ADE is 9/25 of ABC and DBCE is 16/25 of ABC. Then 48 * 25/16 = 75."
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "The original sum is 3290 with mean 470, so w = 8(550) - 3290 = 1110. The median goes from 470 to (470 + 490)/2 = 480, which is 10 greater."
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Substituting x^2 = y + 13 gives y^2 + y - 156 = 0, so y = 12 (x = 5 or -5) or y = -13 (x = 0), for three solutions."
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "30",
+  "confidence": "high",
+  "reasoning": "The domain and range give h = 5 and k = 2, and f(9) = 2a + 2 = 14 gives a = 6. Then 6*sqrt(x - 5) = 30 gives x = 30."
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The slope -a/b is between -1 and 0 and the y-intercept c/b is negative; only graph A (slope -1/2, y-intercept -1) fits."
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Random assignment supports a cause-and-effect conclusion, but because the sample was volunteers, it is limited to the participants."
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The space diagonal is sqrt(4^2 + 4^2 + 7^2) = sqrt(81) = 9."
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "2/3",
+  "confidence": "high",
+  "reasoning": "The expression factors as (9x^2 - 4)(x^2 - 4), so its zeros are ±2/3 and ±2; the positive non-integer a is 2/3."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "-7",
+  "confidence": "high",
+  "reasoning": "Substituting k = x - 4y gives 5x + 2y = 3x - 12y, so 2x = -14y and x/y = -7."
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "The center is (6, -4), so tangency to the x-axis means r = 4; 36 + 16 - n = 16 gives n = 36."
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "Six months is half a year, and 1.44^(1/2) = 1.2, a 20% increase."
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "7/4",
+  "confidence": "high",
+  "reasoning": "Rewriting as (x - 6)(4x - 9 + 2) = 0 gives x = 6 or x = 7/4, and the lesser is 7/4."
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "(80-50)/50 = 0.60, a 60% increase."
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "The equation is 4x - 9 = x + 15, so 3x = 24 and x = 8. Check: 4(8) - 9 = 23 = 8 + 15."
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Slope is (17-11)/(3-1) = 3, and f(1) = 11 gives intercept 8. Check: f(6) = 26."
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "2/x = 10/(5x), so the sum is 13/(5x)."
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Volume = mass/density = 96/1.2 = 80."
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Triangles ADE and ABC are similar with AD/AB = 8/12, so BC = 10(12/8) = 15."
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "85",
+  "confidence": "high",
+  "reasoning": "The rate is (385-205)/(100-40) = 3 dollars per page, so the fee is 205 - 3(40) = 85."
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "0.2a + 0.5(30-a) = 0.3(30) = 9 gives 0.3a = 6, so a = 20."
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "The vertex is (3, -4) and the graph passes through (1, 0), (5, 0) and (0, 5), so f(x) = (x-3)^2 - 4."
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "Both data sets have mean 4. Site 1 values cluster at 3 to 5, while Site 2 values pile up at 2 and 6, so Site 1 has the smaller standard deviation."
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "14/3",
+  "confidence": "high",
+  "reasoning": "|3x-4| = 10 gives x = 14/3 or x = -2; the positive solution is 14/3."
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "2.5y is the total hours spent on y small panels, so 2.5 is the hours per small panel."
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "Area scales by 1.5^2 = 2.25, and 48(2.25) = 108."
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "w weeks is 7w days, which contains 7w/8 tripling periods, so A(w) = 20(3)^(7w/8)."
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "12 - 5x < -20 gives x > 6.4, so the least integer is 7."
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "2h + h = 0.90 gives h = 0.30 and medium = 0.60, so P(not medium) = 0.40."
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "31.5",
+  "confidence": "high",
+  "reasoning": "tan B = AC/BC = 4/7, so BC = 18(7/4) = 31.5."
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "A",
+  "confidence": "high",
+  "reasoning": "-4a = -20 gives a = 5, and b = a - 12 = -7."
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "4",
+  "confidence": "high",
+  "reasoning": "The line passes through (-1, 1) and (5, 5), so its slope is 2/3. The equation's slope is k/6, so k = 4."
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Sector area = (1/2)(12^2)(5pi/6) = 60pi."
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "B",
+  "confidence": "high",
+  "reasoning": "p/5 = (3p+6)/17 gives p = 15, so the ratio is 3 and q = 12/3 = 4."
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "24.5",
+  "confidence": "high",
+  "reasoning": "rs = 11/2 and r+s = 15/2, so (r+2)(s+2) = 5.5 + 2(7.5) + 4 = 24.5."
+ }
+]

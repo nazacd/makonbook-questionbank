@@ -1,0 +1,96 @@
+{
+ "english-m2-26": [
+  {
+   "reason": "Choice D made a false claim about the word 'qanat' in other regions; it now restates only the notes.",
+   "before": {
+    "qid": "english-m2-26",
+    "type": "mcq",
+    "passage": "While researching a topic, a student has taken the following notes:\n\n- A qanat is a system for supplying water to farms and towns in dry regions.\n- Qanats were developed in ancient Iran.\n- A qanat includes a gently sloping underground tunnel.\n- The tunnel taps groundwater beneath higher land, and gravity carries the water to lower land.\n- Vertical shafts let workers enter the tunnel to dig and repair it.\n- The use of qanats spread to other regions, including North Africa.",
+    "stem": "The student wants to explain to an audience unfamiliar with qanats how they deliver water. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": {
+     "A": "A qanat supplies water to dry regions through a gently sloping underground tunnel, which lets gravity carry groundwater from beneath higher land to lower land.",
+     "B": "Developed in ancient Iran, the qanat is a system that supplies water to farms and towns, and its use eventually spread to other dry regions, including North Africa.",
+     "C": "Qanats, which are found in places from Iran to North Africa, have vertical shafts that workers use when they need to dig or repair the tunnel.",
+     "D": "The water in a qanat comes from beneath higher land, and the system, which was developed in ancient Iran, has also been used in North Africa."
+    },
+    "key": "A",
+    "accepted": [],
+    "figures": [],
+    "skill": "Rhetorical Synthesis",
+    "difficulty": "medium",
+    "topic": "how a qanat brings water to fields",
+    "rationale": "The key defines the qanat and explains that gravity moves water through a sloping tunnel. The other choices focus on history, on workers' access, or on the water's source without saying how it is delivered."
+   }
+  }
+ ],
+ "english-m2-20": [
+  {
+   "reason": "Replaced: the draft shared a topic with DAY64 english-m1-23.",
+   "before": {
+    "qid": "english-m2-20",
+    "type": "mcq",
+    "passage": "The stick charts of the Marshall Islands—lattices of palm ribs, often with shells attached to stand for islands, that recorded how ocean swells bend and ______ generally studied on land before a voyage rather than carried aboard the canoe.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": {
+     "A": "cross, were",
+     "B": "cross—were",
+     "C": "cross were",
+     "D": "cross; were"
+    },
+    "key": "B",
+    "accepted": [],
+    "figures": [],
+    "skill": "Boundaries",
+    "difficulty": "hard",
+    "topic": "stick charts of the Marshall Islands",
+    "rationale": "The dash that opens the interrupting description must be matched by a dash that closes it before the main verb \"were.\" A comma, no punctuation, or a semicolon leaves the opening dash unpaired."
+   }
+  }
+ ],
+ "math-m1-02": [
+  {
+   "reason": "Replaced: the draft was a near copy of DAY36 math-m1-10, with the same coefficient and answer.",
+   "before": {
+    "qid": "math-m1-02",
+    "type": "mcq",
+    "passage": null,
+    "stem": "\\[4x+9=kx+15\\]\n\nIn the given equation, \\(k\\) is a constant. The equation has no solution. What is the value of \\(k\\)?",
+    "choices": {
+     "A": "\\(4\\)",
+     "B": "\\(6\\)",
+     "C": "\\(9\\)",
+     "D": "\\(15\\)"
+    },
+    "key": "A",
+    "accepted": [],
+    "figures": [],
+    "skill": "Linear equations in one variable",
+    "difficulty": "easy",
+    "topic": "constant giving a linear equation no solution",
+    "rationale": "With k = 4 the equation becomes 9 = 15, which is never true; any other k gives one solution. 6 is the difference of the constants, and 9 and 15 are the constants themselves."
+   }
+  },
+  {
+   "reason": "Replaced again: the first replacement had the same structure and answer as DAY66 math-m1-02.",
+   "before": {
+    "qid": "math-m1-02",
+    "type": "mcq",
+    "passage": null,
+    "stem": "For what value of \\(c\\) is every real number \\(x\\) a solution to the equation \\(3(2x-5)=6x+c\\)?",
+    "choices": {
+     "A": "\\(-15\\)",
+     "B": "\\(-5\\)",
+     "C": "\\(5\\)",
+     "D": "\\(15\\)"
+    },
+    "key": "A",
+    "accepted": [],
+    "figures": [],
+    "skill": "Linear equations in one variable",
+    "difficulty": "easy",
+    "topic": "constant that makes an identity",
+    "rationale": "With k = 4 the equation becomes 9 = 15, which is never true; any other k gives one solution. 6 is the difference of the constants, and 9 and 15 are the constants themselves."
+   }
+  }
+ ]
+}

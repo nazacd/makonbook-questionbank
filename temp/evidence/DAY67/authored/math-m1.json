@@ -1,0 +1,442 @@
+[
+ {
+  "qid": "math-m1-01",
+  "type": "mcq",
+  "passage": null,
+  "stem": "After 35% of the paper on a roll at a paper mill was cut into sheets, 260 meters of paper remained on the roll. How many meters of paper were on the roll before any was cut?",
+  "choices": {
+   "A": "400",
+   "B": "351",
+   "C": "295",
+   "D": "169"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Percentages",
+  "difficulty": "easy",
+  "topic": "paper roll length before cutting",
+  "rationale": "The remaining 260 meters is 65% of the original, and 260/0.65 = 400. 351 adds 35% of 260, 295 adds 35 meters, and 169 takes 65% of 260."
+ },
+ {
+  "qid": "math-m1-02",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\(5(x+3)-2(x+3)=24\\)\n\nWhat value of \\(x\\) is the solution to the given equation?",
+  "choices": {
+   "A": "1",
+   "B": "2",
+   "C": "5",
+   "D": "8"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "topic": "linear equation with a repeated binomial",
+  "rationale": "Combining gives 3(x + 3) = 24, so x + 3 = 8 and x = 5. 8 is the value of x + 3; 1 and 2 come from sign errors when distributing −2."
+ },
+ {
+  "qid": "math-m1-03",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The function \\(C(n)=0.75n+12\\) gives the total cost, in dollars, for a visitor who plays \\(n\\) games during one evening at a pinball arcade. What is the best interpretation of \\(C(0)=12\\) in this context?",
+  "choices": {
+   "A": "A visitor who plays no games pays $12.",
+   "B": "Each game costs a visitor $12.",
+   "C": "A visitor must play at least 12 games.",
+   "D": "A visitor can play 12 games at no cost."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "topic": "pinball evening cost with zero games",
+  "rationale": "C(0) is the total cost in dollars when 0 games are played, so it is a fixed $12. Each game costs $0.75, and 12 is a dollar amount, not a number of games."
+ },
+ {
+  "qid": "math-m1-04",
+  "type": "mcq",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\((3a^2-2)(a+5)\\)?",
+  "choices": {
+   "A": "\\(3a^3-10\\)",
+   "B": "\\(3a^3+15a^2-2a-10\\)",
+   "C": "\\(3a^3+15a^2+2a-10\\)",
+   "D": "\\(3a^3+13a^2-10\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "topic": "expanding a quadratic binomial times linear binomial",
+  "rationale": "Distributing gives 3a³ + 15a² − 2a − 10. A omits the middle products, C has a sign error in −2 · a, and D combines unlike terms 15a² and −2a."
+ },
+ {
+  "qid": "math-m1-05",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A recipe for candles calls for soy wax and beeswax in a ratio of 5 to 2 by mass. A candle maker follows this recipe to make a 630-gram blend of only these two waxes. How many grams of beeswax are in the blend?",
+  "choices": {
+   "A": "180",
+   "B": "252",
+   "C": "315",
+   "D": "450"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": "easy",
+  "topic": "beeswax needed in a candle blend",
+  "rationale": "Beeswax is 2 of 7 equal parts, and (2/7)(630) = 180. 252 uses 2/5 of the total, 315 is half, and 450 is the soy wax."
+ },
+ {
+  "qid": "math-m1-06",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Triangles ABC and DEF](new:fig1)\n\nNote: Figures not drawn to scale.\n\nIn the triangles shown, what is the length of \\(\\overline{EF}\\)?",
+  "choices": {
+   "A": "24",
+   "B": "26",
+   "C": "28",
+   "D": "30"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Right triangle ABC with the right angle at A, angle C labeled x degrees, AB = 12, and BC = 20. Right triangle DEF with the right angle at D, angle E labeled (90 − x) degrees, and DE = 18.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\"><rect x=\"0\" y=\"0\" width=\"480\" height=\"280\" fill=\"white\"/><polygon points=\"45,240 165,240 45,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M 45 226 L 59 226 L 59 240\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"33\" y=\"256\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">A</text><text x=\"177\" y=\"256\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">B</text><text x=\"43\" y=\"70\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">C</text><text x=\"105.0\" y=\"264\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">12</text><text x=\"121.0\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">20</text><path d=\"M 45.00 108.00 A 28 28 0 0 0 61.80 102.40\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"62\" y=\"134\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">x°</text><polygon points=\"275,240 437,240 275,24\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M 275 226 L 289 226 L 289 240\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"263\" y=\"256\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">D</text><text x=\"449\" y=\"256\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">E</text><text x=\"273\" y=\"14\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">F</text><text x=\"356.0\" y=\"264\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">18</text><path d=\"M 420.20 217.60 A 28 28 0 0 0 409.00 240.00\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"364\" y=\"232\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">(90 − x)°</text></svg>"
+   }
+  ],
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "easy",
+  "topic": "similar right triangles with complementary angle labels",
+  "rationale": "Angle B is 40°, so the triangles are similar with A to D, B to E, and C to F; EF = 16(21/14) = 24. 16 treats the triangles as congruent, 21 copies DE, and 23 adds the difference 7."
+ },
+ {
+  "qid": "math-m1-07",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "| Group size (people) | Time (minutes) |\n|---|---|\n| 4 | 31 |\n| 7 | 43 |\n| 12 | 63 |\n\nThe table shows the time it takes groups of different sizes to complete a rope course. The relationship between group size and time is linear. According to this relationship, how many people are in a group that takes 95 minutes to complete the course?",
+  "choices": null,
+  "key": "20",
+  "accepted": [
+   "20"
+  ],
+  "figures": [],
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "topic": "rope course time and group size",
+  "rationale": "The slope is (43 − 31)/(7 − 4) = 4, so time = 4n + 15, and 4n + 15 = 95 gives n = 20."
+ },
+ {
+  "qid": "math-m1-08",
+  "type": "mcq",
+  "passage": null,
+  "stem": "\\(\\begin{aligned}2x+3y&=11\\\\4x-7y&=9\\end{aligned}\\)\n\nThe solution to the given system of equations is \\((x,y)\\). What is the value of \\(3x-2y\\)?",
+  "choices": {
+   "A": "10",
+   "B": "14",
+   "C": "20",
+   "D": "40"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "topic": "half the sum of two equations",
+  "rationale": "Adding gives 6x − 4y = 20, so 3x − 2y = 10. 20 is the value before halving, 40 doubles instead of halving, and 14 is 3x + 2y."
+ },
+ {
+  "qid": "math-m1-09",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Graph of y = p(x)](new:fig1)\n\nThe graph of \\(y=p(x)\\) is shown, where \\(p\\) is a polynomial function. Which of the following must be a factor of \\(p(x)\\)?",
+  "choices": {
+   "A": "\\(x-4\\)",
+   "B": "\\(x-1\\)",
+   "C": "\\(x+3\\)",
+   "D": "\\(x+1\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Curve in the xy-plane that rises from the lower left, crosses the x-axis at −4, turns down, crosses at −1, passes through (0, −3), turns up, and crosses at 3.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 445 435\" width=\"445\" height=\"435\"><rect x=\"0\" y=\"0\" width=\"445\" height=\"435\" fill=\"white\"/><line x1=\"18.00\" y1=\"411.00\" x2=\"18.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"50.00\" y1=\"411.00\" x2=\"50.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"82.00\" y1=\"411.00\" x2=\"82.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"114.00\" y1=\"411.00\" x2=\"114.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"146.00\" y1=\"411.00\" x2=\"146.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"178.00\" y1=\"411.00\" x2=\"178.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"210.00\" y1=\"411.00\" x2=\"210.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"242.00\" y1=\"411.00\" x2=\"242.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"274.00\" y1=\"411.00\" x2=\"274.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"306.00\" y1=\"411.00\" x2=\"306.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"338.00\" y1=\"411.00\" x2=\"338.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"370.00\" y1=\"411.00\" x2=\"370.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"402.00\" y1=\"411.00\" x2=\"402.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"411.00\" x2=\"402.00\" y2=\"411.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"383.00\" x2=\"402.00\" y2=\"383.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"355.00\" x2=\"402.00\" y2=\"355.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"327.00\" x2=\"402.00\" y2=\"327.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"299.00\" x2=\"402.00\" y2=\"299.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"271.00\" x2=\"402.00\" y2=\"271.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"243.00\" x2=\"402.00\" y2=\"243.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"215.00\" x2=\"402.00\" y2=\"215.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"187.00\" x2=\"402.00\" y2=\"187.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"159.00\" x2=\"402.00\" y2=\"159.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"131.00\" x2=\"402.00\" y2=\"131.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"103.00\" x2=\"402.00\" y2=\"103.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"75.00\" x2=\"402.00\" y2=\"75.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"47.00\" x2=\"402.00\" y2=\"47.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"18.00\" y1=\"19.00\" x2=\"402.00\" y2=\"19.00\" stroke=\"#cccccc\" stroke-width=\"1\"/><line x1=\"8.40\" y1=\"215.00\" x2=\"411.60\" y2=\"215.00\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"210.00\" y1=\"419.40\" x2=\"210.00\" y2=\"10.60\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"420.6,215.0 411.6,210.0 411.6,220.0\" fill=\"black\"/><polygon points=\"-0.6,215.0 8.4,220.0 8.4,210.0\" fill=\"black\"/><polygon points=\"210.0,1.6 215.0,10.6 205.0,10.6\" fill=\"black\"/><polygon points=\"210.0,428.4 205.0,419.4 215.0,419.4\" fill=\"black\"/><line x1=\"18.00\" y1=\"211.00\" x2=\"18.00\" y2=\"219.00\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"206.00\" y1=\"383.00\" x2=\"214.00\" y2=\"383.00\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"9.0\" y=\"222.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"18.0\" y=\"235.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−6</text><rect x=\"184.0\" y=\"375.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"193.0\" y=\"388.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−6</text><line x1=\"82.00\" y1=\"211.00\" x2=\"82.00\" y2=\"219.00\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"206.00\" y1=\"327.00\" x2=\"214.00\" y2=\"327.00\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"88.0\" y=\"222.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"97.0\" y=\"235.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−4</text><rect x=\"184.0\" y=\"319.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"193.0\" y=\"332.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−4</text><line x1=\"146.00\" y1=\"211.00\" x2=\"146.00\" y2=\"219.00\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"206.00\" y1=\"271.00\" x2=\"214.00\" y2=\"271.00\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"137.0\" y=\"222.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"146.0\" y=\"235.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−2</text><rect x=\"218.0\" y=\"263.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"227.0\" y=\"276.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">−2</text><line x1=\"274.00\" y1=\"211.00\" x2=\"274.00\" y2=\"219.00\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"206.00\" y1=\"159.00\" x2=\"214.00\" y2=\"159.00\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"265.0\" y=\"222.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"274.0\" y=\"235.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">2</text><rect x=\"184.0\" y=\"151.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"193.0\" y=\"164.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">2</text><line x1=\"338.00\" y1=\"211.00\" x2=\"338.00\" y2=\"219.00\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"206.00\" y1=\"103.00\" x2=\"214.00\" y2=\"103.00\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"329.0\" y=\"222.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"338.0\" y=\"235.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">4</text><rect x=\"184.0\" y=\"95.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"193.0\" y=\"108.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">4</text><line x1=\"402.00\" y1=\"211.00\" x2=\"402.00\" y2=\"219.00\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"206.00\" y1=\"47.00\" x2=\"214.00\" y2=\"47.00\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"393.0\" y=\"222.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"402.0\" y=\"235.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">6</text><rect x=\"184.0\" y=\"39.0\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"193.0\" y=\"52.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"200.0\" y=\"233.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\">O</text><polyline points=\"53.01,410.85 53.93,402.51 54.86,394.33 55.78,386.29 56.70,378.40 57.63,370.65 58.55,363.05 59.48,355.58 60.40,348.26 61.33,341.08 62.25,334.04 63.17,327.14 64.10,320.37 65.02,313.74 65.95,307.25 66.87,300.89 67.79,294.66 68.72,288.57 69.64,282.61 70.57,276.77 71.49,271.07 72.42,265.50 73.34,260.05 74.26,254.73 75.19,249.53 76.11,244.46 77.04,239.51 77.96,234.69 78.88,229.98 79.81,225.40 80.73,220.93 81.66,216.58 82.58,212.35 83.51,208.24 84.43,204.24 85.35,200.36 86.28,196.58 87.20,192.92 88.13,189.37 89.05,185.94 89.97,182.61 90.90,179.38 91.82,176.27 92.75,173.26 93.67,170.36 94.60,167.56 95.52,164.86 96.44,162.27 97.37,159.77 98.29,157.38 99.22,155.09 100.14,152.89 101.06,150.79 101.99,148.78 102.91,146.87 103.84,145.06 104.76,143.34 105.69,141.71 106.61,140.17 107.53,138.72 108.46,137.36 109.38,136.08 110.31,134.90 111.23,133.80 112.15,132.78 113.08,131.85 114.00,131.00 114.93,130.23 115.85,129.54 116.78,128.94 117.70,128.41 118.62,127.96 119.55,127.58 120.47,127.28 121.40,127.06 122.32,126.91 123.24,126.83 124.17,126.83 125.09,126.89 126.02,127.02 126.94,127.23 127.86,127.50 128.79,127.83 129.71,128.24 130.64,128.70 131.56,129.23 132.49,129.83 133.41,130.48 134.33,131.20 135.26,131.97 136.18,132.80 137.11,133.69 138.03,134.64 138.95,135.64 139.88,136.70 140.80,137.81 141.73,138.97 142.65,140.19 143.58,141.45 144.50,142.77 145.42,144.13 146.35,145.54 147.27,146.99 148.20,148.49 149.12,150.04 150.04,151.63 150.97,153.26 151.89,154.93 152.82,156.64 153.74,158.39 154.67,160.18 155.59,162.01 156.51,163.87 157.44,165.77 158.36,167.70 159.29,169.67 160.21,171.67 161.13,173.70 162.06,175.76 162.98,177.85 163.91,179.96 164.83,182.11 165.76,184.28 166.68,186.47 167.60,188.69 168.53,190.93 169.45,193.19 170.38,195.48 171.30,197.78 172.22,200.11 173.15,202.45 174.07,204.81 175.00,207.18 175.92,209.57 176.85,211.98 177.77,214.40 178.69,216.82 179.62,219.26 180.54,221.71 181.47,224.17 182.39,226.64 183.31,229.11 184.24,231.59 185.16,234.07 186.09,236.56 187.01,239.05 187.94,241.55 188.86,244.04 189.78,246.53 190.71,249.02 191.63,251.51 192.56,254.00 193.48,256.48 194.40,258.96 195.33,261.43 196.25,263.89 197.18,266.35 198.10,268.79 199.03,271.23 199.95,273.65 200.87,276.06 201.80,278.46 202.72,280.85 203.65,283.21 204.57,285.57 205.49,287.90 206.42,290.22 207.34,292.51 208.27,294.79 209.19,297.04 210.12,299.28 211.04,301.49 211.96,303.67 212.89,305.83 213.81,307.96 214.74,310.07 215.66,312.14 216.58,314.19 217.51,316.21 218.43,318.19 219.36,320.14 220.28,322.06 221.21,323.95 222.13,325.79 223.05,327.61 223.98,329.38 224.90,331.11 225.83,332.81 226.75,334.47 227.67,336.08 228.60,337.65 229.52,339.18 230.45,340.66 231.37,342.09 232.30,343.48 233.22,344.83 234.14,346.12 235.07,347.36 235.99,348.56 236.92,349.70 237.84,350.78 238.76,351.82 239.69,352.80 240.61,353.72 241.54,354.59 242.46,355.40 243.38,356.15 244.31,356.84 245.23,357.46 246.16,358.03 247.08,358.54 248.01,358.98 248.93,359.35 249.85,359.66 250.78,359.90 251.70,360.08 252.63,360.18 253.55,360.22 254.47,360.18 255.40,360.07 256.32,359.89 257.25,359.64 258.17,359.31 259.10,358.90 260.02,358.42 260.94,357.86 261.87,357.22 262.79,356.50 263.72,355.69 264.64,354.81 265.56,353.84 266.49,352.79 267.41,351.66 268.34,350.43 269.26,349.12 270.19,347.73 271.11,346.24 272.03,344.66 272.96,342.99 273.88,341.23 274.81,339.38 275.73,337.43 276.65,335.38 277.58,333.24 278.50,331.01 279.43,328.67 280.35,326.23 281.28,323.70 282.20,321.06 283.12,318.32 284.05,315.48 284.97,312.53 285.90,309.48 286.82,306.32 287.74,303.05 288.67,299.68 289.59,296.19 290.52,292.60 291.44,288.89 292.37,285.07 293.29,281.14 294.21,277.09 295.14,272.93 296.06,268.65 296.99,264.26 297.91,259.74 298.83,255.11 299.76,250.35 300.68,245.47 301.61,240.47 302.53,235.35 303.46,230.10 304.38,224.73 305.30,219.23 306.23,213.60 307.15,207.84 308.08,201.96 309.00,195.94 309.92,189.79 310.85,183.51 311.77,177.09 312.70,170.54 313.62,163.86 314.55,157.04 315.47,150.08 316.39,142.98 317.32,135.74 318.24,128.36 319.17,120.84 320.09,113.17 321.01,105.36 321.94,97.41 322.86,89.31 323.79,81.06 324.71,72.67 325.64,64.13 326.56,55.43 327.48,46.59 328.41,37.59 329.33,28.44 330.26,19.14\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"428.6\" y=\"220.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"226.0\" y=\"12.6\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">y</text></svg>"
+   }
+  ],
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "topic": "factor of polynomial from graph",
+  "rationale": "The graph crosses the x-axis at −4, −1, and 3, so x + 4, x + 1, and x − 3 are factors. The other choices reverse the sign of an intercept."
+ },
+ {
+  "qid": "math-m1-10",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A tram made 10 trips in one day. The mean number of passengers on the first 6 trips was 40, and the mean number of passengers on all 10 trips was 34. What was the mean number of passengers on the last 4 trips?",
+  "choices": {
+   "A": "10",
+   "B": "25",
+   "C": "28",
+   "D": "37"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "easy",
+  "topic": "mean tram passengers on remaining trips",
+  "rationale": "The last 4 trips carried 340 − 240 = 100 passengers, for a mean of 25. 10 divides 100 by 10, 28 ignores the unequal group sizes, and 37 averages 40 and 34."
+ },
+ {
+  "qid": "math-m1-11",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\(4x^2-12x+3=0\\)\n\nThe solutions to the given equation can be written in the form \\(\\frac{a\\pm\\sqrt{b}}{2}\\), where \\(a\\) and \\(b\\) are integers. What is the value of \\(a+b\\)?",
+  "choices": null,
+  "key": "9",
+  "accepted": [
+   "9"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "topic": "quadratic solutions in simplified radical form",
+  "rationale": "The quadratic formula gives (12 ± √96)/8 = (3 ± √6)/2, so a + b = 3 + 6 = 9."
+ },
+ {
+  "qid": "math-m1-12",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In the xy-plane, line \\(k\\) is defined by \\(4x-6y=15\\). Line \\(j\\) is parallel to line \\(k\\) and passes through the point \\((9,-1)\\). Which equation defines line \\(j\\)?",
+  "choices": {
+   "A": "\\(2x+3y=15\\)",
+   "B": "\\(3x-2y=29\\)",
+   "C": "\\(3x+2y=25\\)",
+   "D": "\\(2x-3y=21\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "parallel line in standard form",
+  "rationale": "Line k has slope 2/3, and 2x − 3y = 21 has slope 2/3 and contains (9, −1). The other lines contain the point but have slopes −2/3, 3/2, and −3/2."
+ },
+ {
+  "qid": "math-m1-13",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A right pyramid has a square base with side length 12 inches. The height of each triangular face, measured from the midpoint of a base edge to the top vertex of the pyramid, is 10 inches. What is the volume, in cubic inches, of the pyramid?",
+  "choices": {
+   "A": "1,152",
+   "B": "576",
+   "C": "480",
+   "D": "384"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "topic": "pyramid volume from height of a face",
+  "rationale": "The pyramid height is √(10² − 6²) = 8, so the volume is (1/3)(144)(8) = 384. 1,152 omits 1/3, 576 uses 1/2, and 480 uses the face height 10."
+ },
+ {
+  "qid": "math-m1-14",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x)=\\frac{a}{x+3}-2\\), where \\(a\\) is a constant. If \\(f(5)=1\\), what is the value of \\(f(-1)\\)?",
+  "choices": {
+   "A": "2",
+   "B": "4",
+   "C": "10",
+   "D": "12"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "topic": "rational function value after finding constant",
+  "rationale": "1 = a/8 − 2 gives a = 24, so f(−1) = 24/2 − 2 = 10. 12 omits subtracting 2; 2 and 4 use a = 8, found by ignoring −2."
+ },
+ {
+  "qid": "math-m1-15",
+  "type": "mcq",
+  "passage": null,
+  "stem": "A photo printing shop charges $0.30 per print for the first 100 prints in an order and $0.20 for each additional print. Mira can spend at most $50 on one order. Which inequality represents this situation, where \\(n\\) is the number of prints in the order and \\(n>100\\)?",
+  "choices": {
+   "A": "\\(0.30(100)+0.20n\\le 50\\)",
+   "B": "\\(0.30(100)+0.20(n-100)\\le 50\\)",
+   "C": "\\(0.30(100)+0.20(n-100)\\ge 50\\)",
+   "D": "\\(0.30n+0.20(n-100)\\le 50\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear inequalities in one or two variables",
+  "difficulty": "medium",
+  "topic": "photo order with two price levels",
+  "rationale": "The first 100 prints cost 0.30(100), the other n − 100 cost 0.20 each, and the total is at most 50. A charges for 100 prints twice, C reverses the limit, and D charges $0.30 for every print as well."
+ },
+ {
+  "qid": "math-m1-16",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Rectangular plan with a shaded trapezoid](new:fig1)\n\nThe figure shows the plan of a rectangular rope course site. The shaded region, a trapezoid, is covered with wood chips. If a point on the site is selected at random, what is the probability that the point is in the region covered with wood chips?",
+  "choices": {
+   "A": "\\(\\frac{1}{4}\\)",
+   "B": "\\(\\frac{2}{5}\\)",
+   "C": "\\(\\frac{11}{20}\\)",
+   "D": "\\(\\frac{2}{3}\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Rectangle 20 meters wide and 12 meters tall. A shaded trapezoid at the left side reaches from the top edge to the bottom edge; its top side is 5 meters and its bottom side is 11 meters.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 360\" width=\"500\" height=\"360\"><rect x=\"0\" y=\"0\" width=\"500\" height=\"360\" fill=\"white\"/><polygon points=\"60.00,40.00 460.00,40.00 460.00,280.00 60.00,280.00\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"60.00,40.00 160.00,40.00 280.00,280.00 60.00,280.00\" fill=\"#bdbdbd\" stroke=\"black\" stroke-width=\"2\"/><text x=\"110.0\" y=\"28.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">5 m</text><text x=\"170.0\" y=\"304.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">11 m</text><text x=\"32.0\" y=\"166.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">12 m</text><line x1=\"60.00\" y1=\"324.00\" x2=\"460.00\" y2=\"324.00\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"60.00\" y1=\"318.00\" x2=\"60.00\" y2=\"330.00\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"460.00\" y1=\"318.00\" x2=\"460.00\" y2=\"330.00\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"260.0\" y=\"346.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">20 m</text><path d=\"M 71 40 L 71 51 L 60 51\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><path d=\"M 71 280 L 71 269 L 60 269\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><path d=\"M 449 40 L 449 51 L 460 51\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><path d=\"M 449 280 L 449 269 L 460 269\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/></svg>"
+   }
+  ],
+  "skill": "Probability and conditional probability",
+  "difficulty": "medium",
+  "topic": "random point in a wood chip region",
+  "rationale": "The trapezoid area is (1/2)(5 + 11)(12) = 96, and 96/240 = 2/5. 1/4 and 11/20 compare one side of the trapezoid with 20, and 2/3 compares the shaded area with the unshaded area."
+ },
+ {
+  "qid": "math-m1-17",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "![Rectangle PQRS with diagonal PR](new:fig1)\n\nIn rectangle \\(PQRS\\), \\(\\sin(\\angle QPR)=\\frac{7}{25}\\). What is the value of \\(\\cos(\\angle SPR)+\\sin(\\angle PRS)\\)?",
+  "choices": null,
+  "key": "14/25",
+  "accepted": [
+   "14/25",
+   "0.56",
+   ".56"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Rectangle PQRS with P at lower left, Q at lower right, R at upper right, S at upper left, and diagonal PR drawn.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 465 195\" width=\"465\" height=\"195\"><rect x=\"0\" y=\"0\" width=\"465\" height=\"195\" fill=\"white\"/><polygon points=\"40.00,40.00 424.00,40.00 424.00,152.00 40.00,152.00\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"40.00\" y1=\"152.00\" x2=\"424.00\" y2=\"40.00\" stroke=\"black\" stroke-width=\"2\"/><text x=\"28.0\" y=\"170.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">P</text><text x=\"436.0\" y=\"170.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">Q</text><text x=\"436.0\" y=\"34.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">R</text><text x=\"28.0\" y=\"34.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">S</text></svg>"
+   }
+  ],
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "medium",
+  "topic": "angles made by a rectangle diagonal",
+  "rationale": "Angles QPR and SPR are complementary, so cos(∠SPR) = 7/25; angles QPR and PRS are equal alternate interior angles, so sin(∠PRS) = 7/25. The sum is 14/25."
+ },
+ {
+  "qid": "math-m1-18",
+  "type": "mcq",
+  "passage": null,
+  "stem": "The expression \\(x^2+bx+40\\) is equivalent to \\((x-h)^2+4\\), where \\(b\\) and \\(h\\) are constants and \\(h>0\\). What is the value of \\(b\\)?",
+  "choices": {
+   "A": "12",
+   "B": "−6",
+   "C": "−12",
+   "D": "−36"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "topic": "missing coefficient from completed square form",
+  "rationale": "Expanding, h² + 4 = 40 gives h = 6, and b = −2h = −12. 12 has a sign error, −6 omits the factor 2, and −36 uses h²."
+ },
+ {
+  "qid": "math-m1-19",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "A photo printing store sells photo paper in small packs and large packs. The equation \\(20x+50y=2{,}600\\) represents the total number of sheets of photo paper in the \\(x\\) small packs and \\(y\\) large packs that the store sold last week. The price of one large pack is $9. What is the price per sheet, in cents, for a large pack?",
+  "choices": null,
+  "key": "18",
+  "accepted": [
+   "18"
+  ],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "topic": "sheets per pack in photo paper sales",
+  "rationale": "The coefficient 50 is the number of sheets in each large pack, so the price per sheet is 900 cents ÷ 50 = 18 cents."
+ },
+ {
+  "qid": "math-m1-20",
+  "type": "mcq",
+  "passage": null,
+  "stem": "![Circle with center O and points A, B, and C](new:fig1)\n\nNote: Figure not drawn to scale.\n\nPoints \\(A\\), \\(B\\), and \\(C\\) lie on the circle shown, which has center \\(O\\) and radius 18. What is the length of major arc \\(ACB\\)?",
+  "choices": {
+   "A": "\\(8\\pi\\)",
+   "B": "\\(14\\pi\\)",
+   "C": "\\(28\\pi\\)",
+   "D": "\\(36\\pi\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Circle with center O and radius 18. Points A and B are on the upper part of the circle with angle AOB equal to 80 degrees. Point C is on the lower part of the circle.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 335\" width=\"340\" height=\"335\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"335\" fill=\"white\"/><circle cx=\"170\" cy=\"165\" r=\"125\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"170.00\" y1=\"165.00\" x2=\"89.65\" y2=\"69.24\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"170.00\" y1=\"165.00\" x2=\"250.35\" y2=\"69.24\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M 153.29 145.08 A 26 26 0 0 1 186.71 145.08\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"170.00\" cy=\"165.00\" r=\"4\" fill=\"black\"/><circle cx=\"89.65\" cy=\"69.24\" r=\"4\" fill=\"black\"/><circle cx=\"250.35\" cy=\"69.24\" r=\"4\" fill=\"black\"/><circle cx=\"137.65\" cy=\"285.74\" r=\"4\" fill=\"black\"/><text x=\"78.7\" y=\"62.2\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">A</text><text x=\"261.3\" y=\"62.2\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">B</text><text x=\"133.2\" y=\"308.2\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">C</text><text x=\"170.0\" y=\"189.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\" font-style=\"italic\">O</text><text x=\"170.0\" y=\"129.0\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">80°</text><text x=\"230.2\" y=\"129.1\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">18</text></svg>"
+   }
+  ],
+  "skill": "Circles",
+  "difficulty": "medium",
+  "topic": "length of a major arc",
+  "rationale": "The major arc measures 280°, so its length is (280/360)(36π) = 28π. 8π is the minor arc, 14π uses πr for the circumference, and 36π is the whole circumference."
+ },
+ {
+  "qid": "math-m1-21",
+  "type": "mcq",
+  "passage": null,
+  "stem": "In a community garden, the number of small plots is 4 more than 3 times the number of large plots. If 4 of the large plots are each divided into 2 small plots, the number of small plots will be 5 times the number of large plots. How many small plots are in the garden before any large plots are divided?",
+  "choices": {
+   "A": "52",
+   "B": "60",
+   "C": "68",
+   "D": "72"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "topic": "dividing large garden plots into small ones",
+  "rationale": "With s = 3g + 4 and s + 8 = 5(g − 4), substitution gives g = 16 and s = 52. 60 is the number of small plots after the change, and 68 and 72 are the total numbers of plots before and after."
+ },
+ {
+  "qid": "math-m1-22",
+  "type": "grid_in",
+  "passage": null,
+  "stem": "\\(w=\\frac{6}{\\sqrt{5x-7}}\\)\n\nThe given equation relates the variables \\(w\\) and \\(x\\), where \\(x>\\frac{7}{5}\\). The equation can be rewritten as \\(x=\\frac{aw^2+b}{5w^2}\\), where \\(a\\) and \\(b\\) are constants. What is the value of \\(a+b\\)?",
+  "choices": null,
+  "key": "43",
+  "accepted": [
+   "43"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "topic": "rewriting a radical formula for x",
+  "rationale": "Squaring gives w²(5x − 7) = 36, so 5w²x = 7w² + 36 and x = (7w² + 36)/(5w²). Therefore a + b = 7 + 36 = 43."
+ }
+]
