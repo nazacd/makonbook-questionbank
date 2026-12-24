@@ -1,0 +1,341 @@
+[
+ {
+  "qid": "math-m2-01",
+  "passage": null,
+  "stem": "A subtitling company charges a fixed fee of $45, which covers the first 10 minutes of a video. For each minute of video beyond the first 10 minutes, the company charges an additional $6. Which function \\(f\\) gives the total charge, in dollars, to subtitle a video that is \\(m\\) minutes long, where \\(m \\ge 10\\)?",
+  "choices": {
+   "A": "\\(f(m) = 6m - 60\\)",
+   "B": "\\(f(m) = 6m + 45\\)",
+   "C": "\\(f(m) = 6m - 15\\)",
+   "D": "\\(f(m) = 6m + 35\\)"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-02",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(\\dfrac{x^2 - 25}{6x} \\div \\dfrac{x + 5}{3x^2}\\), where \\(x > 0\\)?",
+  "choices": {
+   "A": "\\(\\dfrac{x - 5}{2}\\)",
+   "B": "\\(\\dfrac{x(x - 5)}{2}\\)",
+   "C": "\\(\\dfrac{x(x + 5)}{2}\\)",
+   "D": "\\(\\dfrac{(x - 5)(x + 5)^2}{18x^3}\\)"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-03",
+  "passage": null,
+  "stem": "A fabric recycling center sorted all the fabric it received last month. By mass, 60% of the fabric was cotton, and 21% of the fabric was cotton that was shredded for insulation. What percent of the mass of the cotton was shredded for insulation?",
+  "choices": {
+   "A": "12.6%",
+   "B": "21%",
+   "C": "35%",
+   "D": "39%"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-04",
+  "passage": null,
+  "stem": "Two trucks at a quarry each moved a total of 360 tons of gravel. Every load carried by truck P had a mass of \\(x\\) tons, and every load carried by truck Q had a mass of \\(x + 3\\) tons. Truck Q made 4 fewer trips than truck P, and each truck carried one load per trip. What is the value of \\(x\\)?",
+  "choices": {
+   "A": "15",
+   "B": "18",
+   "C": "20",
+   "D": "24"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-05",
+  "passage": null,
+  "stem": "An archery range offers two plans. Plan R has a $60 fee and costs $8 per hour of range time. Plan S has a $15 fee and a different cost per hour of range time. For 15 hours of range time, the total cost is the same for both plans. What is the cost per hour of range time for Plan S?",
+  "choices": {
+   "A": "$3",
+   "B": "$5",
+   "C": "$11",
+   "D": "$12"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-06",
+  "passage": null,
+  "stem": "The scatterplot shows the air temperature \\(y\\), in degrees Celsius (°C), recorded by a weather balloon at 10 different altitudes \\(x\\), in kilometers.\n\n![Scatterplot of air temperature versus altitude](r2:mb/c819c7552623a703cfb03ffeeee94b369763c82b.png)\n\nWhich equation best models the relationship shown?",
+  "choices": {
+   "A": "\\(y = -6x + 32\\)",
+   "B": "\\(y = -3x + 32\\)",
+   "C": "\\(y = -6x + 5\\)",
+   "D": "\\(y = 6x + 2\\)"
+  },
+  "figures": [
+   {
+    "key": "mb/c819c7552623a703cfb03ffeeee94b369763c82b.png",
+    "kind": "scatterplot",
+    "alt": "Scatterplot with altitude in kilometers from 0 to 6 on the horizontal axis and air temperature in degrees Celsius from 0 to 35 on the vertical axis. The approximate points are (0.5, 28.4), (1, 26.6), (1.5, 22.4), (2, 20.3), (2.5, 16.0), (3, 14.2), (3.5, 10.2), (4, 8.3), (4.5, 4.2), (5, 1.8)."
+   }
+  ],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-07",
+  "passage": null,
+  "stem": "A freight elevator made two trips with the same total load. On the first trip, it carried a 75-kilogram worker and 14 identical crates. On the second trip, it carried the same worker, an 85-kilogram worker, a 45-kilogram cart, and 9 of the identical crates. What is the mass, in kilograms, of one crate?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-08",
+  "passage": null,
+  "stem": "A medication was added once to the water in an aquarium. The table shows the concentration \\(C(t)\\), in milligrams per liter, of the medication in the water \\(t\\) hours after it was added.\n\n| \\(t\\) | \\(C(t)\\) |\n|---|---|\n| 2 | 72 |\n| 4 | 48 |\n| 6 | 32 |\n\nIf the relationship between \\(t\\) and \\(C(t)\\) is exponential, which equation defines \\(C\\)?",
+  "choices": {
+   "A": "\\(C(t) = 108\\left(\\dfrac{2}{3}\\right)^{\\frac{t}{2}}\\)",
+   "B": "\\(C(t) = 108\\left(\\dfrac{2}{3}\\right)^{t}\\)",
+   "C": "\\(C(t) = 108\\left(\\dfrac{2}{3}\\right)^{2t}\\)",
+   "D": "\\(C(t) = 72\\left(\\dfrac{2}{3}\\right)^{\\frac{t}{2}}\\)"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-09",
+  "passage": null,
+  "stem": "A quarry cuts a block of stone in the shape of a rectangular prism. The base of the block is 3 meters long and 1.5 meters wide. The stone has a density of 2.5 metric tons per cubic meter, and the block has a mass of 27 metric tons. What is the height, in meters, of the block?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-10",
+  "passage": null,
+  "stem": "The graphs of \\(x + 2y = 6\\) and \\(2x - y = 2\\) divide the \\(xy\\)-plane into four regions, labeled P, Q, R, and S, as shown.\n\n![Two intersecting lines forming four labeled regions](r2:mb/52622267bdef5335bab066d029bb79eda2368dc0.png)\n\nWhich region contains the solutions to the system of inequalities below?\n\n\\[x + 2y < 6\\]\n\n\\[2x - y < 2\\]",
+  "choices": {
+   "A": "Region P",
+   "B": "Region Q",
+   "C": "Region R",
+   "D": "Region S"
+  },
+  "figures": [
+   {
+    "key": "mb/52622267bdef5335bab066d029bb79eda2368dc0.png",
+    "kind": "graph",
+    "alt": "The xy-plane from negative 6 to 6 on each axis with two lines that cross at (2, 2). One line passes through (0, 3) and (6, 0); the other passes through (0, negative 2) and (1, 0). Region P is above the crossing point, region Q is to its left, region R is below it, and region S is to its right."
+   }
+  ],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-11",
+  "passage": null,
+  "stem": "In triangle \\(ABC\\) shown, point \\(D\\) lies on \\(\\overline{AB}\\), point \\(E\\) lies on \\(\\overline{AC}\\), and \\(\\overline{DE}\\) is parallel to \\(\\overline{BC}\\).\n\n![Triangle ABC with segment DE parallel to side BC](r2:mb/1abfeaee2d9c1903acc98a61a1a00236315d13fc.png)\n\nNote: Figure not drawn to scale.\n\nIf \\(AD = 9\\), \\(DB = 6\\), and the area of quadrilateral \\(DBCE\\) is 48 square units, what is the area, in square units, of triangle \\(ABC\\)?",
+  "choices": {
+   "A": "120",
+   "B": "108",
+   "C": "80",
+   "D": "75"
+  },
+  "figures": [
+   {
+    "key": "mb/1abfeaee2d9c1903acc98a61a1a00236315d13fc.png",
+    "kind": "geometry",
+    "alt": "Triangle ABC with A at the top and base BC. Point D is on side AB and point E is on side AC, and segment DE is drawn parallel to BC, forming a smaller triangle ADE above quadrilateral DBCE."
+   }
+  ],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-12",
+  "passage": null,
+  "stem": "The masses, in grams, of the payloads carried by 7 weather balloons are listed.\n\n400, 420, 450, 470, 490, 500, 560\n\nThe payload of an eighth weather balloon has a mass of \\(w\\) grams. The mean mass of all 8 payloads is 80 grams greater than the mean mass of the original 7 payloads. Which statement is true?",
+  "choices": {
+   "A": "\\(w = 1,030\\), and the median mass of the 8 payloads is equal to that of the original 7 payloads.",
+   "B": "\\(w = 1,030\\), and the median mass of the 8 payloads is 10 grams greater than that of the original 7 payloads.",
+   "C": "\\(w = 1,110\\), and the median mass of the 8 payloads is equal to that of the original 7 payloads.",
+   "D": "\\(w = 1,110\\), and the median mass of the 8 payloads is 10 grams greater than that of the original 7 payloads."
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-13",
+  "passage": null,
+  "stem": "\\[x^2 + y^2 = 169\\]\n\n\\[y = x^2 - 13\\]\n\nHow many distinct ordered pairs \\((x, y)\\) are solutions to the given system of equations?",
+  "choices": {
+   "A": "Two",
+   "B": "Three",
+   "C": "Four",
+   "D": "Infinitely many"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-14",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = a\\sqrt{x - h} + k\\), where \\(a\\), \\(h\\), and \\(k\\) are constants and \\(a > 0\\). The domain of \\(f\\) is all real numbers greater than or equal to 5, and the range of \\(f\\) is all real numbers greater than or equal to 2. If \\(f(9) = 14\\), for what value of \\(x\\) does \\(f(x) = 32\\)?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-15",
+  "passage": null,
+  "stem": "In the equation \\(ax + by = c\\), \\(a\\), \\(b\\), and \\(c\\) are constants such that \\(0 < a < b\\) and \\(c < 0\\). Which of the following could be the graph of this equation in the \\(xy\\)-plane?",
+  "choices": {
+   "A": "![Graph of a line in the xy-plane](r2:mb/bfea40354540495dcfbcbabca9182da627bdbdac.png)",
+   "B": "![Graph of a line in the xy-plane](r2:mb/f8fa484ceb157d60afe449d0cc2218784bcd9050.png)",
+   "C": "![Graph of a line in the xy-plane](r2:mb/fb586daacdd0082959d63d414b58c7864fcd9dfc.png)",
+   "D": "![Graph of a line in the xy-plane](r2:mb/26494b0d2975d57b63cdd8059d6a336a8b77c072.png)"
+  },
+  "figures": [
+   {
+    "key": "mb/bfea40354540495dcfbcbabca9182da627bdbdac.png",
+    "kind": "graph",
+    "alt": "Line graphed in the xy-plane, falling gradually from left to right through (negative 2, 0) and (0, negative 1)."
+   },
+   {
+    "key": "mb/f8fa484ceb157d60afe449d0cc2218784bcd9050.png",
+    "kind": "graph",
+    "alt": "Line graphed in the xy-plane, falling steeply from left to right through (negative 1, 1) and (0, negative 1)."
+   },
+   {
+    "key": "mb/fb586daacdd0082959d63d414b58c7864fcd9dfc.png",
+    "kind": "graph",
+    "alt": "Line graphed in the xy-plane, rising gradually from left to right through (0, negative 1) and (2, 0)."
+   },
+   {
+    "key": "mb/26494b0d2975d57b63cdd8059d6a336a8b77c072.png",
+    "kind": "graph",
+    "alt": "Line graphed in the xy-plane, falling gradually from left to right through (0, 1) and (2, 0)."
+   }
+  ],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-16",
+  "passage": null,
+  "stem": "To study the effect of subtitles, a researcher recruited 90 volunteers from the students at a large university. Each volunteer was randomly assigned to watch the same recorded lecture either with subtitles or without subtitles, and then all the volunteers took the same quiz. The mean quiz score was significantly higher for the volunteers who watched with subtitles. Which conclusion is best supported by the study?",
+  "choices": {
+   "A": "Watching the lecture with subtitles would result in a higher mean quiz score for all students at the university.",
+   "B": "No conclusion about cause and effect can be made, because the volunteers were not selected at random.",
+   "C": "Every volunteer who watched with subtitles scored higher on the quiz than every volunteer who watched without subtitles.",
+   "D": "Watching with subtitles likely caused the higher mean quiz score among the volunteers in the study."
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-17",
+  "passage": null,
+  "stem": "The interior of an elevator car is in the shape of a rectangular prism with a width of 4 feet, a depth of 4 feet, and a height of 7 feet. A straight pole is placed in the car so that one end is at a bottom corner and the other end is at the top corner farthest from it. If the thickness of the pole is negligible, what is the length, in feet, of the pole?",
+  "choices": {
+   "A": "\\(4\\sqrt{2}\\)",
+   "B": "\\(\\sqrt{65}\\)",
+   "C": "\\(9\\)",
+   "D": "\\(15\\)"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-18",
+  "passage": null,
+  "stem": "The expression \\(x + a\\) is a factor of \\(9x^4 - 40x^2 + 16\\), where \\(a\\) is a positive constant that is not an integer. What is the value of \\(a\\)?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-19",
+  "passage": null,
+  "stem": "\\[5x + 2y = 3k\\]\n\n\\[x - 4y = k\\]\n\nIn the given system of equations, \\(k\\) is a nonzero constant. If \\((x, y)\\) is the solution to the system, what is the value of \\(\\dfrac{x}{y}\\)?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-20",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, the graph of \\(x^2 + y^2 - 12x + 8y + n = 0\\), where \\(n\\) is a constant, is a circle that is tangent to the \\(x\\)-axis. What is the value of \\(n\\)?",
+  "choices": {
+   "A": "16",
+   "B": "36",
+   "C": "48",
+   "D": "52"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-21",
+  "passage": null,
+  "stem": "The function \\(M(t) = 2,500(1.44)^t\\) models the mass, in kilograms, of fabric recycled per month in a city \\(t\\) years after a recycling program began. According to the model, the mass of fabric recycled per month increases by \\(p\\%\\) every 6 months. What is the value of \\(p\\)?",
+  "choices": {
+   "A": "88",
+   "B": "44",
+   "C": "22",
+   "D": "20"
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ },
+ {
+  "qid": "math-m2-22",
+  "passage": null,
+  "stem": "\\[(4x - 9)(x - 6) = 2(6 - x)\\]\n\nWhat is the lesser solution to the given equation?",
+  "choices": null,
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Original item written for this test; not transcribed from any source."
+ }
+]
