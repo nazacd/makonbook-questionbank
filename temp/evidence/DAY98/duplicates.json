@@ -158,5 +158,13 @@
  "math-m1-03": {
   "prior": "DAY90/math-m2-16",
   "reason": "Identical problem with the same numbers; same correct answer (6). Text match 100%."
+ },
+ "math-m1-15": {
+  "prior": "DAY50/math-m1-15",
+  "reason": "Near-duplicate: the same problem with other numbers. Similarity 99.52% in the independent audit; replaced in the final quality pass."
+ },
+ "math-m2-21": {
+  "prior": "DAY92/math-m2-21",
+  "reason": "Near-duplicate: the same problem with other numbers. Similarity 98.21% in the independent audit; replaced in the final quality pass."
  }
 }

@@ -1,0 +1,42 @@
+[
+ {
+  "qid": "math-m2-18",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "The function \\(g\\) is defined by \\(g(x) = -k(x - a)(x - a - 2k)\\), where \\(a\\) and \\(k\\) are constants and \\(k > 0\\). Which expression represents the maximum value of \\(g(x)\\)?",
+   "explanation": "The factors show that \\(g(x) = 0\\) when \\(x = a\\) and when \\(x = a + 2k\\).\n\nSince \\(-k\\) is negative, the graph of \\(g\\) is a parabola that opens downward. Its maximum occurs halfway between the zeros, at \\(x = a + k\\).\n\nSubstitute \\(x = a + k\\): \\(g(a + k) = -k(a + k - a)(a + k - a - 2k) = -k(k)(-k) = k^3\\).\n\nChoice B, \\(k^2\\), leaves out the factor \\(-k\\) in front. Choice D, \\(4k^3\\), uses the whole distance between the zeros, \\(2k\\), instead of half of it.\n\n**Answer:** C",
+   "key": "C",
+   "choices.A": "\\(k\\)",
+   "choices.B": "\\(k^2\\)",
+   "choices.C": "\\(k^3\\)",
+   "choices.D": "\\(4k^3\\)"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY52/math-m2-17 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "g(a+k) = -k(k)(-k) = k^3 for every a. k = half the distance between the zeros, k^2 = without the leading factor, 4k^3 = k(2k)(2k).",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-21",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "\\[y = 3x - 5\\]\n\\[cx - 2y = 10\\]\n\nIn the given system of equations, \\(c\\) is a constant. In the \\(xy\\)-plane, the graphs of the two equations intersect at the point \\((r, s)\\), where \\(s = r + 3\\). What is the value of \\(c\\)?",
+   "explanation": "The point \\((r, s)\\) is on the graph of \\(y = 3x - 5\\), so \\(s = 3r - 5\\). It is also given that \\(s = r + 3\\).\n\nSet the two expressions for \\(s\\) equal: \\(3r - 5 = r + 3\\). Then \\(2r = 8\\), so \\(r = 4\\) and \\(s = 4 + 3 = 7\\).\n\nThe point \\((4, 7)\\) is also on the graph of \\(cx - 2y = 10\\), so \\(4c - 2(7) = 10\\).\n\nAdd 14 to both sides: \\(4c = 24\\). Divide both sides by 4: \\(c = 6\\).\n\nChoice A, \\(-1\\), comes from subtracting 14 from 10 instead of adding it.\n\n**Answer:** D",
+   "key": "D",
+   "choices.A": "\\(-1\\)",
+   "choices.B": "1",
+   "choices.C": "\\(\\frac{9}{2}\\)",
+   "choices.D": "6"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY52/math-m2-21 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "r = 4, s = 7, 4c - 14 = 10, c = 6. -1: 4c = 10 - 14; 1: s taken as 4 - 7 = -3; 9/2: s taken as 4.",
+  "confidence": "high"
+ }
+]

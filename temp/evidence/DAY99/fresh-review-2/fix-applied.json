@@ -1,0 +1,22 @@
+[
+ {
+  "qid": "math-m1-05",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "\\[T(m) = 640 - 3.5(m - 20)\\]\n\nThe given function \\(T\\) estimates the temperature, in degrees Celsius, inside a glass furnace \\(m\\) minutes after the furnace is switched off, where \\(20 \\le m \\le 120\\). What is the best interpretation of 640 in this context?",
+   "explanation": "The term \\(3.5(m - 20)\\) equals 0 when \\(m = 20\\).\n\nSo \\(T(20) = 640 - 3.5(0) = 640\\). The estimated temperature is 640 degrees Celsius when \\(m = 20\\), which is 20 minutes after the furnace is switched off.\n\nThe value 640 does not belong to \\(m = 0\\): the function is given only for \\(20 \\le m \\le 120\\), and the constant 640 is paired with \\(m - 20 = 0\\), not with \\(m = 0\\). At \\(m = 120\\), the estimate is \\(640 - 3.5(100) = 290\\) degrees Celsius.\n\n**Answer:** A",
+   "key": "A",
+   "choices.A": "The estimated temperature, in degrees Celsius, inside the furnace 20 minutes after it is switched off",
+   "choices.B": "The estimated temperature, in degrees Celsius, inside the furnace at the moment it is switched off",
+   "choices.C": "The estimated decrease, in degrees Celsius, in the temperature inside the furnace during the first 20 minutes after it is switched off",
+   "choices.D": "The estimated temperature, in degrees Celsius, inside the furnace 120 minutes after it is switched off"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY3/math-m2-03 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "T(20) = 640; T(120) = 290; m = 0 is outside the domain (the rule would give 710 there); 640 is a temperature, not a decrease.",
+  "confidence": "high"
+ }
+]

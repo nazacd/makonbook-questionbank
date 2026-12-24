@@ -162,5 +162,9 @@
  "math-m2-01": {
   "prior": "DAY99/math-m1-13",
   "reason": "Same problem template with other numbers; both stand in this test, so the later one was replaced to keep the test free of repeats; other or partly different choices; the correct answer is worded or valued differently: here (140.2). Text match 99%."
+ },
+ "math-m1-05": {
+  "prior": "DAY3/math-m2-03",
+  "reason": "Near-duplicate: the same problem with other numbers. Similarity 99.45% in the independent audit; replaced in the final quality pass."
  }
 }

@@ -1,0 +1,38 @@
+[
+ {
+  "qid": "math-m2-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key C stands: the zeros are a and a + 2k, so the maximum is g(a + k) = -k(k)(-k) = k^3 because -k < 0."
+ },
+ {
+  "qid": "math-m2-21",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "With the keyed value c = 6, \"cx - 2y = 10\" is equivalent to \"y = 3x - 5\", so the two graphs are the same line, contradicting \"the graphs of the two equations intersect at the point (r, s)\"; no value of c gives a single intersection point with s = r + 3."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "\\[y = 3x - 5\\]\n\\[cx - 2y = -10\\]\n\nIn the given system of equations, \\(c\\) is a constant. In the \\(xy\\)-plane, the graphs of the two equations intersect at the point \\((r, s)\\), where \\(s = r + 3\\). What is the value of \\(c\\)?",
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Broken: the conditions force c = 6, but then 6x - 2y = 10 is the same line as y = 3x - 5, so the graphs coincide instead of intersecting at the point (4, 7); changing 10 to -10 gives distinct lines meeting only at (4, 7) with c = 1."
+ }
+]

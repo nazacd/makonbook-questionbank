@@ -7,14 +7,14 @@ The source of this DAY is set in `evidence/DAY94-100/tools/sources.json`. `paral
 | | green | yellow | red |
 |---|---:|---:|---:|
 | First review | 88 | 5 | 5 |
-| Final | 53 | 45 | 0 |
+| Final | 52 | 46 | 0 |
 
 Every yellow item carries a complete `fix` with no pending change, so it can be approved in bulk. Nothing here has been imported or approved.
 
 ## Answers
 
 Partner key confirmed on 17 items.
-No usable printed key, answer AI-derived and never partner-verified: math-m1-01, math-m1-02, math-m1-03, math-m1-04, math-m1-05, math-m1-06, math-m1-07, math-m1-08, math-m1-09, math-m1-10, math-m1-11, math-m1-12, math-m1-13, math-m1-14, math-m1-15, math-m1-16, math-m1-17, math-m1-18, math-m2-02, math-m2-03, math-m2-04, math-m2-05, math-m2-06, math-m2-07, math-m2-08, math-m2-09, math-m2-10, math-m2-11, math-m2-12, math-m2-13, math-m2-14, math-m2-15, math-m2-16, math-m2-17, math-m2-18, math-m2-19, math-m2-20, math-m2-21, math-m2-22.
+No usable printed key, answer AI-derived and never partner-verified: math-m1-01, math-m1-02, math-m1-03, math-m1-04, math-m1-06, math-m1-07, math-m1-08, math-m1-09, math-m1-10, math-m1-11, math-m1-12, math-m1-13, math-m1-14, math-m1-15, math-m1-16, math-m1-17, math-m1-18, math-m2-02, math-m2-03, math-m2-04, math-m2-05, math-m2-06, math-m2-07, math-m2-08, math-m2-09, math-m2-10, math-m2-11, math-m2-12, math-m2-13, math-m2-14, math-m2-15, math-m2-16, math-m2-17, math-m2-18, math-m2-19, math-m2-20, math-m2-21, math-m2-22.
 
 ## Source gaps
 
@@ -25,7 +25,7 @@ No usable printed key, answer AI-derived and never partner-verified: math-m1-01,
 - Cut off in the source: english-m2-26 choice D (the item also repeats an older question and was replaced), math-m1-15 choice D (table rows reconstructed).
 - math-m2-13: the shading the question refers to is not visible in the scan.
 
-## Duplicates replaced (41)
+## Duplicates replaced (42)
 
 - english-m1-02 repeated DAY25/english-m1-02: Identical text and question; same answer choices; same correct answer (approximate). Text match 100%.
 - english-m1-03 repeated DAY25/english-m1-03: Same text and question with damaged or reworded characters; same answer choices; same correct answer (Discrepancies between). Text match 96%.
@@ -68,8 +68,9 @@ No usable printed key, answer AI-derived and never partner-verified: math-m1-01,
 - math-m1-21 repeated DAY99/math-m1-10: Same problem template with other numbers; both stand in this test, so the later one was replaced to keep the test free of repeats; other or partly different choices; the correct answer is worded or valued differently: here (\(0.42(w + 108) = 135.66\)). Text match 97%.
 - math-m1-22 repeated DAY99/math-m1-12: Same problem template with other numbers; both stand in this test, so the later one was replaced to keep the test free of repeats; other or partly different choices; the correct answer is worded or valued differently: here (\(\frac{1}{3}x = 2y\)). Text match 96%.
 - math-m2-01 repeated DAY99/math-m1-13: Same problem template with other numbers; both stand in this test, so the later one was replaced to keep the test free of repeats; other or partly different choices; the correct answer is worded or valued differently: here (140.2). Text match 99%.
+- math-m1-05 repeated DAY3/math-m2-03: Near-duplicate: the same problem with other numbers. Similarity 99.45% in the independent audit; replaced in the final quality pass.
 
-The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.
+The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept, except for the pairs the independent audit rejected; `overlap.csv` lists the closest matches of every slot, and `evidence/DAY94-100/final-qa/remaining-candidates.csv` the pairs that still share a problem template.
 
 ## Figures redrawn (4 on 4 questions)
 
@@ -89,15 +90,22 @@ DAY99 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY99
-98 questions: green 53, yellow 45, red 0 | key_correct 98
+98 questions: green 52, yellow 46, red 0 | key_correct 98
 check: ok (DAY99/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY99
-DAY99 Counter({'green': 53, 'yellow': 45})
+DAY99 Counter({'green': 52, 'yellow': 46})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+makonbook-api f261c9f6378f0d97a2053ef43e06d3f3a3688f53, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY99/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY99 98 items, 46 yellow
+--- PASS: TestPartnerOffline (0.02s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.031s
+exit 0
 ```
 
 ## Fixes
@@ -150,6 +158,7 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **R&W M2 #25 (csv 621563052)** (green, corrected, restored, high): Restored the standard sentence that introduces the notes, set the notes as a list, italicized the title of the sculpture and used an en dash in the dates.
 - **R&W M2 #26 (csv 621563053)** (yellow, invented, high): Replaced: duplicated DAY95/english-m2-27.
 - **R&W M2 #27 (csv 621563054)** (green, corrected, restored, high): Restored the standard sentence that introduces the notes and set the notes as a list.
+- **Math M1 #5 (csv 621563059)** (yellow, invented, high): Replaced: the question was the same as DAY3/math-m2-03 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M1 #14 (csv 621563068)** (green, redrawn, high): Redrew the scatterplot; the text is unchanged.
 - **Math M1 #15 (csv 621563069)** (yellow, invented, restored, high): Reconstructed the cut-off table in choice D: the half-visible row 11 | 20 was restored, and the rows 12 | 5 and 13 | 0 were written so that the frequencies total 30; the missing key was set to D.
 - **Math M1 #19 (csv 621563073)** (yellow, invented, high): Replaced: duplicated DAY99/math-m1-04.

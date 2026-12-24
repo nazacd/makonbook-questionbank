@@ -1,0 +1,48 @@
+{
+ "solve_a": [
+  {
+   "qid": "english-m2-15",
+   "answer": "C",
+   "confidence": "high",
+   "reasoning": "The caution rests on supplementation being rare, varied and poorly tracked, so the apparent lack of effect should not be taken as proof that supplements cannot work; C states that overreaching conclusion. B is what the authors would accept, not what they caution against, and A and D do not depend on the supplementation data."
+  }
+ ],
+ "solve_b": [
+  {
+   "qid": "english-m2-15",
+   "answer": "C",
+   "confidence": "high",
+   "reasoning": "Because supplementation was rare, varied and poorly tracked, the finding of no apparent effect cannot support the conclusion that supplementation has no promise. The researchers would therefore caution against concluding C."
+  }
+ ],
+ "explain": [
+  {
+   "qid": "english-m2-15",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "The researchers saw no effect from vitamin D supplements in zoo chimpanzees. They then point out that supplementation was rare, highly varied, and poorly tracked.\n\nThese weaknesses mean the data cannot show whether supplements really fail to work. So the researchers would warn against concluding that supplements have no promise for offsetting the winter drop in vitamin D. Choice C states that conclusion.\n\n- Choice A is wrong because the weaknesses in supplement tracking have no bearing on how zoo chimpanzees compare with wild chimpanzees.\n- Choice B is wrong because it is what the researchers' caution supports, not a conclusion they would warn against.\n- Choice D is wrong because poor supplement data gives no reason to doubt that reduced winter UVB can affect vitamin D levels.\n\n**Answer:** C",
+   "explanation_source": "drafted",
+   "answer_stated": "C",
+   "key_concern": null,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "medium",
+   "issues": []
+  }
+ ],
+ "adjudicate": [
+  {
+   "qid": "english-m2-15",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key C stands: rare, varied and poorly tracked supplementation means the null result cannot show that supplements have no promise, while B is what the authors' caution supports and A and D do not depend on the supplement data."
+  }
+ ]
+}

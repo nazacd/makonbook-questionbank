@@ -118,5 +118,13 @@
  "math-m2-16": {
   "prior": "DAY95/math-m1-22",
   "reason": "Same problem template with other numbers; both stand in this test, so the later one was replaced to keep the test free of repeats; other or partly different choices; the correct answer is worded or valued differently: here (\\((3, 13)\\)). Text match 78%."
+ },
+ "math-m1-02": {
+  "prior": "DAY31/math-m1-03",
+  "reason": "Near-duplicate: the same problem with other numbers. Similarity 93.88% in the independent audit; replaced in the final quality pass."
+ },
+ "math-m1-07": {
+  "prior": "DAY6/math-m1-10",
+  "reason": "Near-duplicate: the same problem with other numbers. Similarity 98.45% in the independent audit; replaced in the final quality pass."
  }
 }

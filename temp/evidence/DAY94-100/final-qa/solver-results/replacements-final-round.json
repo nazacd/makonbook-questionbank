@@ -1,0 +1,494 @@
+{
+ "DAY95/math-m1-02": {
+  "solve_a": {
+   "qid": "math-m1-02",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "The cube root of 27 is 3, so x - 4 = 3 and x = 7."
+  },
+  "solve_b": {
+   "qid": "math-m1-02",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "(x-4)^3 = 27 gives x-4 = 3, so x = 7."
+  },
+  "explain": {
+   "qid": "math-m1-02",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "The equation is \\((x - 4)^3 = 27\\). Take the cube root of both sides.\n\n\\[x - 4 = 3\\]\n\nAdd 4 to both sides to get \\(x = 7\\). Each edge of the original cube is 7 centimeters long.\n\nNote that 3 is the edge length of the smaller cube, not of the original one.\n\n**Answer:** D",
+   "explanation_source": "drafted",
+   "answer_stated": "D",
+   "key_concern": null,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "easy",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m1-02",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key D holds: the cube root of 27 is 3, so x = 7; 1, 3 and 5 fail the equation, and the wording is clear."
+  },
+  "round": 2
+ },
+ "DAY95/math-m1-07": {
+  "solve_a": {
+   "qid": "math-m1-07",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "The total is (number of trees) times (average pears per tree), and 40 + n is the number of trees, so 600 - 8n is the estimated average number of pears per tree when n trees are added."
+  },
+  "solve_b": {
+   "qid": "math-m1-07",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "Total pears equals number of trees times pears per tree, so 600-8n is the estimated average number of pears per tree when n trees are added."
+  },
+  "explain": {
+   "qid": "math-m1-07",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "The function \\(P(n)\\) gives the total number of pears, and it is a product of two factors.\n\nThe factor \\(40 + n\\) is the total number of trees.\n\nTotal pears equals the number of trees times the average number of pears per tree. So \\(600 - 8n\\) is the estimated average number of pears each tree will produce in a year if \\(n\\) additional trees are planted.\n\nThe expected decrease in that average is only the \\(8n\\) part, not all of \\(600 - 8n\\).\n\n**Answer:** A",
+   "explanation_source": "drafted",
+   "answer_stated": "A",
+   "key_concern": null,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "medium",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m1-07",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key A holds: total pears divided by the 40 + n trees is the average per tree; B is P(n), C would be n(600 - 8n), and the decrease in D is only 8n."
+  },
+  "round": 2
+ },
+ "DAY96/math-m1-13": {
+  "solve_a": {
+   "qid": "math-m1-13",
+   "answer": "C",
+   "confidence": "high",
+   "reasoning": "Keeping 3/5 of the sand on each pass multiplies the amount by a constant factor less than 1, which is exponential decay. A and B are linear, and D is quadratic."
+  },
+  "solve_b": {
+   "qid": "math-m1-13",
+   "answer": "C",
+   "confidence": "high",
+   "reasoning": "Keeping a constant fraction 3/5 on each pass is exponential decay; the other situations are linear or rise then fall."
+  },
+  "explain": {
+   "qid": "math-m1-13",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "A decreasing exponential function models a quantity that is multiplied by the same factor, between 0 and 1, in each equal step.\n\nIn choice C, each pass through the filter leaves \\(\\frac{3}{5}\\) of the sand. After \\(n\\) passes, the amount is the starting amount times \\(\\left(\\frac{3}{5}\\right)^n\\), which is decreasing exponential.\n\nChoice A decreases by a constant amount, so it is decreasing linear. Choice B increases by a constant amount, so it is increasing linear. Choice D rises and then falls, so it is not always decreasing.\n\n**Answer:** C",
+   "explanation_source": "drafted",
+   "answer_stated": "C",
+   "key_concern": null,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "easy",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m1-13",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key C holds: a constant factor of 3/5 per pass is exponential decay; A is decreasing linear, B is increasing linear, and D rises before it falls."
+  },
+  "round": 2
+ },
+ "DAY96/math-m2-04": {
+  "solve_a": {
+   "qid": "math-m2-04",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "The horizontal axis is the number of pumps and the vertical axis is the time in hours, so (8, 30) means 8 pumps running take 30 hours to drain the full reservoir."
+  },
+  "solve_b": {
+   "qid": "math-m2-04",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "The horizontal coordinate is the number of pumps and the vertical is the time, so 8 pumps take 30 hours to drain the reservoir."
+  },
+  "explain": {
+   "qid": "math-m2-04",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "The horizontal axis shows the number of pumps, and the vertical axis shows the time in hours to drain the full reservoir.\n\nSo the point \\((8, 30)\\) means that the number of pumps is 8 and the time is 30 hours.\n\nTherefore, when 8 pumps are running, it takes 30 hours to drain the full reservoir.\n\n**Answer:** A",
+   "explanation_source": "drafted",
+   "answer_stated": "A",
+   "key_concern": null,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "easy",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m2-04",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key A holds: the figure's axes show pumps horizontally and hours vertically, and the curve t = 240/n passes through (8, 30); B swaps the axes, C would be 240 hours, and D fails because going from 8 to 16 pumps saves only 15 hours."
+  },
+  "round": 2
+ },
+ "DAY97/math-m2-20": {
+  "solve_a": {
+   "qid": "math-m2-20",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "f(8)/f(2) = b^6 = 27/12 = 9/4, so b^3 = 3/2 because b is positive. Then f(11) = f(8) * b^3 = 27(3/2) = 40.5."
+  },
+  "solve_b": {
+   "qid": "math-m2-20",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "b^6 = 27/12 = 9/4, so b^3 = 3/2 and f(11) = f(8)*b^3 = 40.5."
+  },
+  "explain": {
+   "qid": "math-m2-20",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "Write the two given values: \\(ab^2 = 12\\) and \\(ab^8 = 27\\).\n\nDivide the second equation by the first.\n\n\\[b^6 = \\frac{27}{12} = \\frac{9}{4}\\]\n\nSince \\(b\\) is positive, \\(b^3 = \\frac{3}{2}\\).\n\nGoing from \\(x = 8\\) to \\(x = 11\\) multiplies the value by \\(b^3\\).\n\n\\[f(11) = f(8) \\cdot b^3 = 27 \\cdot \\frac{3}{2} = 40.5\\]\n\n**Answer:** D",
+   "explanation_source": "drafted",
+   "answer_stated": "D",
+   "key_concern": null,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m2-20",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key D holds: b^6 = 9/4 with b > 0 gives b^3 = 3/2, so f(11) = 40.5; 34.5 is the linear extrapolation, 18 is f(5), and 36 does not fit."
+  },
+  "round": 2
+ },
+ "DAY98/math-m1-15": {
+  "solve_a": {
+   "qid": "math-m1-15",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "Sample 1 gives the interval 37% to 43% and sample 2 gives 40% to 52%. Values plausible under both lie from 40% to 43%, and only 41% does."
+  },
+  "solve_b": {
+   "qid": "math-m1-15",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "Sample 1 gives 37% to 43% and sample 2 gives 40% to 52%, so the values plausible under both are 40% to 43%. Only 41% lies in that overlap."
+  },
+  "explain": {
+   "qid": "math-m1-15",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "A plausible value of a population percentage lies within the margin of error of the sample estimate.\n\nSample 1 gives the interval from \\(40\\% - 3\\% = 37\\%\\) to \\(40\\% + 3\\% = 43\\%\\).\n\nSample 2 gives the interval from \\(46\\% - 6\\% = 40\\%\\) to \\(46\\% + 6\\% = 52\\%\\).\n\nA value that is plausible according to both samples must be in both intervals, which overlap from 40% to 43%. The only choice in this range is 41%.\n\n**Answer:** A",
+   "explanation_source": "drafted",
+   "answer_stated": "A",
+   "key_concern": null,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Inference from sample statistics and margin of error",
+   "difficulty": "medium",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m1-15",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key A stands: the intervals 37% to 43% and 40% to 52% overlap from 40% to 43%, and only 41% is in the overlap (44%, 46% and 50% all fail sample 1)."
+  },
+  "round": 4
+ },
+ "DAY98/math-m2-21": {
+  "solve_a": {
+   "qid": "math-m2-21",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "Adding the equations gives (a + b)(x + y) = 36. Since a + b = 1/3, x + y = 108."
+  },
+  "solve_b": {
+   "qid": "math-m2-21",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "Adding the equations gives (a+b)(x+y) = 36, so x+y = 36/(1/3) = 108."
+  },
+  "explain": {
+   "qid": "math-m2-21",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "Add the two equations.\n\n\\[(a + b)x + (a + b)y = 36\\]\n\nFactor the left side.\n\n\\[(a + b)(x + y) = 36\\]\n\nSubstitute \\(a + b = \\frac{1}{3}\\).\n\n\\[\\frac{1}{3}(x + y) = 36\\]\n\nMultiply both sides by 3 to get \\(x + y = 108\\).\n\n**Answer:** D",
+   "explanation_source": "drafted",
+   "answer_stated": "D",
+   "key_concern": null,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "hard",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m2-21",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key D holds: adding the equations gives (1/3)(x + y) = 36, so x + y = 108; a not equal to b and a + b not 0 guarantee the single solution stated."
+  },
+  "round": 3
+ },
+ "DAY99/math-m1-05": {
+  "solve_a": {
+   "qid": "math-m1-05",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "T(20) = 640 - 3.5(0) = 640, so 640 is the estimated temperature 20 minutes after the furnace is switched off. At m = 120 the estimate is 290, and m = 0 is outside the domain."
+  },
+  "solve_b": {
+   "qid": "math-m1-05",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "When m = 20 the term 3.5(m-20) is 0, so 640 is the estimated temperature 20 minutes after switch-off."
+  },
+  "explain": {
+   "qid": "math-m1-05",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "Substitute \\(m = 20\\) into the function.\n\n\\[T(20) = 640 - 3.5(20 - 20) = 640\\]\n\nSo 640 is the estimated temperature, in degrees Celsius, inside the furnace 20 minutes after it is switched off.\n\nIt is not the temperature at the moment the furnace is switched off, because the expression in parentheses is \\(m - 20\\), not \\(m\\), and the function applies only for \\(20 \\le m \\le 120\\).\n\n**Answer:** A",
+   "explanation_source": "drafted",
+   "answer_stated": "A",
+   "key_concern": null,
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "medium",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m1-05",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key A holds: T(20) = 640; m = 0 is outside the domain (and the formula would give 710 there), T(120) = 290, and 640 is a temperature, not a decrease."
+  },
+  "round": 2
+ },
+ "DAY100/math-m1-19": {
+  "solve_a": {
+   "qid": "math-m1-19",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "The slope is -3/4, so f(0) = f(10) + (3/4)(10) = 9 + 7.5 = 16.5."
+  },
+  "solve_b": {
+   "qid": "math-m1-19",
+   "answer": "A",
+   "confidence": "high",
+   "reasoning": "The slope is -3/4, so f(0) = f(10) + (3/4)(10) = 9 + 7.5 = 16.5."
+  },
+  "explain": {
+   "qid": "math-m1-19",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "The value of \\(f(x)\\) decreases by 3 each time \\(x\\) increases by 4, so the slope is \\(-\\frac{3}{4}\\).\n\nWrite the function as \\(f(x) = -\\frac{3}{4}x + b\\), where \\(b\\) is the \\(y\\)-coordinate of the \\(y\\)-intercept.\n\nUse \\(f(10) = 9\\):\n\n\\[ 9 = -\\frac{3}{4}(10) + b \\]\n\n\\[ 9 = -7.5 + b \\]\n\nSo \\(b = 16.5\\).\n\n**Answer:** A",
+   "explanation_source": "drafted",
+   "answer_stated": "A",
+   "key_concern": null,
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "medium",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m1-19",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key A stands: the slope is -3/4, so f(0) = 9 + (3/4)(10) = 16.5, and no other choice fits."
+  },
+  "round": 5
+ },
+ "DAY100/math-m1-21": {
+  "solve_a": {
+   "qid": "math-m1-21",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "Setting (x - 3)^2 + 2 = 27 gives x - 3 = 5 or -5, so x = 8 or x = -2. Both points have y = 27, so the distance is 10."
+  },
+  "solve_b": {
+   "qid": "math-m1-21",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "(x-3)^2 = 25 gives x = 8 or x = -2, which are 10 units apart."
+  },
+  "explain": {
+   "qid": "math-m1-21",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "Set the two expressions for \\(y\\) equal.\n\n\\[(x - 3)^2 + 2 = 27\\]\n\nSubtract 2 to get \\((x - 3)^2 = 25\\), so \\(x - 3 = 5\\) or \\(x - 3 = -5\\). This gives \\(x = 8\\) or \\(x = -2\\).\n\nBoth points have \\(y = 27\\), so the distance between them is the difference of their x-coordinates.\n\n\\[8 - (-2) = 10\\]\n\n**Answer:** D",
+   "explanation_source": "drafted",
+   "answer_stated": "D",
+   "key_concern": null,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "medium",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m1-21",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key D holds: x = 8 and x = -2 at y = 27, so the distance is 10; 5 is only half of it."
+  },
+  "round": 2
+ },
+ "DAY100/math-m2-18": {
+  "solve_a": {
+   "qid": "math-m2-18",
+   "answer": "C",
+   "confidence": "high",
+   "reasoning": "The zeros are a and a + 2k, so the vertex is at x = a + k. Since -k < 0 the parabola opens down, and the maximum is g(a + k) = -k(k)(-k) = k^3."
+  },
+  "solve_b": {
+   "qid": "math-m2-18",
+   "answer": "C",
+   "confidence": "high",
+   "reasoning": "The zeros are a and a+2k, so the vertex is at x = a+k. There g = -k(k)(-k) = k^3."
+  },
+  "explain": {
+   "qid": "math-m2-18",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "The zeros of \\(g\\) are the values of \\(x\\) that make a factor equal to 0: \\(x = a\\) and \\(x = a + 2k\\).\n\nSince \\(k > 0\\), the leading coefficient \\(-k\\) is negative, so the parabola opens downward and its maximum is at the vertex. The vertex lies halfway between the zeros, at \\(x = a + k\\).\n\nSubstitute \\(x = a + k\\) into the function:\n\\[g(a+k) = -k(k)(-k) = k^3\\]\n\n**Answer:** C",
+   "explanation_source": "drafted",
+   "answer_stated": "C",
+   "key_concern": null,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m2-18",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key C stands: the zeros are a and a + 2k, so the maximum is g(a + k) = -k(k)(-k) = k^3 because -k < 0."
+  },
+  "round": 4
+ },
+ "DAY100/math-m2-21": {
+  "solve_a": {
+   "qid": "math-m2-21",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "The point lies on y = 3x - 5 and s = r + 3, so r + 3 = 3r - 5 gives r = 4, s = 7. Substituting into cx - 2y = 2 gives 4c - 14 = 2, so c = 4; the second line then has slope 2, not 3, so there is exactly one intersection."
+  },
+  "solve_b": {
+   "qid": "math-m2-21",
+   "answer": "D",
+   "confidence": "high",
+   "reasoning": "Setting 3r - 5 = r + 3 gives r = 4 and s = 7. Then 4c - 14 = 2 gives c = 4, and since c is not 6 the lines meet at exactly one point."
+  },
+  "explain": {
+   "qid": "math-m2-21",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "The point \\((r, s)\\) lies on \\(y = 3x - 5\\), so \\(s = 3r - 5\\). It is also given that \\(s = r + 3\\).\n\nSet the two expressions for \\(s\\) equal: \\(3r - 5 = r + 3\\), so \\(2r = 8\\) and \\(r = 4\\). Then \\(s = 4 + 3 = 7\\).\n\nThe point \\((4, 7)\\) also lies on \\(cx - 2y = 2\\), so \\(4c - 2(7) = 2\\).\n\nThis gives \\(4c = 16\\), so \\(c = 4\\).\n\n**Answer:** D",
+   "explanation_source": "drafted",
+   "answer_stated": "D",
+   "key_concern": null,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "medium",
+   "issues": []
+  },
+  "adjudicate": {
+   "qid": "math-m2-21",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "The conditions s = 3r - 5 and s = r + 3 force the point (4, 7), so 4c - 14 = 2 gives only c = 4 (D); the lines then have slopes 3 and 2 and meet exactly once, and no other choice passes through (4, 7)."
+  },
+  "round": 6
+ }
+}

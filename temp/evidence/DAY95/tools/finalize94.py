@@ -9,7 +9,7 @@ r.ROOT=Path('.').resolve();t=sys.argv[1];w=r.work(t);od=r.out_dir(t);ev=r.ROOT/'
 pages=r.read_json(w/'pages.json');m=r.manifest(t);order=[x['qid'] for x in m['questions']]
 first={x['qid']:x for x in map(json.loads,open(w/'first.jsonl'))}
 dups=r.read_json(w/'dups.json');miss=r.read_json(w/'missing.json') if (w/'missing.json').exists() else {}
-extra=r.read_json(w/'extra.json') if (w/'extra.json').exists() else {};rep={q for q,v in extra.items() if v.startswith('The source text of this item is cut off')} if t in MAP else set()
+extra=r.read_json(w/'extra.json') if (w/'extra.json').exists() else {};rep={q for q,v in extra.items() if v.startswith('The source text of this item is cut off')}
 gaps=r.read_json(w/'gaps.json') if (w/'gaps.json').exists() else []
 cat=next(x for x in csv.DictReader(open('catalog.csv')) if x['Source'][:6]==MAP[t]);src=cat['Source'][:6]
 n=1
@@ -79,7 +79,13 @@ days=[f'DAY{d}' for d in range(63,int(t[3:])+1) if (r.ROOT/f'DAY{d}'/'questions.
 log='';ok=True;PP='evidence/DAY94-100/tools/par94.py'
 for c in(['parallel.py','inventory'],[PP,'screen',*days],['tools/review.py','check',t],[PP,'verify',t]):
   p=subprocess.run([sys.executable,*c],capture_output=True,text=True);log+='$ python3 '+' '.join(c)+'\n'+p.stdout+p.stderr+f'exit {p.returncode}\n\n';ok&=p.returncode==0
-log+='makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.\n'
+# offline importer check in a disposable makonbook-api checkout (MAKON_API); it needs no database or credentials
+import os;api=Path(os.environ.get('MAKON_API','/home/user/nazacd/makonbook-api'))
+if (api/'internal/practice/partner_offline_test.go').exists():
+  p=subprocess.run(['go','test','-count=1','./internal/practice','-run','^TestPartnerOffline$','-v'],cwd=api,env=dict(os.environ,REVIEW_JSONL=str(od/'questions.jsonl')),capture_output=True,text=True)
+  o='\n'.join(l for l in (p.stdout+p.stderr).splitlines() if not l.startswith('go: downloading'));head=subprocess.run(['git','rev-parse','HEAD'],cwd=api,capture_output=True,text=True).stdout.strip()
+  log+=f"makonbook-api {head}, bulk_test.go.txt as internal/practice/partner_offline_test.go\n$ REVIEW_JSONL={t}/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v\n{o}\nexit {p.returncode}\n";ok&=p.returncode==0 and '--- PASS: TestPartnerOffline' in o
+else: log+='makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no makonbook-api checkout.\n'
 (ev/'checks.log').write_text(log);shutil.copy(od/'overlap.csv',ev/'overlap-final.csv')
 # preview
 img={}
@@ -108,7 +114,7 @@ if kw: L+=['','Partner key rejected (printed → final):','']+[f"- {q}: {pages[q
 L+=['','## Source gaps','']+([f'- {g}' for g in gaps] or ['None: all 98 questions are present and legible.'])
 if (w/'alternatives.json').exists():
   A=r.read_json(w/'alternatives.json');L+=['','## Unused alternatives','',f"{'The PDF has both versions of Reading and Writing module 2. Unused easy version' if t=='DAY93' else 'The PDF also prints an easy second module'}: {sum(q[0]=='e' for q in A)} Reading and Writing and {sum(q[0]=='m' for q in A)} Math questions. The test uses the full hard route; the easy questions are listed with their pages and scans in `evidence/{t}/unused-alternatives/` and were not reviewed."]
-L+=['',f'## Duplicates replaced ({len(dups)})','']+([f"- {q} repeated {v['prior']}: {v['reason'].rstrip('.')}." for q,v in dups.items()] or ['None.'])+['','The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.']
+L+=['',f'## Duplicates replaced ({len(dups)})','']+([f"- {q} repeated {v['prior']}: {v['reason'].rstrip('.')}." for q,v in dups.items()] or ['None.'])+['','The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept, except for the pairs the independent audit rejected; `overlap.csv` lists the closest matches of every slot, and `evidence/DAY94-100/final-qa/remaining-candidates.csv` the pairs that still share a problem template.']
 L+=['',f'## Figures redrawn ({sum(len(x["figures"]) for x in recs)} on {len(nofig)} questions)','',', '.join(nofig) or 'None.',f'\nEditable SVGs: `evidence/{t}/svg/`.']
 L+=['','## Checks','','```',log.strip(),'```','',r.fix_report(recs)]
 (od/'report.md').write_text('\n'.join(L),encoding='utf-8')

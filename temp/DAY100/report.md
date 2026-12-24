@@ -7,13 +7,13 @@ The source of this DAY is set in `evidence/DAY94-100/tools/sources.json`. `paral
 | | green | yellow | red |
 |---|---:|---:|---:|
 | First review | 85 | 6 | 7 |
-| Final | 47 | 51 | 0 |
+| Final | 44 | 54 | 0 |
 
 Every yellow item carries a complete `fix` with no pending change, so it can be approved in bulk. Nothing here has been imported or approved.
 
 ## Answers
 
-Partner key confirmed on 50 items.
+Partner key confirmed on 46 items.
 
 Partner key rejected (printed → final):
 
@@ -28,7 +28,7 @@ Partner key rejected (printed → final):
 - english-m2-09: the chart title is partly covered in the source; the item also repeats an older question and was replaced.
 - Faint marks on two screens (english-m1-01, english-m1-04) are a test taker's. They were not transcribed and not used.
 
-## Duplicates replaced (43)
+## Duplicates replaced (47)
 
 - english-m1-03 repeated DAY51/english-m2-03: Near-copy: same sentence frame, task and logic, only names, dates or examples swapped; same answer choices; same correct answer (critical). Text match 88%.
 - english-m1-04 repeated DAY34/english-m2-02: Near-copy: same sentence frame, task and logic, only names, dates or examples swapped; same answer choices; same correct answer (eclipsed). Text match 90%.
@@ -73,8 +73,12 @@ Partner key rejected (printed → final):
 - math-m2-08 repeated DAY44/math-m2-09: Identical problem with the same numbers; same answer choices; same correct answer (\(\frac{2\sqrt{10}}{7}\)). Text match 100%.
 - math-m2-10 repeated DAY59/math-m1-19: Identical problem with the same numbers; near-identical answer choices; same correct answer (\((x - 2)^2 + (y - 3)^2 = 36\)). Text match 100%.
 - math-m2-15 repeated DAY59/math-m2-12: Identical problem with the same numbers; near-identical answer choices; same correct answer (The first sample contained more ovens than the second sample.). Text match 98%.
+- math-m1-19 repeated DAY52/math-m1-19: Near-duplicate: the same problem with other numbers. Similarity 99.67% in the independent audit; replaced in the final quality pass.
+- math-m1-21 repeated DAY57/math-m1-21: Near-duplicate: the same problem with other numbers. Similarity 96.55% in the independent audit; replaced in the final quality pass.
+- math-m2-18 repeated DAY52/math-m2-17: Near-duplicate: the same problem with other numbers. Similarity 97.90% in the independent audit; replaced in the final quality pass.
+- math-m2-21 repeated DAY52/math-m2-21: Near-duplicate: the same problem with other numbers. Similarity 96.43% in the independent audit; replaced in the final quality pass.
 
-The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.
+The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept, except for the pairs the independent audit rejected; `overlap.csv` lists the closest matches of every slot, and `evidence/DAY94-100/final-qa/remaining-candidates.csv` the pairs that still share a problem template.
 
 ## Figures redrawn (8 on 8 questions)
 
@@ -89,20 +93,27 @@ $ python3 parallel.py inventory
 Kit hashes OK
 exit 0
 
-$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94 DAY95 DAY96 DAY97 DAY99 DAY100
+$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94 DAY95 DAY96 DAY97 DAY98 DAY99 DAY100
 DAY100 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY100
-98 questions: green 47, yellow 51, red 0 | key_correct 98
+98 questions: green 44, yellow 54, red 0 | key_correct 98
 check: ok (DAY100/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY100
-DAY100 Counter({'yellow': 51, 'green': 47})
+DAY100 Counter({'yellow': 54, 'green': 44})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+makonbook-api f261c9f6378f0d97a2053ef43e06d3f3a3688f53, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY100/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY100 98 items, 54 yellow
+--- PASS: TestPartnerOffline (0.02s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.031s
+exit 0
 ```
 
 ## Fixes
@@ -158,6 +169,8 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **Math M1 #9 (csv 621540063)** (yellow, invented, high): Replaced: duplicated DAY59/math-m2-04. New system of two linear equations set in a word problem about peak and off-peak tolls.
 - **Math M1 #11 (csv 621540065)** (green, redrawn, high): Redrew the graph as a clean SVG; the text is unchanged.
 - **Math M1 #15 (csv 621540069)** (yellow, invented, high): Replaced: duplicated DAY52/math-m1-15. New rational function question about the average cost per trip with a toll pass.
+- **Math M1 #19 (csv 621540073)** (yellow, invented, high): Replaced: the question was the same as DAY52/math-m1-19 except for its numbers; the slot now holds a new AI-written question on the same skill.
+- **Math M1 #21 (csv 621540075)** (yellow, invented, high): Replaced: the question was the same as DAY57/math-m1-21 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M1 #22 (csv 621540076)** (green, redrawn, high): Redrew the graph as a clean SVG, with the tick labels moved off the line; the text is unchanged.
 - **Math M2 #2 (csv 621540078)** (yellow, invented, redrawn, high): Redrew the graph. The scan cuts off choices B, C and D (only the tops of a pair like (0, 0) or (0, 9) show in B), so these three were reconstructed as wrong readings of the graph.
 - **Math M2 #8 (csv 621540084)** (yellow, invented, high): Replaced: duplicated DAY44/math-m2-09. New right triangle trigonometry question about a barge loading ramp.
@@ -166,5 +179,6 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **Math M2 #13 (csv 621540089)** (green, redrawn, high): Redrew the figure as a clean SVG; the text is unchanged.
 - **Math M2 #15 (csv 621540091)** (yellow, invented, high): Replaced: duplicated DAY59/math-m2-12. New margin of error question about vending machines that asks for the best conclusion instead of comparing sample sizes.
 - **Math M2 #16 (csv 621540092)** (yellow, no change, high): No change needed: the text matches the scan and the clipped left edge there hides no words.
-- **Math M2 #18 (csv 621540094)** (yellow, no change, high): No change needed: the text, including the bold word, matches the scan.
+- **Math M2 #18 (csv 621540094)** (yellow, invented, high): Replaced: the question was the same as DAY52/math-m2-17 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M2 #19 (csv 621540095)** (green, no change, high): No change needed: the text matches the scan and the clipped left edge there hides no words.
+- **Math M2 #21 (csv 621540097)** (yellow, invented, high): Replaced: the question was the same as DAY52/math-m2-21 except for its numbers; the slot now holds a new AI-written question on the same skill.

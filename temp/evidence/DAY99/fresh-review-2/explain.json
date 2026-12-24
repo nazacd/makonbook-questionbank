@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Substitute \\(m = 20\\) into the function.\n\n\\[T(20) = 640 - 3.5(20 - 20) = 640\\]\n\nSo 640 is the estimated temperature, in degrees Celsius, inside the furnace 20 minutes after it is switched off.\n\nIt is not the temperature at the moment the furnace is switched off, because the expression in parentheses is \\(m - 20\\), not \\(m\\), and the function applies only for \\(20 \\le m \\le 120\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

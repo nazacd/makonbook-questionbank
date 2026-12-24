@@ -7,14 +7,14 @@ The source of this DAY is set in `evidence/DAY94-100/tools/sources.json`. `paral
 | | green | yellow | red |
 |---|---:|---:|---:|
 | First review | 72 | 21 | 5 |
-| Final | 45 | 53 | 0 |
+| Final | 43 | 55 | 0 |
 
 Every yellow item carries a complete `fix` with no pending change, so it can be approved in bulk. Nothing here has been imported or approved.
 
 ## Answers
 
 Partner key confirmed on 22 items.
-No usable printed key, answer AI-derived and never partner-verified: math-m1-02, math-m1-03, math-m1-04, math-m1-05, math-m1-06, math-m1-07, math-m1-08, math-m1-09, math-m1-10, math-m1-11, math-m1-12, math-m1-13, math-m1-15, math-m1-16, math-m1-17, math-m1-18, math-m1-19, math-m1-20, math-m1-21, math-m1-22, math-m2-01, math-m2-02, math-m2-03, math-m2-04, math-m2-05, math-m2-07, math-m2-08, math-m2-09, math-m2-10, math-m2-11, math-m2-12, math-m2-13, math-m2-14, math-m2-15, math-m2-16, math-m2-17, math-m2-18, math-m2-20, math-m2-21, math-m2-22.
+No usable printed key, answer AI-derived and never partner-verified: math-m1-02, math-m1-03, math-m1-04, math-m1-05, math-m1-06, math-m1-07, math-m1-08, math-m1-09, math-m1-10, math-m1-11, math-m1-12, math-m1-15, math-m1-16, math-m1-17, math-m1-18, math-m1-19, math-m1-20, math-m1-21, math-m1-22, math-m2-01, math-m2-02, math-m2-03, math-m2-05, math-m2-07, math-m2-08, math-m2-09, math-m2-10, math-m2-11, math-m2-12, math-m2-13, math-m2-14, math-m2-15, math-m2-16, math-m2-17, math-m2-18, math-m2-20, math-m2-21, math-m2-22.
 
 Partner key rejected (printed → final):
 
@@ -29,7 +29,7 @@ Partner key rejected (printed → final):
 - Blurry digits that do not affect an answer: english-m1-10, english-m1-12, english-m1-16. math-m1-12 (first coefficient, read as 5) and math-m1-17 (numbers under the square roots) were read from enlarged crops.
 - The transcription agent for this DAY saw the printed key page while it worked; the two blind solvers and the adjudication inputs were separate and did not contain that page.
 
-## Duplicates replaced (33)
+## Duplicates replaced (35)
 
 - english-m1-02 repeated DAY80/english-m1-04: Identical text and question; same answer choices; same correct answer (She was violating an expectation about how to perform the piece.). Text match 100%.
 - english-m1-03 repeated DAY46/english-m1-15: Same text and question with damaged or reworded characters; same answer choices; same correct answer (dynamic). Text match 97%.
@@ -64,12 +64,14 @@ Partner key rejected (printed → final):
 - math-m1-14 repeated DAY44/math-m2-09: Identical problem with the same numbers; same answer choices; same correct answer (\(\frac{2\sqrt{10}}{7}\)). Text match 100%.
 - math-m2-06 repeated DAY18/math-m2-09: Identical problem with the same numbers; same answer choices; same correct answer (Increasing linear). Text match 100%.
 - math-m2-19 repeated DAY7/math-m2-03: Identical problem with the same numbers; same correct answer (4). Text match 100%.
+- math-m1-13 repeated DAY80/math-m1-14: Near-duplicate: the same problem with other numbers. Similarity 93.23% in the independent audit; replaced in the final quality pass.
+- math-m2-04 repeated DAY6/math-m1-10: Near-duplicate: the same problem with other numbers. Similarity 98.45% in the independent audit; replaced in the final quality pass.
 
-The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.
+The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept, except for the pairs the independent audit rejected; `overlap.csv` lists the closest matches of every slot, and `evidence/DAY94-100/final-qa/remaining-candidates.csv` the pairs that still share a problem template.
 
-## Figures redrawn (13 on 7 questions)
+## Figures redrawn (14 on 8 questions)
 
-english-m1-11, math-m1-03, math-m1-08, math-m1-11, math-m1-21, math-m2-17, math-m2-18
+english-m1-11, math-m1-03, math-m1-08, math-m1-11, math-m1-21, math-m2-04, math-m2-17, math-m2-18
 
 Editable SVGs: `evidence/DAY96/svg/`.
 
@@ -85,15 +87,22 @@ DAY96 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY96
-98 questions: green 45, yellow 53, red 0 | key_correct 98
+98 questions: green 43, yellow 55, red 0 | key_correct 98
 check: ok (DAY96/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY96
-DAY96 Counter({'yellow': 53, 'green': 45})
+DAY96 Counter({'yellow': 55, 'green': 43})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+makonbook-api f261c9f6378f0d97a2053ef43e06d3f3a3688f53, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY96/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY96 98 items, 55 yellow
+--- PASS: TestPartnerOffline (0.02s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.034s
+exit 0
 ```
 
 ## Fixes
@@ -144,12 +153,14 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **Math M1 #10 (csv 621546064)** (yellow, no change, high): No change needed: the text matches the scan and the key is right.
 - **Math M1 #11 (csv 621546065)** (yellow, invented, redrawn, restored, high): All four graphs drawn as SVG. The bottom of choice C is cut off in the scan and was completed from its visible curve; choice D is missing from the source and was reconstructed as a falling curve with the same flatter shape as choice B.
 - **Math M1 #12 (csv 621546066)** (yellow, no change, high): No change needed: the blurry first coefficient is 5, which the key confirms.
+- **Math M1 #13 (csv 621546067)** (yellow, invented, high): Replaced: the question was the same as DAY80/math-m1-14 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M1 #14 (csv 621546068)** (yellow, invented, high): Replaced: duplicated DAY44/math-m2-09. New right-triangle question about a ditch across a cranberry bog.
 - **Math M1 #16 (csv 621546070)** (yellow, no change, high): No change needed: the text matches the scan, the question is clear, and the key is right.
 - **Math M1 #17 (csv 621546071)** (yellow, no change, high): No change needed: the text matches the scan, the question is clear, and the key is right.
 - **Math M1 #19 (csv 621546073)** (yellow, no change, high): No change needed: the text matches the scan, the question is clear, and the key is right.
 - **Math M1 #20 (csv 621546074)** (yellow, no change, high): No change needed: the text matches the scan, the question is clear, and the key is right.
 - **Math M1 #21 (csv 621546075)** (green, corrected, redrawn, high): Figure redrawn as SVG; the scale note now stands as text below it.
+- **Math M2 #4 (csv 621546080)** (yellow, invented, redrawn, high): Replaced: the question was the same as DAY6/math-m1-10 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M2 #6 (csv 621546082)** (yellow, invented, high): Replaced: duplicated DAY18/math-m2-09. New linear-function interpretation question about a walking stick.
 - **Math M2 #9 (csv 621546085)** (yellow, no change, high): No change needed: the text matches the scan, the question is clear, and the key is right.
 - **Math M2 #13 (csv 621546089)** (green, no change, high): No change needed: the text matches the scan, the question is clear, and the key is right.

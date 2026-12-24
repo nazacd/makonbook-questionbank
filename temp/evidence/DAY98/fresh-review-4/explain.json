@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-15",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "A plausible value of a population percentage lies within the margin of error of the sample estimate.\n\nSample 1 gives the interval from \\(40\\% - 3\\% = 37\\%\\) to \\(40\\% + 3\\% = 43\\%\\).\n\nSample 2 gives the interval from \\(46\\% - 6\\% = 40\\%\\) to \\(46\\% + 6\\% = 52\\%\\).\n\nA value that is plausible according to both samples must be in both intervals, which overlap from 40% to 43%. The only choice in this range is 41%.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

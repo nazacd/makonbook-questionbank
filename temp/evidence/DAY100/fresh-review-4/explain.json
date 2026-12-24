@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m2-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The zeros of \\(g\\) are the values of \\(x\\) that make a factor equal to 0: \\(x = a\\) and \\(x = a + 2k\\).\n\nSince \\(k > 0\\), the leading coefficient \\(-k\\) is negative, so the parabola opens downward and its maximum is at the vertex. The vertex lies halfway between the zeros, at \\(x = a + k\\).\n\nSubstitute \\(x = a + k\\) into the function:\n\\[g(a+k) = -k(k)(-k) = k^3\\]\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The point \\((r, s)\\) lies on the graph of \\(y = 3x - 5\\), so \\(s = 3r - 5\\).\n\nIt is also given that \\(s = r + 3\\). Setting these equal gives \\(3r - 5 = r + 3\\), so \\(r = 4\\) and \\(s = 7\\).\n\nThe point \\((4, 7)\\) also lies on the graph of \\(cx - 2y = 10\\):\n\\[4c - 2(7) = 10\\]\n\nSo \\(4c = 24\\), and \\(c = 6\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

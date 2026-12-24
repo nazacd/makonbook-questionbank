@@ -1,0 +1,42 @@
+[
+ {
+  "qid": "math-m1-15",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "A city has 5,000 streetlights. Based on a random sample of 400 of these streetlights, it is estimated that 36% of all the streetlights in the city use LED bulbs, with an associated margin of error of 4%. Based on the estimate and associated margin of error, which of the following is the most plausible value for the total number of streetlights in the city that use LED bulbs?",
+   "explanation": "The margin of error gives a range of plausible values for the percentage: from \\(36\\% - 4\\% = 32\\%\\) to \\(36\\% + 4\\% = 40\\%\\).\n\nApply these percentages to all 5,000 streetlights: \\(0.32(5{,}000) = 1{,}600\\) and \\(0.40(5{,}000) = 2{,}000\\).\n\nSo a plausible total is between 1,600 and 2,000. Only 1,650 is in this range.\n\nChoice C, 3,200, is the estimated number of streetlights that do not use LED bulbs.\n\n**Answer:** A",
+   "key": "A",
+   "choices.A": "1,650",
+   "choices.B": "2,200",
+   "choices.C": "3,200",
+   "choices.D": "4,600"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY50/math-m1-15 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "0.32*5000 = 1600, 0.40*5000 = 2000; of 1650, 2200, 3200, 4600 only 1650 lies between. 2200 = 1800 + 400 (sample size added), 3200 = 64% of 5000, 4600 = 5000 - 400.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-21",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "\\[ax + by = 14\\]\n\\[bx + ay = 22\\]\n\nIn the given system of equations, \\(a\\) and \\(b\\) are constants such that \\(a \\ne b\\) and \\(a + b = \\frac{1}{3}\\). The system has exactly one solution, \\((x, y)\\). What is the value of \\(x + y\\)?",
+   "explanation": "Add the two equations: \\(ax + bx + by + ay = 14 + 22\\).\n\nGroup the terms: \\((a + b)x + (a + b)y = 36\\), so \\((a + b)(x + y) = 36\\).\n\nSubstitute \\(a + b = \\frac{1}{3}\\): \\(\\frac{1}{3}(x + y) = 36\\). Multiply both sides by 3 to get \\(x + y = 108\\).\n\nChoice C, 36, is the value of \\((a + b)(x + y)\\), not of \\(x + y\\). Choice A comes from multiplying 36 by \\(\\frac{1}{3}\\) instead of dividing.\n\n**Answer:** D",
+   "key": "D",
+   "choices.A": "12",
+   "choices.B": "24",
+   "choices.C": "36",
+   "choices.D": "108"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY92/math-m2-21 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "(a+b)(x+y) = 36, so x+y = 108 for every a, b with a+b = 1/3 and a != b. 12 = 36/3; 24 = 3(22-14); 36 = the sum.",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "qid": "math-m1-13",
+  "passage": null,
+  "stem": "In which of the following situations is the relationship between the two quantities best modeled by a decreasing exponential function?",
+  "choices": {
+   "A": "The depth of the water in a tank goes down by 3 centimeters each minute, and the two quantities are the time and the depth of the water.",
+   "B": "The number of seats in each row of a hall is 2 more than in the row in front of it, and the two quantities are the row number and the number of seats in the row.",
+   "C": "Each time water passes through a filter, \\(\\frac{3}{5}\\) of the sand in it remains, and the two quantities are the number of passes and the amount of sand remaining.",
+   "D": "A stone thrown straight up rises and then falls to the ground, and the two quantities are the time and the height of the stone."
+  },
+  "figures": [],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Corrected text of the fix step."
+ },
+ {
+  "qid": "math-m2-04",
+  "passage": null,
+  "stem": "![Graph with number of pumps on the horizontal axis, from 0 to 20, and time in hours on the vertical axis, from 0 to 60. A smooth decreasing curve starts at (4, 60), passes through the labeled point (8, 30), and ends at (20, 12).](r2:mb/27669e3c463f5aa6c90e2b6f9b85c0469e823cff.png)\n\nSeveral identical pumps are used to drain a reservoir. The graph shows the time, in hours, it takes to drain the full reservoir as a function of the number of pumps running. Which statement is the best interpretation of the point \\((8, 30)\\) in this context?",
+  "choices": {
+   "A": "When 8 pumps are running, it takes 30 hours to drain the full reservoir.",
+   "B": "When 30 pumps are running, it takes 8 hours to drain the full reservoir.",
+   "C": "Each of the 8 pumps running alone would take 30 hours to drain the full reservoir.",
+   "D": "Running 8 more pumps reduces the time it takes to drain the full reservoir by 30 hours."
+  },
+  "figures": [
+   {
+    "key": "mb/27669e3c463f5aa6c90e2b6f9b85c0469e823cff.png",
+    "kind": "graph",
+    "alt": "Graph with number of pumps on the horizontal axis, from 0 to 20, and time in hours on the vertical axis, from 0 to 60. A smooth decreasing curve starts at (4, 60), passes through the labeled point (8, 30), and ends at (20, 12)."
+   }
+  ],
+  "confidence": "high",
+  "issues": [],
+  "notes": "Corrected text of the fix step."
+ }
+]

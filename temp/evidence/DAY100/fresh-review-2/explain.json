@@ -1,0 +1,54 @@
+[
+ {
+  "qid": "math-m1-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "After the damaged part is cut off, the length on the reel is \\(150 - 6 = 144\\) meters.\n\nEach sensor uses 0.8 meter, so \\(n\\) sensors use \\(0.8n\\) meters.\n\nThe length remaining is \\(r(n) = 144 - 0.8n\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Set the two expressions for \\(y\\) equal.\n\n\\[(x - 3)^2 + 2 = 27\\]\n\nSubtract 2 to get \\((x - 3)^2 = 25\\), so \\(x - 3 = 5\\) or \\(x - 3 = -5\\). This gives \\(x = 8\\) or \\(x = -2\\).\n\nBoth points have \\(y = 27\\), so the distance between them is the difference of their x-coordinates.\n\n\\[8 - (-2) = 10\\]\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The zeros of \\(g\\) are \\(x = a\\) and \\(x = a + 10\\).\n\nThe leading coefficient is negative, so the parabola opens downward and its maximum is at the vertex. The vertex is halfway between the zeros, at \\(x = a + 5\\).\n\n\\[g(a + 5) = -2(5)(-5) = 50\\]\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The intersection point lies on both graphs. Use the first equation with \\(x = 4\\).\n\n\\[y = 3(4) - 5 = 7\\]\n\nSubstitute \\(x = 4\\) and \\(y = 7\\) into the second equation.\n\n\\[4c - 2(7) = 10\\]\n\nSo \\(4c = 24\\), and \\(c = 6\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

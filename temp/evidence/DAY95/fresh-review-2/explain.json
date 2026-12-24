@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-02",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The equation is \\((x - 4)^3 = 27\\). Take the cube root of both sides.\n\n\\[x - 4 = 3\\]\n\nAdd 4 to both sides to get \\(x = 7\\). Each edge of the original cube is 7 centimeters long.\n\nNote that 3 is the edge length of the smaller cube, not of the original one.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-07",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The function \\(P(n)\\) gives the total number of pears, and it is a product of two factors.\n\nThe factor \\(40 + n\\) is the total number of trees.\n\nTotal pears equals the number of trees times the average number of pears per tree. So \\(600 - 8n\\) is the estimated average number of pears each tree will produce in a year if \\(n\\) additional trees are planted.\n\nThe expected decrease in that average is only the \\(8n\\) part, not all of \\(600 - 8n\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

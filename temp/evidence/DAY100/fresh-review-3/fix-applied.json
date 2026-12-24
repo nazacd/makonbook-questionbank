@@ -1,0 +1,22 @@
+[
+ {
+  "qid": "math-m1-19",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "For the linear function \\(f\\), the value of \\(f(x)\\) increases by 2 each time the value of \\(x\\) increases by 5. If \\(f(0) = 7\\), what is the value of \\(f(20)\\)?",
+   "explanation": "From \\(x = 0\\) to \\(x = 20\\), the value of \\(x\\) increases by 20. That is \\(\\frac{20}{5} = 4\\) increases of 5.\n\nEach increase of 5 in \\(x\\) raises \\(f(x)\\) by 2, so \\(f(x)\\) increases by \\(4 \\cdot 2 = 8\\) in total.\n\nSo \\(f(20) = 7 + 8 = 15\\). In other words, the slope of the graph of \\(y = f(x)\\) is \\(\\frac{2}{5}\\), and \\(f(x) = \\frac{2}{5}x + 7\\).\n\nChoice C, 47, uses a slope of 2, and choice D, 57, uses \\(\\frac{5}{2}\\) instead of \\(\\frac{2}{5}\\).\n\n**Answer:** A",
+   "key": "A",
+   "choices.A": "15",
+   "choices.B": "27",
+   "choices.C": "47",
+   "choices.D": "57"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY52/math-m1-19 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "f(x) = 2x/5 + 7, f(20) = 15. 27 = 7 + 20 (slope 1), 47 = 7 + 2*20, 57 = 7 + (5/2)*20.",
+  "confidence": "high"
+ }
+]

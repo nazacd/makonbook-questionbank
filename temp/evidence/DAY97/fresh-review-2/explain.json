@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Write the two given values: \\(ab^2 = 12\\) and \\(ab^8 = 27\\).\n\nDivide the second equation by the first.\n\n\\[b^6 = \\frac{27}{12} = \\frac{9}{4}\\]\n\nSince \\(b\\) is positive, \\(b^3 = \\frac{3}{2}\\).\n\nGoing from \\(x = 8\\) to \\(x = 11\\) multiplies the value by \\(b^3\\).\n\n\\[f(11) = f(8) \\cdot b^3 = 27 \\cdot \\frac{3}{2} = 40.5\\]\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

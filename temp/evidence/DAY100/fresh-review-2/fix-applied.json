@@ -1,0 +1,82 @@
+[
+ {
+  "qid": "math-m1-19",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "A technician has a reel with 150 meters of cable. The first 6 meters of the cable are damaged and are cut off and thrown away. The technician then uses 0.8 meter of the cable for each sensor she installs. Which function gives the length \\(r(n)\\), in meters, of the cable remaining on the reel after \\(n\\) sensors are installed, where \\(n \\le 180\\)?",
+   "explanation": "The reel starts with 150 meters of cable. After the damaged part is cut off, \\(150 - 6 = 144\\) meters remain.\n\nEach sensor uses 0.8 meter, so \\(n\\) sensors use \\(0.8n\\) meters. Subtract this from 144: \\(r(n) = 144 - 0.8n\\).\n\nChoice C subtracts 6 meters for every sensor, but the 6 meters are cut off only once.\n\n**Answer:** A",
+   "key": "A",
+   "choices.A": "\\(r(n) = 144 - 0.8n\\)",
+   "choices.B": "\\(r(n) = 156 - 0.8n\\)",
+   "choices.C": "\\(r(n) = 150 - 6.8n\\)",
+   "choices.D": "\\(r(n) = 144 + 0.8n\\)"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY52/math-m1-19 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "r(0) = 144, r(1) = 143.2, r(180) = 0. B gives r(0) = 156, C gives r(1) = 143.2 but r(0) = 150 and r(2) = 136.4, D increases.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-21",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "\\[y = (x - 3)^2 + 2\\]\n\\[y = 27\\]\n\nIn the \\(xy\\)-plane, the graphs of the given equations intersect at two points. What is the distance between these two points?",
+   "explanation": "At a point of intersection, both equations give the same \\(y\\), so \\((x - 3)^2 + 2 = 27\\).\n\nSubtract 2 from both sides: \\((x - 3)^2 = 25\\). So \\(x - 3 = 5\\) or \\(x - 3 = -5\\), which gives \\(x = 8\\) or \\(x = -2\\).\n\nThe points are \\((-2, 27)\\) and \\((8, 27)\\). They have the same \\(y\\)-coordinate, so the distance between them is \\(8 - (-2) = 10\\).\n\nChoice A, 5, is the distance from each point to the line \\(x = 3\\). Choice B, 6, is the sum of the two \\(x\\)-coordinates.\n\n**Answer:** D",
+   "key": "D",
+   "choices.A": "5",
+   "choices.B": "6",
+   "choices.C": "8",
+   "choices.D": "10"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY57/math-m1-21 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "x = -2 and x = 8, distance 10. 5 = half the distance, 6 = sum of the solutions, 8 = larger solution.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-18",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "The function \\(g\\) is defined by \\(g(x) = -2(x - a)(x - a - 10)\\), where \\(a\\) is a constant. What is the maximum value of \\(g(x)\\)?",
+   "explanation": "The factors show that \\(g(x) = 0\\) when \\(x = a\\) and when \\(x = a + 10\\).\n\nThe graph of \\(g\\) is a parabola that opens downward, so the maximum value occurs halfway between the zeros, at \\(x = a + 5\\).\n\nSubstitute \\(x = a + 5\\): \\(g(a + 5) = -2(a + 5 - a)(a + 5 - a - 10) = -2(5)(-5) = 50\\).\n\nChoice B, 25, leaves out the factor 2. Choice D, 200, uses the whole distance between the zeros, 10, instead of half of it.\n\n**Answer:** C",
+   "key": "C",
+   "choices.A": "5",
+   "choices.B": "25",
+   "choices.C": "50",
+   "choices.D": "200"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY52/math-m2-17 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "g(a+5) = -2(5)(-5) = 50 for every a. 5 = half the distance between the zeros, 25 = without the factor 2, 200 = 2*10*10.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m2-21",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "\\[y = 3x - 5\\]\n\\[cx - 2y = 10\\]\n\nIn the given system of equations, \\(c\\) is a constant. In the \\(xy\\)-plane, the graphs of the two equations intersect at a point with an \\(x\\)-coordinate of 4. What is the value of \\(c\\)?",
+   "explanation": "The point of intersection is on both graphs. Use the first equation to find its \\(y\\)-coordinate: \\(y = 3(4) - 5 = 7\\).\n\nSubstitute \\(x = 4\\) and \\(y = 7\\) into the second equation: \\(4c - 2(7) = 10\\).\n\nAdd 14 to both sides: \\(4c = 24\\). Divide both sides by 4: \\(c = 6\\).\n\nChoice A, \\(-1\\), comes from subtracting 14 from 10 instead of adding it.\n\n**Answer:** D",
+   "key": "D",
+   "choices.A": "\\(-1\\)",
+   "choices.B": "1",
+   "choices.C": "\\(\\frac{9}{2}\\)",
+   "choices.D": "6"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY52/math-m2-21 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "y = 7, 4c - 14 = 10, c = 6. -1: 4c = 10 - 14; 1: y taken as 3(4 - 5) = -3; 9/2: y taken as 4.",
+  "confidence": "high"
+ }
+]

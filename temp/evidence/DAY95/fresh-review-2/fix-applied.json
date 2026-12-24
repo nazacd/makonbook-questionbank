@@ -1,0 +1,42 @@
+[
+ {
+  "qid": "math-m1-02",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "When each edge of a wooden cube is shortened by 4 centimeters, the result is a smaller cube with a volume of 27 cubic centimeters. The equation \\((x - 4)^3 = 27\\) represents this situation, where \\(x\\) is the length, in centimeters, of each edge of the original cube. What is the value of \\(x\\)?",
+   "explanation": "The volume of a cube is the cube of its edge length, so \\(x - 4\\) is the edge length of the smaller cube.\n\nTake the cube root of both sides of \\((x - 4)^3 = 27\\): \\(x - 4 = 3\\).\n\nAdd 4 to both sides: \\(x = 7\\).\n\nCheck: \\((7 - 4)^3 = 3^3 = 27\\). Choice B, 3, is the edge length of the smaller cube, not of the original cube.\n\n**Answer:** D",
+   "key": "D",
+   "choices.A": "1",
+   "choices.B": "3",
+   "choices.C": "5",
+   "choices.D": "7"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY31/math-m1-03 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "(x-4)^3 at 1, 3, 5, 7 is -27, -1, 1, 27; only 7 works.",
+  "confidence": "high"
+ },
+ {
+  "qid": "math-m1-07",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "A farmer has 40 pear trees in a field and is considering planting more. The function \\(P(n) = (40 + n)(600 - 8n)\\) estimates the total number of pears the field will produce in a year if the farmer plants \\(n\\) additional trees, where \\(0 \\le n \\le 30\\). In the function, \\(40 + n\\) represents the total number of trees in the field. Which of the following is the best interpretation of \\(600 - 8n\\) in this context?",
+   "explanation": "The total number of pears equals the number of trees times the average number of pears per tree.\n\nIn \\(P(n) = (40 + n)(600 - 8n)\\), the factor \\(40 + n\\) is the number of trees. So the other factor, \\(600 - 8n\\), must be the average number of pears each tree produces.\n\nThis fits the context: with no additional trees, each tree produces an average of 600 pears, and the average drops by 8 for each additional tree. The decrease alone is \\(8n\\), so choice D is not correct. The total, in choice B, is the whole product \\(P(n)\\).\n\n**Answer:** A",
+   "key": "A",
+   "choices.A": "The estimated average number of pears each tree will produce in a year if \\(n\\) additional trees are planted",
+   "choices.B": "The estimated total number of pears the field will produce in a year if \\(n\\) additional trees are planted",
+   "choices.C": "The estimated number of pears the \\(n\\) additional trees will produce in a year",
+   "choices.D": "The estimated decrease in the average number of pears each tree will produce in a year if \\(n\\) additional trees are planted"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY6/math-m1-10 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "trees x (pears per tree) = pears; at n = 0 the factor is 600 and P = 24,000 = 40 x 600. The decrease is 8n, the total is P(n), the share of the new trees is n(600 - 8n).",
+  "confidence": "high"
+ }
+]

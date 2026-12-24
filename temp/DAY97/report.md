@@ -7,7 +7,7 @@ The source of this DAY is set in `evidence/DAY94-100/tools/sources.json`. `paral
 | | green | yellow | red |
 |---|---:|---:|---:|
 | First review | 86 | 7 | 5 |
-| Final | 70 | 28 | 0 |
+| Final | 69 | 29 | 0 |
 
 Every yellow item carries a complete `fix` with no pending change, so it can be approved in bulk. Nothing here has been imported or approved.
 
@@ -27,7 +27,7 @@ Their text cannot be restored from the source, so the slots hold new AI-written 
 - math-m1-17: the question text and most of the choice graphs are not in the PDF; an original question was written for the slot.
 - english-m1-10 and math-m1-13: the top of the graph is cut off and was restored.
 
-## Duplicates replaced (17)
+## Duplicates replaced (18)
 
 - english-m1-03 repeated DAY40/english-m1-04: Same text and question with damaged or reworded characters; other or partly different choices; the correct answer is worded or valued differently: here (support). Text match 97%.
 - english-m1-05 repeated DAY80/english-m2-06: Near-copy: same sentence frame, task and logic, only names, dates or examples swapped; same answer choices; same correct answer (To present information about two institutions, including each institut). Text match 75%.
@@ -46,8 +46,9 @@ Their text cannot be restored from the source, so the slots hold new AI-written 
 - english-m2-26 repeated DAY80/english-m1-25: Identical text and question; same answer choices; same correct answer (Bahrain uses the Bahraini dinar as its national currency.). Text match 100%.
 - math-m2-11 repeated DAY31/math-m1-19: Identical problem with the same numbers; same answer choices; same correct answer (26). Text match 100%.
 - math-m2-18 repeated DAY71/math-m2-14: Same problem template with other numbers; the correct answer is worded or valued differently: here (-7). Text match 43%.
+- math-m2-20 repeated DAY1/math-m2-20: Near-duplicate: the same problem with other numbers. Similarity 98.58% in the independent audit; replaced in the final quality pass.
 
-The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.
+The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept, except for the pairs the independent audit rejected; `overlap.csv` lists the closest matches of every slot, and `evidence/DAY94-100/final-qa/remaining-candidates.csv` the pairs that still share a problem template.
 
 ## Figures redrawn (11 on 11 questions)
 
@@ -67,15 +68,22 @@ DAY97 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY97
-98 questions: green 70, yellow 28, red 0 | key_correct 98
+98 questions: green 69, yellow 29, red 0 | key_correct 98
 check: ok (DAY97/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY97
-DAY97 Counter({'green': 70, 'yellow': 28})
+DAY97 Counter({'green': 69, 'yellow': 29})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+makonbook-api f261c9f6378f0d97a2053ef43e06d3f3a3688f53, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY97/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY97 98 items, 29 yellow
+--- PASS: TestPartnerOffline (0.01s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.027s
+exit 0
 ```
 
 ## Fixes
@@ -118,3 +126,4 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **Math M2 #12 (csv 621551088)** (yellow, no change, high): No change: the text matches the scan and the key is right.
 - **Math M2 #16 (csv 621551092)** (green, corrected, redrawn, high): Redrew the pool figure and removed the second "Note: Figure not drawn to scale." from the text, since the figure already carries it.
 - **Math M2 #18 (csv 621551094)** (yellow, invented, high): Replaced: duplicated DAY71/math-m2-14.
+- **Math M2 #20 (csv 621551096)** (yellow, invented, high): Replaced: the question was the same as DAY1/math-m2-20 except for its numbers; the slot now holds a new AI-written question on the same skill.

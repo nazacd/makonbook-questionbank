@@ -1,0 +1,22 @@
+[
+ {
+  "qid": "math-m2-20",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "The function \\(f\\) is defined by \\(f(x) = ab^x\\), where \\(a\\) and \\(b\\) are positive constants. If \\(f(2) = 12\\) and \\(f(8) = 27\\), what is the value of \\(f(11)\\)?",
+   "explanation": "For \\(f(x) = ab^x\\), increasing \\(x\\) by 3 always multiplies the function value by the same factor, \\(b^3\\).\n\nFrom \\(x = 2\\) to \\(x = 8\\), \\(x\\) increases by 6, so \\(f(8) = f(2) \\cdot b^6\\). That gives \\(b^6 = \\frac{27}{12} = \\frac{9}{4}\\).\n\nSince \\(b\\) is positive, \\(b^3 = \\sqrt{\\frac{9}{4}} = \\frac{3}{2}\\).\n\nFrom \\(x = 8\\) to \\(x = 11\\), \\(x\\) increases by 3, so \\(f(11) = f(8) \\cdot b^3 = 27 \\cdot \\frac{3}{2} = 40.5\\).\n\nChoice A, 18, is \\(f(5)\\). Choice B, 34.5, treats \\(f\\) as linear.\n\n**Answer:** D",
+   "key": "D",
+   "choices.A": "18",
+   "choices.B": "34.5",
+   "choices.C": "36",
+   "choices.D": "40.5"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY1/math-m2-20 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "b^6 = 27/12 = 9/4, b^3 = 3/2, f(11) = 27*3/2 = 40.5. 18 = f(5); 34.5 = linear extrapolation; 36 = 27 + (f(8) - f(5)).",
+  "confidence": "high"
+ }
+]

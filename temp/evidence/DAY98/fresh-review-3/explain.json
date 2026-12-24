@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-15",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The estimate is 36% with a margin of error of 4%, so plausible percentages run from 32% to 40%.\n\nApply these to all 5,000 streetlights.\n\n\\[0.32(5{,}000) = 1{,}600 \\quad \\text{and} \\quad 0.40(5{,}000) = 2{,}000\\]\n\nSo plausible totals are from 1,600 to 2,000. Only 1,650 is in this interval.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Add the two equations.\n\n\\[(a + b)x + (a + b)y = 36\\]\n\nFactor the left side.\n\n\\[(a + b)(x + y) = 36\\]\n\nSubstitute \\(a + b = \\frac{1}{3}\\).\n\n\\[\\frac{1}{3}(x + y) = 36\\]\n\nMultiply both sides by 3 to get \\(x + y = 108\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

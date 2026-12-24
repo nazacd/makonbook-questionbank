@@ -1,0 +1,22 @@
+[
+ {
+  "qid": "math-m2-21",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "\\[y = 3x - 5\\]\n\\[cx - 2y = 2\\]\n\nIn the given system of equations, \\(c\\) is a constant. In the \\(xy\\)-plane, the graphs of the two equations intersect at exactly one point, \\((r, s)\\), where \\(s = r + 3\\). What is the value of \\(c\\)?",
+   "explanation": "The point \\((r, s)\\) is on the graph of \\(y = 3x - 5\\), so \\(s = 3r - 5\\). It is also given that \\(s = r + 3\\).\n\nSet the two expressions for \\(s\\) equal: \\(3r - 5 = r + 3\\). Then \\(2r = 8\\), so \\(r = 4\\) and \\(s = 4 + 3 = 7\\).\n\nThe point \\((4, 7)\\) is also on the graph of \\(cx - 2y = 2\\), so \\(4c - 2(7) = 2\\).\n\nAdd 14 to both sides: \\(4c = 16\\). Divide both sides by 4: \\(c = 4\\).\n\nChoice A, \\(-3\\), comes from subtracting 14 from 2 instead of adding it.\n\n**Answer:** D",
+   "key": "D",
+   "choices.A": "\\(-3\\)",
+   "choices.B": "\\(-1\\)",
+   "choices.C": "\\(\\frac{5}{2}\\)",
+   "choices.D": "4"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY52/math-m2-21 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "r = 4, s = 7, 4c - 14 = 2, c = 4; then y = 2x - 1 meets y = 3x - 5 only at (4, 7). -3: 4c = 2 - 14; -1: s taken as 4 - 7 = -3; 5/2: s taken as 4.",
+  "confidence": "high"
+ }
+]

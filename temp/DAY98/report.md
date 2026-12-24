@@ -7,7 +7,7 @@ The source of this DAY is set in `evidence/DAY94-100/tools/sources.json`. `paral
 | | green | yellow | red |
 |---|---:|---:|---:|
 | First review | 57 | 19 | 22 |
-| Final | 29 | 69 | 0 |
+| Final | 28 | 70 | 0 |
 
 Every yellow item carries a complete `fix` with no pending change, so it can be approved in bulk. Nothing here has been imported or approved.
 
@@ -28,7 +28,7 @@ Their text cannot be restored from the source, so the slots hold new AI-written 
 - Screens cut off by scrolling: english-m2-07, math-m1-13 and math-m1-22 could not be restored and were replaced; english-m2-09, english-m2-11, math-m1-07 and math-m2-10 were completed (see their notes).
 - Many minus signs, exponents and small digits of the Math choices are faded in the source; every reading was checked by solving, and unreadable distractors were restored.
 
-## Duplicates replaced (40)
+## Duplicates replaced (42)
 
 - english-m1-01 repeated DAY27/english-m1-02: Identical text and question; other or partly different choices; same correct answer (Examined). Text match 100%.
 - english-m1-02 repeated DAY92/english-m1-02: Identical text and question; same answer choices; same correct answer (attributed to). Text match 100%.
@@ -70,8 +70,10 @@ Their text cannot be restored from the source, so the slots hold new AI-written 
 - english-m2-26 repeated DAY90/english-m1-25: Near-copy: same sentence frame, task and logic, only names, dates or examples swapped; near-identical answer choices; the correct answer is worded or valued differently: here (By limiting human activities in the Castle Rock NWR, the US Fish & Wil). Text match 93%.
 - english-m2-27 repeated DAY43/english-m2-24: Near-copy: same sentence frame, task and logic, only names, dates or examples swapped; near-identical answer choices; the correct answer is worded or valued differently: here (Particle physicist Atsuto Suzuki is known for his discovery of geoanti). Text match 93%.
 - math-m1-03 repeated DAY90/math-m2-16: Identical problem with the same numbers; same correct answer (6). Text match 100%.
+- math-m1-15 repeated DAY50/math-m1-15: Near-duplicate: the same problem with other numbers. Similarity 99.52% in the independent audit; replaced in the final quality pass.
+- math-m2-21 repeated DAY92/math-m2-21: Near-duplicate: the same problem with other numbers. Similarity 98.21% in the independent audit; replaced in the final quality pass.
 
-The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.
+The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept, except for the pairs the independent audit rejected; `overlap.csv` lists the closest matches of every slot, and `evidence/DAY94-100/final-qa/remaining-candidates.csv` the pairs that still share a problem template.
 
 ## Figures redrawn (6 on 6 questions)
 
@@ -91,15 +93,22 @@ DAY98 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY98
-98 questions: green 29, yellow 69, red 0 | key_correct 98
+98 questions: green 28, yellow 70, red 0 | key_correct 98
 check: ok (DAY98/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY98
-DAY98 Counter({'yellow': 69, 'green': 29})
+DAY98 Counter({'yellow': 70, 'green': 28})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+makonbook-api f261c9f6378f0d97a2053ef43e06d3f3a3688f53, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY98/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY98 98 items, 70 yellow
+--- PASS: TestPartnerOffline (0.01s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.028s
+exit 0
 ```
 
 ## Fixes
@@ -160,6 +169,7 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **Math M1 #12 (csv 621502066)** (yellow, no change, high): No change needed: our text already shows the minus sign lost on the scan, and the expansion confirms it.
 - **Math M1 #13 (csv 621502067)** (yellow, invented, redrawn, high): The question line and choices A to C are cut off in the source; wrote a new question with a new graph for this slot (nonlinear functions, medium).
 - **Math M1 #14 (csv 621502068)** (yellow, no change, high): No change needed: the faint x and exponent are already written out cleanly.
+- **Math M1 #15 (csv 621502069)** (yellow, invented, high): Replaced: the question was the same as DAY50/math-m1-15 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M1 #16 (csv 621502070)** (yellow, no change, high): No change needed: the faded fractions are already written out cleanly.
 - **Math M1 #17 (csv 621502071)** (yellow, restored, high): Restored the entry t for x = -34, which is lost on the scan; the linear pattern makes it certain.
 - **Math M1 #18 (csv 621502072)** (green, redrawn, high): Redrew the circle with clear labels.
@@ -177,5 +187,5 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **Math M2 #15 (csv 621502091)** (yellow, no change, high): No change needed: the faded minus signs in the numerator are already written out, and they give a listed answer.
 - **Math M2 #17 (csv 621502093)** (yellow, restored, high): Restored the badly faded choices: B is certain from the algebra, A, C and D are the closest clean reading of the visible remains.
 - **Math M2 #19 (csv 621502095)** (yellow, invented, high): The source page is missing from the PDF; wrote a new question for this slot (right triangles and trigonometry, hard, key C).
-- **Math M2 #21 (csv 621502097)** (yellow, no change, high): No change needed: the lost minus sign in choice A and the damaged equals sign in choice D are already written out correctly.
+- **Math M2 #21 (csv 621502097)** (yellow, invented, high): No change needed: the lost minus sign in choice A and the damaged equals sign in choice D are already written out correctly. Replaced: the question was the same as DAY92/math-m2-21 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M2 #22 (csv 621502098)** (yellow, no change, high): No change needed: the faded first term r^2 is already restored and the accepted answer confirms it.

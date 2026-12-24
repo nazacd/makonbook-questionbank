@@ -7,14 +7,14 @@ The source of this DAY is set in `evidence/DAY94-100/tools/sources.json`. `paral
 | | green | yellow | red |
 |---|---:|---:|---:|
 | First review | 87 | 7 | 4 |
-| Final | 61 | 37 | 0 |
+| Final | 59 | 39 | 0 |
 
 Every yellow item carries a complete `fix` with no pending change, so it can be approved in bulk. Nothing here has been imported or approved.
 
 ## Answers
 
 Partner key confirmed on 29 items.
-No usable printed key, answer AI-derived and never partner-verified: math-m1-01, math-m1-02, math-m1-03, math-m1-04, math-m1-06, math-m1-07, math-m1-08, math-m1-09, math-m1-10, math-m1-11, math-m1-12, math-m1-13, math-m1-14, math-m1-15, math-m1-16, math-m1-17, math-m1-18, math-m1-19, math-m1-20, math-m1-21, math-m1-22, math-m2-01, math-m2-02, math-m2-03, math-m2-04, math-m2-05, math-m2-07, math-m2-08, math-m2-10, math-m2-11, math-m2-13, math-m2-17, math-m2-18, math-m2-19, math-m2-20, math-m2-21, math-m2-22.
+No usable printed key, answer AI-derived and never partner-verified: math-m1-01, math-m1-03, math-m1-04, math-m1-06, math-m1-08, math-m1-09, math-m1-10, math-m1-11, math-m1-12, math-m1-13, math-m1-14, math-m1-15, math-m1-16, math-m1-17, math-m1-18, math-m1-19, math-m1-20, math-m1-21, math-m1-22, math-m2-01, math-m2-02, math-m2-03, math-m2-04, math-m2-05, math-m2-07, math-m2-08, math-m2-10, math-m2-11, math-m2-13, math-m2-17, math-m2-18, math-m2-19, math-m2-20, math-m2-21, math-m2-22.
 
 ## Source gaps
 
@@ -25,7 +25,7 @@ No usable printed key, answer AI-derived and never partner-verified: math-m1-01,
 - english-m2-19: the question line is missing in the source.
 - math-m1-19: the shading of the graph is washed out in the scan and was restored from the remaining traces.
 
-## Duplicates replaced (30)
+## Duplicates replaced (32)
 
 - english-m1-03 repeated DAY54/english-m1-05: Near-copy: same sentence frame, task and logic, only names, dates or examples swapped; same answer choices; same correct answer (hallmark). Text match 90%.
 - english-m1-04 repeated DAY25/english-m1-03: Same text and question with damaged or reworded characters; same answer choices; same correct answer (Discrepancies between). Text match 98%.
@@ -57,8 +57,10 @@ No usable printed key, answer AI-derived and never partner-verified: math-m1-01,
 - math-m2-14 repeated DAY95/math-m1-16: Same problem template with other numbers; both stand in this test, so the later one was replaced to keep the test free of repeats; other or partly different choices; the correct answer is worded or valued differently: here (\(\frac{45}{28}\)). Text match 87%.
 - math-m2-15 repeated DAY95/math-m1-21: Same problem template with other numbers; both stand in this test, so the later one was replaced to keep the test free of repeats; other or partly different choices; the correct answer is worded or valued differently: here (576). Text match 91%.
 - math-m2-16 repeated DAY95/math-m1-22: Same problem template with other numbers; both stand in this test, so the later one was replaced to keep the test free of repeats; other or partly different choices; the correct answer is worded or valued differently: here (\((3, 13)\)). Text match 78%.
+- math-m1-02 repeated DAY31/math-m1-03: Near-duplicate: the same problem with other numbers. Similarity 93.88% in the independent audit; replaced in the final quality pass.
+- math-m1-07 repeated DAY6/math-m1-10: Near-duplicate: the same problem with other numbers. Similarity 98.45% in the independent audit; replaced in the final quality pass.
 
-The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.
+The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept, except for the pairs the independent audit rejected; `overlap.csv` lists the closest matches of every slot, and `evidence/DAY94-100/final-qa/remaining-candidates.csv` the pairs that still share a problem template.
 
 ## Figures redrawn (10 on 10 questions)
 
@@ -78,15 +80,22 @@ DAY95 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY95
-98 questions: green 61, yellow 37, red 0 | key_correct 98
+98 questions: green 59, yellow 39, red 0 | key_correct 98
 check: ok (DAY95/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY95
-DAY95 Counter({'green': 61, 'yellow': 37})
+DAY95 Counter({'green': 59, 'yellow': 39})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+makonbook-api f261c9f6378f0d97a2053ef43e06d3f3a3688f53, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY95/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY95 98 items, 39 yellow
+--- PASS: TestPartnerOffline (0.02s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.030s
+exit 0
 ```
 
 ## Fixes
@@ -137,7 +146,9 @@ Every question that isn't green, corrected for students; teachers approve or den
 - **R&W M2 #25 (csv 621564052)** (yellow, invented, high): Rewrote the last sentence so that it is about Sardinia alone, which rules out "Sometimes,", and replaced "At the same time," with "As a result," because it can also signal a contrast.
 - **R&W M2 #26 (csv 621564053)** (yellow, invented, high): Replaced: duplicated DAY36/english-m1-25.
 - **R&W M2 #27 (csv 621564054)** (green, corrected, restored, high): Restored the standard line introducing the student's notes, set the notes as a list, and used an en dash in the date range.
+- **Math M1 #2 (csv 621564056)** (yellow, invented, high): Replaced: the question was the same as DAY31/math-m1-03 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M1 #5 (csv 621564059)** (yellow, invented, high): Replaced: duplicated DAY42/math-m1-08.
+- **Math M1 #7 (csv 621564061)** (yellow, invented, high): Replaced: the question was the same as DAY6/math-m1-10 except for its numbers; the slot now holds a new AI-written question on the same skill.
 - **Math M1 #14 (csv 621564068)** (green, redrawn, high): Redrew the figure as a clean SVG; the wording is unchanged.
 - **Math M1 #15 (csv 621564069)** (green, redrawn, high): Redrew the figure as a clean SVG; the wording is unchanged.
 - **Math M1 #19 (csv 621564073)** (yellow, redrawn, high): Redrew the graph with clear shading to the right of the dashed line, which the scan had almost lost; the key C comes from the review.

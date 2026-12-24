@@ -7,12 +7,19 @@ DAY96 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY96
-98 questions: green 45, yellow 53, red 0 | key_correct 98
+98 questions: green 43, yellow 55, red 0 | key_correct 98
 check: ok (DAY96/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY96
-DAY96 Counter({'yellow': 53, 'green': 45})
+DAY96 Counter({'yellow': 55, 'green': 43})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+makonbook-api f261c9f6378f0d97a2053ef43e06d3f3a3688f53, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY96/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY96 98 items, 55 yellow
+--- PASS: TestPartnerOffline (0.02s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.034s
+exit 0

@@ -40,7 +40,7 @@ The PDF has no answer key. All 98 answers are **AI-derived, never partner-verifi
 - english-m2-18 repeated DAY40/english-m2-18: Near-copy: same sentence frame, task and logic, only names, dates or examples swapped; same answer choices; same correct answer (meteoroids; their). Text match 93%.
 - english-m2-23 repeated DAY39/english-m2-24: Near-copy: same sentence frame, task and logic, only names, dates or examples swapped; same answer choices; same correct answer (By comparison,). Text match 95%.
 
-The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept; `overlap.csv` lists the closest matches of every slot.
+The replacements are original AI-written questions. Items that share only a passage or a problem type with an older test, with other numbers or another task, were kept, except for the pairs the independent audit rejected; `overlap.csv` lists the closest matches of every slot, and `evidence/DAY94-100/final-qa/remaining-candidates.csv` the pairs that still share a problem template.
 
 ## Figures redrawn (4 on 4 questions)
 
@@ -68,7 +68,14 @@ $ python3 evidence/DAY94-100/tools/par94.py verify DAY94
 DAY94 Counter({'green': 75, 'yellow': 23})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+makonbook-api f261c9f6378f0d97a2053ef43e06d3f3a3688f53, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY94/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY94 98 items, 23 yellow
+--- PASS: TestPartnerOffline (0.02s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.036s
+exit 0
 ```
 
 ## Fixes

@@ -1,0 +1,55 @@
+{
+ "solve_a": [
+  {
+   "qid": "math-m1-16",
+   "answer": "-563/6300",
+   "confidence": "high",
+   "reasoning": "Distributing gives 0.7w - 0.57 = 7w - 0.007, so -0.563 = 6.3w and w = -563/6300, about -0.0894. The fraction is too long for a 6-character grid-in entry, so a student would have to enter a decimal such as -.0894; the awkward value may point to a typo in the equation."
+  }
+ ],
+ "solve_b": [
+  {
+   "qid": "math-m1-16",
+   "answer": "-563/6300",
+   "confidence": "high",
+   "reasoning": "Expanding gives 0.7w - 0.57 = 7w - 0.007, so -6.3w = 0.563 and w = -563/6300 (about -0.08937). This exact value is too long for a standard SAT grid unless entered as a rounded decimal."
+  }
+ ],
+ "explain": [
+  {
+   "qid": "math-m1-16",
+   "bank_status": "missing",
+   "disputed_quote": null,
+   "explanation": "Distribute the 7 on the right side:\n\n\\[ 0.7w - 0.57 = 7w - 0.007 \\]\n\nSubtract \\(0.7w\\) from both sides and add \\(0.007\\) to both sides:\n\n\\[ -0.563 = 6.3w \\]\n\nDivide both sides by \\(6.3\\):\n\n\\[ w = -\\frac{0.563}{6.3} = -\\frac{563}{6300} \\approx -0.0894 \\]\n\n**Answer:** -563/6300",
+   "explanation_source": "drafted",
+   "answer_stated": "-563/6300",
+   "key_concern": null,
+   "domain": "Algebra",
+   "skill": "Linear equations in one variable",
+   "difficulty": "medium",
+   "issues": []
+  }
+ ],
+ "adjudicate": [
+  {
+   "qid": "math-m1-16",
+   "verdict": "key_correct",
+   "proposed_key": null,
+   "proof": null,
+   "accepted": null,
+   "transcription_fix": null,
+   "issues": [
+    {
+     "kind": "off_format",
+     "severity": "cosmetic",
+     "source": "question",
+     "detail": "The exact answer \"-563/6300\" is too long to enter in the grid, so a student must enter a decimal such as -.0894 or -.0893."
+    }
+   ],
+   "proposed_fix": null,
+   "explanation": null,
+   "answer_stated": null,
+   "reason": "Key stands: 0.7w - 0.57 = 7w - 0.007 gives w = -0.563/6.3 = -563/6300 (about -0.08937), and the accepted list already holds the decimal forms that fit the grid."
+  }
+ ]
+}

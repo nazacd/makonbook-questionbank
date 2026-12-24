@@ -5,13 +5,13 @@ Seven tests of 98 questions, 686 in total: 378 Reading and Writing and 308 Math.
 | DAY | PDF ID | Extracted | Missing | Duplicates | AI replacements | Corrected keys | Figures redrawn | Green | Bulk-ready yellow | Red | Verification status |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | DAY94 | 621555 | 96 | 2 | 15 | 17 | 0 | 4 | 75 | 23 | 0 | all offline checks passed |
-| DAY95 | 621564 | 98 | 0 | 30 | 30 | 2 | 10 | 61 | 37 | 0 | all offline checks passed |
-| DAY96 | 621546 | 97 | 1 | 33 | 34 | 2 | 13 | 45 | 53 | 0 | all offline checks passed |
-| DAY97 | 621551 | 96 | 2 | 17 | 20 | 0 | 11 | 70 | 28 | 0 | all offline checks passed |
-| DAY98 | 621502 | 96 | 2 | 40 | 45 | 0 | 6 | 29 | 69 | 0 | all offline checks passed |
-| DAY99 | 621563 | 97 | 1 | 41 | 42 | 0 | 4 | 53 | 45 | 0 | all offline checks passed |
-| DAY100 | 621540 | 96 | 2 | 43 | 45 | 3 | 8 | 47 | 51 | 0 | all offline checks passed |
-| Total | | **676** | **10** | **219** | **233** | **7** | **56** | **380** | **306** | **0** | |
+| DAY95 | 621564 | 98 | 0 | 32 | 32 | 2 | 10 | 59 | 39 | 0 | all offline checks passed |
+| DAY96 | 621546 | 97 | 1 | 35 | 36 | 2 | 14 | 43 | 55 | 0 | all offline checks passed |
+| DAY97 | 621551 | 96 | 2 | 18 | 21 | 0 | 11 | 69 | 29 | 0 | all offline checks passed |
+| DAY98 | 621502 | 96 | 2 | 42 | 47 | 0 | 6 | 28 | 70 | 0 | all offline checks passed |
+| DAY99 | 621563 | 97 | 1 | 42 | 43 | 0 | 4 | 52 | 46 | 0 | all offline checks passed |
+| DAY100 | 621540 | 96 | 2 | 47 | 49 | 3 | 8 | 44 | 54 | 0 | all offline checks passed |
+| Total | | **676** | **10** | **231** | **245** | **7** | **57** | **370** | **316** | **0** | |
 
 AI replacements = duplicates + questions missing from the PDF + questions too damaged to restore (DAY97: 1, DAY98: 3).
 
@@ -20,13 +20,13 @@ AI replacements = duplicates + questions missing from the PDF + questions too da
 | DAY | Printed key | Partner key confirmed | Partner key corrected | AI-derived answer to a partner question | AI-written question |
 |---|---|---|---|---|---|
 | DAY94 | none | 0 | 0 | 81 | 17 |
-| DAY95 | Reading and Writing only | 29 | 2 | 37 | 30 |
-| DAY96 | Reading and Writing only | 22 | 2 | 40 | 34 |
-| DAY97 | none | 0 | 0 | 78 | 20 |
-| DAY98 | none | 0 | 0 | 53 | 45 |
-| DAY99 | Reading and Writing only | 17 | 0 | 39 | 42 |
-| DAY100 | Reading and Writing and Math | 50 | 3 | 0 | 45 |
-| Total | | 118 | 7 | 328 | 233 |
+| DAY95 | Reading and Writing only | 29 | 2 | 35 | 32 |
+| DAY96 | Reading and Writing only | 22 | 2 | 38 | 36 |
+| DAY97 | none | 0 | 0 | 77 | 21 |
+| DAY98 | none | 0 | 0 | 51 | 47 |
+| DAY99 | Reading and Writing only | 17 | 0 | 38 | 43 |
+| DAY100 | Reading and Writing and Math | 46 | 3 | 0 | 49 |
+| Total | | 114 | 7 | 320 | 245 |
 
 Every question was solved twice without the key, its explanation was checked, and disputed, damaged or changed questions were judged again. "AI-derived" answers were never confirmed by the partner; the packages say so per question.
 
@@ -47,7 +47,7 @@ Every question was solved twice without the key, its explanation was checked, an
 
 ## Duplicate check
 
-Compared with every live question (DAY1-62 baseline: 6,076; DAY63-93: 3,038; the seven new tests; 9,800 in all) and 1,444 older originals that had already been replaced. The comparison used shared word sequences, answers and choices, and, for Math, equal numbers; doubtful pairs were read. After the last test all seven final texts were compared again with everything (`tools/final94.py`, output in `verification.log`).
+Compared with every live question (DAY1-62 baseline: 6,076; DAY63-93: 3,038; the seven new tests; 9,800 in all) and 1,456 older originals that had already been replaced. The comparison used shared word sequences, answers and choices, and, for Math, equal numbers; doubtful pairs were read. An independent audit then rejected 12 more pairs that differed only in their numbers; those 12 were replaced in the final quality pass (`final-qa/`). Other questions of a familiar type with other numbers remain and are listed in `final-qa/remaining-candidates.csv`. After the last test all seven final texts were compared again with everything (`tools/final94.py`, output in `verification.log`).
 
 ## Branches read
 
@@ -61,7 +61,7 @@ All at the last fetch; none is changed except `main` and the working branch.
 | origin/claude/beautiful-cannon-33v9uj | 94b5723892 | 2026-10-20 | none |
 | origin/claude/blissful-franklin-3qmwzd | d770e44d64 | 2026-10-20 | none |
 | origin/claude/bold-goldberg-sf18sd | 8fc49aaaae | 2026-10-20 | none |
-| origin/claude/dazzling-feynman-1lwzkh | 485cf73541 | 2026-12-24 | DAY93 |
+| origin/claude/dazzling-feynman-1lwzkh | fcf82a8a28 | 2026-12-24 | DAY100 |
 | origin/claude/fervent-noether-gd48as | c1d85f615f | 2026-10-20 | none |
 | origin/claude/festive-sagan-92czem | 5f30d88667 | 2026-10-20 | none |
 | origin/claude/intelligent-rubin-sqxaor | ab2ab16297 | 2026-10-16 | none |
@@ -72,10 +72,10 @@ All at the last fetch; none is changed except `main` and the working branch.
 | origin/claude/tender-ramanujan-xabxtq | f3e4963ad0 | 2026-12-24 | DAY70 |
 | origin/claude/vocab-pictures-batch-50-1wfcsn | 1ecd4739af | 2026-10-22 | none |
 | origin/day1-run2 | 821f2e6bdd | 2026-10-15 | none |
-| origin/main | 1902deb563 (this task started at ade92db038) | 2026-12-24 | DAY100 |
+| origin/main | fcf82a8a28 (this task started at ade92db038) | 2026-12-24 | DAY100 |
 
 ## Not done
 
-- The import test in makonbook-api (`TestPartnerOffline`) is **pending**: this session has no checkout of that repository. Nothing has been imported or published.
+- The offline import test (`TestPartnerOffline`) of makonbook-api passed for all seven tests (`final-qa/importer-results.log`). Nothing has been imported or published.
 - The figure PNGs are in `temp/figures/` and are not uploaded to R2.
 - Each `report.md` lists the damaged source pages and what was reconstructed.

@@ -1,0 +1,22 @@
+[
+ {
+  "qid": "math-m1-15",
+  "kinds": [
+   "invented"
+  ],
+  "changes": {
+   "stem": "Two random samples were selected from all the households in a town to estimate the percentage of the households that have a rain barrel. Based on sample 1, the percentage is estimated to be 40%, with an associated margin of error of 3%. Based on sample 2, the percentage is estimated to be 46%, with an associated margin of error of 6%. Which of the following is a plausible value for the percentage of all the households in the town that have a rain barrel according to both samples?",
+   "explanation": "An estimate and its margin of error give a range of plausible values.\n\nSample 1: from \\(40\\% - 3\\% = 37\\%\\) to \\(40\\% + 3\\% = 43\\%\\).\n\nSample 2: from \\(46\\% - 6\\% = 40\\%\\) to \\(46\\% + 6\\% = 52\\%\\).\n\nA value that is plausible according to both samples must be in both ranges, so it must be from 40% to 43%. Only 41% is.\n\nThe other choices are in the range of sample 2 but above the range of sample 1.\n\n**Answer:** A",
+   "key": "A",
+   "choices.A": "41%",
+   "choices.B": "44%",
+   "choices.C": "46%",
+   "choices.D": "50%"
+  },
+  "figures": [],
+  "needs_person": null,
+  "note": "Replaced: the question was the same as DAY50/math-m1-15 except for its numbers; the slot now holds a new AI-written question on the same skill.",
+  "check": "Ranges 37 to 43 and 40 to 52 share 40 to 43; of 41, 44, 46, 50 only 41 lies in both.",
+  "confidence": "high"
+ }
+]

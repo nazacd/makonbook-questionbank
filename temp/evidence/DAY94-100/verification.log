@@ -1,59 +1,13 @@
-2026-12-24 inventory: `python3 evidence/DAY94-100/tools/par94.py inventory` -> "Kit hashes OK". Deduplication corpus: 9,114 current questions (DAY1-93) and 1,213 replaced or rewritten originals.
-2026-12-24 sources: early OCR screen of all ten PDFs in early-screen.txt. 621502 and 621562 rejected as largely repeated; 621555 -> DAY94, 621540 -> DAY100; 621535 unused.
-2026-12-24 key check: a first entry of the 621540 key in crop94.py had not been read from the page. It was deleted before any use and the key was typed again from page 100 rendered at full size. The keys of 621564, 621563, 621546 and 621528 were then compared again with their key pages: no difference.
-2026-12-24 blind solves: figure scans that show a test taker's marks are cut to the graphic by blind94.py before the solvers get them (cuts in evidence/DAYxx/blind-crops.json).
-2026-12-24 DAY96 transcription (module 1 agent): it reported opening manifest, page and src files outside its input list while staging was still running, and so saw the printed keys of english-m1-01 to 12. It says it did not use them; it did no solving, and other agents did the blind solves.
-2026-12-24 DAY96 math-m1-12: blurry first coefficient compared at pixel level and read as 5, not 8 (the transcriber was unsure). Both readings give a clean equation, so the question is valid either way; it is noted as an issue on the item.
-2026-12-24 DAY95 second review: the output folder was wiped by an unneeded second run of fixapply.py after the review had finished. The same files were rebuilt by replaying the reviewers own write commands from their transcripts (same answers and reasons, same question texts); nothing was solved or judged anew. fixapply.py now refuses to touch a folder that holds review output.
+$ bash -c (cd tools && python3 -m unittest test_review.py)
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.038s
 
-== DAY95 finalize 2026-12-24T21:17:37Z
+OK
+exit 0
+
 $ python3 parallel.py inventory
 Kit hashes OK
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94 DAY95
-DAY95 overlap.csv ready
-exit 0
-
-$ python3 tools/review.py check DAY95
-98 questions: green 61, yellow 37, red 0 | key_correct 98
-check: ok (DAY95/questions.jsonl)
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py verify DAY95
-DAY95 Counter({'green': 61, 'yellow': 37})
-exit 0
-
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
-
-== DAY99 finalize 2026-12-24T21:20:22Z
-$ python3 parallel.py inventory
-Kit hashes OK
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94 DAY95 DAY96 DAY97 DAY98 DAY99
-DAY99 overlap.csv ready
-exit 0
-
-$ python3 tools/review.py check DAY99
-98 questions: green 53, yellow 45, red 0 | key_correct 98
-check: ok (DAY99/questions.jsonl)
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py verify DAY99
-DAY99 Counter({'green': 53, 'yellow': 45})
-exit 0
-
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
-2026-12-24 DAY98: source changed from 621528 to 621502 after full-text comparison (see rejected-621528/).
-
-== DAY94 finalize 2026-12-24T21:23:15Z
-$ python3 parallel.py inventory
-Kit hashes OK
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94
-DAY94 overlap.csv ready
 exit 0
 
 $ python3 tools/review.py check DAY94
@@ -65,92 +19,66 @@ $ python3 evidence/DAY94-100/tools/par94.py verify DAY94
 DAY94 Counter({'green': 75, 'yellow': 23})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
-
-== DAY100 finalize 2026-12-24T21:23:43Z
-$ python3 parallel.py inventory
-Kit hashes OK
+$ python3 tools/review.py check DAY95
+98 questions: green 59, yellow 39, red 0 | key_correct 98
+check: ok (DAY95/questions.jsonl)
 exit 0
 
-$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94 DAY95 DAY96 DAY97 DAY99 DAY100
-DAY100 overlap.csv ready
-exit 0
-
-$ python3 tools/review.py check DAY100
-98 questions: green 47, yellow 51, red 0 | key_correct 98
-check: ok (DAY100/questions.jsonl)
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py verify DAY100
-DAY100 Counter({'yellow': 51, 'green': 47})
-exit 0
-
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
-
-== DAY97 finalize 2026-12-24T21:25:04Z
-$ python3 parallel.py inventory
-Kit hashes OK
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94 DAY95 DAY96 DAY97
-DAY97 overlap.csv ready
-exit 0
-
-$ python3 tools/review.py check DAY97
-98 questions: green 70, yellow 28, red 0 | key_correct 98
-check: ok (DAY97/questions.jsonl)
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py verify DAY97
-DAY97 Counter({'green': 70, 'yellow': 28})
-exit 0
-
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
-
-== DAY96 finalize 2026-12-24T21:26:21Z
-$ python3 parallel.py inventory
-Kit hashes OK
-exit 0
-
-$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94 DAY95 DAY96
-DAY96 overlap.csv ready
+$ python3 evidence/DAY94-100/tools/par94.py verify DAY95
+DAY95 Counter({'green': 59, 'yellow': 39})
 exit 0
 
 $ python3 tools/review.py check DAY96
-98 questions: green 45, yellow 53, red 0 | key_correct 98
+98 questions: green 43, yellow 55, red 0 | key_correct 98
 check: ok (DAY96/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY96
-DAY96 Counter({'yellow': 53, 'green': 45})
+DAY96 Counter({'yellow': 55, 'green': 43})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
-DAY98 round 2, 2026-12-24T21:36:35Z: math-m2-07, math-m2-08 and math-m2-17 were red after the first finalize (low-confidence transcription, faded print). They were recorded as restored text and sent through a second blind review (two solves, explanation check, adjudication).
-
-== DAY98 finalize 2026-12-24T21:37:59Z
-$ python3 parallel.py inventory
-Kit hashes OK
+$ python3 tools/review.py check DAY97
+98 questions: green 69, yellow 29, red 0 | key_correct 98
+check: ok (DAY97/questions.jsonl)
 exit 0
 
-$ python3 evidence/DAY94-100/tools/par94.py screen DAY63 DAY64 DAY65 DAY66 DAY67 DAY68 DAY69 DAY70 DAY71 DAY72 DAY73 DAY74 DAY75 DAY76 DAY77 DAY78 DAY79 DAY80 DAY81 DAY82 DAY83 DAY84 DAY85 DAY86 DAY87 DAY88 DAY89 DAY90 DAY91 DAY92 DAY93 DAY94 DAY95 DAY96 DAY97 DAY98
-DAY98 overlap.csv ready
+$ python3 evidence/DAY94-100/tools/par94.py verify DAY97
+DAY97 Counter({'green': 69, 'yellow': 29})
 exit 0
 
 $ python3 tools/review.py check DAY98
-98 questions: green 29, yellow 69, red 0 | key_correct 98
+98 questions: green 28, yellow 70, red 0 | key_correct 98
 check: ok (DAY98/questions.jsonl)
 exit 0
 
 $ python3 evidence/DAY94-100/tools/par94.py verify DAY98
-DAY98 Counter({'yellow': 69, 'green': 29})
+DAY98 Counter({'yellow': 70, 'green': 28})
 exit 0
 
-makonbook-api bulk dry run (bulk_test.go.txt): PENDING FOR INTEGRATION, no authorized makonbook-api checkout in this session.
+$ python3 tools/review.py check DAY99
+98 questions: green 52, yellow 46, red 0 | key_correct 98
+check: ok (DAY99/questions.jsonl)
+exit 0
 
-== final cross-check of DAY94-100, 2026-12-24T21:38:50Z
+$ python3 evidence/DAY94-100/tools/par94.py verify DAY99
+DAY99 Counter({'green': 52, 'yellow': 46})
+exit 0
+
+$ python3 tools/review.py check DAY100
+98 questions: green 44, yellow 54, red 0 | key_correct 98
+check: ok (DAY100/questions.jsonl)
+exit 0
+
+$ python3 evidence/DAY94-100/tools/par94.py verify DAY100
+DAY100 Counter({'yellow': 54, 'green': 44})
+exit 0
+
+$ python3 evidence/DAY94-100/final-qa/scripts/math12.py evidence/DAY94-100/final-qa/mathematical-verification.md
+12 checked, failures 0
+exit 0
+
 $ python3 evidence/DAY94-100/tools/final94.py
-corpus 9800 live questions, 1444 replaced originals
+corpus 9800 live questions, 1456 replaced originals
 near DAY94/math-m1-17 DAY40/math-m2-09 1.0 75 81 100 | x^2-16x+64=0 | x^2-18x+81=0
 kept, its twin was replaced DAY95/english-m1-08 H:DAY99/english-m2-09 1.0 100 93 100 | ramchandisremorsefulaboutarrivingtoworkl | ramchandisremorsefulaboutarrivingtoworkl
 near DAY95/english-m2-16 H:DAY98/english-m2-15 0.94 0 92 100 | despiteachangeintheroleofsocialstructure | 
@@ -170,12 +98,17 @@ near DAY100/math-m1-22 DAY52/math-m1-22 1.0 75 71 87 | -320 | -360
 near DAY100/math-m2-02 DAY52/math-m2-02 1.0 67 70 69 | -15 | -14
 confirmed-rule duplicates in final texts: 0
 DAY94 98 {'yellow': 23, 'green': 75} figures 4 missing [] check exit 0 OK
-DAY95 98 {'green': 61, 'yellow': 37} figures 10 missing [] check exit 0 OK
-DAY96 98 {'green': 45, 'yellow': 53} figures 13 missing [] check exit 0 OK
-DAY97 98 {'green': 70, 'yellow': 28} figures 11 missing [] check exit 0 OK
-DAY98 98 {'yellow': 69, 'green': 29} figures 6 missing [] check exit 0 OK
-DAY99 98 {'yellow': 45, 'green': 53} figures 4 missing [] check exit 0 OK
-DAY100 98 {'green': 47, 'yellow': 51} figures 8 missing [] check exit 0 OK
-total {'yellow': 306, 'green': 380, 'n': 686, 'fig': 56}
+DAY95 98 {'green': 59, 'yellow': 39} figures 10 missing [] check exit 0 OK
+DAY96 98 {'green': 43, 'yellow': 55} figures 14 missing [] check exit 0 OK
+DAY97 98 {'green': 69, 'yellow': 29} figures 11 missing [] check exit 0 OK
+DAY98 98 {'yellow': 70, 'green': 28} figures 6 missing [] check exit 0 OK
+DAY99 98 {'yellow': 46, 'green': 52} figures 4 missing [] check exit 0 OK
+DAY100 98 {'green': 44, 'yellow': 54} figures 8 missing [] check exit 0 OK
+total {'yellow': 316, 'green': 370, 'n': 686, 'fig': 57}
 changed outside this task: none
 FINAL OK
+exit 0
+
+$ git diff --stat origin/main -- DAY1 evidence/DAY1 DAY2 evidence/DAY2 DAY3 evidence/DAY3 DAY4 evidence/DAY4 DAY5 evidence/DAY5 DAY6 evidence/DAY6 DAY7 evidence/DAY7 DAY8 evidence/DAY8 DAY9 evidence/DAY9 DAY10 evidence/DAY10 DAY11 evidence/DAY11 DAY12 evidence/DAY12 DAY13 evidence/DAY13 DAY14 evidence/DAY14 DAY15 evidence/DAY15 DAY16 evidence/DAY16 DAY17 evidence/DAY17 DAY18 evidence/DAY18 DAY19 evidence/DAY19 DAY20 evidence/DAY20 DAY21 evidence/DAY21 DAY22 evidence/DAY22 DAY23 evidence/DAY23 DAY24 evidence/DAY24 DAY25 evidence/DAY25 DAY26 evidence/DAY26 DAY27 evidence/DAY27 DAY28 evidence/DAY28 DAY29 evidence/DAY29 DAY30 evidence/DAY30 DAY31 evidence/DAY31 DAY32 evidence/DAY32 DAY33 evidence/DAY33 DAY34 evidence/DAY34 DAY35 evidence/DAY35 DAY36 evidence/DAY36 DAY37 evidence/DAY37 DAY38 evidence/DAY38 DAY39 evidence/DAY39 DAY40 evidence/DAY40 DAY41 evidence/DAY41 DAY42 evidence/DAY42 DAY43 evidence/DAY43 DAY44 evidence/DAY44 DAY45 evidence/DAY45 DAY46 evidence/DAY46 DAY47 evidence/DAY47 DAY48 evidence/DAY48 DAY49 evidence/DAY49 DAY50 evidence/DAY50 DAY51 evidence/DAY51 DAY52 evidence/DAY52 DAY53 evidence/DAY53 DAY54 evidence/DAY54 DAY55 evidence/DAY55 DAY56 evidence/DAY56 DAY57 evidence/DAY57 DAY58 evidence/DAY58 DAY59 evidence/DAY59 DAY60 evidence/DAY60 DAY61 evidence/DAY61 DAY62 evidence/DAY62 DAY63 evidence/DAY63 DAY64 evidence/DAY64 DAY65 evidence/DAY65 DAY66 evidence/DAY66 DAY67 evidence/DAY67 DAY68 evidence/DAY68 DAY69 evidence/DAY69 DAY70 evidence/DAY70 DAY71 evidence/DAY71 DAY72 evidence/DAY72 DAY73 evidence/DAY73 DAY74 evidence/DAY74 DAY75 evidence/DAY75 DAY76 evidence/DAY76 DAY77 evidence/DAY77 DAY78 evidence/DAY78 DAY79 evidence/DAY79 DAY80 evidence/DAY80 DAY81 evidence/DAY81 DAY82 evidence/DAY82 DAY83 evidence/DAY83 DAY84 evidence/DAY84 DAY85 evidence/DAY85 DAY86 evidence/DAY86 DAY87 evidence/DAY87 DAY88 evidence/DAY88 DAY89 evidence/DAY89 DAY90 evidence/DAY90 DAY91 evidence/DAY91 DAY92 evidence/DAY92 DAY93 evidence/DAY93
+exit 0
+
