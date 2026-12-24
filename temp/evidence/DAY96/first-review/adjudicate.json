@@ -1,0 +1,482 @@
+[
+ {
+  "qid": "english-m1-08",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "1. The text states the value of simulants directly: they \"help scientists evaluate how well their devices will handle the surface when operated on Mars.\" 2. Choice C says simulants are mixed with soil from Earth to explore how equipment \"will handle extreme terrains on Earth\". The text never mentions mixing with Earth soil, and it names Mars, not Earth, as the place where the equipment must work, so C contradicts the text. 3. Choice D (testing the ability of equipment to withstand conditions it will encounter during a mission) restates the quoted sentence. 4. A (tracking chemical changes over time) and B (comparing Mars's surface with Earth's) are not in the text. Only D is supported.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The key is C (\"how research equipment will handle extreme terrains on Earth\"), but the text says devices are evaluated for the surface \"when operated on Mars\", which is D."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice B says \"Scientists use stimulants\" where \"simulants\" is meant."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D",
+   "choices.B": "Scientists use simulants to compare the physical properties of Mars's surface to those of Earth's surface."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The text says simulants help scientists test how devices will handle the surface \"when operated on Mars\", which is D; the key C is about terrain on Earth and contradicts the text."
+ },
+ {
+  "qid": "english-m1-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The last digit of \"1.180 billion\" is blurry and could be another digit, such as \"1.186 billion\"; it does not affect the answer."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Angola (large population, 20.1 per square kilometer) against São Tomé and Príncipe (small population, 189.8) is the comparison the claim needs, so B stands; 190,000 / 1,001 confirms the density 189.8, and only the last digit of \"1.180 billion\" stays uncertain."
+ },
+ {
+  "qid": "english-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The second digit of \"2,500 kelvins\" in choice D is blurry and could be read as \"2,300\"; it is taken to match the table's value for HD 80653 b, 2,500."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The 2,500 kelvins assume no atmosphere, and the text ties extreme heat to lacking one, so D stands; the table value reads as 2,500 and the blurry digit in choice D is lowered to cosmetic because the answer does not depend on it."
+ },
+ {
+  "qid": "english-m1-13",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The losses are close at 12 weeks (268 and 282) and far apart at 12 months (171 and 436), which matches a benefit that took time to appear, so D stands."
+ },
+ {
+  "qid": "english-m1-14",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Present-day sannin zukai performers who earn their living from other jobs support the claim that it is no longer a full-time career, so D stands."
+ },
+ {
+  "qid": "english-m1-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The middle digit in \"nearly 130 years ago\" is blurry and could be another digit; it does not affect the answer."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "\"Nearly 130 years ago\" requires the simple past \"completed\", so D stands."
+ },
+ {
+  "qid": "english-m1-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "A colon after the complete clause ending in \"several ways\" introduces the list of \"by\" phrases, so B stands."
+ },
+ {
+  "qid": "english-m2-06",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Arnold claims that culture draws people toward what is truly beautiful and gets them to like it, which is a claim about a main effect of culture, so A stands; he presupposes real beauty but does not argue for it as B says."
+ },
+ {
+  "qid": "english-m2-07",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Tsai et al. say hydrogen-rich atmospheres heat the surface and move the inner edge out to 3.85 AU, so a planet at the old inner edge would probably lack liquid water, and B stands."
+ },
+ {
+  "qid": "english-m2-09",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Astreopora expansa has the shallowest maximum depth, 15 meters, furthest from the 30-meter start of the mesophotic zone, so A stands."
+ },
+ {
+  "qid": "english-m2-17",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "\"That often incorporate words or phrases\" is an essential clause and takes no punctuation before it, so B stands."
+ },
+ {
+  "qid": "english-m2-20",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1. \"Although 39P/Oterma and 83982 Crantor are both classified as centaur objects ..., they exhibit striking differences in behavior\" is a complete sentence. 2. After the blank there is a second main clause: \"83982 Crantor, showing no such activity, is considered dormant.\" 3. In C, \"behavior, while the object 39P/Oterma is considered an active centaur, ..., 83982 Crantor ... is considered dormant\", the \"while\" clause can attach to only one main clause, so the two main clauses (\"they exhibit ...\" and \"83982 Crantor ... is considered dormant\") are joined by commas alone. That is a comma splice, an error in Standard English. 4. In B and D, \"the object 39P/Oterma is considered an active centaur, ..., 83982 Crantor ... is considered dormant\" joins two main clauses with only a comma, also a comma splice. 5. In A, the colon follows a complete sentence and introduces the explanation, and \"while\" makes the 39P/Oterma clause subordinate to \"83982 Crantor ... is considered dormant\". Only A is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The key is C (\"behavior, while the\"), but it joins \"they exhibit striking differences in behavior\" and \"83982 Crantor ... is considered dormant\" with only commas; A (\"behavior: while the\") is correct."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "With the key C the sentence is a comma splice; only A separates the two main clauses correctly, with a colon before the explanation."
+ },
+ {
+  "qid": "english-m2-25",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The Choctaw words read as \"isht inchunwa\" and \"innuchi\" are blurry in the scan, so their spelling is not certain."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "C is the only statement about the archive as a whole, and the 1800s stamp and 2016 collar support it, so C stands."
+ },
+ {
+  "qid": "math-m1-01",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner PDF does not contain this question: the image says only \"This question is missing from the partner PDF.\""
+   },
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner gives no key for this question."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "The partner PDF does not contain this question, so there is no stem, no choices and no key to judge. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-03",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "Working answer only; the source item is damaged and must be repaired or replaced.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice B is cut off: only the part of its graph above about y = 3 is visible."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choices C and D are not in the image."
+   },
+   {
+    "kind": "missing_key",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The partner gives no key for this question."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The figure image also shows the question text and the answer choices, so it should be cropped to the graphic."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": "A",
+  "reason": "Graph A crosses at (1.5, 1.5), the visible lines of B would cross at (3, 0), and C and D are missing, so the graph through (3, 3) and the key cannot be given until the missing graphs are restored. (Adjudicator verdict: broken. A working answer was recorded for the slot so that the repaired or replaced item keeps its position; the source item stays red.)"
+ },
+ {
+  "qid": "math-m1-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Factoring out 7x^2 gives 7x^2(x^4 - 2), so D stands."
+ },
+ {
+  "qid": "math-m1-11",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice C is cut off at the bottom: the visible part of its curve falls from (0, 4,500), but the x-axis is not shown."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice D is not in the image."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The figure image also shows the question text and the answer choices, so it should be cropped to the graphic."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Graph A matches y = 53πx² (about 1,499 at x = 3 and 4,163 at x = 5), so the key A is right, but choice C is cut off and choice D is missing, so the question cannot be shown complete."
+ },
+ {
+  "qid": "math-m1-12",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": [
+   "2/5",
+   "0.4",
+   ".4"
+  ],
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The first coefficient in \"5x^2 + 13x = 6\" is blurry in the scan and looks like 8 at normal size, but its shape up close and the key 0.4 both confirm 5."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The first coefficient is a 5 at pixel level, and (5x - 2)(x + 3) = 0 gives 2/5, which matches the key 0.4 (an 8 would give 3/8), so the key stands and the blurry digit is lowered to cosmetic."
+ },
+ {
+  "qid": "math-m1-14",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "R and S are complementary, so cos(S) = sin(R) = 2√10/7 and B stands."
+ },
+ {
+  "qid": "math-m1-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "f(-4) = 4, f(0) = 8, f(4) = 16 and f(8) = 32, so B stands."
+ },
+ {
+  "qid": "math-m1-17",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "unreadable_image",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The numbers under the square roots in choices A, C and D are blurry; they are read as √2, √2 and √3."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "cos(3π/4) = -√2/2, so A stands; the blurry radicands are lowered to cosmetic because √2 and √3 are the only reading that keeps C and D different and A correct."
+ },
+ {
+  "qid": "math-m1-19",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "A 23% decrease leaves a factor of 0.77 once every 11.69 minutes, so the exponent is t/11.69 and A stands."
+ },
+ {
+  "qid": "math-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "|5x + 4| = 4 gives x = 0 or x = -8/5, so C stands."
+ },
+ {
+  "qid": "math-m2-09",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The right angle is at C, so tan B = AC/BC = 1/3 gives BC = 3(28.2) = 84.6 and B stands."
+ },
+ {
+  "qid": "math-m2-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "figure",
+    "detail": "The figure image also shows the question text and the answer choices, so it should be cropped to the graphic."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The triangles are similar with side ratio 14/8 = 7/4, so the area is 36(49/16) = 441/4 and D stands."
+ },
+ {
+  "qid": "math-m2-21",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The stem says only that \"b and n are integers\" and does not say that b is positive; with b = -5 and n = 1 the given values would lead to f(6) = -750."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "f(5)/f(3) = 25 gives b^(1/n) = 5 for the positive base of an exponential function, so f(6) = 150(5) = 750 and the key stands; the stem does not state that b is positive."
+ }
+]

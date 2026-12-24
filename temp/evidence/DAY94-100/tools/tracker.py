@@ -4,11 +4,12 @@ D='evidence/DAY94-100';S=json.load(open(f'{D}/tools/sources.json'));inv={v:k for
 cat={x['Source'][:6]:x for x in csv.DictReader(open('catalog.csv'))}
 scr=open(f'{D}/early-screen.txt').read()
 PRIM=dict(DAY94='621502',DAY95='621564',DAY96='621546',DAY97='621551',DAY98='621528',DAY99='621563',DAY100='621562')
-WHY={'621502':'Rejected as primary of DAY94: 52 of 97 screens strongly match existing questions (26 of them DAY92, 10 DAY93). Replaced by reserve 621555.',
+WHY={'621502':'Primary of DAY94, first set aside there because 52 of 97 screens strongly match existing questions (26 of them DAY92, 10 DAY93); reserve 621555 took DAY94. Later used for DAY98, because 621528 turned out to repeat DAY37 almost completely and 621502 was the PDF with the most new questions left.',
+'621528':'Rejected as primary of DAY98 after full transcription and solving: all 97 questions it contains (one slot is missing) repeat an existing question (92 matched automatically, 5 on reading), most of them the same slot of DAY37. The early OCR screen missed this (poor OCR). See rejected-621528/. Replaced by 621502.',
 '621562':'Rejected as primary of DAY100: 91 of 97 screens strongly match existing questions, 83 of them DAY25. Replaced by reserve 621540.',
 '621555':'First reserve in the given order, used for DAY94 because 621502 is largely a repeat.',
 '621540':'Second reserve in the given order, used for DAY100 because 621562 is largely a repeat. It overlaps DAY51/DAY52 too, but many matches are the same problem type with other numbers; every slot was checked and confirmed duplicates were replaced.',
-'621535':'Reserve not used. No further substitution was needed, and 78 of 99 screens match existing questions, mostly the same slots of DAY49/DAY48 word for word.'}
+'621535':'Reserve not used. 78 of 99 screens match existing questions, mostly the same slots of DAY49/DAY48 word for word. When DAY98 needed another source, 621502 had more new questions.'}
 rows=[];prog={}
 for s in ['621502','621564','621546','621551','621528','621563','621562','621555','621540','621535']:
   c=cat[s];t=inv.get(s,'');prim=next((k for k,v in PRIM.items() if v==s),'')
@@ -36,5 +37,5 @@ for s in ['621502','621564','621546','621551','621528','621563','621562','621555
   'Reserve use':'n/a' if prim else ('used' if t else 'unused'),'Reason':WHY.get(s,'Primary source used as planned.')})
 with open(f'{D}/source-tracker.csv','w',newline='') as f:
   w=csv.DictWriter(f,rows[0].keys());w.writeheader();w.writerows(rows)
-json.dump(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),days=dict(sorted(prog.items(),key=lambda x:int(x[0][3:]))),rejected=['621502','621562'],unused_reserves=['621535']),open(f'{D}/PROGRESS.json','w'),indent=1)
+json.dump(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),days=dict(sorted(prog.items(),key=lambda x:int(x[0][3:]))),rejected=['621528','621562'],unused_reserves=['621535']),open(f'{D}/PROGRESS.json','w'),indent=1)
 for t,v in prog.items(): print(t,v)
