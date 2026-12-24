@@ -1,0 +1,601 @@
+[
+ {
+  "qid": "english-m1-08",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The subscripts are lost in the chemical formulas, printed as “(CH4) ,”, “(N2O) ,” and “CH4” (with stray spaces before the commas); transcribed with subscripts."
+   },
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choices B and D (\"indicates a potential disadvantage of that approach, and then discusses an implication\" and \"calls for a more comprehensive approach\") both describe the text's structure."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B (approach, potential disadvantage, implication) and D (common strategy, rise in another gas, call to account for interactions) both fit all three parts of the text; D is more specific but nothing in the text proves B false, so a teacher decides."
+ },
+ {
+  "qid": "english-m1-19",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "The passage spells the subspecies \"parviflumis\"; the accepted name is *parviglumis*."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "It was long thought that maize was domesticated solely from *parviglumis* — a subspecies of teosinte, a wild grass — in Mexico’s lowlands about 9,000 years ago. However, a 2024 analysis has revealed that between 15 and 25 percent of maize’s genes can be traced to a second ______ highland subspecies of teosinte that was hybridized with maize around 4,000 years after the initial domestication."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B is right: a colon after a complete clause introduces the second ancestor and a comma sets off the appositive; only the misspelled subspecies name parviglumis needs fixing."
+ },
+ {
+  "qid": "english-m2-03",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "\"Reserve\" picks up \"reticent\" and \"reluctance to speak\", so Constraint (holding back) is right; the text denies disapproval, and composure and modesty are not the point."
+ },
+ {
+  "qid": "english-m2-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The table has no header row: the columns \"0.708980 ...\" and \"6.20 ...\" have no labels or units (the title implies 87Sr/86Sr ratio and numerical age, presumably in Ma)."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "A space is missing in \"6.8 million years ago(Ma)\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "A space is missing in \"Stephanie R.Killingsworth\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "Strontium Isotope Ratios and Corresponding Numerical Ages in the Global Seawater Curve\n\n| \\(^{87}\\text{Sr}/^{86}\\text{Sr}\\) ratio | Numerical age (Ma) |\n|---|---|\n| 0.708980 | 6.20 |\n| 0.709000 | 5.86 |\n| 0.709020 | 5.40 |\n| 0.709040 | 4.75 |\n| 0.709060 | 3.00 |\n\nThe late Hemphillian (Hh) North American Land Mammal Age includes the subdivisions Hh3, 6.8 million years ago (Ma) to 6 Ma, and Hh4, 6 Ma to 4.75 Ma. While mammalian fossils have indicated that Florida's Montbrook Fossil Site (MFS) and Palmetto Fauna of the Bone Valley Region (PFBV) date to Hh4, a more precise determination of the sites’ ages has proved challenging. Stephanie R. Killingsworth et al. compared average ratios of strontium-87 to strontium-86 (\\(^{87}\\text{Sr}/^{86}\\text{Sr}\\)) in fossil shark teeth from MFS and PFBV — 0.709000 and 0.709028, respectively — to \\(^{87}\\text{Sr}/^{86}\\text{Sr}\\) ratios in the global strontium seawater curve, a record that shows how \\(^{87}\\text{Sr}/^{86}\\text{Sr}\\) ratios in seawater correspond to numerical ages and that is used to date fossils and, by extension, fossil sites. The researchers concluded that ______"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "MFS (0.709000) is 5.86 Ma and PFBV (0.709028) lies between 5.40 and 4.75 Ma, so both are in Hh4 and PFBV is younger, which is D; two repeated issues were merged and the missing column headings can be supplied from the title and passage."
+ },
+ {
+  "qid": "english-m2-11",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The passage is cut off after \"(e. g., the measured value for CI 3 in the graph,\", so the researchers' conclusion is missing."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice D is empty."
+   },
+   {
+    "kind": "missing_choice",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "Choice C is cut off after \"Under the assumption that density is more salient than\"."
+   },
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The top of the graph is cropped at 0.8: any title and the top of the CI 2 \"model: emphasis density\" bar are cut off."
+   },
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "figure",
+    "detail": "The legend swatches for \"measured\" and \"model: emphasis preferences\" are both solid black, so the two series can be told apart only by bar order."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Spaces are missing in choice A: \"thandensity\", \"beapproximately\", \"themeasured\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice A says the model \"overestimated the proportion for US 2 and overestimated that for CI 2\"; the first is probably meant to be \"underestimated\" (the US 2 density bar is below the measured bar)."
+   },
+   {
+    "kind": "typo",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The spacing is wrong in \"country(e. g.,\"."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The choice text in the image repeats the choice letter (\"A ...\", \"B ...\"); the extra letters are left out."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The passage is cut off before the researchers' conclusion, choice C is incomplete and choice D is empty, so the question cannot be used although B agrees with the graph; repeated issues were merged."
+ },
+ {
+  "qid": "english-m2-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice D is printed \"1,648\", a comma inside the year; \"1648\" with no punctuation is probably meant."
+   }
+  ],
+  "proposed_fix": {
+   "choices.D": "1648"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B is right: the colon joins two independent clauses, the second explaining the contrast, while A and C join them wrongly and D is wrong with or without the stray comma in the year."
+ },
+ {
+  "qid": "math-m1-03",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The function parentheses are lost, printed as “f4 = 17 and f8 = 1” for f(4) = 17 and f(8) = 1; transcribed with parentheses."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "All four choices are printed “fx =” instead of “f(x) =”; transcribed with parentheses."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, for example “fx = - 4x + 33”; transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The slope is (1 - 17)/(8 - 4) = -4 and the intercept is 33, so D is right; the lost function parentheses are restored correctly."
+ },
+ {
+  "qid": "math-m1-06",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The first equation is printed “y = 9x - 3”, which gives no choice as a solution; transcribed as y = 9(x − 3), the reading for which exactly one listed pair works."
+   },
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The second equation is printed “y = x - 3²” with its parentheses lost; transcribed as y = (x − 3)²."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The ordered pair is printed “x, y” without parentheses; transcribed as (x, y)."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "The choices are printed without parentheses, for example “12, 81” for (12, 81); transcribed with parentheses."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, for example “6, - 9”; transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "With the lost parentheses restored, 9(x - 3) = (x - 3)^2 gives (3, 0) and (12, 81), so C is right, and no choice works for the equations as printed."
+ },
+ {
+  "qid": "math-m1-08",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The three points are printed “-30, 10, and 70” with their parentheses and commas lost; transcribed as (−3, 0), (1, 0), and (7, 0), the zeros the factor question needs."
+   },
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The equation is printed “y = fx”; transcribed as y = f(x), as written at the end of the same question."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, for example “x - 1”; transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The points are (-3, 0), (1, 0) and (7, 0) with punctuation lost, so x - 1 is a factor and C is right."
+ },
+ {
+  "qid": "math-m1-10",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The function is printed “Ct =” instead of “C(t) =”; transcribed with parentheses."
+   },
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The parentheses around the base 52/51 are lost, so the exponent “t - 12” appears attached to 52 only; transcribed as (52/51)^(t − 12)."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, for example “t - 12”; transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "C(t) = 228 makes the power of 52/51 equal 1, so t - 12 = 0 and t = 12; the restored parentheses are right."
+ },
+ {
+  "qid": "math-m1-14",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The function parentheses are lost, printed as “y = fx + 2” and “fx = abˣ + c”; transcribed as y = f(x) + 2 (the reading that fits the graph’s asymptote y = 2 and c ≤ 0) and f(x) = abˣ + c."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "All four choices are printed “fx = - 62ˣ …”, which looks like base 62; transcribed as f(x) = −6(2)ˣ …, matching the form abˣ + c and the graph."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, for example “fx = - 62ˣ - 2”; transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The graph has asymptote y = 2 and passes through (0, -4) and (1, -10), so f(x) + 2 = -6(2)^x + 2 and A is right; reading the print as f(x + 2) would need c = 2, which breaks c <= 0."
+ },
+ {
+  "qid": "math-m1-18",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The function is printed “fx = 64ˣ”, for which no choice is correct at x = 3; transcribed as f(x) = 6(4)ˣ, the reading that gives a listed choice."
+   },
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "“the value of fx” is printed without parentheses; transcribed as f(x)."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The printed \"64ˣ\" is 6(4)^x with parentheses lost, and 6(4)^3 = 384, so D is right."
+ },
+ {
+  "qid": "math-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The equation is printed “y = fx”; transcribed as y = f(x)."
+   },
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "All four choices are printed “fx =” instead of “f(x) =”; transcribed with parentheses."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, for example “fx = - 2x - 4”; transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The line passes through (0, 4) and (2, 0), so f(x) = -2x + 4 and A is right; only the function parentheses were lost in print."
+ },
+ {
+  "qid": "math-m1-22",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "The equation is printed “4x - 9 - 4 = 7x - 9 + 4” with its parentheses lost, for which no choice is correct; transcribed as 4(x − 9) − 4 = 7(x − 9) + 4, the reading that gives a listed choice."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Minus signs are printed as hyphens, for example “x - 9”; transcribed as minus signs."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "With the parentheses restored, 4u - 4 = 7u + 4 for u = x - 9 gives u = -8/3, so A is right; the equation as printed gives -35/3, which is not a choice."
+ },
+ {
+  "qid": "math-m2-07",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "Repaired: the ordered pairs in the choices lost their parentheses and commas (\"02\", \"03\", \"-32\", \"3-2\"); written (0, 2), (0, 3), (-3, 2), (3, -2)."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Repaired: the parentheses are lost in \"the solution x, y to this system\"; written \"(x, y)\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The line y = 2 touches the parabola only at its vertex (-3, 2), so C is right; the restored ordered pairs are correct."
+ },
+ {
+  "qid": "math-m2-08",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "The equation is printed \"5x = 35\", which has only one solution, but the question asks for \"the positive solution\"; absolute-value bars were probably lost (\"|5x| = 35\"). Transcribed as printed."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The answer is 7 for the equation as printed and also if absolute-value bars were lost (|5x| = 35 or 5|x| = 35), so the key stands and a teacher may restore the bars."
+ },
+ {
+  "qid": "math-m2-11",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "Repaired: the function parentheses are lost (\"fx = x^2 + 79\", \"the value of fx\"); written \"f(x)\"."
+   },
+   {
+    "kind": "off_format",
+    "severity": "cosmetic",
+    "source": "question",
+    "detail": "Repaired: minus signs are printed as hyphens, as in choices \"-179\" and \"-21\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "f(10) = 100 + 79 = 179, so D is right; only the function parentheses were lost in print."
+ },
+ {
+  "qid": "math-m2-16",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "Repaired: the grouping parentheses are lost in choices A, B and C (\"2x^2 9x + 9\", \"18xx + 1\", \"92x^2 + x + 1\"); written 2x^2(9x + 9), 18x(x + 1), 9(2x^2 + x + 1)."
+   },
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice D is printed \"36x^2 + x + 1\"; parentheses were probably lost as in the other choices (\"36(x^2 + x + 1)\"), but this is not certain, so it is transcribed as printed."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Factoring out 9 gives 9(2x^2 + x + 1), so C is right; choice D is wrong whether or not it lost parentheses."
+ },
+ {
+  "qid": "math-m2-19",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "choice_formatting",
+    "severity": "content",
+    "source": "question",
+    "detail": "Repaired: the parentheses are lost around x and around the base in every choice (for example C reads \"fx = 5302^(x/25)\" and D \"fx = 5303^(x/25)\"); written f(x) = 530(2)^(x/25) and so on."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Starting at 530 and doubling every 25 minutes gives 530(2)^(x/25), so C is right; the restored parentheses are correct."
+ },
+ {
+  "qid": "math-m2-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "Repaired: parentheses are lost in \"px = x^3 + 4x^2 + 9x + 12\", \"y = px\" and \"the graph is 0, y\"; written \"p(x)\" and \"(0, y)\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "p(0) = 12, so the key 12 is right; only parentheses were lost in print."
+ },
+ {
+  "qid": "math-m2-21",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "off_format",
+    "severity": "content",
+    "source": "question",
+    "detail": "Repaired: the function parentheses are lost (\"hx\") in the table header, the question and all four choices; written \"h(x)\"."
+   }
+  ],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "2^x + 14 gives 15, 16 and 18 at x = 0, 1 and 2, so A is right; only the function parentheses were lost in print."
+ }
+]
