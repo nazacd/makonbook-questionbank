@@ -105,7 +105,7 @@ def prep(T,only=None,to=None):
   if only and q not in only:continue
   figs=[];imgs={};mp={}
   for i,f in enumerate(x.get('figures',[])):
-   png=r.render_svg(f['svg']);k=r.upload_key(png);p=base/'figures'/Path(k).name;p.write_bytes(png)
+   png=r.render_svg(f['svg']);k=r.upload_key(png);p=base/'figures'/Path(k).name;p.parent.mkdir(exist_ok=True);p.write_bytes(png)
    sv=base/'evidence'/T/'svg'/f'{q}-{f["name"]}.svg';sv.parent.mkdir(parents=True,exist_ok=True);sv.write_text(f['svg'])
    figs.append(dict(key=k,kind=f['kind'],alt=f['alt']));imgs[f'fig{i}']=dict(key=k,path=str(p),orig=str(p));mp[f['name']]=k
   def sub(t):
@@ -213,5 +213,5 @@ def sheet(T):
   if x.get('figures'):print(x['qid'],x['key'],'|',(x['passage'] or '')[-500:],x['stem'][:600],x['choices'] if x['choices'] else '','\n')
 if __name__=='__main__':
  op,*a=sys.argv[1:]
- r1={'blueprint':blueprint,'lint':lint,'prep':prep,'fixes':fixes,'merge-recheck':mergerecheck,'finalize':finalize,'sheet':sheet}[op](*a)
+ r1={'blueprint':blueprint,'lint':lint,'prep':prep,'fixes':fixes,'merge-recheck':mergerecheck,'finalize':finalize,'sheet':sheet,'finish':lambda T:r.cmd_finish(__import__('argparse').Namespace(test=T)),'adj':lambda T:r.cmd_stage(__import__('argparse').Namespace(test=T,step='adjudicate'))}[op](*a)
  if op=='lint' and r1:sys.exit(1)
