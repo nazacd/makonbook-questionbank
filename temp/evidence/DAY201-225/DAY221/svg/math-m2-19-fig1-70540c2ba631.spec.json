@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  72,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "6*x+16",
+   "domain": [
+    0,
+    9
+   ]
+  },
+  {
+   "expr": "2*x+40",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Time (weeks)",
+ "ylabel": "Number of stickers"
+}

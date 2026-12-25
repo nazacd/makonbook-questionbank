@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Figs with Seeds (Hypothetical Study)",
+ "categories": [
+  "Warm",
+  "Cool"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Average figs per branch",
+ "xlabel": "Greenhouse temperature",
+ "series": [
+  {
+   "name": "Wasps released",
+   "values": [
+    40,
+    20
+   ]
+  },
+  {
+   "name": "No wasps",
+   "values": [
+    0,
+    0
+   ]
+  }
+ ]
+}

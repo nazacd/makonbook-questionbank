@@ -1,0 +1,62 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  4
+ ],
+ "y": [
+  0,
+  80,
+  8
+ ],
+ "xnum": 8,
+ "ynum": 16,
+ "xlabel": "Length (meters)",
+ "ylabel": "Cost (dollars)",
+ "curves": [
+  {
+   "expr": "2*x",
+   "domain": [
+    0,
+    40
+   ]
+  },
+  {
+   "expr": "x+24",
+   "domain": [
+    0,
+    40
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    24,
+    48
+   ],
+   "label": "",
+   "offset": [
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    34,
+    76
+   ],
+   "text": "Supplier A"
+  },
+  {
+   "at": [
+    36,
+    54
+   ],
+   "text": "Supplier B"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  48,
+  6
+ ],
+ "y": [
+  0,
+  30,
+  3
+ ],
+ "xnum": 6,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "(168-4*x)/7",
+   "domain": [
+    0,
+    42
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    24
+   ]
+  },
+  {
+   "at": [
+    42,
+    0
+   ]
+  }
+ ],
+ "xlabel": "Small crates, x",
+ "ylabel": "Large crates, y"
+}

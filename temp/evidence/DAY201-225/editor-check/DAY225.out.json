@@ -1,0 +1,32 @@
+[
+ {
+  "qid": "english-m1-01",
+  "kind": "fact",
+  "detail": "'longer than a park bench' is exaggerated. Lobster traps are commonly about 3 to 4 feet long, with large offshore ones only somewhat longer, while park benches usually run about 4 to 6 feet or more.",
+  "fix": "Change 'longer than a park bench' to 'four feet long or more'."
+ },
+ {
+  "qid": "english-m1-10",
+  "kind": "finish",
+  "detail": "The passage opens 'The following text is from an original short story', but what follows is a description of the situation and a student's claim, not story text. A student would look for an excerpt that is not there.",
+  "fix": "Replace the opening with 'In an original short story, judges are about to walk through Mr. Adeyemi’s garden for a village contest.'"
+ },
+ {
+  "qid": "english-m1-11",
+  "kind": "finish",
+  "detail": "The passage opens 'The following text is from an original short story', but no story text follows, only a summary and a reader's claim.",
+  "fix": "Replace the opening with 'In an original short story, Rosa and Benedek are rival cooks who have each spent a week preparing for a supper contest.'"
+ },
+ {
+  "qid": "english-m1-17",
+  "kind": "ambiguous",
+  "detail": "Choice A can be defended: 'its' can refer to the singular 'soil' (or 'part of the soil'), and 'water drained quickly through its tunnels' is grammatical and sensible.",
+  "fix": "Remove the singular antecedent: change 'earthworms had dug burrows through part of the soil, and water' to 'earthworms had been digging, and water'."
+ },
+ {
+  "qid": "english-m2-17",
+  "kind": "ambiguous",
+  "detail": "Choice D is correctly punctuated: 'patience, but someone must skim...' joins two independent clauses with a comma and a coordinating conjunction. It is only weaker in logic, so it is acceptable under the conventions the question tests.",
+  "fix": "Change choice D to 'patience, and,'."
+ }
+]

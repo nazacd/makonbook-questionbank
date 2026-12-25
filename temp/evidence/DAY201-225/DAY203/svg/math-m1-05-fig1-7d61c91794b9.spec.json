@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  15,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "54-54/49*(x-7)**2",
+   "domain": [
+    0,
+    14
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    7,
+    54
+   ],
+   "label": "(7, 54)",
+   "offset": [
+    0,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Number of students"
+}

@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Correct Forecasts by Saying and Site",
+ "categories": [
+  "Red sky at night",
+  "Ring around moon"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Correct forecasts (%)",
+ "series": [
+  {
+   "name": "Coast",
+   "values": [
+    72,
+    48
+   ]
+  },
+  {
+   "name": "Inland",
+   "values": [
+    55,
+    66
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  14,
+  1
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     9
+    ],
+    [
+     12,
+     0
+    ]
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     12,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    9
+   ],
+   "label": "(0, 9)",
+   "offset": [
+    25,
+    -10
+   ]
+  },
+  {
+   "at": [
+    12,
+    0
+   ],
+   "label": "(12, 0)",
+   "offset": [
+    5,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Lettuce seed packets",
+ "ylabel": "Bean seed packets"
+}

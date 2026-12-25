@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "5*x+6",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Number of jars",
+ "ylabel": "Total cost (dollars)"
+}

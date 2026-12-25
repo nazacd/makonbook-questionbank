@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Eggs Collected per Day in a Hypothetical Flock",
+ "categories": [
+  "Mar",
+  "May",
+  "Jul",
+  "Sep",
+  "Nov"
+ ],
+ "y": [
+  0,
+  30,
+  5
+ ],
+ "ylabel": "Eggs per day",
+ "xlabel": "Month",
+ "series": [
+  {
+   "name": "Lit coop",
+   "values": [
+    20,
+    24,
+    23,
+    21,
+    18
+   ]
+  },
+  {
+   "name": "Unlit coop",
+   "values": [
+    18,
+    24,
+    22,
+    16,
+    8
+   ]
+  }
+ ]
+}

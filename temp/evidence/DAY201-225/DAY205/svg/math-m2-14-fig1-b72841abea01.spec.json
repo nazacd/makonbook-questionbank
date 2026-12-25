@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  48,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "6*x+8",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "xlabel": "Hours after 8 a.m.",
+ "ylabel": "Cans sold"
+}

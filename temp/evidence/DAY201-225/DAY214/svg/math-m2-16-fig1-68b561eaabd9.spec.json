@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  18,
+  2
+ ],
+ "y": [
+  0,
+  72,
+  8
+ ],
+ "xnum": 2,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "-(x-8)**2+64",
+   "domain": [
+    0,
+    16
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    8,
+    64
+   ],
+   "label": "(8, 64)",
+   "offset": [
+    12,
+    -6
+   ]
+  }
+ ],
+ "xlabel": "Distance (inches)",
+ "ylabel": "Height (inches)"
+}

@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Insects Caught per Plant in Four Weeks",
+ "categories": [
+  "Venus flytrap",
+  "Sundew",
+  "Pitcher plant"
+ ],
+ "y": [
+  0,
+  14,
+  2
+ ],
+ "ylabel": "Average number of insects",
+ "series": [
+  {
+   "name": "Greenhouse",
+   "values": [
+    3,
+    9,
+    7
+   ]
+  },
+  {
+   "name": "Windowsill",
+   "values": [
+    2,
+    4,
+    12
+   ]
+  }
+ ]
+}

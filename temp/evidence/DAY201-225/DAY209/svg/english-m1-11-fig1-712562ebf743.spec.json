@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Weeding Hours in a Trial Plot",
+ "categories": [
+  "Week 2",
+  "Week 4",
+  "Week 6",
+  "Week 8"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Hours per week",
+ "xlabel": "Week of season",
+ "series": [
+  {
+   "name": "Variety R",
+   "values": [
+    9,
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "name": "Variety S",
+   "values": [
+    9,
+    6,
+    4,
+    2
+   ]
+  }
+ ]
+}

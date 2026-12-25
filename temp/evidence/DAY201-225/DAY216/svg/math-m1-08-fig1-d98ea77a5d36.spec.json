@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "xlabel": "Time (hours)",
+ "ylabel": "Fuel remaining (liters)",
+ "curves": [
+  {
+   "expr": "55-5*x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "43-3*x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ]
+}

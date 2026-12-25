@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  90,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "86-4*x",
+   "domain": [
+    0,
+    12
+   ]
+  },
+  {
+   "expr": "6+6*x",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Water (liters)"
+}

@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  24,
+  2
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "xnum": 4,
+ "ynum": 10,
+ "xlabel": "Concentrate A (tablespoons)",
+ "ylabel": "Concentrate B (tablespoons)",
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     55
+    ],
+    [
+     22,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    55
+   ],
+   "label": "(0, 55)",
+   "offset": [
+    30,
+    -6
+   ]
+  },
+  {
+   "at": [
+    22,
+    0
+   ],
+   "label": "(22, 0)",
+   "offset": [
+    24,
+    -16
+   ]
+  }
+ ]
+}

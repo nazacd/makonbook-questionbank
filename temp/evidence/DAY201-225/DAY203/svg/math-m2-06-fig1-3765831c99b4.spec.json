@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  28,
+  1
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "xnum": 4,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "11-x",
+   "domain": [
+    0,
+    11
+   ]
+  },
+  {
+   "expr": "9-x/3",
+   "domain": [
+    0,
+    27
+   ]
+  }
+ ],
+ "xlabel": "Small batches",
+ "ylabel": "Large batches"
+}

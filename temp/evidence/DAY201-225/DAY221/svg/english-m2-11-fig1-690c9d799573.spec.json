@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Eggs Collected per Week",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  0,
+  35,
+  5
+ ],
+ "ylabel": "Eggs",
+ "xlabel": "Week",
+ "series": [
+  {
+   "name": "Young flock",
+   "values": [
+    30,
+    24,
+    18,
+    14,
+    12
+   ]
+  },
+  {
+   "name": "Old flock",
+   "values": [
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  }
+ ]
+}

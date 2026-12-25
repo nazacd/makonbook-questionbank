@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Meals Served per Week",
+ "categories": [
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "y": [
+  0,
+  500,
+  100
+ ],
+ "ylabel": "Meals",
+ "xlabel": "Year",
+ "series": [
+  {
+   "name": "Harbor",
+   "values": [
+    300,
+    320,
+    340
+   ]
+  },
+  {
+   "name": "Elm Street",
+   "values": [
+    180,
+    260,
+    420
+   ]
+  }
+ ]
+}

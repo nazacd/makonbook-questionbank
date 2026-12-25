@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  30,
+  3
+ ],
+ "xnum": 4,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "1.5*x",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "xlabel": "Servings",
+ "ylabel": "Broth (cups)"
+}

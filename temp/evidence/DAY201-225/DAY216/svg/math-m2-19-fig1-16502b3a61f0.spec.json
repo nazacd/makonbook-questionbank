@@ -1,0 +1,64 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  180,
+  20
+ ],
+ "xnum": 2,
+ "ynum": 20,
+ "xlabel": "Number of days",
+ "ylabel": "Total rent (dollars)",
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     56
+    ],
+    [
+     10,
+     156
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    56
+   ],
+   "label": "(0, 56)",
+   "offset": [
+    30,
+    10
+   ]
+  },
+  {
+   "at": [
+    10,
+    156
+   ],
+   "label": "(10, 156)",
+   "offset": [
+    -30,
+    -14
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    5,
+    126
+   ],
+   "text": "Plan A"
+  }
+ ]
+}

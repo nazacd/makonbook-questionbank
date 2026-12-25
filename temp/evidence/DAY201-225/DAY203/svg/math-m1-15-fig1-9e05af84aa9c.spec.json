@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  35,
+  5
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "xnum": 5,
+ "ynum": 10,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     60
+    ],
+    [
+     30,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    60
+   ],
+   "label": "(0, 60)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    30,
+    0
+   ],
+   "label": "(30, 0)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Large sacks",
+ "ylabel": "Small sacks"
+}

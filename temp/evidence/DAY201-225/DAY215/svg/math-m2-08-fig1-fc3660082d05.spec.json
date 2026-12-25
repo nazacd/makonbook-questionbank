@@ -1,0 +1,52 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  4
+ ],
+ "y": [
+  0,
+  28,
+  4
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "24-2*x/3",
+   "domain": [
+    0,
+    36
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    24
+   ]
+  },
+  {
+   "at": [
+    12,
+    16
+   ]
+  },
+  {
+   "at": [
+    24,
+    8
+   ]
+  },
+  {
+   "at": [
+    36,
+    0
+   ]
+  }
+ ],
+ "xlabel": "x (pounds of light roast)",
+ "ylabel": "y (pounds of dark roast)"
+}

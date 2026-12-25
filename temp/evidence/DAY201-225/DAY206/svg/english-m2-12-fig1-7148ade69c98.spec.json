@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Average fleece weight by shearing year",
+ "categories": [
+  "Year 1",
+  "Year 2",
+  "Year 3",
+  "Year 4"
+ ],
+ "y": [
+  0,
+  6,
+  1
+ ],
+ "ylabel": "Fleece weight (kg)",
+ "xlabel": "Shearing year",
+ "series": [
+  {
+   "name": "With minerals",
+   "values": [
+    3,
+    3.5,
+    4.5,
+    5
+   ]
+  },
+  {
+   "name": "Without minerals",
+   "values": [
+    3,
+    3,
+    3,
+    3.5
+   ]
+  }
+ ]
+}

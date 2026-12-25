@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Hours before visible mold",
+ "categories": [
+  "Apples",
+  "Pears",
+  "Grapes",
+  "Figs"
+ ],
+ "y": [
+  0,
+  240,
+  40
+ ],
+ "ylabel": "Hours",
+ "xlabel": "Fruit",
+ "series": [
+  {
+   "name": "Warm room",
+   "values": [
+    140,
+    100,
+    60,
+    40
+   ]
+  },
+  {
+   "name": "Cool room",
+   "values": [
+    220,
+    180,
+    110,
+    80
+   ]
+  }
+ ]
+}

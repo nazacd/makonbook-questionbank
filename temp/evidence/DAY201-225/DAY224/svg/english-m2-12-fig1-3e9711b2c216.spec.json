@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Food Discarded per Week by Home Cooks",
+ "categories": [
+  "Used chapter",
+  "Did not use it"
+ ],
+ "y": [
+  0,
+  35,
+  5
+ ],
+ "ylabel": "Ounces",
+ "xlabel": "Group",
+ "series": [
+  {
+   "name": "Before",
+   "values": [
+    30,
+    29
+   ]
+  },
+  {
+   "name": "After one month",
+   "values": [
+    16,
+    27
+   ]
+  }
+ ]
+}

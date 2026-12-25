@@ -1,0 +1,15 @@
+$ python3 tools/review.py check DAY215
+98 questions: green 98, yellow 0, red 0 | key_correct 98
+check: ok (DAY215/questions.jsonl)
+exit 0
+
+makonbook-api 20577cedbb0cac4285403b5ae3a03424e79a0288, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY215/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
+=== RUN   TestPartnerOffline
+    partner_offline_test.go:24: DAY215 98 items, 0 yellow
+--- PASS: TestPartnerOffline (0.01s)
+PASS
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.034s
+exit 0
+
+structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 8, missing or mismatched assets [] -> ok

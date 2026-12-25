@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Eels counted per evening",
+ "categories": [
+  "April",
+  "May",
+  "June",
+  "July"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of eels",
+ "xlabel": "Month",
+ "series": [
+  {
+   "name": "Eels",
+   "values": [
+    10,
+    25,
+    45,
+    20
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "xlabel": "Time (weeks)",
+ "ylabel": "Total cost (dollars)",
+ "curves": [
+  {
+   "expr": "5*x+10",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "3*x+20",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ]
+}

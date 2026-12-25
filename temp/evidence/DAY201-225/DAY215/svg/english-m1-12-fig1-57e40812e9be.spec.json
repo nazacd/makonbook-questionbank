@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Harvest songs collected, by period",
+ "categories": [
+  "1900s",
+  "1940s",
+  "1980s"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of songs",
+ "xlabel": "Period",
+ "series": [
+  {
+   "name": "Work songs",
+   "values": [
+    40,
+    25,
+    10
+   ]
+  },
+  {
+   "name": "Feast songs",
+   "values": [
+    15,
+    20,
+    30
+   ]
+  }
+ ]
+}

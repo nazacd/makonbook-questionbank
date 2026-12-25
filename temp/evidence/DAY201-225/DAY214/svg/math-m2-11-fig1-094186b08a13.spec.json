@@ -1,0 +1,36 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  2
+ ],
+ "y": [
+  0,
+  18,
+  3
+ ],
+ "xnum": 2,
+ "ynum": 3,
+ "curves": [
+  {
+   "expr": "1.5*x"
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    6
+   ]
+  },
+  {
+   "at": [
+    8,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Vinegar (tablespoons)",
+ "ylabel": "Oil (tablespoons)"
+}

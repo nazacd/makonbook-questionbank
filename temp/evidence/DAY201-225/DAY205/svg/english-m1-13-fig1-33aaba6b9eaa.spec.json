@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Barn owl chicks fledged per nest",
+ "categories": [
+  "Farm 1",
+  "Farm 2",
+  "Farm 3",
+  "Farm 4"
+ ],
+ "y": [
+  0,
+  6,
+  1
+ ],
+ "ylabel": "Chicks per nest",
+ "xlabel": "Farm",
+ "series": [
+  {
+   "name": "Year 1",
+   "values": [
+    4,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Year 2",
+   "values": [
+    4,
+    2,
+    3,
+    5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Water depth",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  0,
+  36,
+  6
+ ],
+ "ylabel": "Depth (cm)",
+ "xlabel": "Week",
+ "series": [
+  {
+   "name": "Clay-lined",
+   "values": [
+    30,
+    29,
+    27,
+    26,
+    24
+   ]
+  },
+  {
+   "name": "Unlined",
+   "values": [
+    30,
+    23,
+    17,
+    11,
+    6
+   ]
+  }
+ ]
+}

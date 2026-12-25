@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  18,
+  1
+ ],
+ "y": [
+  0,
+  24,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "16-x",
+   "domain": [
+    0,
+    16
+   ]
+  },
+  {
+   "expr": "22-2*x",
+   "domain": [
+    0,
+    11
+   ]
+  }
+ ],
+ "xlabel": "Sandwiches",
+ "ylabel": "Drinks"
+}

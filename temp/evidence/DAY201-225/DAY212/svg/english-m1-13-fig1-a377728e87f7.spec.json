@@ -1,0 +1,43 @@
+{
+ "type": "line",
+ "title": "Hay in the Loft",
+ "categories": [
+  "Oct",
+  "Nov",
+  "Dec",
+  "Jan",
+  "Feb",
+  "Mar"
+ ],
+ "y": [
+  0,
+  350,
+  50
+ ],
+ "ylabel": "Bales",
+ "xlabel": "Start of month",
+ "series": [
+  {
+   "name": "Northern",
+   "values": [
+    300,
+    295,
+    285,
+    220,
+    150,
+    80
+   ]
+  },
+  {
+   "name": "Southern",
+   "values": [
+    300,
+    250,
+    200,
+    150,
+    100,
+    50
+   ]
+  }
+ ]
+}

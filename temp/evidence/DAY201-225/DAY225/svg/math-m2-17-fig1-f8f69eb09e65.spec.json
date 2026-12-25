@@ -1,0 +1,61 @@
+{
+ "type": "geometry",
+ "points": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   0,
+   9
+  ],
+  "C": [
+   6,
+   0
+  ]
+ },
+ "segments": [
+  [
+   "A",
+   "B",
+   {
+    "label": "pole",
+    "side": 1
+   }
+  ],
+  [
+   "A",
+   "C",
+   {
+    "label": "21 ft",
+    "side": -1
+   }
+  ],
+  [
+   "B",
+   "C",
+   {
+    "label": "wire",
+    "side": 1
+   }
+  ]
+ ],
+ "right": [
+  [
+   "A",
+   "B",
+   "C"
+  ]
+ ],
+ "angles": [
+  {
+   "at": "C",
+   "from": "B",
+   "to": "A",
+   "label": "57°",
+   "r": 24,
+   "gap": 20
+  }
+ ],
+ "note": true
+}

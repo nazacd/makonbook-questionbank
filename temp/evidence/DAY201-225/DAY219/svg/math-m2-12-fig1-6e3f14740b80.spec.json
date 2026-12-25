@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  70,
+  10
+ ],
+ "y": [
+  0,
+  450,
+  50
+ ],
+ "xnum": 10,
+ "ynum": 100,
+ "curves": [
+  {
+   "expr": "6*x+40",
+   "domain": [
+    10,
+    60
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    10,
+    100
+   ],
+   "label": "(10, 100)",
+   "offset": [
+    10,
+    16
+   ]
+  },
+  {
+   "at": [
+    60,
+    400
+   ],
+   "label": "(60, 400)",
+   "offset": [
+    -10,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Number of guests",
+ "ylabel": "Cost (dollars)"
+}

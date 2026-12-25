@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  14,
+  1
+ ],
+ "y": [
+  0,
+  56,
+  4
+ ],
+ "xnum": 2,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "2*x+16",
+   "domain": [
+    0,
+    14
+   ]
+  },
+  {
+   "expr": "4*x",
+   "domain": [
+    0,
+    14
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    2,
+    26
+   ],
+   "text": "Shop A"
+  },
+  {
+   "at": [
+    3,
+    6
+   ],
+   "text": "Shop B"
+  }
+ ],
+ "xlabel": "Number of spice jars",
+ "ylabel": "Total cost (dollars)"
+}

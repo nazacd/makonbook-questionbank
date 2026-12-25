@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Nest Repair Visits",
+ "categories": [
+  "Morning",
+  "Midday",
+  "Afternoon"
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "ylabel": "Visits observed",
+ "xlabel": "Time of day",
+ "series": [
+  {
+   "name": "Damaged",
+   "values": [
+    18,
+    9,
+    6
+   ]
+  },
+  {
+   "name": "Undamaged",
+   "values": [
+    4,
+    3,
+    3
+   ]
+  }
+ ]
+}

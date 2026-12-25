@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "xlabel": "Dark roast (ounces)",
+ "ylabel": "Taste score",
+ "curves": [
+  {
+   "expr": "96-4*(x-3)**2",
+   "domain": [
+    0,
+    7
+   ]
+  }
+ ]
+}

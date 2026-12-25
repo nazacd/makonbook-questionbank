@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Tasters rating soup too salty (%)",
+ "categories": [
+  "Group 1",
+  "Group 2",
+  "Group 3"
+ ],
+ "y": [
+  0,
+  80,
+  20
+ ],
+ "ylabel": "Percent",
+ "xlabel": "Group",
+ "series": [
+  {
+   "name": "Told “reduced salt”",
+   "values": [
+    20,
+    25,
+    55
+   ]
+  },
+  {
+   "name": "Told nothing",
+   "values": [
+    45,
+    50,
+    55
+   ]
+  }
+ ]
+}

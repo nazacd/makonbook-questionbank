@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  16,
+  2
+ ],
+ "y": [
+  0,
+  22,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "18-0.5*(x-8)**2",
+   "domain": [
+    2,
+    14
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    8,
+    18
+   ],
+   "label": "(8, 18)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Speed (km/h)",
+ "ylabel": "Area per tank (hectares)"
+}

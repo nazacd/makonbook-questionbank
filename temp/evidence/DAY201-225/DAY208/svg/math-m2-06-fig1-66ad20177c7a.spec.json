@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  24,
+  2
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "xnum": 4,
+ "ynum": 2,
+ "xlabel": "Small batches",
+ "ylabel": "Large batches",
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     8
+    ],
+    [
+     20,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    8
+   ],
+   "label": "(0, 8)",
+   "offset": [
+    32,
+    -8
+   ]
+  },
+  {
+   "at": [
+    20,
+    0
+   ],
+   "label": "(20, 0)",
+   "offset": [
+    10,
+    -16
+   ]
+  }
+ ]
+}

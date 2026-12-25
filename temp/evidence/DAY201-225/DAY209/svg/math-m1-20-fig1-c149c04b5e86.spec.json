@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  2
+ ],
+ "y": [
+  0,
+  800,
+  100
+ ],
+ "xnum": 10,
+ "ynum": 200,
+ "curves": [
+  {
+   "expr": "x*(76-2*x)",
+   "domain": [
+    0,
+    38
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    19,
+    722
+   ],
+   "label": "(19, 722)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Width x (meters)",
+ "ylabel": "Area (square meters)"
+}

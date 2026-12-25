@@ -1,0 +1,138 @@
+[
+ {
+  "qid": "english-m1-14",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1) The text says wolves disappeared, so guarding became less dangerous; D says it became “a more dangerous task,” which contradicts the text. 2) Breeders kept pups that “best suited each generation’s needs,” and the new need is moving flocks along roads with traffic, so recent dogs were selected more for controlling movement than for facing predators, which is C. 3) A contradicts the statement that breeders kept selecting dogs, and B contradicts the implied effect of a century of selection.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is “D” (“are larger and fiercer, since guarding flocks has become a more dangerous task.”), but the only correct choice is C."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "Breeders kept the dogs that best suited current needs. The wolves are gone and the flocks now travel along roads with traffic, so controlling a flock’s movement matters more than facing predators. Today’s dogs were therefore likely chosen more for that skill, which is choice C.\n\nChoice A is wrong: the text says breeders kept selecting the dogs that best suited their needs.\nChoice B is wrong: nothing in the text says a century is too short, and the breeders’ choices suggest that the dogs changed.\nChoice D is wrong: the wolves disappeared, so guarding flocks did not become more dangerous.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "The key D contradicts the text, since the wolves disappeared and guarding did not become more dangerous; only C follows from breeding for changed needs."
+ },
+ {
+  "qid": "english-m1-15",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1) Let the total be about T in every year. 2) Early on, native ladybugs were nearly all of T; in the last year most belonged to the new species, so natives were less than T/2. 3) With T about constant and the counting method unchanged, the native count fell, which is A. 4) B claims a cause (“must be eating”) that the text never mentions, and the same counts could come from competition, disease or migration, so B does not follow. C contradicts the steady total, and D goes beyond the one plot.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is “B” (“the newly arrived species must be eating the native ladybugs directly.”), but the only correct choice is A."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The total stayed about the same, while the native share went from nearly all to less than half. The number of native ladybugs counted must therefore have fallen, which is choice A.\n\nChoice B is wrong: the text gives no evidence about why the native ladybugs declined, so it cannot follow that they were eaten.\nChoice C is wrong: the text says the total number stayed about the same.\nChoice D is wrong: counts from one plot do not show what is true of the whole region.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The key B asserts a cause the text never supports, while A follows directly from a steady total and a native share that dropped from nearly all to less than half."
+ },
+ {
+  "qid": "english-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "With the key “knife.”, the text reads “for each knife. rolled up and tied, it keeps”, so the new sentence starts with a lowercase letter."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "A cook who travels to jobs needs a safe way to carry sharp blades. Many use a knife roll, a long piece of canvas or leather with a separate pocket for each ______ up and tied, it keeps the edges from knocking against one another.",
+   "choices.A": "knife, rolled",
+   "choices.B": "knife rolled",
+   "choices.C": "knife and rolled",
+   "choices.D": "knife. Rolled"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key D is right because only a period separates the two independent clauses, but the bank prints a lowercase “rolled” after the blank, so the new sentence is not capitalized and the word should move into the choices."
+ },
+ {
+  "qid": "english-m1-21",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1) The clause before the blank gives a mistaken count: a “careless reader would count two varieties.” 2) The clause after it gives the true count: “there was only one.” 3) “Likewise” requires the second point to be similar to the first, but one variety contradicts two, so B fails. 4) “In fact” introduces the reality that corrects a mistaken belief, so A fits. C fails because the miscount does not cause there to be one variety, and D fails because the clause is not an example.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is “B” (“likewise,”), but the only correct choice is A."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The careless reader’s count of two is a mistake, and the words after the blank give the truth: there was only one variety. “In fact” introduces a correction like this, so choice A is right.\n\nChoice B is wrong: “likewise” signals a similar point, but one variety contradicts the count of two.\nChoice C is wrong: the reader’s mistake is not the reason there was only one variety.\nChoice D is wrong: the second clause corrects the first and is not an example of it.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The key B (“likewise”) signals similarity between two contradictory counts; only A (“in fact”) introduces the correction."
+ },
+ {
+  "qid": "english-m1-22",
+  "verdict": "key_wrong",
+  "proposed_key": "A",
+  "proof": "1) The first sentence describes moist, loose soil that horses plow “with little strain.” 2) The second describes the same field after weeks without rain: it hardens, the team “tires within an hour” and the plow skips. 3) These conditions and results are opposite, so “similarly” (B) is false and a contrast word is required. 4) “However” (A) is the only contrast word; C signals a result and D a restatement, and neither relation exists.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is “B” (“similarly,”), but the only correct choice is A."
+   }
+  ],
+  "proposed_fix": {
+   "key": "A"
+  },
+  "explanation": "The first sentence describes easy plowing in moist soil. The second describes hard, dry soil that tires the horses quickly. The two situations contrast, so “however” is right, which is choice A.\n\nChoice B is wrong: “similarly” signals likeness, but the two situations are opposite.\nChoice C is wrong: hard soil after a drought is not a result of easy plowing in moist soil.\nChoice D is wrong: the second sentence describes a different situation and does not restate the first.\n\n**Answer:** A",
+  "answer_stated": "A",
+  "reason": "The key B (“similarly”) claims likeness between opposite situations; only A (“however”) marks the contrast."
+ },
+ {
+  "qid": "english-m1-23",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "1) “Instead” requires the new action to replace the one just described. 2) The preceding sentence says the bird makes short flights and “is still fed by its parents for a while,” and the text affirms both. 3) The bird practices “until it can feed itself entirely,” so the practice goes on during the period of parental feeding and does not replace it; D fails. 4) “Meanwhile” (C) states exactly this overlap. A fails because practicing is not an example of being fed, and B fails because practice does not oppose the wobbly first flights.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The bank key is “D” (“Instead,”), but the only correct choice is C."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "The parents still feed the young swallow for a while, and during that same period it practices turning and swooping until it can feed itself. “Meanwhile” shows that the two things happen at the same time, so choice C is right.\n\nChoice A is wrong: practicing turns is not an example of being fed by parents.\nChoice B is wrong: the practice continues the bird’s gradual learning and does not contrast with it.\nChoice D is wrong: “instead” would mean that practice replaces the parents’ feeding, but the two overlap until the bird can feed itself.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "The key D (“Instead”) would make practice replace the parental feeding, but the text shows the two overlapping, so only C (“Meanwhile”) fits."
+ }
+]
