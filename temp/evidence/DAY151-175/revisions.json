@@ -1,0 +1,38 @@
+[
+ {
+  "day": "DAY151",
+  "qid": "math-m2-05",
+  "round": "r0",
+  "action": "edit",
+  "note": "The item turned on recalling the circle area formula, so the area expression is now given and the question asks only for an equivalent expression.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Area and volume; the slot needs Equivalent expressions. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-05",
+   "passage": null,
+   "stem": "As the blades of a wind turbine turn, they sweep out a circular region with a radius of \\(7k\\) meters, where \\(k\\) is a positive constant. Which expression represents the area, in square meters, of this region?",
+   "choices": {
+    "A": "\\(14\\pi k\\)",
+    "B": "\\(49\\pi k^2\\)",
+    "C": "\\(14\\pi k^2\\)",
+    "D": "\\(7\\pi k^2\\)"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The area of a circle is \\(\\pi r^2\\), so the area is \\(\\pi(7k)^2 = 49\\pi k^2\\).",
+   "distractors": {
+    "A": "Gives the circumference of the circle.",
+    "C": "Doubles 7 instead of squaring it.",
+    "D": "Squares only k, not the factor 7."
+   },
+   "skill": "Equivalent expressions",
+   "domain": "Advanced Math",
+   "difficulty": "easy"
+  }
+ }
+]
