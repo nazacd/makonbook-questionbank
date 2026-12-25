@@ -1,0 +1,227 @@
+[
+ {
+  "qid": "math-m1-12",
+  "passage": null,
+  "stem": "![Scatterplot of lake level against days since a storm](fig:fig1)\n\nThe scatterplot shows the water level of a lake, \\(y\\), in centimeters above normal, \\(x\\) days after a storm. Which of the following equations is the most appropriate linear model for the data?",
+  "choices": {
+   "A": "\\(y = -3x + 14\\)",
+   "B": "\\(y = 3x + 14\\)",
+   "C": "\\(y = -3x + 42\\)",
+   "D": "\\(y = 3x + 42\\)"
+  },
+  "answer": "C",
+  "explanation": "The points fall from left to right, so the slope of the model must be negative. This leaves \\(y = -3x + 14\\) and \\(y = -3x + 42\\).\n\nNear \\(x = 1\\), the points are close to 40 centimeters. Following the trend back to \\(x = 0\\) gives a \\(y\\)-intercept a little above 40, not 14.\n\nCheck a later day: at \\(x = 10\\), the model \\(y = -3x + 42\\) gives \\(12\\), which is close to the plotted value.\n\n**Answer:** C",
+  "traps": {
+   "A": "used the x-value where the trend reaches zero as the y-intercept",
+   "B": "used the x-intercept as the y-intercept and ignored the negative slope",
+   "D": "ignored the negative sign of the slope"
+  },
+  "check": "P=[(1,40),(2,35),(3,34),(4,29),(5,28),(6,23),(7,22),(8,17),(9,16),(10,11),(11,10),(12,5)]\nfs={'A':lambda x:-3*x+14,'B':lambda x:3*x+14,'C':lambda x:-3*x+42,'D':lambda x:3*x+42}\nsse={k:sum((y-f(x))**2 for x,y in P) for k,f in fs.items()}\nbest=min(sse.values())\ncorrect=[k for k in fs if sse[k]==best]",
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "scatterplot",
+    "alt": "Scatterplot. The horizontal axis is days since the storm, from 0 to 14. The vertical axis is lake level above normal in centimeters, from 0 to 50. Twelve points are at approximately (1, 40), (2, 35), (3, 34), (4, 29), (5, 28), (6, 23), (7, 22), (8, 17), (9, 16), (10, 11), (11, 10), and (12, 5).",
+    "py": "fig=XY(0,14,0,50,1,5,yevery=2,xtitle='Days since storm',ytitle='Level above normal (cm)').pts([(1,40),(2,35),(3,34),(4,29),(5,28),(6,23),(7,22),(8,17),(9,16),(10,11),(11,10),(12,5)])"
+   }
+  ]
+ },
+ {
+  "qid": "math-m1-13",
+  "passage": null,
+  "stem": "To choose a dancer's starting count, a dance teacher writes each whole number from 1 to 50 on its own card, with one number per card. The teacher then draws one of the 50 cards at random. What is the probability that the number on the card is a multiple of 8, the number of counts in one phrase?",
+  "choices": null,
+  "answer": "3/25",
+  "explanation": "List the multiples of 8 from 1 to 50: 8, 16, 24, 32, 40, 48. There are 6 of them.\n\nEach of the 50 cards is equally likely to be drawn, so the probability is \\(\\frac{6}{50} = \\frac{3}{25}\\), or 0.12.\n\n**Answer:** 3/25",
+  "traps": {
+   "8/50": "used 8 itself as the number of favorable cards",
+   "5/50": "missed one multiple, such as 48"
+  },
+  "check": "value=Fraction(sum(1 for i in range(1,51) if i%8==0),50)",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-14",
+  "passage": null,
+  "stem": "![Two lines from the origin showing flowers visited over time](fig:fig1)\n\nThe graph shows the total number of flowers visited by a bumblebee and by a honeybee during the first 8 minutes of an observation. Each insect visits flowers at a constant rate. How many more flowers per minute does the faster insect visit than the slower insect?",
+  "choices": null,
+  "answer": "8",
+  "explanation": "Each line starts at the origin, so an insect's rate is the \\(y\\)-value of any point on its line divided by the \\(x\\)-value.\n\nThe bumblebee's line passes through \\((3, 60)\\), so its rate is \\(\\frac{60}{3} = 20\\) flowers per minute.\n\nThe honeybee's line passes through \\((5, 60)\\), so its rate is \\(\\frac{60}{5} = 12\\) flowers per minute.\n\nThe difference is \\(20 - 12 = 8\\) flowers per minute.\n\n**Answer:** 8",
+  "traps": {
+   "20": "gave only the bumblebee's rate",
+   "12": "gave only the honeybee's rate",
+   "40": "gave the vertical gap between the lines at 5 minutes"
+  },
+  "check": "value=abs(Fraction(60,3)-Fraction(60,5))",
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph with time in minutes on the horizontal axis, from 0 to 8, and total flowers visited on the vertical axis, from 0 to 160 in steps of 20. Two straight lines start at the origin. The line labeled Bumblebee passes through the marked point (3, 60). The line labeled Honeybee is less steep and passes through the marked point (5, 60).",
+    "py": "fig=XY(0,8,0,160,1,20,yevery=1,xtitle='Time (minutes)',ytitle='Total flowers visited').line(20,0).line(12,0).pt(3,60).pt(5,60).text(4.35,120,'Bumblebee').text(7.1,65,'Honeybee')"
+   }
+  ]
+ },
+ {
+  "qid": "math-m1-15",
+  "passage": null,
+  "stem": "The equation \\(y = 4x + 35\\) gives a market stall's daily cost \\(y\\), in dollars, for selling \\(x\\) jars of honey, where 35 is the fixed daily stall fee, in dollars. The stall fee then increases by $10, and the cost per jar stays the same. In the \\(xy\\)-plane, how does the graph of the new cost equation compare with the graph of the original equation?",
+  "choices": {
+   "A": "It is the original graph translated down 10 units.",
+   "B": "It is the original graph translated right 10 units.",
+   "C": "It is the original graph translated up 10 units.",
+   "D": "It has the same \\(y\\)-intercept as the original graph but is steeper."
+  },
+  "answer": "C",
+  "explanation": "The new stall fee is \\(35 + 10 = 45\\) dollars, and the cost per jar is still 4 dollars, so the new equation is \\(y = 4x + 45\\).\n\nThe slope is unchanged, so the graph is not steeper.\n\nFor every value of \\(x\\), the new \\(y\\)-value is 10 greater than the original one. The whole line therefore moves up 10 units.\n\n**Answer:** C",
+  "traps": {
+   "A": "moved the line the wrong way for an increase",
+   "B": "added the change to x instead of to y",
+   "D": "treated the fee as part of the cost per jar"
+  },
+  "check": "x=symbols('x')\nnew=4*x+35+10\nvals={'A':4*x+35-10,'B':4*(x-10)+35,'C':4*x+35+10}\ncorrect=[k for k,v in vals.items() if simplify(v-new)==0]\nif new.subs(x,0)==35 and new.coeff(x)>4: correct.append('D')",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-16",
+  "passage": null,
+  "stem": "\\[(kx - 9)(2x + 3) = 8x^2 + mx - 27\\]\n\nIn the equation above, \\(k\\) and \\(m\\) are constants. The equation is true for all values of \\(x\\). What is the value of \\(m\\)?",
+  "choices": {
+   "A": "\\(-6\\)",
+   "B": "4",
+   "C": "12",
+   "D": "30"
+  },
+  "answer": "A",
+  "explanation": "Expand the left side: \\((kx - 9)(2x + 3) = 2kx^2 + 3kx - 18x - 27\\).\n\nThe coefficients of \\(x^2\\) must be equal, so \\(2k = 8\\) and \\(k = 4\\).\n\nThe coefficients of \\(x\\) must also be equal, so \\(m = 3k - 18\\).\n\nSubstitute \\(k = 4\\): \\(m = 12 - 18 = -6\\).\n\n**Answer:** A",
+  "traps": {
+   "B": "reported k instead of m",
+   "C": "used only the cross product 3k",
+   "D": "added 18 instead of subtracting it"
+  },
+  "check": "x,k,m=symbols('x k m')\ns=solve(sp.Poly(expand((k*x-9)*(2*x+3)-8*x**2-m*x+27),x).coeffs(),[k,m],dict=True)\nvals={'A':-6,'B':4,'C':12,'D':30}\ncorrect=[c for c,v in vals.items() if len(s)==1 and s[0][m]==v]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-17",
+  "passage": null,
+  "stem": "A teacher has six identical desks, and the top of each desk is an equilateral triangle. When the desks are pushed together with no gaps or overlaps, their tops form a regular hexagon with an area of \\(864\\sqrt{3}\\) square inches. What is the perimeter, in inches, of the hexagon?",
+  "choices": null,
+  "answer": "144",
+  "explanation": "The six desktops are identical, so the area of each one is \\(\\frac{864\\sqrt{3}}{6} = 144\\sqrt{3}\\) square inches.\n\nAn equilateral triangle with side length \\(s\\) has area \\(\\frac{\\sqrt{3}}{4}s^2\\). So \\(\\frac{\\sqrt{3}}{4}s^2 = 144\\sqrt{3}\\), which gives \\(s^2 = 576\\) and \\(s = 24\\).\n\nEach side of the hexagon is one edge of a desktop, so the perimeter is \\(6(24) = 144\\) inches.\n\n**Answer:** 144",
+  "traps": {
+   "432": "counted all 18 desk edges instead of the 6 outer edges",
+   "24": "stopped at the side length",
+   "353": "used the whole area for one triangle"
+  },
+  "check": "s=symbols('s',positive=True)\nvalue=6*solve(Eq(6*sqrt(3)/4*s**2,864*sqrt(3)),s)[0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-18",
+  "passage": null,
+  "stem": "At a hypothetical excavation site, the function \\(D(x) = 42(0.7)^{\\frac{x}{10}}\\) models the density of pottery fragments, in fragments per square meter, at a distance of \\(x\\) meters from an ancient kiln. Which of the following is the best interpretation of 0.7 in this context?",
+  "choices": {
+   "A": "For every 1 meter farther from the kiln, the modeled density is 70% of its previous value.",
+   "B": "For every 10 meters farther from the kiln, the modeled density decreases by 70% of its previous value.",
+   "C": "For every 10 meters farther from the kiln, the modeled density is 70% of its previous value.",
+   "D": "For every 10 meters farther from the kiln, the modeled density decreases by 0.7 fragment per square meter."
+  },
+  "answer": "C",
+  "explanation": "When \\(x\\) increases by 10, the exponent \\(\\frac{x}{10}\\) increases by 1.\n\nThe density is then multiplied by one more factor of 0.7: \\(D(x + 10) = 0.7 \\cdot D(x)\\).\n\nMultiplying by 0.7 leaves 70% of the previous value. This is a decrease of 30%, not 70%, and it is not the subtraction of a fixed amount.\n\n**Answer:** C",
+  "traps": {
+   "A": "ignored the division by 10 in the exponent",
+   "B": "read the factor 0.7 as a 70% decrease",
+   "D": "read the factor as a constant amount subtracted"
+  },
+  "check": "D=lambda x:42*0.7**(x/10)\nX=[0,5,20,37]\nok=lambda f:all(abs(f(x))<1e-9 for x in X)\nT={'A':ok(lambda x:D(x+1)-.7*D(x)),'B':ok(lambda x:D(x+10)-.3*D(x)),'C':ok(lambda x:D(x+10)-.7*D(x)),'D':ok(lambda x:D(x+10)-D(x)+.7)}\ncorrect=[k for k,v in T.items() if v]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-19",
+  "passage": null,
+  "stem": "For a mural, an artist paints two triangular wall panels, \\(ABC\\) and \\(DEF\\). In these triangles, \\(BC = EF\\) and \\(\\angle B \\cong \\angle E\\). Which additional piece of information is NOT sufficient to prove that triangle \\(ABC\\) is congruent to triangle \\(DEF\\)?",
+  "choices": {
+   "A": "\\(AC = DF\\)",
+   "B": "\\(AB = DE\\)",
+   "C": "\\(\\angle A \\cong \\angle D\\)",
+   "D": "\\(\\angle C \\cong \\angle F\\)"
+  },
+  "answer": "A",
+  "explanation": "One pair of sides (\\(BC\\) and \\(EF\\)) and one pair of angles (\\(B\\) and \\(E\\)) are already known to be congruent. Test each added fact.\n\n\\(AB = DE\\): angle \\(B\\) lies between sides \\(AB\\) and \\(BC\\), so the triangles are congruent by SAS.\n\n\\(\\angle A \\cong \\angle D\\): two angles and a side not between them match, so the triangles are congruent by AAS.\n\n\\(\\angle C \\cong \\angle F\\): side \\(BC\\) lies between angles \\(B\\) and \\(C\\), so the triangles are congruent by ASA.\n\n\\(AC = DF\\): side \\(AC\\) is opposite angle \\(B\\), so this is side-side-angle. Two triangles of different shapes can share these measures, so this fact is not sufficient.\n\n**Answer:** A",
+  "traps": {
+   "B": "did not see that angle B is included between AB and BC (SAS)",
+   "C": "did not recognize AAS as a valid criterion",
+   "D": "did not recognize ASA as a valid criterion"
+  },
+  "check": "# B=(0,0), C=(10,0), angle B=30 deg; A at distance c along the ray. Count triangles for each added fact (true c=c0).\nB=radians(30);n={}\ndef tri(c):\n    ax,ay=c*cos(B),c*sin(B);b=hypot(ax-10,ay);C=atan2(ay,10-ax);return dict(AB=c,AC=b,C=C,A=pi-B-C)\ngrid=[i/100 for i in range(1,6000)]\ndef count(key,c0):\n    t=tri(c0)[key];v=[tri(c)[key]-t for c in grid]\n    return sum(1 for i in range(len(v)-1) if v[i]*v[i+1]<0)\nL={'A':'AC','B':'AB','C':'A','D':'C'}\ncorrect=[k for k,q in L.items() if max(count(q,c0) for c0 in(3.005,5.005,12.005,20.005))>1]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-20",
+  "passage": null,
+  "stem": "The function \\(h(t) = \\frac{1}{2}(t - 6)^2 + 4\\) models the height above the water, in feet, of a seabird during a shallow glide, where \\(t\\) is the number of seconds after tracking began and \\(0 \\le t \\le 10\\). Which of the following is the best interpretation of the vertex of the graph of \\(y = h(t)\\) in the \\(ty\\)-plane?",
+  "choices": {
+   "A": "The seabird's greatest height was 4 feet above the water, 6 seconds after tracking began.",
+   "B": "The seabird's lowest height was 4 feet above the water, 6 seconds after tracking began.",
+   "C": "The seabird's lowest height was 6 feet above the water, 4 seconds after tracking began.",
+   "D": "The seabird's height was 4 feet above the water at the moment when tracking began."
+  },
+  "answer": "B",
+  "explanation": "In vertex form \\(a(t - h)^2 + k\\), the vertex is \\((h, k)\\). Here the vertex is \\((6, 4)\\).\n\nThe first coordinate is a time, 6 seconds, and the second is a height, 4 feet.\n\nThe coefficient \\(\\frac{1}{2}\\) is positive, so the parabola opens upward and the vertex is its lowest point. The seabird was at its lowest height, 4 feet, 6 seconds after tracking began.\n\n**Answer:** B",
+  "traps": {
+   "A": "treated the vertex of an upward-opening parabola as a maximum",
+   "C": "swapped the time and height coordinates",
+   "D": "took the vertex height as the height at t = 0, which is 22 feet"
+  },
+  "check": "h=lambda t:Fraction(1,2)*(t-6)**2+4\nV=[h(Fraction(i,10)) for i in range(101)]\nT={'A':h(6)==4 and max(V)==4,'B':h(6)==4 and min(V)==4,'C':h(4)==6 and min(V)==6,'D':h(0)==4}\ncorrect=[k for k,v in T.items() if v]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-21",
+  "passage": null,
+  "stem": "\\[f = \\frac{1}{2L}\\sqrt{\\frac{T}{m}}\\]\n\nThe formula above gives the fundamental frequency \\(f\\) of a stretched string on a musical instrument, where \\(L\\) is the length of the string, \\(T\\) is its tension, and \\(m\\) is its mass per unit length. All of these quantities are positive. Which equation correctly expresses \\(T\\) in terms of \\(f\\), \\(L\\), and \\(m\\)?",
+  "choices": {
+   "A": "\\(T = 2L^2f^2m\\)",
+   "B": "\\(T = 4L^2f^2m\\)",
+   "C": "\\(T = 4Lf^2m\\)",
+   "D": "\\(T = \\frac{4L^2f^2}{m}\\)"
+  },
+  "answer": "B",
+  "explanation": "Multiply both sides by \\(2L\\) to isolate the square root: \\(2Lf = \\sqrt{\\frac{T}{m}}\\).\n\nSquare both sides. Every factor on the left is squared: \\(4L^2f^2 = \\frac{T}{m}\\).\n\nMultiply both sides by \\(m\\): \\(T = 4L^2f^2m\\).\n\n**Answer:** B",
+  "traps": {
+   "A": "did not square the 2",
+   "C": "did not square L",
+   "D": "divided by m instead of multiplying by m"
+  },
+  "check": "f,L,m,T=symbols('f L m T',positive=True)\nvals={'A':2*L**2*f**2*m,'B':4*L**2*f**2*m,'C':4*L*f**2*m,'D':4*L**2*f**2/m}\ncorrect=[k for k,v in vals.items() if simplify(sqrt(v/m)/(2*L)-f)==0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-22",
+  "passage": null,
+  "stem": "![Parabola and a line that passes through its vertex](fig:fig1)\n\nThe graph shows a parabola with vertex \\((3, -3)\\) that passes through the point \\((-1, 5)\\), and a line that passes through the vertex of the parabola. The slope of the line is 4. The line and the parabola intersect at a second point that is not shown. What is the \\(x\\)-coordinate of this second point?",
+  "choices": {
+   "A": "\\(-5\\)",
+   "B": "7",
+   "C": "8",
+   "D": "11"
+  },
+  "answer": "D",
+  "explanation": "Write the parabola in vertex form: \\(y = a(x - 3)^2 - 3\\).\n\nSubstitute \\((-1, 5)\\): \\(5 = a(-4)^2 - 3\\), so \\(16a = 8\\) and \\(a = \\frac{1}{2}\\).\n\nThe line has slope 4 and passes through \\((3, -3)\\), so its equation is \\(y = 4(x - 3) - 3\\).\n\nSet the two expressions equal: \\(\\frac{1}{2}(x - 3)^2 = 4(x - 3)\\). One solution is \\(x = 3\\), the vertex.\n\nFor the other solution, divide by \\(x - 3\\): \\(\\frac{1}{2}(x - 3) = 4\\), so \\(x - 3 = 8\\) and \\(x = 11\\).\n\n**Answer:** D",
+  "traps": {
+   "A": "gave the mirror image of the point across the axis of symmetry",
+   "B": "assumed that a = 1",
+   "C": "found x - 3 = 8 but forgot to add 3"
+  },
+  "check": "x,a=symbols('x a')\na0=solve(Eq(a*(-1-3)**2-3,5),a)[0]\nS=[s for s in solve(Eq(a0*(x-3)**2-3,4*(x-3)-3),x) if s!=3]\nvals={'A':-5,'B':7,'C':8,'D':11}\ncorrect=[k for k,v in vals.items() if S==[v]]",
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph in the xy-plane, with x from -4 to 10 and y from -5 to 9. A parabola opens upward with its vertex labeled (3, -3) and passes through a second labeled point, (-1, 5). A straight line passes through the vertex and rises to the right. Both the line and the parabola leave the top of the grid, with the line above the parabola to the right of the vertex.",
+    "py": "fig=XY(-4,10,-5,9).curve(lambda x:.5*(x-3)**2-3).line(4,-15).pt(3,-3,'(3, −3)',dx=12,dy=12).pt(-1,5,'(−1, 5)',dx=-10,dy=14)"
+   }
+  ]
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "qid": "math-m2-12",
+  "passage": null,
+  "stem": "\\[ 4^{x+3} = 8^{x-2} \\]\n\nWhat value of \\(x\\) satisfies the given equation?",
+  "choices": {
+   "A": "0",
+   "B": "5",
+   "C": "7",
+   "D": "12"
+  },
+  "answer": "D",
+  "explanation": "Both bases are powers of 2: \\(4 = 2^2\\) and \\(8 = 2^3\\).\n\nRewrite the equation in base 2: \\(2^{2(x+3)} = 2^{3(x-2)}\\).\n\nThe bases are now equal, so the exponents must be equal: \\(2x + 6 = 3x - 6\\).\n\nSubtract \\(2x\\) from both sides and add 6 to both sides: \\(x = 12\\).\n\n**Answer:** D",
+  "traps": {
+   "A": "made a sign error collecting constants in 2x + 6 = 3x - 6, getting x = 6 - 6",
+   "B": "multiplied only x and not the constants: 2x + 3 = 3x - 2",
+   "C": "treated the bases as multipliers: 4(x + 3) = 8(x - 2)"
+  },
+  "check": "vals={'A':0,'B':5,'C':7,'D':12}\ncorrect=[k for k,v in vals.items() if Fraction(4)**(v+3)==Fraction(8)**(v-2)]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-13",
+  "passage": null,
+  "stem": "The total yearly attendance at a town's public council meetings increased by 60% from 2021 to 2022. From 2021 to 2023, the total yearly attendance increased by 20%. Which of the following describes the change in the total yearly attendance from 2022 to 2023?",
+  "choices": {
+   "A": "It decreased by 25%.",
+   "B": "It decreased by 40%.",
+   "C": "It decreased by 75%.",
+   "D": "It increased by 25%."
+  },
+  "answer": "A",
+  "explanation": "Let the attendance in 2021 be \\(P\\).\n\nIn 2022 the attendance was \\(1.60P\\), and in 2023 it was \\(1.20P\\).\n\nCompare 2023 with 2022: \\(\\frac{1.20P}{1.60P} = 0.75\\).\n\nSo the 2023 attendance was 75% of the 2022 attendance, which is a decrease of \\(100\\% - 75\\% = 25\\%\\).\n\n**Answer:** A",
+  "traps": {
+   "B": "subtracted the percents, 60 - 20, which uses 2021 as the base",
+   "C": "reported the 2023 attendance as a percent of 2022 instead of the percent decrease",
+   "D": "found the correct size but the wrong direction, because the net change is positive"
+  },
+  "check": "true=(Rational(120,160)-1)*100\nvals={'A':-25,'B':-40,'C':-75,'D':25}\ncorrect=[k for k,v in vals.items() if v==true]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-14",
+  "passage": null,
+  "stem": "On a geologist's map, the rim of a volcanic crater is modeled in the \\(xy\\)-plane by the equation\n\n\\[ x^2 + y^2 + 12x - 4y = 81 \\]\n\nwhere \\(x\\) and \\(y\\) are measured in kilometers. According to the model, what is the diameter of the crater, in kilometers?",
+  "choices": {
+   "A": "9",
+   "B": "11",
+   "C": "18",
+   "D": "22"
+  },
+  "answer": "D",
+  "explanation": "Group the terms and complete each square. Half of 12 is 6, and \\(6^2 = 36\\). Half of \\(-4\\) is \\(-2\\), and \\((-2)^2 = 4\\).\n\nAdd 36 and 4 to both sides: \\((x + 6)^2 + (y - 2)^2 = 81 + 36 + 4 = 121\\).\n\nThe radius is \\(\\sqrt{121} = 11\\) kilometers.\n\nThe diameter is \\(2(11) = 22\\) kilometers.\n\n**Answer:** D",
+  "traps": {
+   "A": "took the square root of 81 without completing the squares",
+   "B": "stopped at the radius",
+   "C": "doubled the square root of 81 without completing the squares"
+  },
+  "check": "true=2*sqrt(81+Rational(12,2)**2+Rational(-4,2)**2)\nvals={'A':9,'B':11,'C':18,'D':22}\ncorrect=[k for k,v in vals.items() if simplify(v-true)==0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-15",
+  "passage": null,
+  "stem": "A bamboo shoot was already above ground when a study began on day 0, but its height was not measured until day 6. For \\(d \\ge 6\\), the function \\(h(d) = 14(d - 6) + 35\\) gives the predicted height of the shoot, in centimeters, on day \\(d\\) of the study. Which of the following is the best interpretation of 35 in this context?",
+  "choices": {
+   "A": "The predicted height of the shoot on day 0 was 35 centimeters.",
+   "B": "The predicted height of the shoot on day 6 was 35 centimeters.",
+   "C": "The predicted height of the shoot increased by 35 centimeters each day after day 6.",
+   "D": "The predicted height of the shoot increased by 35 centimeters from day 0 to day 6."
+  },
+  "answer": "B",
+  "explanation": "The number 35 is the value of \\(h(d)\\) when the term \\(14(d - 6)\\) equals 0.\n\nThat happens when \\(d - 6 = 0\\), so \\(d = 6\\).\n\nCheck: \\(h(6) = 14(6 - 6) + 35 = 35\\).\n\nSo 35 is the predicted height, in centimeters, on day 6. The daily growth is 14 centimeters. The shoot was already above ground on day 0, so its height on day 6 is not the same as its growth from day 0 to day 6.\n\n**Answer:** B",
+  "traps": {
+   "A": "treated 35 as the y-intercept, although the variable part is d - 6",
+   "C": "confused the constant with the rate of change, 14",
+   "D": "took the height on day 6 as the growth over the first 6 days, although the shoot already had some height on day 0"
+  },
+  "check": "h=lambda d:14*(d-6)+35\n# D: growth over days 0-6 equals h(6)-H0 with H0>0 (already above ground), so it cannot be 35\nH0=symbols('H0',positive=True)\nclaims={'A':h(0)==35,'B':h(6)==35,'C':h(8)-h(7)==35,'D':simplify(h(6)-H0-35)==0}\ncorrect=[k for k,v in claims.items() if v]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-16",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, the graphs of the equations \\(y = mx + b\\) and \\(y = ax^2 + k\\) intersect at exactly one point, \\(P\\), where \\(a\\), \\(b\\), \\(k\\), and \\(m\\) are constants, \\(a > 0\\), and \\(m > 0\\). The line is translated down 4 units, and the parabola is not moved. How many solutions does the system consisting of the equation of the translated line and the equation of the parabola have?",
+  "choices": {
+   "A": "There is not enough information to determine the number of solutions.",
+   "B": "Zero",
+   "C": "Exactly one",
+   "D": "Exactly two"
+  },
+  "answer": "B",
+  "explanation": "The parabola opens upward because \\(a > 0\\). A line that is not vertical and meets it at only one point is tangent to it at that point.\n\nSo the parabola lies above the line everywhere except at \\(P\\), where they touch.\n\nMoving the line down 4 units puts every point of the new line below the old line, so the new line is below the parabola for every value of \\(x\\).\n\nThe graphs never meet, so the new system has zero solutions. This is true for any values of the constants that fit the description.\n\n**Answer:** B",
+  "traps": {
+   "A": "thought the values of the constants are needed",
+   "C": "assumed the translated line is still tangent because its slope is unchanged",
+   "D": "pictured the line moving up, into the parabola"
+  },
+  "check": "a,m=symbols('a m',positive=True);b,x=symbols('b x',real=True)\nk=symbols('k',real=True)\ndisc=lambda B:expand(m**2-4*a*(k-B))\nk0=solve(disc(b),k)[0]\nd=simplify(disc(b-4).subs(k,k0))\nn=0 if d.is_negative else 1 if d.is_zero else 2 if d.is_positive else None\nvals={'A':None,'B':0,'C':1,'D':2}\ncorrect=[t for t,v in vals.items() if v==n]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-17",
+  "passage": null,
+  "stem": "![Triangle ABC with two sides and the base labeled](fig:fig1)\n\nThe figure shows triangle \\(ABC\\), which represents a small public plaza. In the figure, \\(AB = AC = 26\\) meters and \\(BC = 20\\) meters. What is the value of \\(\\cos B\\)?",
+  "choices": null,
+  "answer": "5/13",
+  "explanation": "Cosine as a side ratio needs a right triangle, so draw the altitude from \\(A\\) to \\(BC\\) and call its foot \\(D\\).\n\nBecause \\(AB = AC\\), the altitude cuts the base in half: \\(BD = \\frac{20}{2} = 10\\) meters.\n\nIn right triangle \\(ABD\\), the side adjacent to angle \\(B\\) is \\(BD = 10\\) and the hypotenuse is \\(AB = 26\\).\n\nSo \\(\\cos B = \\frac{10}{26} = \\frac{5}{13}\\).\n\n**Answer:** 5/13",
+  "traps": {
+   "10/13": "used the full base over the equal side, 20/26",
+   "12/13": "found the sine instead of the cosine"
+  },
+  "check": "c=symbols('c')\nvalue=solve(Eq(26**2,26**2+20**2-2*26*20*c),c)[0]",
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle ABC with a horizontal base BC and vertex A above the base. Side AB is labeled 26 m, side AC is labeled 26 m, and base BC is labeled 20 m. No other segments are drawn and no angles are marked.",
+    "py": "fig=Geo({'A':(10,24),'B':(0,0),'C':(20,0)}).seg('A','B','26 m').seg('A','C','26 m').seg('B','C','20 m').label('A').label('B').label('C')"
+   }
+  ]
+ },
+ {
+  "qid": "math-m2-18",
+  "passage": null,
+  "stem": "A rectangular plaza has a length of \\(x + 8\\) meters and a width of \\(x + 5\\) meters, where \\(x > 3\\). Inside the plaza is a rectangular lawn with a length of \\(x\\) meters and a width of \\(x - 3\\) meters. The rest of the plaza is paved. Which expression represents the area, in square meters, of the paved part of the plaza?",
+  "choices": {
+   "A": "\\(10x + 40\\)",
+   "B": "\\(16x\\)",
+   "C": "\\(16x + 40\\)",
+   "D": "\\(2x^2 + 10x + 40\\)"
+  },
+  "answer": "C",
+  "explanation": "The paved area is the area of the plaza minus the area of the lawn.\n\nPlaza: \\((x + 8)(x + 5) = x^2 + 13x + 40\\).\n\nLawn: \\(x(x - 3) = x^2 - 3x\\).\n\nSubtract the whole lawn expression: \\(x^2 + 13x + 40 - (x^2 - 3x) = x^2 + 13x + 40 - x^2 + 3x\\).\n\nThe \\(x^2\\)-terms cancel, which leaves \\(16x + 40\\).\n\n**Answer:** C",
+  "traps": {
+   "A": "did not distribute the minus sign to -3x, giving 13x - 3x",
+   "B": "left out the product of the constants, 8 times 5",
+   "D": "added the two areas instead of subtracting"
+  },
+  "check": "x=symbols('x')\ntrue=expand((x+8)*(x+5)-x*(x-3))\nvals={'A':10*x+40,'B':16*x,'C':16*x+40,'D':2*x**2+10*x+40}\ncorrect=[k for k,v in vals.items() if simplify(v-true)==0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-19",
+  "passage": null,
+  "stem": "An architect's plan for a building facade uses six windows. The widths of the windows, in inches, are listed from least to greatest.\n\n24, 30, 34, \\(x\\), 46, 50\n\nThe median of the six widths is 37 inches. What is the value of \\(x\\)?",
+  "choices": {
+   "A": "37",
+   "B": "38",
+   "C": "40",
+   "D": "44"
+  },
+  "answer": "C",
+  "explanation": "There are six values, so the median is the average of the third and fourth values in the ordered list.\n\nThe third value is 34 and the fourth is \\(x\\), so \\(\\frac{34 + x}{2} = 37\\).\n\nMultiply both sides by 2: \\(34 + x = 74\\).\n\nSo \\(x = 40\\), which fits between 34 and 46 in the list.\n\n**Answer:** C",
+  "traps": {
+   "A": "set x equal to the median",
+   "B": "used 37 as the mean of the six widths instead of the median",
+   "D": "averaged the second and fourth values, 30 and x"
+  },
+  "check": "vals={'A':37,'B':38,'C':40,'D':44}\ndef ok(v):\n    L=[24,30,34,v,46,50]\n    return L==sorted(L) and Rational(L[2]+L[3],2)==37\ncorrect=[k for k,v in vals.items() if ok(v)]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-20",
+  "passage": null,
+  "stem": "The number of students enrolled in an online course increases by 10% every half year. The function \\(S(t) = 2{,}400(b)^t\\) models the number of students enrolled \\(t\\) years after the course was launched, where \\(b\\) is a constant. What is the value of \\(b\\)?",
+  "choices": null,
+  "answer": "1.21",
+  "explanation": "An increase of 10% multiplies the number of students by 1.1.\n\nThe variable \\(t\\) counts years, and there are 2 half years in each year. So the number of students is multiplied by 1.1 twice each year.\n\nThe yearly factor is \\(b = (1.1)^2 = 1.21\\).\n\n**Answer:** 1.21",
+  "traps": {
+   "1.1": "used the half-year factor as the yearly factor",
+   "1.2": "added the two 10% increases",
+   "1.05": "halved the 10% increase"
+  },
+  "check": "b=symbols('b',positive=True)\nvalue=solve(Eq(2400*b**Rational(1,2),2400*Rational(11,10)),b)[0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-21",
+  "passage": null,
+  "stem": "\\[ \\sqrt[n]{x^2} \\cdot \\sqrt[2n]{x^3} = x^{\\frac{1}{12}} \\]\n\nIn the given equation, \\(n\\) is an integer greater than 1. If the equation is true for all \\(x > 1\\), what is the value of \\(n\\)?",
+  "choices": {
+   "A": "6",
+   "B": "20",
+   "C": "30",
+   "D": "42"
+  },
+  "answer": "D",
+  "explanation": "Write each radical with a rational exponent: \\(\\sqrt[n]{x^2} = x^{\\frac{2}{n}}\\) and \\(\\sqrt[2n]{x^3} = x^{\\frac{3}{2n}}\\).\n\nTo multiply powers of the same base, add the exponents: \\(\\frac{2}{n} + \\frac{3}{2n} = \\frac{4}{2n} + \\frac{3}{2n} = \\frac{7}{2n}\\).\n\nThe two sides are equal for all \\(x > 1\\), so \\(\\frac{7}{2n} = \\frac{1}{12}\\).\n\nCross multiply: \\(2n = 84\\), so \\(n = 42\\).\n\n**Answer:** D",
+  "traps": {
+   "A": "multiplied the exponents: 3/n^2 = 1/12",
+   "B": "added numerators and added denominators: 5/(3n) = 1/12",
+   "C": "used the common denominator 2n without rewriting 2/n as 4/(2n): 5/(2n) = 1/12"
+  },
+  "check": "vals={'A':6,'B':20,'C':30,'D':42}\ncorrect=[k for k,n in vals.items() if Rational(2,n)+Rational(3,2*n)==Rational(1,12)]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-22",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = (x - 6)(x + 10)\\), and the function \\(g\\) is defined by \\(g(x) = f(2x)\\). Which of the following correctly compares the intercepts of the graphs of \\(y = f(x)\\) and \\(y = g(x)\\) in the \\(xy\\)-plane?",
+  "choices": {
+   "A": "The graphs have the same \\(y\\)-intercept, and the \\(x\\)-coordinate of each \\(x\\)-intercept of \\(f\\) is doubled to give an \\(x\\)-intercept of \\(g\\).",
+   "B": "The graphs have the same \\(y\\)-intercept, and the \\(x\\)-coordinate of each \\(x\\)-intercept of \\(f\\) is halved to give an \\(x\\)-intercept of \\(g\\).",
+   "C": "The graphs have the same \\(x\\)-intercepts, and the \\(y\\)-coordinate of the \\(y\\)-intercept of \\(f\\) is doubled to give the \\(y\\)-intercept of \\(g\\).",
+   "D": "The graphs have no intercepts in common, and the nonzero coordinate of each intercept of \\(f\\) is halved to give an intercept of \\(g\\)."
+  },
+  "answer": "B",
+  "explanation": "For the \\(y\\)-intercepts, let \\(x = 0\\): \\(g(0) = f(2 \\cdot 0) = f(0) = (-6)(10) = -60\\). Both graphs cross the \\(y\\)-axis at \\((0, -60)\\).\n\nFor the \\(x\\)-intercepts of \\(f\\), solve \\(f(x) = 0\\): \\(x = 6\\) and \\(x = -10\\).\n\nFor the \\(x\\)-intercepts of \\(g\\), solve \\(f(2x) = 0\\). This needs \\(2x = 6\\) or \\(2x = -10\\), so \\(x = 3\\) and \\(x = -5\\).\n\nSo the \\(y\\)-intercept is the same, and each \\(x\\)-intercept of \\(g\\) is at half the \\(x\\)-coordinate of an \\(x\\)-intercept of \\(f\\).\n\n**Answer:** B",
+  "traps": {
+   "A": "thought replacing x with 2x stretches the graph horizontally by a factor of 2",
+   "C": "confused f(2x) with 2f(x)",
+   "D": "applied the factor of one half to the y-intercept as well"
+  },
+  "check": "x=symbols('x')\nf=(x-6)*(x+10);g=f.subs(x,2*x)\nzf=set(solve(f,x));zg=set(solve(g,x));yf=f.subs(x,0);yg=g.subs(x,0)\nclaims={'A':yg==yf and zg=={2*z for z in zf},'B':yg==yf and zg=={z/2 for z in zf},'C':zg==zf and yg==2*yf,'D':yg==yf/2 and zg=={z/2 for z in zf}}\ncorrect=[k for k,v in claims.items() if v]",
+  "figures": []
+ }
+]

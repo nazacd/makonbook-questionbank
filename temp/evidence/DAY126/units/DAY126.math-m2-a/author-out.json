@@ -1,0 +1,214 @@
+[
+ {
+  "qid": "math-m2-01",
+  "passage": null,
+  "stem": "On a surveyor's map, the ground distance \\(d\\), in kilometers, between two landmarks is proportional to the distance \\(m\\), in centimeters, between them on the map. Landmarks 4 centimeters apart on the map are 14 kilometers apart on the ground, landmarks 6 centimeters apart on the map are 21 kilometers apart on the ground, and landmarks 10 centimeters apart on the map are 35 kilometers apart on the ground. How many kilometers on the ground does each centimeter on the map represent?",
+  "choices": null,
+  "answer": "3.5",
+  "explanation": "Because \\(d\\) is proportional to \\(m\\), the number of kilometers per centimeter is the constant ratio \\(\\frac{d}{m}\\).\n\nFrom the first pair, \\(\\frac{14}{4} = 3.5\\).\n\nThe other pairs agree: \\(\\frac{21}{6} = 3.5\\) and \\(\\frac{35}{10} = 3.5\\).\n\nSo each centimeter on the map represents 3.5 kilometers on the ground.\n\n**Answer:** 3.5",
+  "traps": {
+   "10": "subtracted 14 - 4",
+   "14": "gave a listed ground distance"
+  },
+  "check": "P=[(4,14),(6,21),(10,35)]\nR={Fraction(d,m) for m,d in P}\nassert len(R)==1\nvalue=R.pop()",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-02",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, the graphs of \\(y = x + k\\) and \\(y = -4x + 17\\), where \\(k\\) is a constant, intersect at the point \\((2, 9)\\). What is the value of \\(k\\)?",
+  "choices": null,
+  "answer": "7",
+  "explanation": "The point of intersection lies on both lines, so \\(x = 2\\) and \\(y = 9\\) must satisfy \\(y = x + k\\).\n\nSubstitute: \\(9 = 2 + k\\).\n\nSubtract 2 from both sides: \\(k = 7\\).\n\n**Answer:** 7",
+  "traps": {
+   "11": "added the coordinates",
+   "-7": "subtracted in the wrong order",
+   "17": "gave the other line's y-intercept"
+  },
+  "check": "k=symbols('k')\nassert -4*2+17==9\nvalue=solve(Eq(9,2+k),k)[0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-03",
+  "passage": null,
+  "stem": "Which equation is equivalent to \\(6(x - 5) = 23\\)?",
+  "choices": {
+   "A": "\\(6x - 30 = 23\\)",
+   "B": "\\(6x - 11 = 23\\)",
+   "C": "\\(6x - 5 = 23\\)",
+   "D": "\\(6x + 30 = 23\\)"
+  },
+  "answer": "A",
+  "explanation": "Use the distributive property: multiply each term inside the parentheses by 6.\n\n\\(6 \\cdot x = 6x\\) and \\(6 \\cdot (-5) = -30\\).\n\nThe left side becomes \\(6x - 30\\), and the right side does not change, so the equation is \\(6x - 30 = 23\\).\n\n**Answer:** A",
+  "traps": {
+   "B": "added 6 and 5 instead of multiplying",
+   "C": "multiplied only x by 6",
+   "D": "changed the sign of the product"
+  },
+  "check": "x=symbols('x')\nvals={'A':6*x-30-23,'B':6*x-11-23,'C':6*x-5-23,'D':6*x+30-23}\ntrue=solve(6*(x-5)-23,x)\ncorrect=[k for k,v in vals.items() if solve(v,x)==true]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-04",
+  "passage": null,
+  "stem": "![Scatterplot with a line of best fit](fig:fig1)\n\nThe scatterplot shows the relationship between the hem circumference \\(x\\), in meters, and the amount of fabric used \\(y\\), in square meters, for 10 costume skirts. A line of best fit is also shown. For a skirt with a hem circumference of 6 meters, what amount of fabric, in square meters, is predicted by the line of best fit?",
+  "choices": {
+   "A": "4",
+   "B": "4.5",
+   "C": "5",
+   "D": "10"
+  },
+  "answer": "A",
+  "explanation": "The predicted amount is the \\(y\\)-value on the line, not the \\(y\\)-value of a data point.\n\nFind 6 on the horizontal axis and move straight up to the line of best fit.\n\nThe line crosses the vertical gridline for 6 at the horizontal gridline labeled 4.\n\nSo the line predicts 4 square meters of fabric.\n\n**Answer:** A",
+  "traps": {
+   "B": "misread the height by one grid interval (0.5)",
+   "C": "read the data point at x = 6 instead of the line",
+   "D": "reversed the axes: found the x-value on the line where y = 6"
+  },
+  "check": "P=[(2, 1.5), (3, 3.0), (4, 2.5), (5, 3.0), (6, 5.0), (7, 5.0), (8, 4.5), (9, 6.5), (10, 5.5), (11, 6.0)]\nn=len(P)\nsx=sum(p[0] for p in P);sy=sum(p[1] for p in P)\nm=(n*sum(p[0]*p[1] for p in P)-sx*sy)/(n*sum(p[0]**2 for p in P)-sx**2)\nb=(sy-m*sx)/n\nvals={'A':4,'B':4.5,'C':5,'D':10}\ncorrect=[k for k,v in vals.items() if abs(v-(m*6+b))<1e-6]",
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "scatterplot",
+    "alt": "Scatterplot. The horizontal axis is labeled Hem circumference (meters), from 0 to 12 with gridlines every 1. The vertical axis is labeled Fabric used (square meters), from 0 to 8 with gridlines every 0.5 and a number at every 1. Ten data points: (2, 1.5); (3, 3); (4, 2.5); (5, 3); (6, 5); (7, 5); (8, 4.5); (9, 6.5); (10, 5.5); (11, 6). A straight line of best fit rises from (1, 1.5) to (12, 7).",
+    "py": "fig=XY(0,12,0,8,1,0.5,yevery=2,xname=None,yname=None,xtitle='Hem circumference (meters)',ytitle='Fabric used (square meters)').curve(lambda x:0.5*x+1,1,12).pts([(2, 1.5), (3, 3.0), (4, 2.5), (5, 3.0), (6, 5.0), (7, 5.0), (8, 4.5), (9, 6.5), (10, 5.5), (11, 6.0)])"
+   }
+  ]
+ },
+ {
+  "qid": "math-m2-05",
+  "passage": null,
+  "stem": "![Two right triangles, ABC and DEF](fig:fig1)\n\nA costume maker cuts two triangular fabric inserts for a flared skirt. The inserts are represented by right triangles \\(ABC\\) and \\(DEF\\) in the figure. Triangle \\(ABC\\) is similar to triangle \\(DEF\\), where \\(A\\), \\(B\\), and \\(C\\) correspond to \\(D\\), \\(E\\), and \\(F\\), respectively. What is the value of \\(\\tan D\\)?",
+  "choices": {
+   "A": "\\(\\frac{20}{29}\\)",
+   "B": "\\(\\frac{21}{29}\\)",
+   "C": "\\(\\frac{20}{21}\\)",
+   "D": "\\(\\frac{21}{20}\\)"
+  },
+  "answer": "C",
+  "explanation": "Corresponding angles of similar triangles are congruent, so angle \\(D\\) has the same measure as angle \\(A\\), and \\(\\tan D = \\tan A\\).\n\nIn right triangle \\(ABC\\), the side opposite angle \\(A\\) is \\(BC = 20\\), and the leg adjacent to angle \\(A\\) is \\(AB = 21\\).\n\nTangent is opposite over adjacent, so \\(\\tan A = \\frac{20}{21}\\).\n\nTherefore, \\(\\tan D = \\frac{20}{21}\\).\n\n**Answer:** C",
+  "traps": {
+   "A": "used the sine of D",
+   "B": "used the cosine of D",
+   "D": "used the reciprocal, adjacent over opposite"
+  },
+  "check": "AB,BC,AC=21,20,29\nassert AB**2+BC**2==AC**2\nk=symbols('k',positive=True)\ntrue=simplify((BC*k)/(AB*k))\nvals={'A':Rational(20,29),'B':Rational(21,29),'C':Rational(20,21),'D':Rational(21,20)}\ncorrect=[c for c,v in vals.items() if simplify(v-true)==0]",
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Two right triangles side by side. The smaller triangle ABC has a right angle at B, with AB vertical and labeled 21 cm, BC horizontal and labeled 20 cm, and hypotenuse AC labeled 29 cm. The larger triangle DEF has a right angle at E, with DE vertical and EF horizontal; none of its sides has a length label.",
+    "py": "fig=Geo({'A':(0,21),'B':(0,0),'C':(20,0),'D':(33,35.699999999999996),'E':(33,0),'F':(67.0,0)},w=560,h=360,pad=60)\nfig.seg('A','B','21 cm',side=1,off=14).seg('B','C','20 cm',side=1,off=16).seg('A','C','29 cm',side=-1,off=24).seg('D','E').seg('E','F').seg('D','F').right('A','B','C').right('D','E','F')\nfor p in 'ABCDEF': fig.label(p,dx=14 if p in 'CF' else -12,dy=-10 if p in 'AD' else 8)"
+   }
+  ]
+ },
+ {
+  "qid": "math-m2-06",
+  "passage": null,
+  "stem": "A workshop installs \\(x\\) small and \\(y\\) large solar panels on its roof. Each small panel is rated at 320 watts, and each large panel is rated at 450 watts. The workshop installs 28 panels in all, and the sum of their ratings is 10,520 watts. Which system of equations represents this situation?",
+  "choices": {
+   "A": "\\(x + y = 10{,}520\\)\n\\(320x + 450y = 28\\)",
+   "B": "\\(x + y = 10{,}520\\)\n\\(450x + 320y = 28\\)",
+   "C": "\\(x + y = 28\\)\n\\(450x + 320y = 10{,}520\\)",
+   "D": "\\(x + y = 28\\)\n\\(320x + 450y = 10{,}520\\)"
+  },
+  "answer": "D",
+  "explanation": "There are \\(x\\) small panels and \\(y\\) large panels, 28 in all, so \\(x + y = 28\\).\n\nThe small panels contribute \\(320x\\) watts, and the large panels contribute \\(450y\\) watts.\n\nThe ratings add up to 10,520 watts, so \\(320x + 450y = 10{,}520\\).\n\nThe correct system contains both of these equations.\n\n**Answer:** D",
+  "traps": {
+   "A": "swapped the two totals",
+   "B": "swapped both the totals and the ratings",
+   "C": "swapped the two ratings"
+  },
+  "check": "x,y=symbols('x y')\nnp,nw=28,10520\nvals={'A':(x+y-10520,320*x+450*y-28),'B':(x+y-10520,450*x+320*y-28),'C':(x+y-28,450*x+320*y-10520),'D':(x+y-28,320*x+450*y-10520)}\ntrue=solve([x+y-np,320*x+450*y-nw],[x,y])\nassert true=={x:16,y:12}\ncorrect=[k for k,(p,q) in vals.items() if p.subs(true)==0 and q.subs(true)==0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-07",
+  "passage": null,
+  "stem": "When a patch of duckweed in a pond is first measured, it covers 6 square meters. One week later, it covers 24 square meters. The area covered by the patch increases exponentially. Which equation gives the area \\(y\\), in square meters, covered by the patch \\(x\\) weeks after it is first measured?",
+  "choices": {
+   "A": "\\(y = 18x + 6\\)",
+   "B": "\\(y = 4(6)^x\\)",
+   "C": "\\(y = 6(4)^x\\)",
+   "D": "\\(y = 6(18)^x\\)"
+  },
+  "answer": "C",
+  "explanation": "An exponential model has the form \\(y = a(b)^x\\), where \\(a\\) is the starting value and \\(b\\) is the growth factor for each week.\n\nWhen \\(x = 0\\), the area is 6, so \\(a = 6\\).\n\nIn one week the area goes from 6 to 24, so \\(b = \\frac{24}{6} = 4\\).\n\nThe equation is \\(y = 6(4)^x\\).\n\n**Answer:** C",
+  "traps": {
+   "A": "wrote a linear equation through both values",
+   "B": "swapped the starting value and the growth factor",
+   "D": "used the weekly increase, 18, as the growth factor"
+  },
+  "check": "x=symbols('x')\nvals={'A':18*x+6,'B':4*6**x,'C':6*4**x,'D':6*18**x}\nexpo={k for k,v in vals.items() if simplify(v.subs(x,2)/v.subs(x,1)-v.subs(x,1)/v.subs(x,0))==0}\ncorrect=[k for k,v in vals.items() if k in expo and v.subs(x,0)==6 and v.subs(x,1)==24]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-08",
+  "passage": null,
+  "stem": "Line \\(p\\) is the graph of \\(y = -4x + 11\\) in the \\(xy\\)-plane, and line \\(q\\) is the graph of \\(y = -4x + 3\\). Which translation of line \\(p\\) results in line \\(q\\)?",
+  "choices": {
+   "A": "A translation 8 units up",
+   "B": "A translation 8 units down",
+   "C": "A translation 8 units left",
+   "D": "A translation 3 units down"
+  },
+  "answer": "B",
+  "explanation": "The lines have the same slope, \\(-4\\), so they are parallel, and a vertical translation can move one onto the other.\n\nLine \\(p\\) crosses the \\(y\\)-axis at 11, and line \\(q\\) crosses it at 3.\n\nThe change is \\(3 - 11 = -8\\), so every point of line \\(p\\) must move 8 units down.\n\n**Answer:** B",
+  "traps": {
+   "A": "found the difference 8 but reversed the direction",
+   "C": "moved the line horizontally by the difference of the constants",
+   "D": "used the constant in the second equation as the distance"
+  },
+  "check": "x=symbols('x')\nf=lambda t:-4*t+11\nvals={'A':f(x)+8,'B':f(x)-8,'C':f(x+8),'D':f(x)-3}\ntrue=-4*x+3\ncorrect=[k for k,v in vals.items() if simplify(v-true)==0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-09",
+  "passage": null,
+  "stem": "A kayaker's route follows a river through an upper reach and then a lower reach. The lower reach is 4 times as long as the upper reach, and the whole route is 60 miles long. What is the length, in miles, of the upper reach?",
+  "choices": {
+   "A": "12",
+   "B": "15",
+   "C": "45",
+   "D": "48"
+  },
+  "answer": "A",
+  "explanation": "Let \\(u\\) be the length, in miles, of the upper reach. Then the lower reach is \\(4u\\) miles long.\n\nThe two reaches make up the whole route: \\(u + 4u = 60\\).\n\nCombine like terms: \\(5u = 60\\).\n\nDivide by 5: \\(u = 12\\). The upper reach is 12 miles long.\n\n**Answer:** A",
+  "traps": {
+   "B": "took one fourth of the total, ignoring the upper reach in the sum",
+   "C": "took three fourths of the total",
+   "D": "gave the length of the lower reach"
+  },
+  "check": "u=symbols('u')\ntrue=solve(u+4*u-60,u)[0]\nvals={'A':12,'B':15,'C':45,'D':48}\ncorrect=[k for k,v in vals.items() if v==true]",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-10",
+  "passage": null,
+  "stem": "For a play, a set designer paints a flat model of a backdrop. The model is a scale drawing of the actual backdrop in which 1 inch represents 4 feet. The area of the model is 54 square inches. What is the area, in square feet, of the actual backdrop?",
+  "choices": null,
+  "answer": "864",
+  "explanation": "A length of 1 inch on the model represents 4 feet on the actual backdrop.\n\nSo a square with an area of 1 square inch on the model represents a square that is 4 feet by 4 feet, which has an area of \\(4^2 = 16\\) square feet.\n\nThe model has an area of 54 square inches, so the actual area is \\(54 \\cdot 16 = 864\\) square feet.\n\n**Answer:** 864",
+  "traps": {
+   "216": "multiplied by the unsquared scale, 54 x 4",
+   "124416": "converted feet to inches and squared the factor 48"
+  },
+  "check": "w=symbols('w',positive=True)\nvalue=simplify((4*w)*(4*Rational(54)/w))",
+  "figures": []
+ },
+ {
+  "qid": "math-m2-11",
+  "passage": null,
+  "stem": "| \\(x\\) | \\(y\\) |\n|---|---|\n| 2 | 12 |\n| 5 | 18 |\n| 8 | 29 |\n\nThe table shows three values of \\(x\\) and their corresponding values of \\(y\\). In the inequality \\(y \\ge mx + 5\\), \\(m\\) is a constant. If all three ordered pairs \\((x, y)\\) in the table are solutions to the inequality, what is the greatest possible value of \\(m\\)?",
+  "choices": null,
+  "answer": "2.6",
+  "explanation": "Substitute each pair into \\(y \\ge mx + 5\\) and solve for \\(m\\).\n\nFor \\((2, 12)\\): \\(12 \\ge 2m + 5\\), so \\(m \\le 3.5\\).\n\nFor \\((5, 18)\\): \\(18 \\ge 5m + 5\\), so \\(m \\le 2.6\\).\n\nFor \\((8, 29)\\): \\(29 \\ge 8m + 5\\), so \\(m \\le 3\\).\n\nAll three conditions must hold at once, so the smallest limit controls: \\(m \\le 2.6\\). The greatest possible value of \\(m\\) is 2.6.\n\n**Answer:** 2.6",
+  "traps": {
+   "3.5": "used the largest limit, which is also the first row",
+   "3.6": "ignored the constant 5",
+   "3": "used only the last row"
+  },
+  "check": "P=[(2,12),(5,18),(8,29)]\nvalue=min(Fraction(y-5,x) for x,y in P)\nassert all(y>=value*x+5 for x,y in P)",
+  "figures": []
+ }
+]

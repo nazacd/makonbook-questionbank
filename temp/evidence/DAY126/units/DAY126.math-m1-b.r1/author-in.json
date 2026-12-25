@@ -1,0 +1,49 @@
+{
+ "unit": "DAY126.math-m1-b.r1",
+ "questions": [
+  {
+   "qid": "math-m1-22",
+   "seed": "Asadbek|DAY126|math-m1|22",
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "key_letter": "D",
+   "visual": "figure",
+   "lane": "linear-quadratic system",
+   "context": "public health",
+   "brief": "Pure math. Figure: an upward parabola with labeled vertex (h, k) and one other labeled point, plus a line through the vertex rising to the right; their second intersection lies beyond the frame. The text gives the line's slope. Ask for that intersection's x-coordinate. Find a, then a(x - h) = slope. Wrong choices: assume a = 1, forget to add h, or give the mirror-image x.",
+   "previous_version": {
+    "qid": "math-m1-22",
+    "passage": null,
+    "stem": "![Parabola and a line that passes through its vertex](fig:fig1)\n\nThe graph shows a parabola with vertex \\((3, -3)\\) that passes through the point \\((-1, 5)\\), and a line that passes through the vertex of the parabola. The slope of the line is 4. The line and the parabola intersect at a second point that is not shown. What is the \\(x\\)-coordinate of this second point?",
+    "choices": {
+     "A": "\\(-5\\)",
+     "B": "7",
+     "C": "8",
+     "D": "11"
+    },
+    "answer": "D",
+    "explanation": "Write the parabola in vertex form: \\(y = a(x - 3)^2 - 3\\).\n\nSubstitute \\((-1, 5)\\): \\(5 = a(-4)^2 - 3\\), so \\(16a = 8\\) and \\(a = \\frac{1}{2}\\).\n\nThe line has slope 4 and passes through \\((3, -3)\\), so its equation is \\(y = 4(x - 3) - 3\\).\n\nSet the two expressions equal: \\(\\frac{1}{2}(x - 3)^2 = 4(x - 3)\\). One solution is \\(x = 3\\), the vertex.\n\nFor the other solution, divide by \\(x - 3\\): \\(\\frac{1}{2}(x - 3) = 4\\), so \\(x - 3 = 8\\) and \\(x = 11\\).\n\n**Answer:** D",
+    "traps": {
+     "A": "gave the mirror image of the point across the axis of symmetry",
+     "B": "assumed that a = 1",
+     "C": "found x - 3 = 8 but forgot to add 3"
+    },
+    "check": "x,a=symbols('x a')\na0=solve(Eq(a*(-1-3)**2-3,5),a)[0]\nS=[s for s in solve(Eq(a0*(x-3)**2-3,4*(x-3)-3),x) if s!=3]\nvals={'A':-5,'B':7,'C':8,'D':11}\ncorrect=[k for k,v in vals.items() if S==[v]]",
+    "figures": [
+     {
+      "name": "fig1",
+      "kind": "graph",
+      "alt": "Graph in the xy-plane, with x from -4 to 10 and y from -5 to 9. A parabola opens upward with its vertex labeled (3, -3) and passes through a second labeled point, (-1, 5). A straight line passes through the vertex and rises to the right. Both the line and the parabola leave the top of the grid, with the line above the parabola to the right of the vertex.",
+      "py": "fig=XY(-4,10,-5,9).curve(lambda x:.5*(x-3)**2-3).line(4,-15).pt(3,-3,'(3, −3)',dx=12,dy=12).pt(-1,5,'(−1, 5)',dx=-10,dy=14)"
+     }
+    ]
+   },
+   "review_findings": [
+    "an adversarial editor found: Give-away: the figure alone eliminates every wrong choice, so no equation is needed. The stem says the second point is not shown. At x = -5 the line is far below the parabola (it exits the bottom of the grid near x = 2.5); at x = 7 the parabola is visible at y = 5 while the line has already left the top at x = 6; at x = 8 the parabola is only just above 9 while the line, with slope 4, is at 17. Only 11 lies to the right of the plotted window (x ends at 10). Repair: replace at least two of the wrong choices with values greater than 10 that come from real errors (for example 19, from using a = 1/4), or crop the grid on the right so that several choices lie beyond it; keep the key 11."
+   ]
+  }
+ ],
+ "similarity_ok": []
+}
