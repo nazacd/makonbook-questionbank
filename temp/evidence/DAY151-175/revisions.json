@@ -34,5 +34,844 @@
    "domain": "Advanced Math",
    "difficulty": "easy"
   }
+ },
+ {
+  "day": "DAY152",
+  "qid": "english-m2-06",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice A assumed a sibling relationship that the passage never states; A now uses only the characters’ names.",
+  "problems": [
+   {
+    "kind": "review",
+    "verdict": "key_correct",
+    "reason": "B is the only defensible choice, since Nora first dislikes the padded room's dry sound but then asks to keep it until Friday because it exposes her mistakes; the unstated sibling relationship in A is a real wording slip but only cosmetic, because A already fails on its claim that the plan fails.",
+    "proof": null,
+    "issues": [
+     {
+      "kind": "other",
+      "severity": "cosmetic",
+      "source": "question",
+      "detail": "Choice A refers to \"two brothers\" and \"their sister,\" but the passage never says that Milo, Sam, and Nora are related."
+     }
+    ],
+    "proposed_fix": {
+     "choices.A": "To show how Milo and Sam’s hurried plan fails because they overlook what Nora needs"
+    },
+    "proposed_key": null,
+    "solvers": [
+     {
+      "qid": "english-m2-06",
+      "answer": "B",
+      "confidence": "high",
+      "reasoning": "Nora first dislikes the dead sound of the padded room, then finds it exposes her mistakes and asks that it stay up."
+     },
+     {
+      "qid": "english-m2-06",
+      "answer": "B",
+      "confidence": "high",
+      "reasoning": "The quilted room sounds disappointing to Nora at first, but it exposes her flaws and she asks to keep it until Friday."
+     }
+    ],
+    "flags": [
+     "content issue: other"
+    ]
+   }
+  ],
+  "before": {
+   "qid": "english-m2-06",
+   "passage": "The following text is from an original short story.\n\nThe apartment walls were thin, the neighbors had complained twice, and Nora’s cello audition was on Friday. So Milo and Sam pinned quilts, winter coats, and half a tent to the walls of the storage room. When Nora drew her bow, the note came out small and dry. “It sounds as if I’m playing inside a sock,” she said, and Sam looked at the floor. She missed the echo of the front room, which had always made her sound grand. But she played the passage again, then again, frowning. Every late shift, every sour note stood out plainly. An hour later she was still there. “Leave it all up until Friday,” she said. “Please.”",
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices": {
+    "A": "To show how two brothers’ hurried plan fails because they overlook what their sister needs",
+    "B": "To present a homemade gift that proves useful in a way its recipient does not see at first",
+    "C": "To explain how ordinary household fabrics can keep the sound of music from leaving a room",
+    "D": "To suggest that musicians play with more confidence in rooms that flatter their instruments"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Nora is at first disappointed by the dry sound, then finds that it exposes her mistakes and asks to keep the room as it is.",
+   "distractors": {
+    "A": "This stops at Nora’s first reaction; she ends by asking the brothers to leave the room as it is.",
+    "C": "The quilts are a detail of the plot; the text does not teach soundproofing.",
+    "D": "The flattering front room hid her mistakes, and the text shows the value of a room that does not flatter."
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY152",
+  "qid": "english-m2-19",
+  "round": "r1",
+  "action": "edit",
+  "note": "The text wrongly denied that U and Daw have any kinship sense; the last sentence now says only that they are not family names.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage says U and Daw express \"respect, not kinship.\" They are honorifics in use, but the words literally mean \"uncle\" and \"aunt\", so they are kinship terms used respectfully. The flat denial of kinship is misleading; the point needed is only that they are not family names.",
+    "suggested": "Change the last sentence to: \"In fact, these words are titles of ______ family names.\" Choices and key (C, \"respect, not\") stay the same."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-19",
+   "passage": "Many people in Myanmar have no inherited surname, so a mother, a father, and their children may share no part of their names. Visitors sometimes mistake the words U and Daw, which often appear before the names of adults, for family names. In fact, these words are titles that express ______ kinship.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "respect; not",
+    "B": "respect. Not",
+    "C": "respect, not",
+    "D": "respect not"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "A comma sets off the contrasting phrase “not kinship” from the rest of the sentence.",
+   "distractors": {
+    "A": "A semicolon cannot cut off a phrase that has no subject or verb.",
+    "B": "The period leaves “Not kinship” as a fragment.",
+    "D": "A contrasting phrase introduced by “not” must be set off with punctuation."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY153",
+  "qid": "english-m1-22",
+  "round": "r1",
+  "action": "rewrite",
+  "note": "The clavichord facts repeated an older item; replaced with a new passage on the violin’s unglued sound post that tests a shared cause instead of a qualification.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY107/english-m1-09",
+    "reason": "Both passages present the same clavichord facts: the brass blade stays on the string, finger pressure makes the note waver, and the faint tone is lost in a large room."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-22",
+   "passage": "Press a clavichord key and a small brass blade strikes the string, then stays against it for as long as the note lasts. By varying the pressure of a finger, the player can make a sounding note waver, something a harpsichord does not allow. For shaping a melody by touch, the instrument is hard to equal. ______ few performers would choose it for a large concert hall, where its faint tone would be lost.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "That said,",
+    "B": "Therefore,",
+    "C": "Put differently,",
+    "D": "Likewise,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The first sentences praise the control the clavichord gives; the last sentence limits that praise by naming a setting where the instrument fails. “That said” signals such a qualification.",
+   "distractors": {
+    "B": "Treats the limitation as a result of expressive control, though the text attributes it to faint tone.",
+    "C": "Treats a new, limiting point as a restatement of the praise.",
+    "D": "Treats the limitation as another, similar strength."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY153",
+  "qid": "english-m2-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "“A small edition” suggested a small print run, which is false; it now says “a pocket-size edition.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: \"A small edition of Virgil\" normally means an edition of few copies. The 1501 Aldine Virgil was small in format (a pocket-size octavo), not in print run; Aldus's octavo editions are generally reported as unusually large printings. As worded, the claim reads as false.",
+    "suggested": "Change \"issued a small edition of Virgil\" to \"issued a pocket-size edition of Virgil\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "When the Venetian printer Aldus Manutius issued a small edition of Virgil in 1501, he set the poems in italic, a slanted type that then served as the main text of entire books. ______ its role narrowed. Readers today usually meet italic only in short stretches, where it marks a title, a foreign word, or a point of emphasis within upright type.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "For example,",
+    "B": "In other words,",
+    "C": "Similarly,",
+    "D": "Over time,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text moves from italic’s use for whole books in the 1500s to its limited use today, so a transition showing gradual change fits.",
+   "distractors": {
+    "A": "A narrowing role is not an example of italic serving as the main text of books.",
+    "B": "The narrowing is a new development, not a restatement of the first sentence.",
+    "C": "The later, smaller role differs from the earlier one rather than resembling it."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY155",
+  "qid": "english-m1-17",
+  "round": "r1",
+  "action": "rewrite",
+  "note": "The Inge Lehmann story repeated an older item; replaced with a new passage on soot-covered seismograph paper that tests a finite verb.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY70/english-m2-22",
+    "reason": "Both passages tell the same story: Danish seismologist Inge Lehmann used unexpected faint earthquake waves to propose a distinct inner core in 1936."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-17",
+   "passage": "Scientists once thought that Earth’s core was entirely liquid. Inge Lehmann was the Danish ______ noticed faint earthquake waves arriving in places that a wholly liquid core should have kept them from reaching. In 1936, she proposed that a distinct inner core was bending the waves.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "seismologist whom",
+    "B": "seismologist whose",
+    "C": "seismologist which",
+    "D": "seismologist who"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The pronoun refers to a person and is the subject of the verb “noticed,” so the subject form “who” is required.",
+   "distractors": {
+    "A": "“Whom” is an object form and cannot be the subject of “noticed.”",
+    "B": "“Whose” is possessive and would need a noun after it.",
+    "C": "“Which” does not refer to a person such as a seismologist."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY155",
+  "qid": "math-m2-17",
+  "round": "r1",
+  "action": "rewrite",
+  "note": "The system and its three intersection points matched an older item; replaced with a new system solved by adding and subtracting the equations, with a different ask (work/plan/digest-m.txt was missing, so overlap within this batch was checked only by the linter).",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY67/math-m2-13",
+    "reason": "Both give the identical system x^2 + y^2 = 169 and y = x^2 - 13 with the same three intersection points, and the new stem states the other's answer."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-17",
+   "passage": null,
+   "stem": "\\[x^2 + y^2 = 169\\]\n\n\\[y = x^2 - 13\\]\n\nIn the \\(xy\\)-plane, the graphs of the given equations intersect at exactly three points. What is the area, in square units, of the triangle whose vertices are these three points?",
+   "choices": null,
+   "key": "125",
+   "accepted": [
+    "125"
+   ],
+   "figures": [],
+   "rationale": "Substituting \\(x^2 = y + 13\\) gives \\(y^2 + y - 156 = 0\\), so \\(y = 12\\) or \\(y = -13\\). The points are (5, 12), (−5, 12), and (0, −13), so the triangle has base 10 and height 25, and its area is \\(\\frac{1}{2}(10)(25) = 125\\).",
+   "distractors": {},
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY157",
+  "qid": "english-m1-11",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice A gave all four values needed to support the claim; it now describes only the bar magnet’s decline.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A is true to the graph and gives all four values needed for the claim: 20 vs. 32 through no card and 2 vs. 4 through six sheets. Those figures show the horseshoe magnet's lead shrinking from 12 to 2 without disappearing, which is exactly the evidence in key C, only not subtracted. A careful solver can defend A as fully supporting the statement.",
+    "suggested": "Change A so that it gives no comparison, e.g. \"the bar magnet lifts 20 clips through no card, 12 through two sheets, 6 through four sheets, and only 2 through six sheets.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-11",
+   "passage": "![Bar chart titled Paper Clips Lifted Through Card (Simulated Data). Horizontal axis: sheets of card, 0, 2, 4, and 6. Vertical axis: number of paper clips, 0 to 34. Bar magnet: 20, 12, 6, 2. Horseshoe magnet: 32, 20, 10, 4.](new:fig1)\n\nTo practice reading graphs, a physics class studied simulated data on how many paper clips a bar magnet and a horseshoe magnet could lift through sheets of card. A student noted that the horseshoe magnet’s lead over the bar magnet shrinks as card is added, yet never disappears: ______",
+   "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+   "choices": {
+    "A": "the bar magnet lifts 20 clips through no card but 2 through six sheets, while the horseshoe magnet’s total falls from 32 to 4.",
+    "B": "the horseshoe magnet lifts 12 more clips than the bar magnet through no card, but 2 fewer clips than the bar magnet through six sheets.",
+    "C": "the horseshoe magnet lifts 12 more clips than the bar magnet through no card and still lifts 2 more through six sheets.",
+    "D": "the horseshoe magnet lifts 20 clips through two sheets of card, while the bar magnet lifts only 12 clips through the same two sheets."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "chart",
+     "alt": "Bar chart titled Paper Clips Lifted Through Card (Simulated Data). Horizontal axis: sheets of card, 0, 2, 4, and 6. Vertical axis: number of paper clips, 0 to 34. Bar magnet: 20, 12, 6, 2. Horseshoe magnet: 32, 20, 10, 4.",
+     "spec": {
+      "type": "bar",
+      "title": "Paper Clips Lifted Through Card (Simulated Data)",
+      "categories": [
+       "0",
+       "2",
+       "4",
+       "6"
+      ],
+      "y": [
+       0,
+       34,
+       2
+      ],
+      "ylabel": "Number of paper clips",
+      "xlabel": "Sheets of card",
+      "series": [
+       {
+        "name": "Bar magnet",
+        "values": [
+         20,
+         12,
+         6,
+         2
+        ]
+       },
+       {
+        "name": "Horseshoe magnet",
+        "values": [
+         32,
+         20,
+         10,
+         4
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "rationale": "The lead is 32 − 20 = 12 clips with no card and 4 − 2 = 2 clips with six sheets, so it shrinks but remains.",
+   "distractors": {
+    "A": "These figures are accurate, but they are presented as each magnet’s own decline and do not state the lead.",
+    "B": "At six sheets the horseshoe magnet lifts 4 clips and the bar magnet 2, so it is still ahead.",
+    "D": "This gives the lead at a single thickness, which cannot show that the lead shrinks."
+   },
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY157",
+  "qid": "english-m1-20",
+  "round": "r1",
+  "action": "edit",
+  "note": "The last sentence could be misread because of its two parallel “-ing” phrases and shifting “them”; it is now split into two clear sentences.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The last sentence, \"letting the animals float heavy branches home instead of dragging them and giving them a quick route to safety,\" misreads as \"instead of [dragging them and giving them a quick route],\" and \"them\" shifts from the branches to the beavers.",
+    "suggested": "Change the end to \"letting the animals float heavy branches home instead of dragging them. The canals also give the beavers a quick route to safety.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-20",
+   "passage": "Dams are not the only things that beavers construct. Clumsy and exposed to predators on land but swift and well protected in ______ that live in ponds often dig narrow canals leading toward nearby stands of trees. The canals fill with water, letting the animals float heavy branches home instead of dragging them and giving them a quick route to safety.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "water, beavers",
+    "B": "water; beavers",
+    "C": "water beavers",
+    "D": "water, beavers,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The long descriptive phrase “Clumsy ... in water” modifies “beavers” and must be set off from the main clause by one comma. No punctuation belongs between “beavers” and the essential clause “that live in ponds.”",
+   "distractors": {
+    "B": "Uses a semicolon after a phrase that is not an independent clause.",
+    "C": "Omits the comma needed after a long introductory modifier.",
+    "D": "Adds a comma that separates the noun “beavers” from the essential clause that identifies it."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY157",
+  "qid": "math-m1-19",
+  "round": "r1",
+  "action": "edit",
+  "note": "The equation reduced at once to a linear one; the rider now makes two trips with a total time, which leads to a quadratic equation.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear equations in one variable; the slot needs Nonlinear equations in one variable and systems of equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-19",
+   "passage": null,
+   "stem": "An escalator 30 meters long carries its steps upward at a constant speed of 0.5 meter per second. Nadia walks up the moving escalator at a constant speed of \\(w\\) meters per second relative to the steps, so she moves along the escalator at the sum of the two speeds. She travels the full length of the escalator in 20 seconds. What is the value of \\(w\\)?",
+   "choices": {
+    "A": "1",
+    "B": "1.5",
+    "C": "2",
+    "D": "3"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Time is length divided by total speed, so 30/(w + 0.5) = 20. Then w + 0.5 = 1.5 and w = 1.",
+   "distractors": {
+    "B": "Gives the combined speed, 30/20",
+    "C": "Adds 0.5 to the combined speed instead of subtracting it",
+    "D": "Multiplies the two speeds instead of adding them: 30/(0.5w) = 20"
+   },
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY158",
+  "qid": "english-m1-19",
+  "round": "r1",
+  "action": "edit",
+  "note": "The claim that the mark is older than the roads was doubtful; it now compares the mark with the signs.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: \"The mark is far older than the roads\" is doubtful as a blanket claim: the Tironian \"et\" dates from about the first century BC, but Ireland has roads and trackways that old or older (the Corlea trackway dates from 148 BC), and some modern roads follow very old routes. The text is about the signs, which are certainly modern.",
+    "suggested": "Change \"The mark is far older than the roads.\" to \"The mark is far older than the signs.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-19",
+   "passage": "Some road signs in Ireland include a small mark that resembles the numeral 7. The mark is far older than the roads. In a system of Roman shorthand traditionally credited to Cicero’s secretary Tiro, the Latin word “et,” meaning ______ written with this sign. Medieval scribes kept the mark in use, and in Irish it stands for “agus,” a word with the same meaning.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "“and,” was",
+    "B": "“and” was",
+    "C": "“and”; was",
+    "D": "“and”—was"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The phrase “meaning ‘and’” interrupts the subject “the Latin word ‘et’” and its verb “was written.” It opens with a comma, so it must close with a comma.",
+   "distractors": {
+    "B": "Leaves the interrupting phrase open, so one comma splits the subject from the verb.",
+    "C": "A semicolon cannot separate a subject from its verb.",
+    "D": "A dash cannot close an interrupting phrase that a comma opened."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY158",
+  "qid": "english-m1-20",
+  "round": "r1",
+  "action": "edit",
+  "note": "“Dozens of figures” overstated the contents of a typical scrap sheet, so it now says “several figures.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: \"A typical sheet contained dozens of figures\" is doubtful and probably exaggerated: surviving scrap sheets vary widely, and many hold only a handful to a dozen or so figures.",
+    "suggested": "Change \"A typical sheet contained dozens of figures\" to \"A typical sheet contained several figures\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-20",
+   "passage": "Albums filled with bright pictures were a popular pastime in the nineteenth century, and printers sold embossed images, known as scraps, for the purpose. A typical sheet contained dozens of figures already cut to shape and ______ together by narrow paper strips, some of which bore the maker’s name. Children snipped the strips and pasted the figures into their albums.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "held",
+    "B": "holding",
+    "C": "were held",
+    "D": "to hold"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The past participle “held” is parallel to “cut”; both describe the figures, which the strips kept together.",
+   "distractors": {
+    "B": "An active participle makes the figures do the holding, which conflicts with “by narrow paper strips” and is not parallel to “cut.”",
+    "C": "Adds a plural finite verb that has no plural subject, since the subject is “sheet.”",
+    "D": "An infinitive is not parallel to the participle “cut.”"
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY158",
+  "qid": "english-m2-27",
+  "round": "r1",
+  "action": "edit",
+  "note": "The notes wrongly tied the 1805 draft to a warship’s sail; the third note and choices C and D now place that link soon afterward.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The notes say that the version drafted in 1805 was tied to the amount of sail a warship could carry. Beaufort's first version (the journal entry usually dated 1805 or January 1806) was only a numbered list of wind descriptions; he added the sail a warship could carry around 1807. Choice D repeats the error (\"In its early version\").",
+    "suggested": "Change the third note to \"Beaufort soon tied the scale to the amount of sail a warship could carry.\"; in choice D change \"In its early version, the scale was tied\" to \"Early in its history, the scale was tied\"; in choice C change \"was first tied\" to \"was at first used at sea and tied\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The Beaufort scale rates the strength of wind from 0 (calm) to 12 (hurricane).\n- Francis Beaufort, a British naval officer, drafted an early version in 1805.\n- That version was tied to the amount of sail a warship could carry.\n- The Royal Navy adopted the scale in the 1830s.\n- In 1906, George Simpson added signs that can be seen on land, such as moving leaves.",
+   "stem": "The student wants to show how the scale was extended from use at sea to use on land. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Francis Beaufort’s scale, which was drafted in 1805 and adopted by the Royal Navy in the 1830s, rates the strength of wind.",
+    "B": "On the Beaufort scale, a rating of 0 stands for calm, while a rating of 12, the highest, stands for the winds of a hurricane.",
+    "C": "The scale was first tied to the sail a warship could carry, but in 1906 George Simpson added land signs such as moving leaves.",
+    "D": "In its early version, the scale was tied to a sight familiar to naval officers: the amount of sail that a warship could carry."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice gives both the original use at sea (a warship’s sail) and the later signs for use on land (moving leaves).",
+   "distractors": {
+    "A": "Gives the scale’s early naval history but nothing about land.",
+    "B": "Gives the endpoints of the scale, not its extension to land.",
+    "D": "Covers only the version used at sea."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY158",
+  "qid": "math-m1-19",
+  "round": "r1",
+  "action": "edit",
+  "note": "A leg circle 24 inches across is too large for a stool seat, so the object is now a round tabletop.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The size is not physically sensible: the arc of 6π inches gives a leg circle 24 inches in diameter, so the stool seat would have to be more than 2 feet across. Round stool seats are typically about 12 to 18 inches across. The mathematics and the key (24) are correct.",
+    "suggested": "Change 'On the underside of a round stool seat' to 'On the underside of a round tabletop'; the numbers and key stay the same."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-19",
+   "passage": null,
+   "stem": "On the underside of a round stool seat, the centers of four legs are attached at points on a circle. The four points are equally spaced around the circle. The length of the arc of the circle from one of these points to the next is \\(6\\pi\\) inches. What is the diameter, in inches, of the circle?",
+   "choices": null,
+   "key": "24",
+   "accepted": [
+    "24"
+   ],
+   "figures": [],
+   "rationale": "Four equally spaced points divide the circle into 4 equal arcs, so the circumference is \\(4 \\cdot 6\\pi = 24\\pi\\) inches. Since the circumference is \\(\\pi d\\), the diameter is 24 inches.",
+   "distractors": {},
+   "skill": "Circles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY158",
+  "qid": "math-m2-09",
+  "round": "r1",
+  "action": "rewrite",
+  "note": "The shifted base-2 exponential repeated older items, so a new question uses the product of two outputs at opposite inputs to find the y-intercept.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY32/math-m2-13",
+    "reason": "Same base-2 exponential and same g(x) = f(x - 3), asking for g rewritten with the same factor of 1/8."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY75/math-m2-13#0",
+    "reason": "Same base-2 exponential and same g(x) = f(x - 3), asking for g rewritten with the same factor of 1/8."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-09",
+   "passage": null,
+   "stem": "The function \\(f\\) is defined by \\(f(x) = 2^x\\), and the function \\(g\\) is defined by \\(g(x) = f(x - 3)\\). Which equation is true for all values of \\(x\\)?",
+   "choices": {
+    "A": "\\(g(x) = f(x) - 8\\)",
+    "B": "\\(g(x) = f(x) - 3\\)",
+    "C": "\\(g(x) = \\frac{1}{8}f(x)\\)",
+    "D": "\\(g(x) = 8f(x)\\)"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Since \\(g(x) = 2^{x - 3} = 2^x \\cdot 2^{-3} = \\frac{1}{8} \\cdot 2^x\\), it follows that \\(g(x) = \\frac{1}{8}f(x)\\).",
+   "distractors": {
+    "A": "Treats \\(2^{x-3}\\) as \\(2^x - 2^3\\).",
+    "B": "Treats a horizontal shift of 3 units as a vertical shift of 3 units.",
+    "D": "Uses \\(2^3\\) in place of \\(2^{-3}\\)."
+   },
+   "skill": "Nonlinear functions",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY159",
+  "qid": "english-m1-01",
+  "round": "r1",
+  "action": "rewrite",
+  "note": "The fake-burial scenario and its key phrase repeated an older item, so a new item covers the winter diet of Abert’s squirrel, which stores little food.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY67/english-m2-11",
+    "reason": "Same scenario: a gray squirrel goes through the motions of burying a nut while keeping it in its mouth to fool thieves, with the same key phrase, though the ask differs."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-01",
+   "passage": "A gray squirrel that notices other squirrels watching may dig a hole, lower its head, and sweep soil and leaves over the spot. Sometimes, though, it only <u>goes through the motions of</u> a burial. When the squirrel scampers off, the nut is still in its mouth, and any thief who digs there will find nothing.",
+   "stem": "As used in the text, what does the phrase “goes through the motions of” most nearly mean?",
+   "choices": {
+    "A": "Pretends to perform",
+    "B": "Learns to enjoy",
+    "C": "Refuses to begin",
+    "D": "Hurries to finish"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The squirrel digs and covers a hole but keeps the nut in its mouth, so the burial is only a pretense.",
+   "distractors": {
+    "B": "Nothing in the text concerns enjoyment.",
+    "C": "The squirrel does dig and cover, so it does not refuse to begin.",
+    "D": "Confuses scampering off with rushing the burial; the point is that no nut was buried."
+   },
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY159",
+  "qid": "english-m1-15",
+  "round": "r1",
+  "action": "edit",
+  "note": "The completed sentence had no end punctuation, so each choice now ends with a period.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The blank ends the passage's last sentence, but there is no period after the blank and none at the end of any choice, so the completed sentence has no end punctuation. Every other item in this set whose blank ends the passage (e.g. english-m1-12 to 14, english-m2-14 to 16) puts the period in the choices.",
+    "suggested": "Add a period to the end of each of the four choices."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-15",
+   "passage": "The Kintai Bridge in Iwakuni, Japan, was first completed in 1673. Its arches are made of wood, which decays in the damp air above a river. For centuries, however, the arches were renewed at intervals, with builders following essentially the same plan. Each renewal set younger carpenters to work beside those who had done the job before, so that when the next set of timbers wore out, there were people who knew how to cut and fit new ones. The long history of the arches therefore suggests that ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "regular rebuilding slowed the rate at which the timber in the arches decayed",
+    "B": "a design can outlast its materials if the skill to rebuild it is handed on",
+    "C": "each generation of carpenters improved on the design that it had inherited",
+    "D": "a wooden bridge can last for centuries only if its first timbers are durable"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The timbers decayed, but the plan was repeated and the know-how passed from older to younger carpenters. The design lasted because the skill was maintained, not because the wood was.",
+   "distractors": {
+    "A": "Rebuilding replaced decayed timber; nothing says it made the wood decay more slowly.",
+    "C": "The text says builders followed essentially the same plan, not that they improved it.",
+    "D": "The arches’ wood was repeatedly replaced, so the design’s survival did not require lasting first timbers."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY159",
+  "qid": "english-m1-16",
+  "round": "r1",
+  "action": "edit",
+  "note": "The completed sentence had no end punctuation, so each choice now ends with a period.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The blank ends the passage's last sentence, but there is no period after the blank and none at the end of any choice, so the completed sentence has no end punctuation. Every other item in this set whose blank ends the passage (e.g. english-m1-12 to 14, english-m2-14 to 16) puts the period in the choices.",
+    "suggested": "Add a period to the end of each of the four choices."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-16",
+   "passage": "The following text is from an original short story. Tilda is leaving the next morning to study in another country.\n\nGrandpa Osei had always said that he disliked gadgets. Yet when Tilda picked up his tablet, she found sticky notes along its edge: “green button to call,” “not so near chin.” The call log showed eleven video calls that week, all to Mr. Lund next door, each about a minute long. “He keeps asking whether I can see him,” Mr. Lund had told her, laughing. In the hall, her suitcase stood by the door. Tilda put the tablet back exactly where she had found it. She now suspected that Grandpa Osei ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "had grown lonely and wanted Mr. Lund to visit him more often",
+    "B": "had been practicing so that he could video call her once she left",
+    "C": "was hoping that she would decide to stay at home with him",
+    "D": "was planning a long trip of his own and had not yet told her"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The reminders, the short test calls to a neighbor, and Tilda’s packed suitcase together show that he is learning to video call so that he can stay in touch with her.",
+   "distractors": {
+    "A": "The calls last about a minute and check whether he can be seen; they are tests, not requests for company.",
+    "C": "Nothing he does aims at keeping her home; learning to call prepares for her absence.",
+    "D": "The suitcase in the hall is Tilda’s, and nothing suggests that he will travel."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY159",
+  "qid": "math-m2-15",
+  "round": "r1",
+  "action": "edit",
+  "note": "The question asked only for a rate of change, so it now asks for the equation relating the two variables.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear functions; the slot needs Linear equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-15",
+   "passage": null,
+   "stem": "A milliner trims hats with ribbon from one spool, using the same length of ribbon on each hat. The length of ribbon left on the spool, \\(y\\) feet, is a linear function of the number of hats trimmed, \\(x\\). There are 44 feet left after 3 hats are trimmed and 34 feet left after 8 hats are trimmed. How many feet of ribbon are used on each hat?",
+   "choices": {
+    "A": "0.5",
+    "B": "1.25",
+    "C": "2",
+    "D": "10"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "From \\(x = 3\\) to \\(x = 8\\), 5 hats are trimmed and \\(44 - 34 = 10\\) feet are used, so each hat uses \\(10 \\div 5 = 2\\) feet.",
+   "distractors": {
+    "A": "Divides the number of hats by the feet used, 5 ÷ 10.",
+    "B": "Divides the 10 feet used by 8 hats rather than by the 5 hats trimmed in between.",
+    "D": "Gives the total ribbon used between the two measurements without dividing by 5."
+   },
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY160",
+  "qid": "english-m1-08",
+  "round": "r1",
+  "action": "edit",
+  "note": "The key called Benno a singer, which the text did not state, so the text now identifies him as one of the choir’s basses.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The key (B) calls the person who solves the problem \"a singer,\" but the passage identifies Benno only as someone \"who had drunk tea there every day for thirty years.\" He could just as well be a tearoom regular who is not in the choir, so the key contains a detail the text does not support.",
+    "suggested": "In the passage, change \"murmured Benno, who had drunk tea there every day for thirty years\" to \"murmured Benno, a bass who had drunk tea there every day for thirty years\" (or change B to begin \"A regular customer’s everyday familiarity\")."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-08",
+   "passage": "The following text is from an original short story. A village choir is about to perform in a tearoom.\n\nMarta went through her coat pockets, then her handbag, then her coat again. No tuning fork. Without it, how would she give the singers their first note? Twenty of them stood waiting, eyebrows raised. In the corner, the tearoom’s old kettle began to whistle. “That’s our note,” murmured Benno, who had drunk tea there every day for thirty years. “It always is.” Marta listened, laughed, and lifted her hands. The choir came in exactly on pitch with the kettle.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": {
+    "A": "A choir’s concert is spoiled when its director cannot find an important tool.",
+    "B": "A singer’s everyday familiarity with a place solves a choir’s sudden problem.",
+    "C": "A singer plays a joke on a director by hiding the tool that she needs.",
+    "D": "A choir learns that a kettle gives a more accurate note than a tuning fork."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Benno knows from years of drinking tea there that the kettle whistles the choir’s note, and this lets the performance begin without the missing fork.",
+   "distractors": {
+    "A": "The choir begins on pitch, so the concert is not spoiled.",
+    "C": "Benno offers help; nothing suggests that he took the fork.",
+    "D": "The kettle serves as a substitute this once; the text does not rank it above a tuning fork."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY160",
+  "qid": "english-m2-27",
+  "round": "r1",
+  "action": "edit",
+  "note": "The period in the stem stood outside the closing quotation mark and has been moved inside.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The stem puts the period outside the closing quotation mark (the name “cudbear”.), which is an error in standard American edited English and is inconsistent with choice D (“cudbear,”) in the same item.",
+    "suggested": "Change “cudbear”. to “cudbear.” in the stem."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Cudbear is a purple dye made from lichens.\n- It was patented in 1758 by Cuthbert Gordon and a relative.\n- The family name of Gordon’s mother was Cuthbert.\n- Gordon based the dye’s name on hers.\n- The lichens were steeped in an ammonia solution for weeks.\n- The dye was used to color wool and silk.",
+   "stem": "The student wants to explain the origin of the name “cudbear”. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "The name “cudbear” is based on Cuthbert, the family name of inventor Cuthbert Gordon’s mother.",
+    "B": "“Cudbear” is the name of a purple dye that was once used to color both wool and silk.",
+    "C": "The dye called “cudbear” was patented in 1758 by Cuthbert Gordon and one of his relatives.",
+    "D": "To make the dye known as “cudbear,” lichens were steeped in an ammonia solution for weeks."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice traces the dye’s name to its source, the family name of Gordon’s mother.",
+   "distractors": {
+    "B": "Says what the name refers to and how the dye was used, not where the name came from.",
+    "C": "Gives the patent’s date and holders but does not connect the name to its source.",
+    "D": "Describes how the dye was made, not how it was named."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY160",
+  "qid": "math-m2-02",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice B, y > y - 45, was true for every y and so could be defended as a necessary condition; it is now y > 45 + y, which is never true.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B, y > y - 45, simplifies to 0 > -45 and is true for every y. The stem asks which inequality 'must be true for the proposal to pass'; read literally (a necessary condition), B must be true whenever the proposal passes, just as C must, so B is defensible.",
+    "suggested": "Change the question to: 'If \\(y\\) represents the number of yes votes, which inequality is true if and only if the proposal passes?' (or keep the stem and replace choice B with a false condition such as \\(y > 45 + y\\))."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-02",
+   "passage": null,
+   "stem": "Every one of the 45 members of a hiking club votes either yes or no on a proposal to change the meeting day. The proposal passes only if there are more yes votes than no votes. If \\(y\\) represents the number of yes votes, which inequality must be true for the proposal to pass?",
+   "choices": {
+    "A": "\\(y > 45\\)",
+    "B": "\\(y > y - 45\\)",
+    "C": "\\(y > 45 - y\\)",
+    "D": "\\(45 - y > y\\)"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The number of no votes is \\(45 - y\\), and the yes votes must exceed it, so \\(y > 45 - y\\).",
+   "distractors": {
+    "A": "compares the yes votes with the whole membership",
+    "B": "writes the number of no votes with the subtraction reversed",
+    "D": "reverses the comparison, so that no votes outnumber yes votes"
+   },
+   "skill": "Linear inequalities in one or two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
  }
 ]

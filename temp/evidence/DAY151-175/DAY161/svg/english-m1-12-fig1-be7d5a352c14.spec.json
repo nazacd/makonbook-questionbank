@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Listeners Naming Each Sound Correctly",
+ "categories": [
+  "Rain",
+  "Fire",
+  "Hoofbeats",
+  "Door"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Percent of listeners",
+ "xlabel": "Sound",
+ "series": [
+  {
+   "name": "Real recording",
+   "values": [
+    45,
+    50,
+    80,
+    95
+   ]
+  },
+  {
+   "name": "Studio imitation",
+   "values": [
+    70,
+    75,
+    85,
+    90
+   ]
+  }
+ ]
+}

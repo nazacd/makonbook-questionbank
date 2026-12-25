@@ -1,0 +1,45 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  7,
+  1
+ ],
+ "y": [
+  0,
+  700,
+  100
+ ],
+ "xnum": 1,
+ "ynum": 100,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     600
+    ],
+    [
+     6,
+     300
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    600
+   ]
+  },
+  {
+   "at": [
+    6,
+    300
+   ]
+  }
+ ],
+ "xlabel": "Time (months)",
+ "ylabel": "Loan balance (dollars)"
+}

@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Average Pointing Error by Learning Method (Simulated Data)",
+ "categories": [
+  "Video tour",
+  "Map only",
+  "Walk only",
+  "Walk and map"
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "ylabel": "Average error (degrees)",
+ "xlabel": "Learning method",
+ "series": [
+  {
+   "name": "Error",
+   "values": [
+    45,
+    30,
+    25,
+    15
+   ]
+  }
+ ]
+}

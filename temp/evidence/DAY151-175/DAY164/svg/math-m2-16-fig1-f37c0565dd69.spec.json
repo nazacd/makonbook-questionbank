@@ -1,0 +1,56 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  14,
+  1
+ ],
+ "y": [
+  0,
+  20,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     12
+    ],
+    [
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     18
+    ],
+    [
+     7.2,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    6,
+    3
+   ],
+   "label": "(6, 3)",
+   "offset": [
+    -10,
+    14
+   ]
+  }
+ ],
+ "xlabel": "Number of red cards",
+ "ylabel": "Number of black cards"
+}

@@ -1,0 +1,59 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  480,
+  40
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "xlabel": "Time (minutes)",
+ "ylabel": "Distance (meters)",
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     480
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     320
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    4.3,
+    340
+   ],
+   "text": "Nadia"
+  },
+  {
+   "at": [
+    6.5,
+    205
+   ],
+   "text": "Lena"
+  }
+ ]
+}

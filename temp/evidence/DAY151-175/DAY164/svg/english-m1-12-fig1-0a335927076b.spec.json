@@ -1,0 +1,43 @@
+{
+ "type": "line",
+ "title": "Picture-Book Checkouts by Month (Simulated Data)",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun"
+ ],
+ "y": [
+  0,
+  400,
+  50
+ ],
+ "ylabel": "Checkouts",
+ "xlabel": "Month",
+ "series": [
+  {
+   "name": "Turned shelf",
+   "values": [
+    200,
+    205,
+    240,
+    290,
+    330,
+    350
+   ]
+  },
+  {
+   "name": "Unchanged shelf",
+   "values": [
+    198,
+    202,
+    204,
+    201,
+    206,
+    203
+   ]
+  }
+ ]
+}

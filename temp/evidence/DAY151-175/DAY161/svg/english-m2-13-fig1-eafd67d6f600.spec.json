@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Simulated Time for a Clap to Fade in a Band Room",
+ "categories": [
+  "No curtain",
+  "Thin, flat",
+  "Heavy, flat",
+  "Heavy, pleated"
+ ],
+ "y": [
+  0,
+  2,
+  0.2
+ ],
+ "xlabel": "Curtain",
+ "ylabel": "Time (seconds)",
+ "series": [
+  {
+   "name": "Time",
+   "values": [
+    1.8,
+    1.6,
+    1.2,
+    0.8
+   ]
+  }
+ ]
+}

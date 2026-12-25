@@ -56,6 +56,10 @@ def check(r,slot):
         if '$' in v and re.search(r'\$[^\d]',v): w.append(f'{k}: a $ that is not money')
         if 'english' in slot['module'] and re.search(r"(\w'\w|\"\w)",v): e.append(f'{k}: use curly quotes and apostrophes')
         if re.search(r'(?<!\\)\b(frac|sqrt)\{',v): e.append(f'{k}: LaTeX command without backslash')
+    if 'english' in slot['module']:
+        if any(re.search(r'”[.,](?!\w)',screen.IMG.sub('',v)) for v in t2.values()): e.append('a period or comma stands outside a closing quotation mark')
+        pp=(r.get('passage') or '').rstrip()
+        if pp.endswith('______') and slot['type']=='mcq' and not all(re.search(r'[.!?]”?$',c.strip()) for c in r['choices'].values()): e.append('the blank ends the passage, so every choice must end with a period (or put a period after the blank)')
     if fk-used: e.append(f'figures not placed: {fk-used}')
     s=slot['skill'];p=r.get('passage') or ''
     if 'english' in slot['module']:

@@ -1,0 +1,59 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  4
+ ],
+ "y": [
+  0,
+  30,
+  3
+ ],
+ "xnum": 8,
+ "ynum": 6,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     30
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     30
+    ],
+    [
+     40,
+     10
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    34,
+    28
+   ],
+   "text": "Uma"
+  },
+  {
+   "at": [
+    34,
+    10.8
+   ],
+   "text": "Dev"
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Height (feet)"
+}

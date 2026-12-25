@@ -1,0 +1,45 @@
+{
+ "type": "graph",
+ "x": [
+  10,
+  40,
+  5
+ ],
+ "y": [
+  0,
+  100,
+  5
+ ],
+ "xnum": 2,
+ "ynum": 4,
+ "segments": [
+  {
+   "points": [
+    [
+     10,
+     45
+    ],
+    [
+     35,
+     95
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    10,
+    45
+   ]
+  },
+  {
+   "at": [
+    30,
+    85
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Depth (meters)"
+}
