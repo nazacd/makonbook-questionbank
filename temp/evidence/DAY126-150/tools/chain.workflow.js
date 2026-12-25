@@ -9,7 +9,7 @@ const ready = args.ready || []            // already authored and taken in: star
 const units = [...ready, ...(args.units || []), ...(args.days || []).flatMap(d => HALVES.map(h => `DAY${d}.${h}`))]
 const MAXR = args.maxRounds ?? 2
 const cd = `Work from ${R} (cd there first). `
-const VERDICT = { type: 'object', properties: { ok: { type: 'boolean' }, rerun: { type: 'array', items: { type: 'string' } }, revise: { type: 'integer' }, note: { type: 'string' } }, required: ['ok', 'rerun', 'revise'] }
+const VERDICT = { type: 'object', properties: { ok: { type: 'boolean' }, rerun: { type: 'array', items: { type: 'string' } }, revise: { type: 'integer' }, next: { type: 'string' }, note: { type: 'string' } }, required: ['ok', 'rerun', 'revise'] }
 const next = u => { const m = u.match(/^(.*)\.r(\d+)$/); return m ? `${m[1]}.r${+m[2] + 1}` : u + '.r1' }
 const FILES = {
   solve_a: ['opus', 'tools/prompts/solve.md', 'solve'], solve_b: ['sonnet', 'tools/prompts/solve.md', 'solve'],
@@ -23,7 +23,7 @@ const finish = u => agent(`${cd}Run \`python3 ${T}/adapter.py adjudicate ${u}\`.
 - If it reports missing or invalid step outputs, stop and return ok=false with rerun = the step names it lists (solve_a, solve_b, explain; "exact" if the exact-check output is missing or its code broken).
 - If it prints FLAGGED 0, go on to the last step.
 - Otherwise read tools/prompts/adjudicate.md and follow it exactly for every batch file it lists (work/${u}/in/adjudicate/adj-N.json -> work/${u}/out/adjudicate/adj-N.json), doing them yourself one after another. There is no scan: original_csv is the authored text and is the original. "bank_key" is the author's intended key. Judge strictly: a question with two defensible answers is "ambiguous", never key_correct. Keep an issue at severity content only when it truly needs a change.
-Last step: run \`python3 ${T}/adapter.py revise ${u}\`. If it reports an invalid adjudication, correct your output file and run it again. Return ok=true, rerun=[], and revise = the number it prints after REVISE.`,
+Last step: run \`python3 ${T}/adapter.py revise ${u}\`. If it reports an invalid adjudication, correct your output file and run it again. Return ok=true, rerun=[], revise = the number it prints after REVISE, and next = the unit name it prints after -> (empty if none).`,
   { label: `adjudicate ${u}`, phase: 'Adjudicate', model: 'opus', schema: VERDICT })
 
 async function review(u) {
@@ -50,6 +50,6 @@ return await parallel(units.map(u0 => async () => {
     if (!v.ok) return { unit: u, state: 'review incomplete', note: v.note || '' }
     if (!v.revise) return { unit: u, state: 'verified' }
     if (i >= MAXR) return { unit: u, state: `pending ${v.revise}` }
-    u = next(u)
+    u = v.next || next(u)
   }
 }))

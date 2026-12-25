@@ -40,6 +40,8 @@ def accepted(v):
         for q in dict.fromkeys((t,rd)):
             s=str(q).rjust(k+1,'0');s=(s[:-k] or '0')+'.'+s[-k:]
             out+= [neg+s] if ip else [neg+s[1:],neg+s]
+    if a<1 and any(len(x.lstrip('-'))>5 for x in out):   # the box holds 5 characters, so 0.384 and 0.385 are what a student who types the zero can enter
+        t=int(a*1000);rd=int(a*1000+Fraction(1,2));out+=[f'{neg}0.{q:03d}' for q in dict.fromkeys((t,rd)) if q]
     return ([fr] if len(fr)<=5+len(neg) else [])+list(dict.fromkeys(out))
 def run_code(code,extra=''):
     src='import sys\nsys.path.insert(0,%r)\nfrom math import *\nfrom fractions import Fraction\nimport sympy as sp\nfrom sympy import symbols,solve,Eq,simplify,sqrt,Rational,expand,factor\ncorrect=None;value=None\n'%str(HERE)+code+'\nimport json as _j\nprint("\\n@@"+_j.dumps(dict(correct=correct,value=(None if value is None else str(value)))))'
@@ -205,12 +207,26 @@ def outcome(u):
         if q in extra: why.append(extra[q])
         out[q]=(x,why)
     return out
-def revise(u,force=False):
-    o=outcome(u);bad={q:w for q,(x,w) in o.items() if w}
-    if bad:
-        n=nxt(u);want={x['qid']:x for x in spec(u)['questions']};old={x['qid']:x for x in authored(u)}
-        r.write_json(W(n)/'author-in.json',dict(unit=n,questions=[dict(want[q],previous_version=old[q],review_findings=w) for q,w in bad.items()],similarity_ok=[]))
-    print(f'REVISE {len(bad)}'+(f' -> {nxt(u)}: '+', '.join(bad) if bad else ''))
+def base_of(u): return re.sub(r'\.r\d+$','',u)
+def rounds(b):
+    out=[b];
+    while (W(A_nxt(out[-1]))/'author-in.json').exists(): out.append(A_nxt(out[-1]))
+    return out
+A_nxt=nxt
+def revise(u):
+    """one new unit with every item of this base unit whose newest reviewed version still has a reason to change"""
+    b=base_of(u);R=rounds(b);new={};open_=set()
+    for v in R:
+        if (W(v)/'manifest.json').exists() and list((W(v)/'out').glob('explain/*')):
+            try: o=outcome(v)
+            except r.Fail:
+                if v==u: raise
+                open_|={x['qid'] for x in spec(v)['questions']};continue
+            for q,(x,w) in o.items(): new[q]=(v,w)
+        else: open_|={x['qid'] for x in spec(v)['questions']}
+    bad={q:t for q,t in new.items() if t[1] and q not in open_};n=nxt(R[-1])
+    if bad: r.write_json(W(n)/'author-in.json',dict(unit=n,questions=[dict({k:z for k,z in next(x for x in spec(v)['questions'] if x['qid']==q).items() if k not in('previous_version','review_findings')},previous_version=next(x for x in authored(v) if x['qid']==q),review_findings=w) for q,(v,w) in sorted(bad.items())],similarity_ok=[]))
+    print(f'REVISE {len(bad)}'+(f' -> {n}: '+', '.join(bad) if bad else ''));return n if bad else None
 def author_in(days):
     P=list(plan().values());br={}
     for p in sorted((C.W/'briefs').glob('*.json')):
@@ -221,10 +237,17 @@ def author_in(days):
         for u in units(d):
             b=u.split('.')[1];r.write_json(W(u)/'author-in.json',dict(unit=u,questions=[dict({k:p[k] for k in('qid','seed','domain','skill','difficulty','type','key_letter','visual','lane','context')},brief=br[p['id']]) for p in P if p['day']==d and p['batch']==b]))
     print('author inputs',len(days)*8)
+def refresh():
+    n=0
+    for p in (r.ROOT/'work').glob('DAY*/src/math-*.json'):
+        x=r.read_json(p)
+        if x['type']=='grid_in' and (a:=accepted(x['bank_answer_raw']))!=x['bank_accepted']: x['bank_accepted']=a;r.write_json(p,x);n+=1
+    print('accepted lists extended',n)
 if __name__=='__main__':
     c,*a=sys.argv[1:]
     try:
         if c=='lint': sys.exit(1 if lint(a[0])[0] else 0)
         elif c=='author-in': author_in(a)
+        elif c=='refresh': refresh()
         else: dict(intake=intake,adjudicate=adjudicate,revise=revise)[c](a[0])
     except r.Fail as e: print('error:',e);sys.exit(1)

@@ -14,7 +14,9 @@ def mathmask(r):
 def cset(r): return tuple(sorted(re.sub(r'[\s\\$,]','',str(c)).lower() for c in (r.get('choices') or {}).values()))
 def cmask(r): return '|'.join(sorted(re.sub(r'\d+(\.\d+)?','#',c) for c in cset(r)))
 def nums(r): return tuple(sorted(re.findall(r'\d+(?:\.\d+)?',re.sub(r'(?<=\d)[,{}]+(?=\d{3})','',strip((r.get('passage') or '')+' '+r['stem'])))))
-def eng(r): return strip((r.get('passage') or '')+' '+r['stem'])
+def eng(r):
+    p=strip(r.get('passage')).replace('While researching a topic, a student has taken the following notes:','').replace('The following text is from an original','')
+    return p if len(p.split())>18 else p+' '+strip(r['stem'])   # standard SAT stems would make unrelated items look alike
 class Index:
     def __init__(s,items,v=None):
         s.i={'english':[],'math':[]}

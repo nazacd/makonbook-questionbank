@@ -53,7 +53,6 @@ def apply():
             if b['decision']=='repeat': todo[a['later']]=f"repeats {a['other']['id'] if a['later']==a['new']['id'] else a['new']['id']}: {b['reason']}";n+=1
     r.write_json(B/'judged.json',J);U=set()
     for i,why in todo.items():
-        u=F.latest_unit(i);U.add(u);p=A.W(u)/'rewrite.json';e=r.read_json(p) if p.exists() else {};e[i.split('/')[1]]='similarity check: '+why;r.write_json(p,e)
-    for u in sorted(U): A.revise(u)
-    [q.unlink() for q in (B/'pairs').glob('*.json')];print(n,'repeats on',len(todo),'slots; units',json.dumps(sorted(A.nxt(u) for u in U)))
+        u=F.latest_unit(i);U.add(u);p=A.W(u)/'rewrite.json';e=r.read_json(p) if p.exists() else {};q=i.split('/')[1];e[q]=(e[q]+' || ' if q in e else '')+'similarity check: '+why;r.write_json(p,e)
+    [q.unlink() for q in (B/'pairs').glob('*.json')];print(n,'repeats on',len(todo),'slots, held for critic.py send')
 if __name__=='__main__': screen(sys.argv[2:]) if sys.argv[1]=='screen' else apply()
