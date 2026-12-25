@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Correct color identification",
+ "categories": [
+  "Red",
+  "Green",
+  "Yellow"
+ ],
+ "y": [
+  0,
+  100,
+  5
+ ],
+ "ylabel": "Percent of viewers",
+ "xlabel": "Lamp color",
+ "series": [
+  {
+   "name": "Clear",
+   "values": [
+    95,
+    90,
+    85
+   ]
+  },
+  {
+   "name": "Haze",
+   "values": [
+    90,
+    80,
+    60
+   ]
+  }
+ ]
+}

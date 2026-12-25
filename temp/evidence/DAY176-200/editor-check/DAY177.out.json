@@ -1,0 +1,14 @@
+[
+ {
+  "qid": "english-m1-04",
+  "kind": "ambiguous",
+  "detail": "Choice C 'be assigned' is grammatical and defensible: 'a nickname is not chosen at birth. It tends to be assigned later, from some small episode' reads naturally, since other people do give the nickname.",
+  "fix": "Replace choice C 'be assigned' with 'be forgotten' (the key stays A)."
+ },
+ {
+  "qid": "english-m2-03",
+  "kind": "fact",
+  "detail": "The claim that a single line 'rarely shortens the average wait' is presented as conceded by its supporters, but it is doubtful. In standard queueing models, one pooled line feeding several servers has a shorter average wait than separate lines that customers join at random; the averages become about equal only when customers freely pick or switch to the shortest line.",
+  "fix": "Change 'concede that it rarely shortens the average wait' to 'concede that it does not always shorten the average wait'."
+ }
+]

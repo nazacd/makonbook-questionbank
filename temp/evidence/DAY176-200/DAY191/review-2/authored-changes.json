@@ -1,0 +1,46 @@
+[
+ {
+  "qid": "english-m2-03",
+  "passage": "Early experimenters with flight often flew large kites before attempting to ride a glider. A kite let them test how a wing behaved in wind while they stayed safely on the ground, so it served as a useful ______ for a glider, which would have been dangerous to test in the air.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "proxy",
+   "B": "trophy",
+   "C": "obstacle",
+   "D": "remedy"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The kite stood in for the glider during testing: a proxy.\n\nA trophy is a prize, an obstacle gets in the way, and a remedy cures an illness or fixes a fault, whereas the kite was simply tested in the glider’s place.\n\n**Answer:** A",
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "medium",
+  "check": "",
+  "day": "DAY191",
+  "action": "edit",
+  "note": "Reworded the final clause so that the kite is a proxy for a glider, which fits the key and excludes “remedy”."
+ },
+ {
+  "qid": "math-m1-22",
+  "passage": null,
+  "stem": "In the xy-plane, the circular rim of a bird feeder tray is represented by the equation \\(x^2 + y^2 - 8x + 14y = 16\\), where the units are centimeters. What is the circumference, in centimeters, of the rim?",
+  "choices": {
+   "A": "\\(9\\pi\\)",
+   "B": "\\(18\\pi\\)",
+   "C": "\\(81\\pi\\)",
+   "D": "\\(162\\pi\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Complete the square: \\((x - 4)^2 + (y + 7)^2 = 16 + 16 + 49 = 81\\).\n\nThe radius is \\(\\sqrt{81} = 9\\).\n\nThe circumference is \\(2\\pi(9) = 18\\pi\\).\n\n**Answer:** B",
+  "check": "x,y=symbols('x y')\nr=sqrt(-(x**2+y**2-8*x+14*y-16).subs({x:4,y:-7}))\nc={'A':9*pi,'B':18*pi,'C':81*pi,'D':162*pi}\ncorrect=[k for k,v in c.items() if simplify(v-2*pi*r)==0]",
+  "skill": "Circles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "day": "DAY191",
+  "action": "edit",
+  "note": "New equation (radius 9) and the ask is now the circumference."
+ }
+]

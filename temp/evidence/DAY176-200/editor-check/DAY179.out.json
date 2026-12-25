@@ -1,0 +1,20 @@
+[
+ {
+  "qid": "english-m1-11",
+  "kind": "finish",
+  "detail": "The table heading 'Position of mouth shift since 1990 (meters)' is garbled.",
+  "fix": "Change the heading to 'Shift in position of mouth since 1990 (meters)'."
+ },
+ {
+  "qid": "english-m2-17",
+  "kind": "finish",
+  "detail": "With the key, the sentence reads 'carry it across an entire ocean, where some of it eventually settles on distant forests and seas.' 'Where' refers to the ocean, so the sentence puts forests in the ocean; the keyed sentence is illogical.",
+  "fix": "Change 'settles on distant forests and seas' to 'settles on the water or on distant islands'."
+ },
+ {
+  "qid": "english-m2-20",
+  "kind": "ambiguous",
+  "detail": "Choice A 'its' is fully defensible: 'light strikes the upright ends differently depending on its direction' is grammatical and physically sensible, with 'its' referring to the light. Both A and C work.",
+  "fix": "Change 'Because light strikes the upright ends differently depending on ______ direction' to 'Because the upright ends shine differently depending on ______ direction', so that only 'ends' can be the antecedent."
+ }
+]

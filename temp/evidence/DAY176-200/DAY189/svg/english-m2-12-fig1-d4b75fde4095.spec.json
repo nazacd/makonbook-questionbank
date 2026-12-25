@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Average assembly errors per trainee",
+ "categories": [
+  "Attempt 1",
+  "Attempt 2",
+  "Attempt 3"
+ ],
+ "y": [
+  0,
+  14,
+  2
+ ],
+ "ylabel": "Errors",
+ "series": [
+  {
+   "name": "Manual only",
+   "values": [
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "name": "Practice only",
+   "values": [
+    12,
+    7,
+    3
+   ]
+  }
+ ]
+}

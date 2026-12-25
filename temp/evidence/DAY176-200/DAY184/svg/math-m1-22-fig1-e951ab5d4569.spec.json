@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "24*0.5**x+30",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    54
+   ]
+  },
+  {
+   "at": [
+    1,
+    42
+   ]
+  },
+  {
+   "at": [
+    2,
+    36
+   ]
+  }
+ ],
+ "xlabel": "Weeks of training",
+ "ylabel": "Lap time (seconds)"
+}

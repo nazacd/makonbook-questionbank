@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  900,
+  100
+ ],
+ "xnum": 2,
+ "ynum": 200,
+ "curves": [
+  {
+   "expr": "800-50*x",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    800
+   ],
+   "label": "(0, 800)",
+   "offset": [
+    12,
+    -8
+   ]
+  },
+  {
+   "at": [
+    10,
+    300
+   ],
+   "label": "(10, 300)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Volume (gallons)"
+}

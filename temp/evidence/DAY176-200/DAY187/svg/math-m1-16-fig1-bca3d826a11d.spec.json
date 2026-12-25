@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  60,
+  140,
+  8
+ ],
+ "xnum": 2,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "-2*(x-4)**2+120",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    120
+   ],
+   "label": "(4, 120)",
+   "offset": [
+    10,
+    -12
+   ]
+  },
+  {
+   "at": [
+    0,
+    88
+   ],
+   "label": "(0, 88)",
+   "offset": [
+    10,
+    8
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Beats per minute"
+}

@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Pages per issue",
+ "categories": [
+  "Jan.",
+  "Feb.",
+  "Mar.",
+  "Apr."
+ ],
+ "y": [
+  0,
+  8,
+  1
+ ],
+ "ylabel": "Pages",
+ "xlabel": "Issue",
+ "series": [
+  {
+   "name": "Local news",
+   "values": [
+    6,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "name": "Jokes and verse",
+   "values": [
+    2,
+    3,
+    4,
+    6
+   ]
+  }
+ ]
+}

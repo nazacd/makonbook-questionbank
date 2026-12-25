@@ -1,0 +1,21 @@
+[
+ {
+  "qid": "math-m2-20",
+  "passage": null,
+  "stem": "A round playing surface for a dice game is drawn in the \\(xy\\)-plane, and its edge has the equation \\(x^2 + y^2 + 12x - 4y = 81\\). What is the greatest y-coordinate of any point on the edge?",
+  "choices": null,
+  "key": "13",
+  "accepted": [
+   "13"
+  ],
+  "figures": [],
+  "explanation": "Complete the square: \\((x + 6)^2 + (y - 2)^2 = 81 + 36 + 4 = 121\\).\n\nThe center is \\((-6, 2)\\) and the radius is 11.\n\nThe highest point is 11 units directly above the center, so its y-coordinate is \\(2 + 11 = 13\\).\n\n**Answer:** 13",
+  "check": "x,y=symbols('x y')\ne=x**2+y**2+12*x-4*y-81\nvalue=max(solve(e.subs(x,-6),y))",
+  "skill": "Circles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "day": "DAY196",
+  "action": "edit",
+  "note": "New equation (center (-6, 2), radius 11) and the ask is now the greatest y-coordinate on the edge."
+ }
+]

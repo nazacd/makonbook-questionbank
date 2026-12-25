@@ -1,0 +1,85 @@
+[
+ {
+  "qid": "english-m1-11",
+  "passage": "Channel Surveys in a Hypothetical River Delta\n\n| Channel | Shift in position of mouth since 1990 (meters) | Width in 2020 (meters) |\n|---|---|---|\n| North | 120 | 310 |\n| Central | 640 | 180 |\n| East | 75 | 450 |\n| South | 290 | 95 |\n\nDelta channels do not all wander at the same rate, and a wide channel is not necessarily a restless one. In this survey, for instance, ______",
+  "stem": "Which choice most effectively uses data from the table to complete the example?",
+  "choices": {
+   "A": "the Central channel’s mouth shifted 640 meters, more than that of any other channel.",
+   "B": "the East channel was the widest in 2020, yet its mouth shifted the least.",
+   "C": "the South channel was the narrowest in 2020, at only 95 meters across.",
+   "D": "the North channel was wider than the East channel, yet its mouth shifted farther."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "East is widest (450 m) and moved least (75 m), showing that width does not imply movement.\n\nChoice A is wrong: this is true but says nothing about the channel’s width.\n\nChoice C is wrong: this gives width only, not movement.\n\nChoice D is wrong: North (310 m) was narrower than East (450 m).\n\n**Answer:** B",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "easy",
+  "day": "DAY179",
+  "action": "edit",
+  "note": "Corrected the garbled column heading."
+ },
+ {
+  "qid": "english-m2-17",
+  "passage": "Strong gusts over dry land do more than cloud the local sky. They can push the finest grains of dust far out above the open ______ a small share of the grains may come down on remote islands.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "ocean, where",
+   "B": "ocean,",
+   "C": "ocean",
+   "D": "ocean, there"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The comma and “where” attach a dependent clause to the main clause; “a small share of the grains may come down” completes it.\n\nChoice B is wrong: a comma alone creates a comma splice.\n\nChoice C is wrong: no punctuation creates a run-on.\n\nChoice D is wrong: “there” is an adverb, so the result is still a comma splice.\n\n**Answer:** A",
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "day": "DAY179",
+  "action": "edit",
+  "note": "The dust now lands on remote islands, which “where” can logically place in the ocean, and the wording was changed to avoid a similar new item."
+ },
+ {
+  "day": "DAY179",
+  "qid": "english-m2-20",
+  "passage": "In velvet, extra threads are woven into the cloth and then cut to form a dense pile. When brushed, the cut ends lose ______ upright position and reflect light differently, so one patch of velvet can look darker than the patch beside it.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "its",
+   "B": "there",
+   "C": "their",
+   "D": "they’re"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The plural possessive refers to the “cut ends.”\n\nChoice A is wrong: a singular pronoun does not agree with “ends.”\n\nChoice B is wrong: this is an adverb, not a possessive.\n\nChoice D is wrong: this is a contraction of “they are.”\n\n**Answer:** C",
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "check": "",
+  "action": "edit",
+  "note": "The second sentence is recast so that only the plural “cut ends” can be the antecedent; the suggested wording still let “its” refer to the pile."
+ },
+ {
+  "qid": "math-m1-14",
+  "passage": null,
+  "stem": "A florist uses roses and lilies in the ratio \\(7:3\\) in every bouquet. If the florist uses 27 lilies to make several bouquets, how many roses does the florist use?",
+  "choices": null,
+  "key": "63",
+  "accepted": [
+   "63"
+  ],
+  "figures": [],
+  "explanation": "The ratio gives \\(\\frac{7}{3}=\\frac{n}{27}\\).\n\nSo \\(n=\\frac{7(27)}{3}=63\\).\n\n**Answer:** 63",
+  "check": "n=symbols('n')\nvalue=solve(Eq(n/27,Rational(7,3)),n)",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "day": "DAY179",
+  "action": "edit",
+  "note": "New ratio, and the lilies are now given and the roses asked for."
+ }
+]

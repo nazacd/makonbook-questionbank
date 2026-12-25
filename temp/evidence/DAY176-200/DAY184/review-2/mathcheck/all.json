@@ -1,0 +1,12 @@
+[
+ {
+  "qid": "math-m1-10",
+  "answer": "12",
+  "choice_results": null,
+  "all_answers": [
+   "12"
+  ],
+  "method": "writer code, run again by script",
+  "code": "d=symbols('d')\nvalue=solve(Eq(d/21,Rational(8,8+6)),d)"
+ }
+]

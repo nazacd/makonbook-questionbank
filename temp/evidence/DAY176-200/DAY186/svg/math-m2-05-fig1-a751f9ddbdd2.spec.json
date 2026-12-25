@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "2+x/2",
+   "domain": [
+    0,
+    12
+   ]
+  },
+  {
+   "expr": "8-x/4",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Years since census",
+ "ylabel": "Population (thousands)"
+}

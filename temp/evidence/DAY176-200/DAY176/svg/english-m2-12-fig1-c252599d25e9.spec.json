@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Whistled Words Identified",
+ "categories": [
+  "100 m",
+  "400 m",
+  "800 m"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Percent correct",
+ "xlabel": "Distance",
+ "series": [
+  {
+   "name": "Open valley",
+   "values": [
+    90,
+    75,
+    40
+   ]
+  },
+  {
+   "name": "Dense forest",
+   "values": [
+    80,
+    45,
+    15
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Objects Detected in a Hypothetical Sky Patch",
+ "categories": [
+  "Visible light",
+  "Infrared",
+  "X-ray"
+ ],
+ "y": [
+  0,
+  100,
+  20
+ ],
+ "ylabel": "Number of objects",
+ "xlabel": "Kind of light",
+ "series": [
+  {
+   "name": "Objects",
+   "values": [
+    40,
+    85,
+    12
+   ]
+  }
+ ]
+}

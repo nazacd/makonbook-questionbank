@@ -1,0 +1,144 @@
+[
+ {
+  "qid": "english-m2-04",
+  "passage": "In a novel excerpt written for this test, a woman on a Pacific island teaches her grandson to plait a mat. He wants to finish quickly, but she will not be ______: she unpicks every crooked row and has him begin it again, however long the afternoon grows.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "flattered",
+   "B": "comforted",
+   "C": "interrupted",
+   "D": "hurried"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "explanation": "He wants speed, and she redoes rows however long it takes. She will not be “hurried.”\n\nChoice A: No one praises her, so flattery plays no part.\n\nChoice B: Nothing suggests that she is upset or that anyone tries to console her.\n\nChoice C: No one tries to interrupt her; the tension is about speed.\n\n**Answer:** D",
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "medium",
+  "check": "",
+  "day": "DAY184",
+  "action": "edit",
+  "note": "Replaced the defensible “persuaded” with “comforted”."
+ },
+ {
+  "day": "DAY184",
+  "qid": "english-m2-13",
+  "passage": "A historian of a hypothetical town finds that cobblers’ account books record many charges for replacing soles and heels but few sales of new shoes. The books cover only customers who bought on credit; cash purchases were not written down. The historian would therefore be unjustified in concluding that ______",
+  "stem": "Which choice most logically completes the text?",
+  "choices": {
+   "A": "at least some customers who had accounts had soles or heels replaced by cobblers.",
+   "B": "townspeople as a whole repaired their shoes far more often than they bought new ones.",
+   "C": "the account books record more charges for repairs than sales of new shoes.",
+   "D": "some purchases made in the town’s shoe shops may be missing from the account books."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Cash sales are missing, and new shoes might often have been bought with cash. So the books cannot show what townspeople did overall.\n\nChoice A: The books directly record charges for such repairs, so this conclusion is justified.\n\nChoice C: This simply reports what the books show.\n\nChoice D: This follows from the fact that cash was not recorded.\n\n**Answer:** B",
+  "skill": "Inferences",
+  "domain": "Information and Ideas",
+  "difficulty": "hard",
+  "check": "",
+  "action": "edit",
+  "note": "Choice A no longer claims that the bills were paid, so it is justified by the books."
+ },
+ {
+  "qid": "math-m1-10",
+  "passage": null,
+  "stem": "The figure shows a cross section of a rocky basin that holds a tide pool. Segment \\(DE\\) marks the water line after a large wave, and \\(\\overline{DE}\\) is parallel to \\(\\overline{BC}\\). All lengths are in feet. What is the length, in feet, of \\(\\overline{DE}\\)?\n\n![Triangle ABC with side BC horizontal at the top and vertex A at the bottom. Point D is on side AB and point E is on side AC. Segment DE is parallel to side BC. AD is 8, DB is 6, and BC is 21.](new:fig1)",
+  "choices": null,
+  "key": "12",
+  "accepted": [
+   "12"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle ABC with side BC horizontal at the top and vertex A at the bottom. Point D is on side AB and point E is on side AC. Segment DE is parallel to side BC. AD is 8, DB is 6, and BC is 21.",
+    "spec": {
+     "type": "geometry",
+     "points": {
+      "A": [
+       0,
+       0
+      ],
+      "B": [
+       -8,
+       11.489
+      ],
+      "C": [
+       13,
+       11.489
+      ],
+      "D": [
+       -4.5714,
+       6.5651
+      ],
+      "E": [
+       7.4286,
+       6.5651
+      ]
+     },
+     "segments": [
+      [
+       "A",
+       "D",
+       {
+        "label": "8",
+        "side": 1
+       }
+      ],
+      [
+       "D",
+       "B",
+       {
+        "label": "6",
+        "side": 1
+       }
+      ],
+      [
+       "A",
+       "C"
+      ],
+      [
+       "B",
+       "C",
+       {
+        "label": "21",
+        "side": 1
+       }
+      ],
+      [
+       "D",
+       "E"
+      ]
+     ],
+     "names": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": [
+       -14,
+       4
+      ],
+      "E": [
+       14,
+       4
+      ]
+     },
+     "note": true
+    }
+   }
+  ],
+  "explanation": "Since \\(\\overline{DE}\\parallel\\overline{BC}\\), triangle \\(ADE\\) is similar to triangle \\(ABC\\).\n\n\\(AB=8+6=14\\), so \\(\\frac{DE}{21}=\\frac{8}{14}\\).\n\nTherefore \\(DE=12\\).\n\n**Answer:** 12",
+  "check": "d=symbols('d')\nvalue=solve(Eq(d/21,Rational(8,8+6)),d)",
+  "skill": "Lines, angles, and triangles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "day": "DAY184",
+  "action": "edit",
+  "note": "New lengths, the water line is now the unknown, and the figure is turned so that the basin narrows toward the bottom."
+ }
+]

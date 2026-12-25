@@ -1,0 +1,35 @@
+{
+ "type": "graph",
+ "x": [
+  -1,
+  7,
+  1
+ ],
+ "y": [
+  -10,
+  10,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "2*(x-3)**2-8",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    3,
+    -8
+   ],
+   "label": ""
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Deflection (mm)"
+}

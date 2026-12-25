@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Insects caught per bat",
+ "categories": [
+  "Pond",
+  "Meadow",
+  "Forest edge",
+  "Parking lot"
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "ylabel": "Insects per hour",
+ "xlabel": "Site",
+ "series": [
+  {
+   "name": "Average",
+   "values": [
+    48,
+    30,
+    36,
+    12
+   ]
+  }
+ ]
+}

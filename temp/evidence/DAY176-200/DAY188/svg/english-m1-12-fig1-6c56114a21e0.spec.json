@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Audience at each performance",
+ "categories": [
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday"
+ ],
+ "y": [
+  0,
+  200,
+  40
+ ],
+ "ylabel": "Number of people",
+ "xlabel": "Day",
+ "series": [
+  {
+   "name": "Audience",
+   "values": [
+    80,
+    120,
+    180,
+    100
+   ]
+  }
+ ]
+}

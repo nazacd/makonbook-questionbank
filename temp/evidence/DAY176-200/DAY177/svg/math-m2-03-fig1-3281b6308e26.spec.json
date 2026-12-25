@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  14,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "12-1.5*x",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "xlabel": "Small jets",
+ "ylabel": "Large jets"
+}

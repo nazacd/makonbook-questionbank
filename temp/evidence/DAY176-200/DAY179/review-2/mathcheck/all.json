@@ -1,0 +1,12 @@
+[
+ {
+  "qid": "math-m1-14",
+  "answer": "63",
+  "choice_results": null,
+  "all_answers": [
+   "63"
+  ],
+  "method": "writer code, run again by script",
+  "code": "n=symbols('n')\nvalue=solve(Eq(n/27,Rational(7,3)),n)"
+ }
+]

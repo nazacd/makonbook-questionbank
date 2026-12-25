@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Seeds still able to sprout after soaking in seawater",
+ "categories": [
+  "Species P",
+  "Species Q",
+  "Species R"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Percent of seeds",
+ "xlabel": "Plant",
+ "series": [
+  {
+   "name": "10 days",
+   "values": [
+    80,
+    90,
+    40
+   ]
+  },
+  {
+   "name": "40 days",
+   "values": [
+    70,
+    20,
+    35
+   ]
+  }
+ ]
+}

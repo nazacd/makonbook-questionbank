@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Fern spores that sprouted",
+ "categories": [
+  "2",
+  "4",
+  "6",
+  "8"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xlabel": "Weeks",
+ "ylabel": "Percent sprouted",
+ "series": [
+  {
+   "name": "Shade",
+   "values": [
+    10,
+    35,
+    60,
+    75
+   ]
+  },
+  {
+   "name": "Full light",
+   "values": [
+    30,
+    45,
+    50,
+    50
+   ]
+  }
+ ]
+}

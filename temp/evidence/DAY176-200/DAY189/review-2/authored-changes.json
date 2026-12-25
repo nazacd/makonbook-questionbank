@@ -1,0 +1,45 @@
+[
+ {
+  "qid": "english-m2-17",
+  "passage": "On certain spring nights, horseshoe crabs crawl onto sandy beaches to spawn, often when the tides are highest. A female digs into the wet sand and lays clusters of small ______ migrating shorebirds later feed on the eggs that waves and other crabs uncover.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "eggs,",
+   "B": "eggs;",
+   "C": "eggs",
+   "D": "eggs, then"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Two complete sentences meet at the blank, so a semicolon can join them.\n\nA and D fail: a comma, with or without “then,” creates a comma splice. C fails: it creates a run-on.\n\n**Answer:** B",
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "day": "DAY189",
+  "action": "edit",
+  "note": "Choice B is now a semicolon, which fits the lowercase word after the blank."
+ },
+ {
+  "qid": "math-m1-05",
+  "passage": null,
+  "stem": "A compost recipe calls for dry leaves and food scraps in a ratio of 8 to 3 by mass. A gardener follows the recipe using 72 kilograms of dry leaves. What mass of food scraps, in kilograms, should the gardener use?",
+  "choices": {
+   "A": "27",
+   "B": "45",
+   "C": "67",
+   "D": "192"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Write the proportion \\(\\frac{8}{3} = \\frac{72}{s}\\).\n\nThen \\(8s = 216\\), so \\(s = 27\\).\n\n**Answer:** A",
+  "check": "correct=[L for L,x in zip('ABCD',[27,45,67,192]) if Rational(72,x)==Rational(8,3)]",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "day": "DAY189",
+  "action": "edit",
+  "note": "New ratio and mass, so the data and the answer differ."
+ }
+]

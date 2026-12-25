@@ -1,0 +1,111 @@
+[
+ {
+  "day": "DAY187",
+  "qid": "english-m1-18",
+  "passage": "Easy to separate with even a small telescope, a double star whose two components shine in distinctly different colors, one gold and the other blue, ______ a favorite target for newcomers to a fictional astronomy club.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "have become",
+   "B": "are becoming",
+   "C": "become",
+   "D": "has become"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The subject is the singular “double star.” The clause about its “two components” and their “colors” comes between the subject and the verb. “Has become” agrees with “star.”\n\nChoices A, B, and C are wrong: “have become,” “are becoming,” and “become” are plural and wrongly agree with “components” or “colors.”\n\n**Answer:** D",
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "hard",
+  "check": "",
+  "action": "edit",
+  "note": "The collective noun “pair” is replaced by the clearly singular “a double star,” and the awkward setting is removed."
+ },
+ {
+  "day": "DAY187",
+  "qid": "english-m1-19",
+  "passage": "A good eraser does not simply hide a pencil mark. Its rubbing loosens tiny dark particles, which cling to small crumbs of rubber until a quick brush of the hand sweeps ______ both off the page.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "it",
+   "B": "its",
+   "C": "them",
+   "D": "one"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The word “both” shows that the blank refers to two things swept away together: the particles and the crumbs. The plural object pronoun “them” is correct.\n\nChoice A is wrong: “it” is singular and cannot go with “both.”\n\nChoice B is wrong: “its” is a possessive and cannot stand here as the object.\n\nChoice D is wrong: “one” is singular and cannot go with “both.”\n\n**Answer:** C",
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "check": "",
+  "action": "edit",
+  "note": "The sentence is recast with “both” so that only the plural “them” fits, which also removes “carrying them with them.”"
+ },
+ {
+  "qid": "english-m1-20",
+  "passage": "Some seeds can go for years without sprouting, waiting for the right ______ in certain pine forests, for example, the heat of a fire opens resin-sealed cones and releases the seeds held inside.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "signal;",
+   "B": "signal,",
+   "C": "signal",
+   "D": "signal, however,"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "explanation": "“Some seeds . . . signal” is one independent clause, and “in certain pine forests . . . inside” is another, so a semicolon can join them.\n\nChoice B is wrong: a comma alone creates a comma splice.\n\nChoice C is wrong: no punctuation creates a run-on.\n\nChoice D is wrong: “however” is an adverb, not a conjunction, so the result is still a comma splice.\n\n**Answer:** A",
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "day": "DAY187",
+  "action": "edit",
+  "note": "The first clause no longer places the seeds in the soil, and choice D is now a plain comma splice instead of a debatable comma after “and.”"
+ },
+ {
+  "qid": "math-m1-08",
+  "passage": null,
+  "stem": "A builder lays a brick wall with a sloped top. The function \\(b(k) = 2k^2 + 3k\\) gives the total number of bricks in the first \\(k\\) columns of the wall. How many bricks are in the first 5 columns?",
+  "choices": {
+   "A": "25",
+   "B": "40",
+   "C": "65",
+   "D": "115"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Substitute \\(k = 5\\): \\(b(5) = 2(5)^2 + 3(5)\\).\n\n\\(50 + 15 = 65\\).\n\n**Answer:** C",
+  "check": "correct=[l for l,v in zip('ABCD',[25,40,65,115]) if v==2*5**2+3*5]",
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "day": "DAY187",
+  "action": "edit",
+  "note": "New function and input, so the data and the answer differ."
+ },
+ {
+  "qid": "math-m2-17",
+  "passage": null,
+  "stem": "A fountain jet sends water in a straight line from a nozzle at ground level toward a point on a vertical wall. The nozzle is 30 feet from the base of the wall, and the line of water makes an angle of \\(\\theta\\) with the ground, where \\(\\tan\\theta = \\frac{8}{15}\\). What is the distance, in feet, that the water travels from the nozzle to the wall?",
+  "choices": {
+   "A": "16",
+   "B": "\\(\\frac{450}{17}\\)",
+   "C": "34",
+   "D": "\\(\\frac{255}{4}\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The height on the wall is \\(30 \\tan\\theta = 30 \\cdot \\frac{8}{15} = 16\\) feet.\n\nThe path is the hypotenuse: \\(\\sqrt{30^2 + 16^2} = \\sqrt{1156} = 34\\) feet.\n\n**Answer:** C",
+  "check": "v=sqrt(30**2+(30*Rational(8,15))**2);correct=[l for l,o in zip('ABCD',[16,Rational(450,17),34,Rational(255,4)]) if o==v]",
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "day": "DAY187",
+  "action": "edit",
+  "note": "New distance and tangent ratio (8-15-17 triangle)."
+ }
+]

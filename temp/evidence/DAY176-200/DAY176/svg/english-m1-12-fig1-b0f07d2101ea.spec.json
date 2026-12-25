@@ -1,0 +1,36 @@
+{
+ "type": "line",
+ "title": "Lines Mentioning Each Object",
+ "categories": [
+  "Week 1",
+  "Week 2",
+  "Week 3",
+  "Week 4"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Number of lines",
+ "series": [
+  {
+   "name": "Window",
+   "values": [
+    2,
+    4,
+    7,
+    9
+   ]
+  },
+  {
+   "name": "Chair",
+   "values": [
+    8,
+    6,
+    5,
+    3
+   ]
+  }
+ ]
+}

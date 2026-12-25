@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Arches Still Standing in a Model Test",
+ "categories": [
+  "Flat",
+  "Semicircle",
+  "Pointed",
+  "Catenary"
+ ],
+ "y": [
+  0,
+  20,
+  5
+ ],
+ "ylabel": "Number of arches",
+ "xlabel": "Arch shape",
+ "series": [
+  {
+   "name": "Standing",
+   "values": [
+    5,
+    11,
+    14,
+    18
+   ]
+  }
+ ]
+}

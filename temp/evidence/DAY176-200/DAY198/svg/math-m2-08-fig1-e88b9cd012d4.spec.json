@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  7,
+  1
+ ],
+ "y": [
+  0,
+  120,
+  12
+ ],
+ "xnum": 1,
+ "ynum": 24,
+ "curves": [
+  {
+   "expr": "3*x**2",
+   "domain": [
+    0,
+    6.3
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    2,
+    12
+   ]
+  },
+  {
+   "at": [
+    4,
+    48
+   ]
+  },
+  {
+   "at": [
+    6,
+    108
+   ]
+  }
+ ],
+ "xlabel": "Radius (inches)",
+ "ylabel": "Area (square inches)"
+}

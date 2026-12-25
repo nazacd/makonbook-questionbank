@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Days of 14 on which plants were watered",
+ "categories": [
+  "No reminder",
+  "Paper note",
+  "Phone alarm"
+ ],
+ "y": [
+  0,
+  14,
+  2
+ ],
+ "ylabel": "Days",
+ "xlabel": "Reminder type",
+ "series": [
+  {
+   "name": "Average",
+   "values": [
+    6,
+    9,
+    12
+   ]
+  }
+ ]
+}

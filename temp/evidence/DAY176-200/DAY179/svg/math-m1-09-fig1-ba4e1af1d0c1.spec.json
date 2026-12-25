@@ -1,0 +1,52 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  7,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  8
+ ],
+ "xnum": 1,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "2*x**2",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    0
+   ]
+  },
+  {
+   "at": [
+    2,
+    8
+   ]
+  },
+  {
+   "at": [
+    4,
+    32
+   ]
+  },
+  {
+   "at": [
+    6,
+    72
+   ]
+  }
+ ],
+ "xlabel": "Time t (minutes)",
+ "ylabel": "Distance d (meters)"
+}

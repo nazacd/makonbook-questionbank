@@ -1,0 +1,45 @@
+[
+ {
+  "qid": "english-m1-13",
+  "passage": "Peak pressure change measured inside a car in a hypothetical tunnel test\n\n| Train design | 200 km/h | 300 km/h |\n|---|---|---|\n| Unsealed car, blunt nose | 900 Pa | 2,100 Pa |\n| Unsealed car, long nose | 700 Pa | 1,600 Pa |\n| Sealed car, blunt nose | 300 Pa | 600 Pa |\n| Sealed car, long nose | 200 Pa | 500 Pa |\n\nAn engineer claims that sealing a car does more to limit pressure changes than lengthening the nose does, and that this holds even when the sealed train is moving faster than the unsealed one.",
+  "stem": "Which choice best describes data from the table that support the engineer’s claim?",
+  "choices": {
+   "A": "The sealed long-nosed car had a smaller change than the unsealed long-nosed car at both of the tested speeds.",
+   "B": "The unsealed long-nosed car had a smaller change than the unsealed blunt-nosed car at 300 km/h.",
+   "C": "The sealed blunt-nosed car at 200 km/h had a smaller change than the unsealed long-nosed car at 300 km/h.",
+   "D": "The sealed blunt-nosed car at 300 km/h had a smaller change than the unsealed long-nosed car at 200 km/h."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Choice D is correct. The values are 600 Pa and 700 Pa, so sealing without a long nose limited the change more than a long nose without sealing did, even though the sealed train was faster.\n\nChoice A is wrong: this compares only at equal speeds and never weighs sealing against nose length.\n\nChoice B is wrong: this shows only the effect of nose length.\n\nChoice C is wrong: here the sealed train is the slower one, not the faster one.\n\n**Answer:** D",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "hard",
+  "day": "DAY198",
+  "action": "edit",
+  "note": "Changed one table value to 600 Pa so that the key shows a smaller change, not a tie."
+ },
+ {
+  "qid": "english-m2-04",
+  "passage": "Asked to guess the number of beans in a jar, people who first hear a large number, even one they know to be random, tend to guess higher than those who hear a small one. They may reject the number as irrelevant and still fail to ______ it: their estimates drift toward it anyway.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "adopt",
+   "B": "recall",
+   "C": "discount",
+   "D": "exceed"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Choice C is correct. To discount the number is to remove its influence, which their drifting estimates show they do not manage.\n\nChoice A is wrong: this reverses the point. Estimates that drift toward the number show that people partly take it up, not that they fail to.\n\nChoice B is wrong: remembering the number is not at issue.\n\nChoice D is wrong: their estimates drift toward the number; surpassing it is not the point.\n\n**Answer:** C",
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "hard",
+  "check": "",
+  "day": "DAY198",
+  "action": "edit",
+  "note": "Replaced the near-synonym “dismiss” with “adopt”, which reverses the logic."
+ }
+]

@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-05",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[L for L,x in zip('ABCD',[27,45,67,192]) if Rational(72,x)==Rational(8,3)]"
+ }
+]

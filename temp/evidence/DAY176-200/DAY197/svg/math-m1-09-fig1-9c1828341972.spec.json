@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  7,
+  1
+ ],
+ "y": [
+  0,
+  28,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "6+3.5*x",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    6
+   ]
+  },
+  {
+   "at": [
+    4,
+    20
+   ]
+  }
+ ],
+ "xlabel": "Number of loads",
+ "ylabel": "Total cost (dollars)"
+}

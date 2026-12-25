@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Bottles recovered from a release of 200",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  0,
+  30,
+  5
+ ],
+ "ylabel": "Bottles found",
+ "xlabel": "Months after release",
+ "series": [
+  {
+   "name": "North beach",
+   "values": [
+    4,
+    10,
+    18,
+    24,
+    26
+   ]
+  },
+  {
+   "name": "South beach",
+   "values": [
+    20,
+    14,
+    9,
+    6,
+    3
+   ]
+  }
+ ]
+}

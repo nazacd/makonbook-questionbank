@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Gestures while giving directions",
+ "categories": [
+  "Group 1",
+  "Group 2"
+ ],
+ "y": [
+  0,
+  28,
+  4
+ ],
+ "ylabel": "Gestures per minute",
+ "xlabel": "Speaker group",
+ "series": [
+  {
+   "name": "Listener can see",
+   "values": [
+    18,
+    22
+   ]
+  },
+  {
+   "name": "Listener cannot see",
+   "values": [
+    11,
+    14
+   ]
+  }
+ ]
+}

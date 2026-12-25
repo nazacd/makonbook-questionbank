@@ -1,0 +1,61 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  200,
+  25
+ ],
+ "y": [
+  0,
+  32,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "12+600/x",
+   "domain": [
+    30,
+    200
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    50,
+    24
+   ],
+   "label": "(50, 24)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    100,
+    18
+   ],
+   "label": "(100, 18)",
+   "offset": [
+    20,
+    -12
+   ]
+  },
+  {
+   "at": [
+    150,
+    16
+   ],
+   "label": "(150, 16)",
+   "offset": [
+    10,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Number of yearbooks",
+ "ylabel": "Average cost (dollars)"
+}

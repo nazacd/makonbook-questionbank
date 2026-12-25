@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  24,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "-0.5*(x-6)**2+20",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    2
+   ]
+  },
+  {
+   "at": [
+    6,
+    20
+   ]
+  },
+  {
+   "at": [
+    12,
+    2
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Signal (millivolts)"
+}

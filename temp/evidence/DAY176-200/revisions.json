@@ -1,0 +1,1898 @@
+[
+ {
+  "day": "DAY191",
+  "qid": "math-m1-22",
+  "round": "r1",
+  "action": "edit",
+  "note": "New equation (radius 9) and the ask is now the circumference.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY186/math-m2-09, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-22",
+   "passage": null,
+   "stem": "In the xy-plane, the circular rim of a bird feeder tray is represented by the equation \\(x^2 + y^2 - 10x + 6y = 15\\), where the units are centimeters. What is the diameter, in centimeters, of the rim?",
+   "choices": {
+    "A": "7",
+    "B": "14",
+    "C": "34",
+    "D": "49"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Complete the square: \\((x - 5)^2 + (y + 3)^2 = 15 + 25 + 9 = 49\\).\n\nThe radius is 7, so the diameter is 14.\n\n**Answer:** B",
+   "check": "v=2*sqrt(15+25+9)\nc={'A':7,'B':14,'C':34,'D':49}\ncorrect=[k for k,x in c.items() if x==v]",
+   "skill": "Circles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY196",
+  "qid": "math-m2-20",
+  "round": "r1",
+  "action": "edit",
+  "note": "New equation (center (-6, 2), radius 11) and the ask is now the greatest y-coordinate on the edge.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY186/math-m2-09, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-20",
+   "passage": null,
+   "stem": "A round playing surface for a dice game is drawn in the \\(xy\\)-plane, and its edge has the equation \\(x^2 + y^2 - 10x + 6y = 15\\). What is the diameter of the circle?",
+   "choices": null,
+   "key": "14",
+   "accepted": [
+    "14"
+   ],
+   "figures": [],
+   "explanation": "Complete the square: \\((x - 5)^2 + (y + 3)^2 = 15 + 25 + 9 = 49\\).\n\nThe radius is 7, so the diameter is 14.\n\n**Answer:** 14",
+   "check": "value=2*sqrt(15+25+9)",
+   "skill": "Circles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY184",
+  "qid": "math-m1-10",
+  "round": "r1",
+  "action": "edit",
+  "note": "New lengths, the water line is now the unknown, and the figure is turned so that the basin narrows toward the bottom.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY176/math-m2-11, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-10",
+   "passage": null,
+   "stem": "The figure shows a cross section of a rocky basin that holds a tide pool. Segment \\(DE\\) marks the water line after a large wave, and \\(\\overline{DE}\\) is parallel to \\(\\overline{BC}\\). All lengths are in feet. What is the length, in feet, of \\(\\overline{BC}\\)?\n\n![Triangle ABC with point D on side AB and point E on side AC. Segment DE is parallel to base BC. AD is 6, DB is 4, and DE is 9.](new:fig1)",
+   "choices": null,
+   "key": "15",
+   "accepted": [
+    "15"
+   ],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "geometry",
+     "alt": "Triangle ABC with point D on side AB and point E on side AC. Segment DE is parallel to base BC. AD is 6, DB is 4, and DE is 9.",
+     "spec": {
+      "type": "geometry",
+      "points": {
+       "A": [
+        5,
+        10
+       ],
+       "B": [
+        0,
+        0
+       ],
+       "C": [
+        15,
+        0
+       ],
+       "D": [
+        2,
+        4
+       ],
+       "E": [
+        11,
+        4
+       ]
+      },
+      "segments": [
+       [
+        "A",
+        "D",
+        {
+         "label": "6",
+         "side": -1
+        }
+       ],
+       [
+        "D",
+        "B",
+        {
+         "label": "4",
+         "side": -1
+        }
+       ],
+       [
+        "A",
+        "C"
+       ],
+       [
+        "B",
+        "C"
+       ],
+       [
+        "D",
+        "E",
+        {
+         "label": "9",
+         "side": -1
+        }
+       ]
+      ],
+      "names": {
+       "A": true,
+       "B": true,
+       "C": true,
+       "D": [
+        -14,
+        -4
+       ],
+       "E": [
+        14,
+        -4
+       ]
+      },
+      "note": true
+     }
+    }
+   ],
+   "explanation": "Since \\(\\overline{DE}\\parallel\\overline{BC}\\), triangle \\(ADE\\) is similar to triangle \\(ABC\\).\n\n\\(AB=6+4=10\\), so \\(\\frac{9}{BC}=\\frac{6}{10}\\).\n\nTherefore \\(BC=15\\).\n\n**Answer:** 15",
+   "check": "value=Rational(9*10,6)",
+   "skill": "Lines, angles, and triangles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY188",
+  "qid": "math-m1-07",
+  "round": "r1",
+  "action": "edit",
+  "note": "New system with different intersection points and a different sum.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY176/math-m1-15, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-07",
+   "passage": null,
+   "stem": "On the grid of an orienteering map, a winding route is modeled by the first equation below, and a straight trail is modeled by the second.\n\n\\[y=x^2-6x+11\\]\n\n\\[y=3x-7\\]\n\nThe route meets the trail at two points. What is the sum of the y-coordinates of these two points?",
+   "choices": {
+    "A": "9",
+    "B": "11",
+    "C": "13",
+    "D": "18"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Set the expressions equal: \\(x^2-9x+18=0\\), so \\(x=3\\) or \\(x=6\\).\n\nUsing \\(y=3x-7\\), the y-coordinates are 2 and 11, and their sum is 13.\n\n**Answer:** C",
+   "check": "x,y=symbols('x y')\nsols=solve([y-x**2+6*x-11,y-3*x+7],[x,y])\nt=sum(s[1] for s in sols)\nv=dict(zip('ABCD',[9,11,13,18]))\ncorrect=[k for k,x in v.items() if x==t]",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY200",
+  "qid": "math-m1-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "New decay factor (one-third every 5 hours) and new amounts.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY199/math-m2-07, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-13",
+   "passage": null,
+   "stem": "In a hypothetical lab test, the amount of a drug in a sample is modeled by \\(A(t) = 640\\left(\\frac{1}{2}\\right)^{\\frac{t}{6}}\\), where \\(A(t)\\) is the amount in milligrams \\(t\\) hours after the test begins. After how many hours is the amount 40 milligrams?",
+   "choices": {
+    "A": "4",
+    "B": "16",
+    "C": "18",
+    "D": "24"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Set \\(640\\left(\\frac{1}{2}\\right)^{\\frac{t}{6}} = 40\\), so \\(\\left(\\frac{1}{2}\\right)^{\\frac{t}{6}} = \\frac{1}{16}\\).\n\nSince \\(\\frac{1}{16} = \\left(\\frac{1}{2}\\right)^4\\), \\(\\frac{t}{6} = 4\\).\n\nSo \\(t = 24\\).\n\n**Answer:** D",
+   "check": "correct=[L for L,t in zip('ABCD',[4,16,18,24]) if 640*Rational(1,2)**Rational(t,6)==40]",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY187",
+  "qid": "math-m1-08",
+  "round": "r1",
+  "action": "edit",
+  "note": "New function and input, so the data and the answer differ.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY182/math-m1-09, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-08",
+   "passage": null,
+   "stem": "A builder lays a brick wall with a sloped top. The function \\(b(k) = k^2 + 4k\\) gives the total number of bricks in the first \\(k\\) columns of the wall. How many bricks are in the first 6 columns?",
+   "choices": {
+    "A": "36",
+    "B": "48",
+    "C": "60",
+    "D": "84"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Substitute \\(k = 6\\): \\(b(6) = 6^2 + 4(6)\\).\n\n\\(36 + 24 = 60\\).\n\n**Answer:** C",
+   "check": "correct=[l for l,v in zip('ABCD',[36,48,60,84]) if v==6**2+4*6]",
+   "skill": "Nonlinear functions",
+   "domain": "Advanced Math",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY179",
+  "qid": "math-m1-14",
+  "round": "r1",
+  "action": "edit",
+  "note": "New ratio, and the lilies are now given and the roses asked for.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY177/math-m1-04, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-14",
+   "passage": null,
+   "stem": "A florist uses roses and lilies in the ratio \\(5:2\\) in every bouquet. If the florist uses 45 roses to make several bouquets, how many lilies does the florist use?",
+   "choices": null,
+   "key": "18",
+   "accepted": [
+    "18"
+   ],
+   "figures": [],
+   "explanation": "The ratio gives \\(\\frac{5}{2}=\\frac{45}{n}\\).\n\nSo \\(n=18\\).\n\n**Answer:** 18",
+   "check": "value=Rational(45*2,5)",
+   "skill": "Ratios, rates, proportional relationships, and units",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY189",
+  "qid": "math-m1-05",
+  "round": "r1",
+  "action": "edit",
+  "note": "New ratio and mass, so the data and the answer differ.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY177/math-m1-04, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-05",
+   "passage": null,
+   "stem": "A compost recipe calls for dry leaves and food scraps in a ratio of 5 to 2 by mass. A gardener follows the recipe using 45 kilograms of dry leaves. What mass of food scraps, in kilograms, should the gardener use?",
+   "choices": {
+    "A": "18",
+    "B": "27",
+    "C": "42",
+    "D": "112.5"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Write the proportion \\(\\frac{5}{2} = \\frac{45}{s}\\).\n\nThen \\(5s = 90\\), so \\(s = 18\\).\n\n**Answer:** A",
+   "check": "v=[18,27,42,Rational(225,2)]\ncorrect=[L for L,x in zip('ABCD',v) if Rational(45)/x==Rational(5,2)]",
+   "skill": "Ratios, rates, proportional relationships, and units",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY187",
+  "qid": "math-m2-17",
+  "round": "r1",
+  "action": "edit",
+  "note": "New distance and tangent ratio (8-15-17 triangle).",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY181/math-m2-19, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-17",
+   "passage": null,
+   "stem": "A fountain jet sends water in a straight line from a nozzle at ground level toward a point on a vertical wall. The nozzle is 12 feet from the base of the wall, and the line of water makes an angle of \\(\\theta\\) with the ground, where \\(\\tan\\theta = \\frac{3}{4}\\). What is the distance, in feet, that the water travels from the nozzle to the wall?",
+   "choices": {
+    "A": "9",
+    "B": "\\(\\frac{48}{5}\\)",
+    "C": "15",
+    "D": "20"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The height on the wall is \\(12 \\tan\\theta = 9\\) feet.\n\nThe path is the hypotenuse: \\(\\sqrt{12^2 + 9^2} = 15\\) feet.\n\n**Answer:** C",
+   "check": "v=sqrt(12**2+(12*Rational(3,4))**2);correct=[l for l,o in zip('ABCD',[9,Rational(48,5),15,20]) if o==v]",
+   "skill": "Right triangles and trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY195",
+  "qid": "math-m1-17",
+  "round": "r1",
+  "action": "edit",
+  "note": "New hypotenuse and sine, and the ask is now the perimeter.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "twin: Same numbers and same answer as DAY193/math-m1-17, another new question.",
+    "suggested": "Keep the situation and the skill; change the numbers (figure included) so that the data and the answer differ, and turn the ask slightly if easy."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-17",
+   "passage": null,
+   "stem": "Each tile in a mosaic is a right triangle with a hypotenuse of length 26 millimeters. The sine of one of the acute angles of the triangle is \\(\\frac{5}{13}\\). What is the area, in square millimeters, of one tile?",
+   "choices": null,
+   "key": "120",
+   "accepted": [
+    "120"
+   ],
+   "figures": [],
+   "explanation": "The leg opposite that angle is \\(26 \\cdot \\frac{5}{13} = 10\\).\n\nThe other leg is \\(\\sqrt{26^2 - 10^2} = 24\\).\n\nThe area is \\(\\frac{1}{2}(10)(24) = 120\\).\n\n**Answer:** 120",
+   "check": "a=26*Rational(5,13);value=a*sqrt(26**2-a**2)/2",
+   "skill": "Right triangles and trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY179",
+  "qid": "english-m2-17",
+  "round": "r1",
+  "action": "edit",
+  "note": "The dust now lands on remote islands, which “where” can logically place in the ocean, and the wording was changed to avoid a similar new item.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: With the key, the sentence reads 'carry it across an entire ocean, where some of it eventually settles on distant forests and seas.' 'Where' refers to the ocean, so the sentence puts forests in the ocean; the keyed sentence is illogical.",
+    "suggested": "Change 'settles on distant forests and seas' to 'settles on the water or on distant islands'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-17",
+   "passage": "Winds can lift fine dust from a desert and carry it across an entire ______ some of it eventually settles on distant forests and seas.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "ocean, where",
+    "B": "ocean,",
+    "C": "ocean",
+    "D": "ocean, there"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The comma and “where” attach a dependent clause to the main clause; “some of it eventually settles” completes it.\n\nChoice B is wrong: a comma alone creates a comma splice.\n\nChoice C is wrong: no punctuation creates a run-on.\n\nChoice D is wrong: “there” is an adverb, so the result is still a comma splice.\n\n**Answer:** A",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY187",
+  "qid": "english-m1-20",
+  "round": "r1",
+  "action": "edit",
+  "note": "The first clause no longer places the seeds in the soil, and choice D is now a plain comma splice instead of a debatable comma after “and.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The example does not illustrate the claim: the first clause is about seeds lying in the soil for years, but the 'for example' clause is about seeds held in closed, resin-sealed cones on the tree, not in the soil.",
+    "suggested": "Change 'Some seeds can lie in the soil for years, waiting' to 'Some seeds can go for years without sprouting, waiting'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-20",
+   "passage": "Some seeds can lie in the soil for years, waiting for the right ______ in certain pine forests, for example, the heat of a fire opens resin-sealed cones and releases the seeds held inside.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "signal;",
+    "B": "signal,",
+    "C": "signal",
+    "D": "signal and,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "\"Waiting for the right signal\" ends one independent clause, and \"in certain pine forests . . . inside\" is another, so a semicolon can join them.\n\nA comma makes a comma splice. No punctuation makes a run-on. \"And,\" with the comma after the conjunction is misplaced.\n\n**Answer:** A",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY189",
+  "qid": "english-m2-17",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice B is now a semicolon, which fits the lowercase word after the blank.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: With the key 'eggs.' the text reads 'small eggs. migrating shorebirds': the new sentence begins with a lowercase letter, so the key is not correct as printed.",
+    "suggested": "Change choice B to 'eggs;' (key stays B)."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-17",
+   "passage": "On certain spring nights, horseshoe crabs crawl onto sandy beaches to spawn, often when the tides are highest. A female digs into the wet sand and lays clusters of small ______ migrating shorebirds later feed on the eggs that waves and other crabs uncover.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "eggs,",
+    "B": "eggs.",
+    "C": "eggs",
+    "D": "eggs, then"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Two complete sentences meet at the blank, so a period is correct.\n\nA and D fail: a comma, with or without “then,” creates a comma splice. C fails: it creates a run-on.\n\n**Answer:** B",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY190",
+  "qid": "english-m1-16",
+  "round": "r1",
+  "action": "edit",
+  "note": "Removed “now,” which repeated “today.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: With the key the sentence reads 'today, visitors now pass through it': 'today' and 'now' are redundant.",
+    "suggested": "Delete 'now': 'visitors pass through it on their way out.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-16",
+   "passage": "The gift shop at the history museum once stood beside the ______ visitors now pass through it on their way out.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "entrance, today,",
+    "B": "entrance today",
+    "C": "entrance, today",
+    "D": "entrance; today,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Two independent clauses meet after “entrance”; a semicolon joins them, and a comma follows the introductory “today.”\n\nA and C join independent clauses with only a comma. B runs the clauses together with no punctuation.\n\n**Answer:** D",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY178",
+  "qid": "english-m1-14",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice D is now a true statement that compares walls of different heights.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Choice D compares both 90-centimeter walls with 'the 60-centimeter wall built with the same number' of stones, but no 60-centimeter wall has the same number as either (210 and 150 against 140 and 95). The choice refers to something that does not exist and cannot be checked against the table.",
+    "suggested": "Change choice D to 'wall 4, at 90 centimeters, had more stones shift than either of the 60-centimeter walls.' (true, but it compares different heights)."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-14",
+   "passage": "Test Walls Built by a Hypothetical Masonry Class\n\n| Wall | Height (cm) | Stones used | Stones shifted after one winter |\n|---|---|---|---|\n| 1 | 60 | 140 | 3 |\n| 2 | 60 | 95 | 11 |\n| 3 | 90 | 210 | 5 |\n| 4 | 90 | 150 | 16 |\n\nThe class concluded that at a given height, a wall packed with more stones held together better, since ______",
+   "stem": "Which choice most effectively uses data from the table to complete the statement?",
+   "choices": {
+    "A": "at both 60 and 90 centimeters, the wall with more stones had fewer stones shift.",
+    "B": "wall 3 used the most stones of any wall and was one of the two tallest walls built.",
+    "C": "wall 1, at 60 centimeters, had fewer stones shift than either of the 90-centimeter walls.",
+    "D": "both 90-centimeter walls had more stones shift than the 60-centimeter wall built with the same number."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Wall 1 had fewer shifted stones than wall 2, and wall 3 fewer than wall 4, each at equal height.\n\nChoice B is wrong: this gives no information about shifting.\n\nChoice C is wrong: this compares different heights and ignores stone count at a given height.\n\nChoice D is wrong: no walls used the same number of stones.\n\n**Answer:** A",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY179",
+  "qid": "english-m1-11",
+  "round": "r1",
+  "action": "edit",
+  "note": "Corrected the garbled column heading.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The table heading 'Position of mouth shift since 1990 (meters)' is garbled.",
+    "suggested": "Change the heading to 'Shift in position of mouth since 1990 (meters)'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-11",
+   "passage": "Channel Surveys in a Hypothetical River Delta\n\n| Channel | Position of mouth shift since 1990 (meters) | Width in 2020 (meters) |\n|---|---|---|\n| North | 120 | 310 |\n| Central | 640 | 180 |\n| East | 75 | 450 |\n| South | 290 | 95 |\n\nDelta channels do not all wander at the same rate, and a wide channel is not necessarily a restless one. In this survey, for instance, ______",
+   "stem": "Which choice most effectively uses data from the table to complete the example?",
+   "choices": {
+    "A": "the Central channel’s mouth shifted 640 meters, more than that of any other channel.",
+    "B": "the East channel was the widest in 2020, yet its mouth shifted the least.",
+    "C": "the South channel was the narrowest in 2020, at only 95 meters across.",
+    "D": "the North channel was wider than the East channel, yet its mouth shifted farther."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "East is widest (450 m) and moved least (75 m), showing that width does not imply movement.\n\nChoice A is wrong: this is true but says nothing about a wide channel.\n\nChoice C is wrong: this gives width only, not movement.\n\nChoice D is wrong: North (310 m) was narrower than East (450 m).\n\n**Answer:** B",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY195",
+  "qid": "english-m1-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "The passage now names the ballroom as the scene that needed the brightest, warmest light.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The claim concerns 'the scene that needed the brightest, warmest light', but neither the text nor the graph says which scene that was. The key works only if the student assumes it was the ballroom, so the statement that the expectation was 'borne out' is not fully supported.",
+    "suggested": "Name the scene in the passage: 'The director expected the savings to be smallest in the ballroom scene, which needed the brightest, warmest light.' Key C is unchanged; A and D still fail because they concern other scenes and B gives no savings."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-13",
+   "passage": "![Bar chart of power used, in kilowatts, by two lighting setups in three scenes. Storm: old lamps 24, new lamps 9. Ballroom: old lamps 30, new lamps 21. Forest: old lamps 18, new lamps 6.](new:fig1)\n\nA theater crew compared its old lamps with new ones in three scenes. The director expected the savings to be smallest in the scene that needed the brightest, warmest light. That expectation was borne out: ______",
+   "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+   "choices": {
+    "A": "in the forest scene, power fell from 18 to 6 kilowatts, a smaller drop in kilowatts than in either of the other two scenes.",
+    "B": "in the ballroom scene, the new lamps used more power than the old lamps did in the storm scene.",
+    "C": "in the ballroom scene, power fell only from 30 to 21 kilowatts, a smaller proportional drop than in either other scene.",
+    "D": "in the storm scene, power fell from 24 to 9 kilowatts, the largest drop in kilowatts of any scene."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "chart",
+     "alt": "Bar chart of power used, in kilowatts, by two lighting setups in three scenes. Storm: old lamps 24, new lamps 9. Ballroom: old lamps 30, new lamps 21. Forest: old lamps 18, new lamps 6.",
+     "spec": {
+      "type": "bar",
+      "title": "Power used by scene",
+      "categories": [
+       "Storm",
+       "Ballroom",
+       "Forest"
+      ],
+      "y": [
+       0,
+       33,
+       3
+      ],
+      "ylabel": "Kilowatts",
+      "xlabel": "Scene",
+      "series": [
+       {
+        "name": "Old lamps",
+        "values": [
+         24,
+         30,
+         18
+        ]
+       },
+       {
+        "name": "New lamps",
+        "values": [
+         9,
+         21,
+         6
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "explanation": "The ballroom saved 30 percent, compared with over 60 percent in the other scenes.\n\nA is wrong: 18 to 6 is a drop of 12, which is not the smallest; the ballroom dropped 9.\n\nB is wrong: 21 is less than 24.\n\nD is wrong: this is true of the numbers but concerns the largest drop, not the smallest.\n\n**Answer:** C",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY198",
+  "qid": "english-m1-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed one table value to 600 Pa so that the key shows a smaller change, not a tie.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The claim is that sealing does MORE to limit pressure changes than lengthening the nose, and that this holds even when the sealed train is faster. The keyed data show an exact tie (sealed blunt at 300 km/h = 700 Pa; unsealed long at 200 km/h = 700 Pa), so they show sealing doing only as well, not more, at the higher speed. The key does not fully support the claim.",
+    "suggested": "In the table change the Sealed car, blunt nose value at 300 km/h from 700 Pa to 600 Pa, and change choice D to \"The sealed blunt-nosed car at 300 km/h had a smaller change than the unsealed long-nosed car at 200 km/h.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-13",
+   "passage": "Peak pressure change measured inside a car in a hypothetical tunnel test\n\n| Train design | 200 km/h | 300 km/h |\n|---|---|---|\n| Unsealed car, blunt nose | 900 Pa | 2,100 Pa |\n| Unsealed car, long nose | 700 Pa | 1,600 Pa |\n| Sealed car, blunt nose | 300 Pa | 700 Pa |\n| Sealed car, long nose | 200 Pa | 500 Pa |\n\nAn engineer claims that sealing a car does more to limit pressure changes than lengthening the nose does, and that this holds even when the sealed train is moving faster than the unsealed one.",
+   "stem": "Which choice best describes data from the table that support the engineer’s claim?",
+   "choices": {
+    "A": "The sealed long-nosed car had a smaller change than the unsealed long-nosed car at both of the tested speeds.",
+    "B": "The unsealed long-nosed car had a smaller change than the unsealed blunt-nosed car at 300 km/h.",
+    "C": "The sealed blunt-nosed car at 200 km/h had a smaller change than the unsealed long-nosed car at 300 km/h.",
+    "D": "The sealed blunt-nosed car at 300 km/h had no larger a change than the unsealed long-nosed car at 200 km/h."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Choice D is correct. Both values are 700 Pa, so sealing offset the higher speed and the blunter nose: a sealed car at higher speed did at least as well as a long nose at lower speed.\n\nChoice A is wrong: this compares only at equal speeds and never weighs sealing against nose length.\n\nChoice B is wrong: this shows only the effect of nose length.\n\nChoice C is wrong: here the sealed train is the slower one, not the faster one.\n\n**Answer:** D",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY200",
+  "qid": "english-m1-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choices A and D are now false according to the table, so only C completes the statement accurately.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A is true and also completes the contrast: there are 60 cut-paper silhouettes, fewer than 48 + 20 = 68 miniatures and painted silhouettes combined, and \"although there are more cut-paper silhouettes than any other type, there are fewer of them than ... combined\" is logical. The passage gives no goal about identified sitters that would exclude it, so A and C both work.",
+    "suggested": "Make choice A false: \"there are more of them than there are painted miniatures and painted silhouettes combined.\" (or have the introduction say that the student is comparing how many sitters have been identified)."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-13",
+   "passage": "Works in a fictional museum’s portrait display\n\n| Type of work | Number on display | Number with sitter identified |\n|---|---|---|\n| Painted miniature | 48 | 36 |\n| Cut-paper silhouette | 60 | 18 |\n| Painted silhouette | 20 | 9 |\n\nA student reviewing the types of portraits in the display notes that although there are more cut-paper silhouettes than any other type of work, ______",
+   "stem": "Which choice most effectively uses data from the table to complete the statement?",
+   "choices": {
+    "A": "there are fewer of them than there are painted miniatures and painted silhouettes combined.",
+    "B": "more of their sitters have been identified than have the sitters of painted miniatures.",
+    "C": "fewer of their sitters have been identified than have the sitters of painted miniatures.",
+    "D": "painted silhouettes are the type with the fewest works on display."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Cut-paper silhouettes lead in number (60) but have only 18 identified sitters, compared with 36 for miniatures.\n\nA fails: it is true (60 and 68) but does not contrast with identification. B fails: 18 is less than 36. D fails: it is true but says nothing about cut-paper silhouettes.\n\n**Answer:** C",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY176",
+  "qid": "english-m2-11",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice C is now a neutral fact about adoption dates that does not support the claim.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice C also supports the claim: if many living people have never lived through a century year without a leap day, the century rule has not touched the calendar within their lifetimes, which is what 'not within an ordinary lifetime' says. D is stronger, but C can reasonably be defended.",
+    "suggested": "Replace choice C with a neutral fact, e.g. 'The Gregorian calendar was adopted in different countries at different times, over a period of more than three hundred years.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-11",
+   "passage": "A calendar of exactly 365 days drifts against the seasons, because a year of seasons is nearly a quarter of a day longer. Adding a day every fourth year corrects slightly too much, so the Gregorian calendar omits the leap day in most century years. A student claims that this second adjustment matters only over long spans of time, not within an ordinary lifetime.",
+   "stem": "Which finding, if true, would most directly support the student’s claim?",
+   "choices": {
+    "A": "Without any leap days, the calendar would shift against the seasons by about 24 days in a hundred years.",
+    "B": "Century years that are divisible by 400 keep their leap day under the rules of the Gregorian calendar.",
+    "C": "A great many people who are alive today have never lived through a century year that lacked a leap day.",
+    "D": "Without the century rule, the calendar would shift against the seasons by under a day in a hundred years."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The second adjustment is the century rule; a shift under a day per century is negligible in a lifetime.\n\nA fails: this concerns the first adjustment.\n\nB fails: it states a rule, not the size of its effect.\n\nC fails: when skips occur says nothing about how much drift the rule prevents.\n\n**Answer:** D",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY178",
+  "qid": "english-m1-10",
+  "round": "r1",
+  "action": "edit",
+  "note": "The introduction no longer promises an excerpt that does not follow.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The passage says 'The following text is from an original short story,' but no story text follows, only the student’s claim. A student will think that an excerpt is missing.",
+    "suggested": "Change the opening to 'In an original short story written for this test, Inès, a translator, is working on her grandmother’s letters.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-10",
+   "passage": "The following text is from an original short story written for this test. Inès, a translator, is working on her grandmother’s letters.\n\nA student claims that Inès thinks one word in the letters cannot be fully carried into English by any single substitute.",
+   "stem": "Which quotation from the story most effectively illustrates the claim?",
+   "choices": {
+    "A": "“Her handwriting leaned so far to the right that I read the first page twice before I understood it.”",
+    "B": "“The dictionary lay open beside me all that long, rainy afternoon, and I did not need to turn a single one of its pages.”",
+    "C": "“She used the same word for the kitchen that my mother still uses when she calls us to eat.”",
+    "D": "“I tried ‘longing,’ then ‘homesickness,’ and each one left half of her word standing outside the door.”"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The line shows that each single English word captured only part of the original word.\n\nChoice A is wrong: the difficulty is handwriting, not translation.\n\nChoice B is wrong: this suggests the work was easy.\n\nChoice C is wrong: a shared family word says nothing about translating it.\n\n**Answer:** D",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY183",
+  "qid": "english-m2-10",
+  "round": "r1",
+  "action": "edit",
+  "note": "The faulty “unlike ... does” construction in the key is corrected.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The key has a faulty construction: 'orders signs unlike local speech does'. 'Unlike' is a preposition and cannot introduce the clause 'local speech does'.",
+    "suggested": "Change choice A to: 'One signed language marks questions with facial movements and orders its signs differently from the words of local speech.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-10",
+   "passage": "A linguist maintains that signed languages have grammar of their own and are not simply gestures that copy the word order of a surrounding spoken language.",
+   "stem": "Which finding, if true, would most directly support the linguist’s position?",
+   "choices": {
+    "A": "One signed language marks questions with facial movements and orders signs unlike local speech does.",
+    "B": "Many signs in one signed language resemble the objects or actions they stand for, so that newcomers can often guess their meanings correctly.",
+    "C": "Signers in one community can translate any sentence of the local spoken language by producing one sign for each word, in the same order.",
+    "D": "Speakers of a spoken language often gesture while talking, and their gestures tend to follow the rhythm and word order of their sentences."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "It shows grammatical rules that do not come from the spoken language.\n\nChoice B is wrong: resemblance of signs to things says nothing about grammar.\n\nChoice C is wrong: this would suggest copying the spoken order.\n\nChoice D is wrong: this concerns hearing speakers’ gestures, not signed languages.\n\n**Answer:** A",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY188",
+  "qid": "english-m2-10",
+  "round": "r1",
+  "action": "edit",
+  "note": "The proposal now concerns makers in distant villages, so evidence from a single village (C) cannot support it.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The proposal does not say that makers in different villages learned from each other. Choice C (a hidden splice shared by one village's baskets and found nowhere else) is then good evidence that those makers learned directly from one another, since a hidden method cannot be copied from traded baskets.",
+    "suggested": "In the passage change 'proposes that the baskets' makers learned from one another directly' to 'proposes that makers in distant villages learned from one another directly'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-10",
+   "passage": "A researcher studying an invented collection of ancient coiled baskets proposes that the baskets’ makers learned from one another directly rather than merely copying finished baskets that had arrived through trade. She reasons that some choices in coiling can be seen on the finished object, while others are hidden once the work is complete.",
+   "stem": "Which finding, if true, would most strongly support the researcher’s proposal?",
+   "choices": {
+    "A": "Baskets from two distant villages share a way of splicing the inner core that can be seen only when a basket is taken apart.",
+    "B": "Baskets from two distant villages share a bold and unusual zigzag pattern that covers the whole outer surface of every one of them.",
+    "C": "Baskets from one village use a splicing method hidden inside the coil that appears in no other village’s work.",
+    "D": "Baskets from two distant villages differ in their hidden splicing but have rims finished in an identical visible style."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Sharing a feature that cannot be seen on a finished basket points to direct instruction.\n\nB fails: a visible pattern could easily be copied from a traded basket.\nC fails: a feature unique to one village shows no contact between makers.\nD fails: this pattern suggests copying of visible traits only.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY181",
+  "qid": "english-m1-07",
+  "round": "r1",
+  "action": "edit",
+  "note": "The stem now correctly identifies the conclusion as one that the adults may draw.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The stem asks about 'the conclusion about adults’ view presented in Text 1'. Text 1 presents a conclusion drawn by the adults (that such games have no real rules and teach little), not a conclusion about their view, so the phrase misdescribes what the student must find.",
+    "suggested": "Change the stem to: 'how would the author of Text 2 most likely respond to the conclusion that adults may draw in Text 1?'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-07",
+   "passage": "**Text 1**\n\nWhen children at a playground invent a game, the rules tend to change from minute to minute. A base that was safe a moment ago suddenly is not. Adults who watch may conclude that such games have no real rules and teach children little about following any.\n\n**Text 2**\n\nA researcher observing a hypothetical group of eight-year-olds might notice that no rule changes until someone proposes the change and the others accept it, often after loud argument. A player who alters a rule alone is quickly called a cheater.",
+   "stem": "Based on the texts, how would the author of Text 2 most likely respond to the conclusion about adults’ view presented in Text 1?",
+   "choices": {
+    "A": "By agreeing that such games teach little, since loud arguments keep interrupting the play",
+    "B": "By suggesting that the rules would stay fixed if an adult supervised the players",
+    "C": "By arguing that changing rules can still be binding, since changes require the group’s agreement",
+    "D": "By denying that the rules of children’s games ever change once play has begun"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Text 2 shows that rules change only by agreement and that lone changes count as cheating, so real rules exist.\n\nA: Accepts the conclusion; Text 2 treats the arguments as part of how rules are made.\n\nB: Brings in adult supervision, which Text 2 never discusses.\n\nD: Contradicts Text 2, which says rules change when others accept a proposal.\n\n**Answer:** C",
+   "skill": "Cross-Text Connections",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY179",
+  "qid": "english-m2-20",
+  "round": "r1",
+  "action": "edit",
+  "note": "The second sentence is recast so that only the plural “cut ends” can be the antecedent; the suggested wording still let “its” refer to the pile.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A 'its' is fully defensible: 'light strikes the upright ends differently depending on its direction' is grammatical and physically sensible, with 'its' referring to the light. Both A and C work.",
+    "suggested": "Change 'Because light strikes the upright ends differently depending on ______ direction' to 'Because the upright ends shine differently depending on ______ direction', so that only 'ends' can be the antecedent."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-20",
+   "passage": "In velvet, extra threads are woven into the cloth and then cut to form a dense pile. Because light strikes the upright ends differently depending on ______ direction, a single length of velvet can look lighter from one side than from another.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "its",
+    "B": "there",
+    "C": "their",
+    "D": "they’re"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The plural possessive refers to the “upright ends.”\n\nChoice A is wrong: a singular pronoun does not agree with “ends.”\n\nChoice B is wrong: this is an adverb, not a possessive.\n\nChoice D is wrong: this is a contraction of “they are.”\n\n**Answer:** C",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY185",
+  "qid": "english-m1-21",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice D is now clearly ungrammatical instead of an acceptable compound predicate.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice D gives 'a locomotive can drop sand just ahead of its driving wheels, and thereby increases the grip between wheel and track', a grammatical compound predicate ('can drop ... and thereby increases'). The comma before 'and' is optional and common in edited English, so D cannot be ruled out on conventions.",
+    "suggested": "Change choice D to 'and thereby increasing', which is clearly ungrammatical here."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-21",
+   "passage": "To keep a heavy train from slipping on wet rails, a locomotive can drop sand just ahead of its driving wheels, ______ the grip between wheel and track.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "it increases",
+    "B": "increased",
+    "C": "thereby increasing",
+    "D": "and thereby increases"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "“Thereby increasing” forms a participial phrase describing the result of dropping sand.\n\n“It increases” creates a comma splice. “Increased” would wrongly modify the wheels and cannot take “the grip” this way. “And thereby increases” leaves a second verb that does not parallel “can drop.”\n\n**Answer:** C",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY186",
+  "qid": "english-m2-18",
+  "round": "r1",
+  "action": "edit",
+  "note": "“Keep” is added so that the completed sentence is idiomatic.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: With the key the sentence reads 'which helps it from drying out', which is not idiomatic English; 'help' needs 'keep'.",
+    "suggested": "Change 'which helps ______ from drying out' to 'which helps keep ______ from drying out'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "A limpet grips its rock with a muscular foot. When the tide goes out, the animal clamps its shell down tightly, which helps ______ from drying out.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "it",
+    "B": "them",
+    "C": "those",
+    "D": "one’s"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The singular pronoun “it” refers to the limpet.\n\nChoice B: “Them” is plural.\n\nChoice C: “Those” is plural.\n\nChoice D: “One’s” is possessive and cannot be the object of “helps.”\n\n**Answer:** A",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY187",
+  "qid": "english-m1-18",
+  "round": "r1",
+  "action": "edit",
+  "note": "The collective noun “pair” is replaced by the clearly singular “a double star,” and the awkward setting is removed.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'Pair' is a collective noun that standard dictionaries and usage guides allow with a plural verb, especially in 'the pair of stars ..., each of which'; 'have become' is therefore acceptable in edited English. 'Stars in this hypothetical catalog entry' seen through a telescope is also awkward.",
+    "suggested": "Use an unambiguously singular subject: \"Through a small telescope, the double star in this hypothetical example, whose two members shine with distinctly different colors, ______ a favorite target for the club's newest members.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-18",
+   "passage": "Through a small telescope, the pair of stars in this hypothetical catalog entry, each of which shines with a distinctly different color, ______ a favorite target for the club’s newest members.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "have become",
+    "B": "are becoming",
+    "C": "become",
+    "D": "has become"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The subject is the singular \"pair\"; the phrase \"of stars\" and the clause about \"each\" come between it and the verb. \"Has become\" agrees.\n\n\"Have become,\" \"are becoming,\" and \"become\" are plural and wrongly agree with \"stars.\"\n\n**Answer:** D",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY187",
+  "qid": "english-m1-19",
+  "round": "r1",
+  "action": "edit",
+  "note": "The sentence is recast with “both” so that only the plural “them” fits, which also removes “carrying them with them.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'It' can refer to 'graphite' (or to the pencil mark): 'crumbs of rubber roll away, carrying it with them' is correct standard English, so A is defensible. The key also gives the clumsy 'carrying them with them'.",
+    "suggested": "Change to: 'it picks up tiny dark particles, and small crumbs of rubber roll away, carrying ______ along.' and replace choice A 'it' with 'this'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-19",
+   "passage": "A good eraser does not simply hide a pencil mark. As it rubs across the page, it picks up particles of graphite, and small crumbs of rubber roll away, carrying ______ with them.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "it",
+    "B": "its",
+    "C": "them",
+    "D": "one"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The blank refers to what the crumbs carry off: the plural \"particles of graphite,\" so \"them\" is correct.\n\n\"It\" and \"one\" are singular and would point to the eraser or a single item. \"Its\" is a possessive and cannot stand here as the object.\n\n**Answer:** C",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY188",
+  "qid": "english-m1-22",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice B is no longer the acceptable noun modifier “the glass.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B gives 'keeps the paper from touching the glass surface', which is fully standard ('glass' as a noun modifier) and arguably more natural than the key 'the glass's surface'.",
+    "suggested": "Replace choice B 'the glass' with 'the glass is'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-22",
+   "passage": "A good picture mount does more than decorate. By holding the glass slightly away from a drawing, it keeps the paper from touching ______ surface.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "the glasses",
+    "B": "the glass",
+    "C": "the glass’s",
+    "D": "the glasses’"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The surface belongs to one sheet of glass, so the singular possessive is needed.\n\nA fails: a plural noun cannot modify “surface” this way.\nB fails: without a possessive, the phrase does not show whose surface is meant.\nD fails: this refers to more than one glass, but the text mentions one pane.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY176",
+  "qid": "english-m2-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "The mesh control condition is now stated clearly.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: 'an open mesh that handled the insects’ access the same way but let air pass' is unclear: a mesh does not 'handle access,' and the student needs to understand this control condition to answer.",
+    "suggested": "Change to 'an open mesh that blocked the insects’ movement just as the plastic did but let air pass'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-13",
+   "passage": "Some termite mounds are riddled with channels that help exchange gases with the outside air. In a hypothetical experiment, researchers sealed the outer surface of several occupied mounds with plastic, and carbon dioxide inside rose. In other mounds, they wrapped the surface in an open mesh that handled the insects’ access the same way but let air pass, and carbon dioxide stayed normal. The second group was important because it suggests that the rise in the first group ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "occurred because the termites in sealed mounds produced far less carbon dioxide than usual.",
+    "B": "would have happened with any covering, whether or not that covering allowed air to pass.",
+    "C": "resulted from blocking air exchange rather than from merely covering and disturbing the mound.",
+    "D": "shows that the mound’s channels serve no purpose other than removing carbon dioxide from the nest."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The mesh matched the disturbance but not the sealing, isolating air exchange.\n\nA fails: less production would not raise the level.\n\nB fails: the mesh covering produced no rise.\n\nD fails: one function shown does not exclude others.\n\n**Answer:** C",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY184",
+  "qid": "english-m2-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice A no longer claims that the bills were paid, so it is justified by the books.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A says that some account customers 'paid cobblers'. The books record charges on credit, and a recorded charge does not show that the bill was ever paid, so concluding A is arguably also unjustified and A could be defended as an answer.",
+    "suggested": "Change choice A to: 'at least some customers who had accounts had soles or heels replaced by cobblers.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-13",
+   "passage": "A historian of a hypothetical town finds that cobblers’ account books record many charges for replacing soles and heels but few sales of new shoes. The books cover only customers who bought on credit; cash purchases were not written down. The historian would therefore be unjustified in concluding that ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "at least some customers who had accounts paid cobblers to replace soles or heels.",
+    "B": "townspeople as a whole repaired their shoes far more often than they bought new ones.",
+    "C": "the account books record more charges for repairs than sales of new shoes.",
+    "D": "some purchases made in the town’s shoe shops may be missing from the account books."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Cash sales are missing, and new shoes might often have been bought with cash. So the books cannot show what townspeople did overall.\n\nChoice A: The books directly record such charges, so this conclusion is justified.\n\nChoice C: This simply reports what the books show.\n\nChoice D: This follows from the fact that cash was not recorded.\n\n**Answer:** B",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY186",
+  "qid": "english-m1-15",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice B now concerns how often storms form, which the text says has not increased.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B is defensible: the ice shields the bluff, so with later ice more autumn storms actually reach (strike) the bluff than before, even though the number of storms on the coast is unchanged.",
+    "suggested": "Change B to: \"see storms form more often each autumn than they did when the ice formed earlier.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-15",
+   "passage": "Along some polar coasts, a band of sea ice stays attached to the shore for much of the year and blunts incoming waves before they reach land. Suppose that on one such coast, autumn storms are no stronger or more frequent than before, but the ice now forms several weeks later. A bluff of loose, frozen sediment there would therefore likely ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "erode less, since the storms striking the coast have not grown any stronger.",
+    "B": "be struck by more storms each autumn than it was when the ice formed earlier.",
+    "C": "be protected all year by ice that now lasts longer against the shore.",
+    "D": "be exposed to storm waves for a longer part of each autumn than it once was."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Later ice means weeks without its shelter, while storms continue.\n\nChoice A: Unchanged storms combined with less shelter would not reduce erosion.\n\nChoice B: The text says storms are no more frequent.\n\nChoice C: The ice forms later; nothing says it lasts longer.\n\n**Answer:** D",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY194",
+  "qid": "english-m2-15",
+  "round": "r1",
+  "action": "edit",
+  "note": "The garbled first sentence is replaced and now states that dining service continued, which rules out D.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The first sentence says the railway 'sold dinner in a dining car until' faster trips became possible, which literally means dinner service then stopped. That supports choice D (a decision to stop serving food on the faster trains) and conflicts with the later statement that dining-car sales per trip fell while menu prices stayed the same. 'Could reach the same destination by evening departure in only five hours' is also garbled.",
+    "suggested": "Replace the first sentence with: 'On a hypothetical overnight line, the railway sold dinner in a dining car. Later, it introduced faster evening trains that reached the same destination in only five hours and offered the same dining-car service.' Leave the rest unchanged."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-15",
+   "passage": "On a hypothetical overnight line, the railway sold dinner in a dining car until passengers could reach the same destination by evening departure in only five hours. Surveys showed that most riders on the faster trains ate before boarding or brought food, and that dining-car sales per trip fell sharply although fares and menu prices stayed the same. This suggests that the decline in sales resulted at least partly from ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "higher menu prices that led riders to look for cheaper food elsewhere.",
+    "B": "a drop in fares that drew riders who could not afford to dine.",
+    "C": "a shorter journey that gave riders less need to eat a meal on board.",
+    "D": "a decision by the railway to stop serving food on its faster trains."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Faster service changed eating habits while prices held steady.\n\nChoice A is wrong: the text says prices stayed the same.\n\nChoice B is wrong: fares did not change.\n\nChoice D is wrong: sales fell per trip but did not stop, and no such decision is mentioned.\n\n**Answer:** C",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY182",
+  "qid": "english-m1-27",
+  "round": "r1",
+  "action": "edit",
+  "note": "The key now names the sundial instead of opening with an unanchored “Its.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The key opens with 'Its slanted part' but the choice contains no noun that 'Its' can refer to; the only noun it could be read with is 'a far northern city'. The other choices are all self-contained.",
+    "suggested": "Change choice B to begin 'The sundial’s slanted part was angled for the latitude where it was first used, ...'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- A sundial tells time by the position of a shadow.\n- On a horizontal sundial, the part that casts the shadow is usually slanted.\n- The angle of the slant is chosen to match the latitude where the dial will be used.\n- Latitude measures how far north or south a place is.\n- A dial moved far to the north or south can give inaccurate readings.",
+   "stem": "The student wants to explain why a sundial moved to a distant northern city might no longer read accurately. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "A sundial tells time by the position of a shadow, which is usually cast by a slanted part on a horizontal dial.",
+    "B": "Its slanted part was angled for the latitude where it was first used, which a far northern city does not share.",
+    "C": "Latitude, which measures how far north or south a place is, differs between many pairs of cities.",
+    "D": "A horizontal sundial moved far to the north or south still tells time by the position of a shadow."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The reason is the mismatch between the slant, set for one latitude, and the new location.\n\nChoice A is wrong because it describes how a sundial works but gives no cause of error.\n\nChoice C is wrong because it defines latitude without connecting it to the dial.\n\nChoice D is wrong because it mentions the move but gives no reason for inaccuracy.\n\n**Answer:** B",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY183",
+  "qid": "english-m1-26",
+  "round": "r1",
+  "action": "edit",
+  "note": "The key now says “most sequins today,” so “most” no longer seems to mean metal sequins.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: In the key, 'Metal sequins could be heavy, but most today are lighter plastic', 'most' grammatically stands for 'most metal sequins', which makes the sentence say that most metal sequins are plastic.",
+    "suggested": "Change choice B to: 'Metal sequins could be heavy, but most sequins today are made of much lighter plastic.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Sequins are small shiny discs sewn onto fabric.\n- Many early sequins were made of metal.\n- Metal sequins could be heavy and could tarnish.\n- Most sequins today are made of plastic, which is much lighter.",
+   "stem": "The student wants to contrast metal sequins with most sequins made today. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Sequins, which are small shiny discs, can be sewn onto many kinds of fabric.",
+    "B": "Metal sequins could be heavy, but most today are lighter plastic.",
+    "C": "Many early sequins were made of metal, a material that could be heavy and could tarnish.",
+    "D": "Most sequins made today are plastic discs that are sewn onto fabric to make it shine."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "It sets the weight of metal against that of plastic.\n\nChoice A is wrong: no contrast is drawn.\n\nChoice C is wrong: only metal sequins are described.\n\nChoice D is wrong: only modern sequins are described.\n\n**Answer:** B",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY185",
+  "qid": "english-m1-23",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “Nevertheless,” with “Similarly,”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B, 'Nevertheless,', is defensible: the name began as a mere mistake by a toddler; nevertheless, it sometimes sticks for decades. That contrast between a trivial origin and a lasting result is logical, arguably as natural as the key 'From there,'.",
+    "suggested": "Replace choice B 'Nevertheless,' with 'Similarly,'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-23",
+   "passage": "In many families, a child’s nickname grows out of a small mistake. A toddler who cannot pronounce “Katherine” may say “Kiki.” ______ the name sometimes sticks for decades, long after anyone remembers how it began.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "By contrast,",
+    "B": "Nevertheless,",
+    "C": "From there,",
+    "D": "In other words,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text traces a sequence: the mistake happens, and then the name lasts. “From there” marks that progression.\n\n“By contrast” and “Nevertheless” signal opposition that is absent. “In other words” would restate the toddler example, but the sentence adds what happens next.\n\n**Answer:** C",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY190",
+  "qid": "english-m2-23",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “In other words,” with “Until then,”, which is plainly wrong in timing yet still tempting.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice C is defensible: that the water 'can hold no more' of a salt and the excess crystallizes already means the concentration stops rising, so 'In other words, the concentration levels off' works as a restatement.",
+    "suggested": "Replace choice C 'In other words,' with 'For example,'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-23",
+   "passage": "A salt lake with no outlet loses water only by evaporation, which leaves dissolved minerals behind, so one might expect its water to grow steadily saltier without limit. It does not. Once the water can hold no more of a given salt, that salt begins to crystallize and settle on the bed. ______ the concentration levels off even as evaporation continues.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "From that point on,",
+    "B": "Even so,",
+    "C": "In other words,",
+    "D": "By the same token,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "After saturation begins, the concentration stops rising; the sentence gives what happens from that stage forward.\n\nB would signal that leveling off happens despite crystallization, but crystallization is why it happens. C would merely restate the previous sentence, which describes settling, not concentration. D would draw an analogy to a parallel case.\n\n**Answer:** A",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY192",
+  "qid": "english-m2-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed the key to “For example,” because the French word illustrates the preceding sentence, and limited the claim to most French speakers.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The sentence before the blank says that not every language follows the English pattern; French 'quatre-vingts' is an example of that statement, not a contrast to it. The logical transition is 'For example', which is not offered, so the key 'By contrast' is not supported by the adjacent sentence.",
+    "suggested": "Change choice A from 'By contrast,' to 'For example,' and keep key A."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "English speakers build most numbers above twenty by naming the tens and then the units, as in “forty-two.” Not every language follows this pattern for all such numbers. ______ French speakers express eighty as *quatre-vingts*, literally “four twenties.”",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "By contrast,",
+    "B": "Consequently,",
+    "C": "In other words,",
+    "D": "Likewise,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "A tens-based pattern is set against a twenties-based one.\n\nB fails: the French form does not result from the English one.\nC fails: it is not a restatement.\nD fails: the two patterns differ.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY199",
+  "qid": "english-m2-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “however,” with “in other words,”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B \"however\" is defensible: after the problem (each performance strains and wears the harpsichord), \"Some curators, however, commission careful copies: the replica can be played freely while the original is preserved\" is an idiomatic turn from a dilemma to a way around it. The key \"therefore\" is fine, but B is not clearly wrong.",
+    "suggested": "Replace choice B \"however,\" with \"in other words,\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "A museum that collects old instruments faces a dilemma. Playing a fragile harpsichord lets visitors hear it, but each performance strains the wood and wears the parts. Some curators, ______ commission careful copies: the replica can be played freely while the original is preserved.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "therefore,",
+    "B": "however,",
+    "C": "likewise,",
+    "D": "for example,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Commissioning copies is the response that follows from the dilemma.\n\nChoice B is wrong: the copies answer the dilemma; they do not contradict it.\n\nChoice C is wrong: no earlier group of curators is doing something similar.\n\nChoice D is wrong: commissioning copies is not an example of strain or wear.\n\n**Answer:** A",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY176",
+  "qid": "english-m2-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “inaudible” with “inaccurate” and repaired the garbled explanation.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice C 'inaudible' is defensible: the blank is explained by 'the words were still on the tape, but no one could easily hear them,' which is nearly a definition of 'inaudible.' The passage does not clearly separate it from the key, 'inaccessible.'",
+    "suggested": "Replace choice C 'inaudible' with 'inaccurate' (the key stays B)."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-04",
+   "passage": "Offices once recorded dictation on a variety of tapes and belts, many of which fit only one maker’s machine. As those machines broke down, the recordings became ______: the words were still on the tape, but no one could easily hear them.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "erased",
+    "B": "inaccessible",
+    "C": "inaudible",
+    "D": "fragmentary"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The words survive but cannot be played, so they are inaccessible.\n\nA fails: the words were still on the tape.\n\nC fails: the sound is not too quiet; there is no working machine.nothing says that parts of the recordings are missing.\n\n**Answer:** B",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY177",
+  "qid": "english-m1-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “be assigned” with “be forgotten”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice C 'be assigned' is grammatical and defensible: 'a nickname is not chosen at birth. It tends to be assigned later, from some small episode' reads naturally, since other people do give the nickname.",
+    "suggested": "Replace choice C 'be assigned' with 'be forgotten' (the key stays A)."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-04",
+   "passage": "In the imagined village of Ferris Hollow, a child’s nickname is not chosen at birth. It tends to ______ later, from some small episode: a spilled pail or a mispronounced word gets repeated at supper, then at school, until no one can say who first used it.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "emerge",
+    "B": "expire",
+    "C": "be assigned",
+    "D": "be concealed"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The name arises gradually from an episode, with no identifiable inventor.\n\nChoice B is wrong: the nickname is beginning to be used, not ending.\n\nChoice C is wrong: no particular person or authority gives the name; it grows out of repetition until its source is forgotten.\n\nChoice D is wrong: the name is repeated openly at supper and at school.\n\n**Answer:** A",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY177",
+  "qid": "english-m2-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Softened the doubtful queueing claim to “does not always shorten”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The claim that a single line 'rarely shortens the average wait' is presented as conceded by its supporters, but it is doubtful. In standard queueing models, one pooled line feeding several servers has a shorter average wait than separate lines that customers join at random; the averages become about equal only when customers freely pick or switch to the shortest line.",
+    "suggested": "Change 'concede that it rarely shortens the average wait' to 'concede that it does not always shorten the average wait'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-03",
+   "passage": "Supporters of a single line feeding several counters concede that it rarely shortens the average wait. Their case is that it makes the wait more ______: no one who arrives later can be served first simply because the neighboring line happened to move faster.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "equitable",
+    "B": "brief",
+    "C": "entertaining",
+    "D": "unpredictable"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Preventing later arrivals from jumping ahead makes the wait fairer.\n\nChoice B is wrong: the first sentence concedes that the average wait is rarely shorter.\n\nChoice C is wrong: nothing concerns amusing the people who wait.\n\nChoice D is wrong: a single line removes an element of chance, the opposite of unpredictability.\n\n**Answer:** A",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY182",
+  "qid": "english-m2-02",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “deceptive” with “indispensable”, which the text rules out.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice D, 'deceptive', is defensible. The passage says the box is 'less forbidding than it looks' and that the ornament 'suggest[s] great complexity, yet' does nothing: ornament that looks like working mechanism but is not is exactly deceptive, and the text after the colon explains the deception as well as it explains 'inert'.",
+    "suggested": "Replace choice D 'deceptive' with a word the text rules out, such as 'indispensable'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-02",
+   "passage": "The mechanism of the antique strongbox is less forbidding than it looks. Its dozen visible bolts and elaborate iron scrollwork suggest great complexity, yet most of the ornament is ______: it neither moves a bolt nor guards the keyhole, and the box would lock just as securely without it.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "inert",
+    "B": "obstructive",
+    "C": "intricate",
+    "D": "deceptive"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The colon explains the blank: the ornament does nothing mechanically, so it is \"inert.\"\n\nChoice B is wrong because ornament that does not guard the keyhole does not get in anyone’s way.\n\nChoice C is wrong because the ironwork may well be intricate, but the explanation after the colon is about doing nothing, not about complexity.\n\nChoice D is wrong because the ornament may mislead a viewer, but the colon defines it by its lack of function, not by any trickery; \"neither moves a bolt nor guards\" explains inactivity.\n\n**Answer:** A",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY184",
+  "qid": "english-m2-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “persuaded” with “comforted”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B, 'persuaded', is defensible. 'He wants to finish quickly, but she will not be persuaded: she unpicks every crooked row and has him begin it again, however long the afternoon grows' is natural and logical, with the colon showing that she does not give in to his wish.",
+    "suggested": "Replace choice B 'persuaded' with a word that does not fit, such as 'comforted'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-04",
+   "passage": "In a novel excerpt written for this test, a woman on a Pacific island teaches her grandson to plait a mat. He wants to finish quickly, but she will not be ______: she unpicks every crooked row and has him begin it again, however long the afternoon grows.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "flattered",
+    "B": "persuaded",
+    "C": "interrupted",
+    "D": "hurried"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "He wants speed, and she redoes rows however long it takes. She will not be “hurried.”\n\nChoice A: No one praises her, so flattery plays no part.\n\nChoice B: No argument or claim is offered for her to be persuaded of.\n\nChoice C: No one tries to interrupt her; the tension is about speed.\n\n**Answer:** D",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY186",
+  "qid": "english-m2-05",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “obstructs” with “blocks”, which “without halting it” rules out.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'Obstructs' also means hinders or impedes, which is just what 'slows the water ... without halting it' describes, so A is defensible against 'moderates'.",
+    "suggested": "Replace choice A 'obstructs' with 'blocks'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-05",
+   "passage": "It is tempting to describe a beaver dam as a wall that stops a stream. Yet water typically seeps through the sticks and mud, spills over the top, or finds its way around the ends. The dam is better understood as a structure that ______ the flow: it slows the water and spreads it out without halting it.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "obstructs",
+    "B": "moderates",
+    "C": "accelerates",
+    "D": "redirects"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Slowing and spreading water without halting it is moderating the flow.\n\nChoice A: “Obstructs” restates the wall idea that the text rejects as blocking the stream.\n\nChoice C: The dam slows rather than speeds the water.\n\nChoice D: Water may go around the ends, but the definition given after the colon is slowing and spreading, not changing course.\n\n**Answer:** B",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY190",
+  "qid": "english-m1-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Made the willow’s pronoun consistent (“its”).",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The poem calls the willow 'it' and 'its' ('It bows, it trails its hair') and then switches to 'her muddy crown', an unexplained pronoun shift that reads as an error.",
+    "suggested": "Change 'lifts her muddy crown' to 'lifts its muddy crown'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-03",
+   "passage": "The following text is from an original poem written for this test.\n\n*The willow does not argue with the flood.*\n*It bows, it trails its hair along the brown,*\n*and when the river, spent, goes back to bed,*\n*the willow, ______, lifts her muddy crown.*\n\nThe speaker presents the tree as having outlasted the flood by giving way to it instead of resisting.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "defeated",
+    "B": "startled",
+    "C": "unbroken",
+    "D": "indifferent"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The tree bent but survived, and it now lifts its crown, so “unbroken” captures that outcome.\n\nA is wrong because the tree has outlasted the flood. B is wrong because nothing suggests surprise. D is wrong because indifference would not express survival through yielding, which is the point the speaker makes.\n\n**Answer:** C",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY190",
+  "qid": "english-m1-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Removed the doubtful claim about cameras in orbit and avoided the resulting repetition.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The claim that no camera in orbit could photograph Venus's surface features in visible light is doubtful: NASA's Parker Solar Probe, flying past Venus in 2020-21, imaged surface highlands and plains through the clouds on the night side at visible (red) wavelengths.",
+    "suggested": "Change 'that no camera in orbit could photograph in visible light' to 'that the clouds hide from ordinary telescopes'; also change the opening clause to 'Thick clouds cover Venus' to avoid repetition."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-04",
+   "passage": "Thick clouds hide the surface of Venus from ordinary telescopes, so for a long time astronomers could only guess at its landscape. Radar, whose signals pass through the clouds and bounce off the ground, has since allowed scientists to ______ mountains, plains, and volcanoes that no camera in orbit could photograph in visible light.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "chart",
+    "B": "imagine",
+    "C": "erode",
+    "D": "imitate"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Radar gives measurements of the hidden ground, so scientists can now map, or “chart,” its features.\n\nB is wrong because guessing and imagining is what came before radar. C is wrong because radar signals do not wear land away. D is wrong because copying the features is not what radar does.\n\n**Answer:** A",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY191",
+  "qid": "english-m2-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Reworded the final clause so that the kite is a proxy for a glider, which fits the key and excludes “remedy”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The frame 'a useful ______ for problems that would be dangerous to study in the air' does not fit the key: a kite is a proxy (stand-in) for a glider, not for problems. Meanwhile 'a remedy for problems' is the normal collocation, so choice D can be defended on wording while the key reads as unidiomatic.",
+    "suggested": "Change the last clause to: 'so it served as a useful ______ for a glider, which would have been dangerous to test in the air.' Keep key A (proxy); 'remedy for a glider' is then clearly wrong."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-03",
+   "passage": "Early experimenters with flight often flew large kites before attempting to ride a glider. A kite let them test how a wing behaved in wind while they stayed safely on the ground, so it served as a useful ______ for problems that would be dangerous to study in the air.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "proxy",
+    "B": "trophy",
+    "C": "obstacle",
+    "D": "remedy"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The kite stood in for a piloted craft during testing: a proxy.\n\nA trophy is a prize, an obstacle gets in the way, and a remedy cures problems, whereas the kite only helped study them.\n\n**Answer:** A",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY192",
+  "qid": "english-m1-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “surround” with “replace”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice D 'surround' also works: 'surround it with layers of sand, which keep the creatures from reaching the wood' is grammatical, idiomatic and gives exactly the protection described, so it cannot be ruled out against the key 'cover'.",
+    "suggested": "Replace choice D 'surround' with a word that does not describe enclosing the wreck, e.g. 'compare'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-04",
+   "passage": "Exposed timbers from a sunken ship can be quickly destroyed by wood-boring animals. For this reason, divers who cannot raise a wreck right away often ______ it with layers of sand, which keep the creatures from reaching the wood.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "mark",
+    "B": "cover",
+    "C": "inspect",
+    "D": "surround"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Sand layers that keep animals from reaching the wood must lie over it.\n\nA fails: marking a wreck would not block animals.\nC fails: inspecting is not done with layers of sand.\nD fails: sand placed only around the wreck would leave the top exposed.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY198",
+  "qid": "english-m2-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the near-synonym “dismiss” with “adopt”, which reverses the logic.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A \"dismiss\" is defensible: \"They may reject the number as irrelevant and still fail to dismiss it: their estimates drift toward it anyway\" reads naturally (they consciously reject it but cannot put it out of mind). \"Dismiss\" and the key \"discount\" are near-synonyms in this sense, so the text does not exclude A.",
+    "suggested": "Replace choice A \"dismiss\" with a clearly wrong word such as \"announce\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-04",
+   "passage": "Asked to guess the number of beans in a jar, people who first hear a large number, even one they know to be random, tend to guess higher than those who hear a small one. They may reject the number as irrelevant and still fail to ______ it: their estimates drift toward it anyway.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "dismiss",
+    "B": "recall",
+    "C": "discount",
+    "D": "exceed"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Choice C is correct. To discount the number is to remove its influence, which their drifting estimates show they do not manage.\n\nChoice A is wrong: they do reject it as irrelevant, so saying they fail to dismiss it contradicts the sentence.\n\nChoice B is wrong: remembering the number is not at issue.\n\nChoice D is wrong: their estimates drift toward the number; surpassing it is not the point.\n\n**Answer:** C",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY200",
+  "qid": "english-m1-02",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “familiar” with “contrary”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice C \"familiar\" fits grammar and sense: \"some terms are familiar to a single valley: residents just a few miles away ... have never heard them\". Terms familiar to only one valley are exactly those that outsiders have never heard, so C can be defended against \"confined\".",
+    "suggested": "Replace choice C \"familiar\" with a clearly wrong word that takes \"to\", such as \"contrary\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-02",
+   "passage": "Volunteers compiling a list of local dialect words found that some terms are ______ to a single valley: residents just a few miles away, on the other side of the ridge, have never heard them.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "harmful",
+    "B": "confined",
+    "C": "familiar",
+    "D": "indifferent"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Neighbors a few miles away have never heard the words, so the words are restricted to one valley.\n\nA fails: no harm is described. C fails: “familiar to” misses the limit stressed after the colon. D fails: words are not opposed to a place.\n\n**Answer:** B",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY200",
+  "qid": "english-m2-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “candid” with “mistaken”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice C \"candid\" is defensible: \"remarkably candid about money yet silent about design\" gives a direct open/silent contrast, and full entries of price, date and supplier are consistent with openness. The to-the-penny detail favors \"scrupulous\" but does not rule out \"candid\".",
+    "suggested": "Replace choice C \"candid\" with a clearly wrong word such as \"mistaken\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-03",
+   "passage": "The ledger of the fictional Harrow & Daughter sign shop is remarkably ______ about money yet silent about design. Every pot of paint is entered to the penny, with date and supplier, but nowhere do we learn what any finished sign looked like or why a customer chose it.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "reticent",
+    "B": "curious",
+    "C": "candid",
+    "D": "scrupulous"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Entries to the penny, with date and supplier, show great care and exactness about money.\n\nA fails: “reticent” would mean the ledger says little about money. B fails: recording exact entries is not being inquisitive. C fails: candor means frank honesty, but the evidence shows exactness, not the admission of anything awkward.\n\n**Answer:** D",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY192",
+  "qid": "english-m2-24",
+  "round": "r2",
+  "action": "edit",
+  "note": "“Above twenty” was too broad; the sentence now says “between twenty and one hundred.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: \"English speakers build most numbers above twenty by naming the tens and then the units\" is not true as written: numbers above one hundred also name hundreds, thousands, etc., so the tens-then-units pattern describes only the numbers below one hundred. The French example (eighty) is also about that range.",
+    "suggested": "Change \"most numbers above twenty\" to \"most numbers between twenty and one hundred\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "English speakers build most numbers above twenty by naming the tens and then the units, as in “forty-two.” Not every language follows this pattern for all such numbers. ______ most French speakers express eighty as *quatre-vingts*, literally “four twenties.”",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "For example,",
+    "B": "Consequently,",
+    "C": "In other words,",
+    "D": "Likewise,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence before the blank says that some languages depart from the tens-based pattern. The French word for eighty, built on twenties, is one instance of that claim.\n\nB fails: the French form does not result from the fact that languages differ.\nC fails: a specific French word is an illustration, not a restatement of the general claim.\nD fails: the French form is not a further case similar to the English one; the two patterns differ.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "day": "DAY192",
+   "action": "edit",
+   "note": "Changed the key to “For example,” because the French word illustrates the preceding sentence, and limited the claim to most French speakers."
+  }
+ },
+ {
+  "day": "DAY197",
+  "qid": "math-m2-17",
+  "round": "r2",
+  "action": "keep",
+  "note": "The key 50 is right (a = 5, b = 3); the other answer came from a solver’s slip.",
+  "problems": [
+   {
+    "kind": "solver split",
+    "reason": "A blind solver reached another answer; sharpen the question so that only the key can be defended. Key 50 is right: ab = 15 and a + b = 8 give (a, b) = (3, 5) or (5, 3), so c = 7a + 5b is 46 or 50; solver 2 checked only a = 3 and missed the larger value.",
+    "solvers": [
+     {
+      "qid": "math-m2-17",
+      "answer": "50",
+      "confidence": "high",
+      "reasoning": "ab = 15 and a + b = 8 give {3, 5}; c = 7a + 5b is greatest at a = 5, b = 3: 50."
+     },
+     {
+      "qid": "math-m2-17",
+      "answer": "46",
+      "confidence": "high",
+      "reasoning": "ab = 15 with a + b = 8 gives 3 and 5, and c = 7a + 5b is greatest at 46 (a = 3 gives 21 + 25)."
+     }
+    ]
+   }
+  ],
+  "before": {
+   "qid": "math-m2-17",
+   "passage": null,
+   "stem": "The expression \\(15x^2+cx+35\\) is equivalent to \\((ax+5)(bx+7)\\), where \\(a\\), \\(b\\), and \\(c\\) are positive integers and \\(a+b=8\\). What is the greatest possible value of \\(c\\)?",
+   "choices": null,
+   "key": "50",
+   "accepted": [
+    "50"
+   ],
+   "figures": [],
+   "explanation": "Expanding gives \\(abx^2+(7a+5b)x+35\\), so \\(ab=15\\) and \\(c=7a+5b\\).\n\nWith \\(a+b=8\\), the pair \\((a,b)\\) is \\((3,5)\\) or \\((5,3)\\).\n\nThese give \\(c=46\\) or \\(c=50\\), so the greatest value is 50.\n\n**Answer:** 50",
+   "check": "value=max(7*a+5*(8-a) for a in range(1,8) if a*(8-a)==15)",
+   "skill": "Equivalent expressions",
+   "domain": "Advanced Math",
+   "difficulty": "hard"
+  }
+ }
+]

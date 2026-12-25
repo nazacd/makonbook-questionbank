@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  7
+ ],
+ "xnum": 1,
+ "ynum": 7,
+ "curves": [
+  {
+   "expr": "7*x+14",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    14
+   ]
+  },
+  {
+   "at": [
+    4,
+    42
+   ]
+  }
+ ],
+ "xlabel": "Step number n",
+ "ylabel": "Height h (inches)"
+}

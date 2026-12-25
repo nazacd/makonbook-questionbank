@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "6*x",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Pedal turns, n",
+ "ylabel": "Distance, d (meters)"
+}

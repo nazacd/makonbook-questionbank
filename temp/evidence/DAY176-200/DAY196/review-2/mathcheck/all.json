@@ -1,0 +1,12 @@
+[
+ {
+  "qid": "math-m2-20",
+  "answer": "13",
+  "choice_results": null,
+  "all_answers": [
+   "13"
+  ],
+  "method": "writer code, run again by script",
+  "code": "x,y=symbols('x y')\ne=x**2+y**2+12*x-4*y-81\nvalue=max(solve(e.subs(x,-6),y))"
+ }
+]

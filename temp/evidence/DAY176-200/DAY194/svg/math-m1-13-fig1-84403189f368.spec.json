@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  18,
+  2
+ ],
+ "y": [
+  0,
+  45,
+  4
+ ],
+ "xnum": 4,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "-0.5*(x-8)**2+40",
+   "domain": [
+    0,
+    16
+   ]
+  }
+ ],
+ "xlabel": "Time, t (seconds)",
+ "ylabel": "Height (meters)"
+}

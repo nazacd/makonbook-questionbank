@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  9,
+  0.5
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "8*0.75**x",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    8
+   ]
+  },
+  {
+   "at": [
+    1,
+    6
+   ]
+  },
+  {
+   "at": [
+    2,
+    4.5
+   ]
+  }
+ ],
+ "xlabel": "Time t (years)",
+ "ylabel": "Balance B (thousands of dollars)"
+}

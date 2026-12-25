@@ -1,0 +1,64 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  14,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "12-2*x",
+   "domain": [
+    0,
+    5
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    12
+   ],
+   "label": ""
+  },
+  {
+   "at": [
+    4,
+    4
+   ],
+   "label": ""
+  }
+ ],
+ "xlabel": "Hours after 8 a.m.",
+ "ylabel": "Shadow length (cm)"
+}

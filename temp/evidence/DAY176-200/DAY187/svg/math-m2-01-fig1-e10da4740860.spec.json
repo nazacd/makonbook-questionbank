@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Wheel diameters",
+ "categories": [
+  "20",
+  "24",
+  "26",
+  "28"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Number of bicycles",
+ "xlabel": "Diameter (inches)",
+ "series": [
+  {
+   "name": "Bicycles",
+   "values": [
+    3,
+    5,
+    9,
+    4
+   ]
+  }
+ ]
+}

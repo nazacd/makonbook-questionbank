@@ -1,0 +1,51 @@
+{
+ "type": "scatter",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  7,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "xlabel": "Horizontal distance (feet)",
+ "ylabel": "Vertical rise (feet)",
+ "data": [
+  [
+   1,
+   1.7
+  ],
+  [
+   2,
+   1.8
+  ],
+  [
+   3,
+   2.7
+  ],
+  [
+   5,
+   3.3
+  ],
+  [
+   6,
+   4.2
+  ],
+  [
+   7,
+   4.3
+  ]
+ ],
+ "fit": [
+  0.5,
+  1
+ ],
+ "fit_domain": [
+  0,
+  9
+ ]
+}

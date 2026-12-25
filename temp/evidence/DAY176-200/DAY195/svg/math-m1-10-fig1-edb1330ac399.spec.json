@@ -1,0 +1,31 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  700,
+  50
+ ],
+ "xnum": 2,
+ "ynum": 100,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     200
+    ],
+    [
+     10,
+     700
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Time t (minutes)",
+ "ylabel": "Distance d (meters)"
+}

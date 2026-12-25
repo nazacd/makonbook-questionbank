@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  100,
+  10
+ ],
+ "y": [
+  0,
+  1600,
+  100
+ ],
+ "xnum": 10,
+ "ynum": 300,
+ "curves": [
+  {
+   "expr": "300+12*x",
+   "domain": [
+    0,
+    100
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    300
+   ]
+  },
+  {
+   "at": [
+    50,
+    900
+   ]
+  }
+ ],
+ "xlabel": "Number of yearbooks",
+ "ylabel": "Total cost (dollars)"
+}

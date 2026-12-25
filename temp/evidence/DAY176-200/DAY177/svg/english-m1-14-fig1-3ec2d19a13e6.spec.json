@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Young mussels per site",
+ "categories": [
+  "River P",
+  "River Q",
+  "River R"
+ ],
+ "y": [
+  0,
+  30,
+  5
+ ],
+ "ylabel": "Average count",
+ "xlabel": "River",
+ "series": [
+  {
+   "name": "Clear",
+   "values": [
+    24,
+    18,
+    12
+   ]
+  },
+  {
+   "name": "Cloudy",
+   "values": [
+    6,
+    17,
+    3
+   ]
+  }
+ ]
+}

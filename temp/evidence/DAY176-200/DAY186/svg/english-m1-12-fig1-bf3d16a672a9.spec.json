@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Room temperature on one summer day",
+ "categories": [
+  "9 a.m.",
+  "Noon",
+  "3 p.m.",
+  "6 p.m."
+ ],
+ "y": [
+  20,
+  36,
+  2
+ ],
+ "ylabel": "Temperature (°C)",
+ "xlabel": "Time",
+ "series": [
+  {
+   "name": "With wind tower",
+   "values": [
+    24,
+    26,
+    27,
+    26
+   ]
+  },
+  {
+   "name": "Without wind tower",
+   "values": [
+    24,
+    29,
+    33,
+    31
+   ]
+  }
+ ]
+}

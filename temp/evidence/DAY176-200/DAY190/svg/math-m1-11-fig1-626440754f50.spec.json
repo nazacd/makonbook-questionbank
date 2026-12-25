@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  14,
+  1
+ ],
+ "y": [
+  0,
+  40,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "36-(x-7)**2",
+   "domain": [
+    1,
+    13
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    7,
+    36
+   ],
+   "label": "(7, 36)",
+   "offset": [
+    24,
+    -8
+   ]
+  }
+ ],
+ "xlabel": "Price (dollars)",
+ "ylabel": "Daily profit (dollars)"
+}

@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  8
+ ],
+ "xnum": 2,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "64-(x-6)**2",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Time (days)",
+ "ylabel": "Temperature (°C)"
+}

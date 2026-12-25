@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "3*x+40",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    40
+   ],
+   "label": "(0, 40)",
+   "offset": [
+    28,
+    12
+   ]
+  },
+  {
+   "at": [
+    10,
+    70
+   ],
+   "label": "(10, 70)",
+   "offset": [
+    28,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Length of chain (meters)",
+ "ylabel": "Total mass (kilograms)"
+}

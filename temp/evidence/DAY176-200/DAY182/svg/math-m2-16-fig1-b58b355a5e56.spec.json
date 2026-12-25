@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  9,
+  1
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "-0.5*(x-4)**2+8",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Speed (meters per second)"
+}

@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Orders at a fictional weaving cooperative",
+ "categories": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "ylabel": "Number of orders",
+ "xlabel": "Year",
+ "series": [
+  {
+   "name": "Strip-woven cloth",
+   "values": [
+    20,
+    25,
+    30,
+    40,
+    50
+   ]
+  },
+  {
+   "name": "Cast brass pieces",
+   "values": [
+    45,
+    40,
+    35,
+    30,
+    30
+   ]
+  }
+ ]
+}

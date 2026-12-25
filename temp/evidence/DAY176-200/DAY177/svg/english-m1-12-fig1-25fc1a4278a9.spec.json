@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Animals per sample square",
+ "categories": [
+  "Low",
+  "Middle",
+  "High"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Average count",
+ "xlabel": "Shore height",
+ "series": [
+  {
+   "name": "Barnacles",
+   "values": [
+    15,
+    70,
+    40
+   ]
+  },
+  {
+   "name": "Limpets",
+   "values": [
+    30,
+    20,
+    5
+   ]
+  }
+ ]
+}

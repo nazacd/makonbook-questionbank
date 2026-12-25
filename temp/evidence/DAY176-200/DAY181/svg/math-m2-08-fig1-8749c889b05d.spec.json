@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  13,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "0.5*x+3",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "1.25*x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1,
+    4.4
+   ],
+   "text": "Crew A"
+  },
+  {
+   "at": [
+    2.6,
+    1.8
+   ],
+   "text": "Crew B"
+  }
+ ],
+ "xlabel": "Days",
+ "ylabel": "Track laid (km)"
+}

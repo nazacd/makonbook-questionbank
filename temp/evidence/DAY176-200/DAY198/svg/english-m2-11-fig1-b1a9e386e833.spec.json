@@ -1,0 +1,36 @@
+{
+ "type": "bar",
+ "title": "Garden visitors",
+ "categories": [
+  "Hedgehogs",
+  "Frogs",
+  "Blackbirds",
+  "Snails"
+ ],
+ "y": [
+  0,
+  16,
+  2
+ ],
+ "ylabel": "Sightings",
+ "series": [
+  {
+   "name": "June",
+   "values": [
+    4,
+    12,
+    10,
+    14
+   ]
+  },
+  {
+   "name": "August",
+   "values": [
+    9,
+    5,
+    11,
+    8
+   ]
+  }
+ ]
+}

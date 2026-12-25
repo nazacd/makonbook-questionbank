@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-07",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x,y=symbols('x y')\nsols=solve([y-x**2+3*x+4,y-2*x-10],[x,y])\nt=sum(s[1] for s in sols)\nv=dict(zip('ABCD',[5,20,30,35]))\ncorrect=[k for k,z in v.items() if z==t]"
+ }
+]

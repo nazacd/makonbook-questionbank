@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-08",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[l for l,v in zip('ABCD',[25,40,65,115]) if v==2*5**2+3*5]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=sqrt(30**2+(30*Rational(8,15))**2);correct=[l for l,o in zip('ABCD',[16,Rational(450,17),34,Rational(255,4)]) if o==v]"
+ }
+]

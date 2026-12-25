@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Water collected per night",
+ "categories": [
+  "Mesh A",
+  "Mesh B"
+ ],
+ "y": [
+  0,
+  350,
+  50
+ ],
+ "ylabel": "Milliliters",
+ "series": [
+  {
+   "name": "Clear",
+   "values": [
+    120,
+    180
+   ]
+  },
+  {
+   "name": "Foggy",
+   "values": [
+    310,
+    260
+   ]
+  }
+ ]
+}

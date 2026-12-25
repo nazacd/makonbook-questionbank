@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-22",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x,y=symbols('x y')\nr=sqrt(-(x**2+y**2-8*x+14*y-16).subs({x:4,y:-7}))\nc={'A':9*pi,'B':18*pi,'C':81*pi,'D':162*pi}\ncorrect=[k for k,v in c.items() if simplify(v-2*pi*r)==0]"
+ }
+]

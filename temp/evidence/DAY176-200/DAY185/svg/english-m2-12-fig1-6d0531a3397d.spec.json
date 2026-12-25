@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Water lost to evaporation",
+ "categories": [
+  "Pond X",
+  "Pond Y",
+  "Pond Z"
+ ],
+ "y": [
+  0,
+  28,
+  4
+ ],
+ "ylabel": "Depth lost (cm)",
+ "xlabel": "Pond",
+ "series": [
+  {
+   "name": "July",
+   "values": [
+    24,
+    20,
+    16
+   ]
+  },
+  {
+   "name": "January",
+   "values": [
+    12,
+    4,
+    8
+   ]
+  }
+ ]
+}

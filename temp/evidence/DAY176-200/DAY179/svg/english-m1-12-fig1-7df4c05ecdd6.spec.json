@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Visitors entering each shop in one week",
+ "categories": [
+  "Near exit",
+  "Upper floor"
+ ],
+ "y": [
+  0,
+  1000,
+  100
+ ],
+ "ylabel": "Visitors",
+ "xlabel": "Shop",
+ "series": [
+  {
+   "name": "Old layout",
+   "values": [
+    800,
+    200
+   ]
+  },
+  {
+   "name": "New layout",
+   "values": [
+    900,
+    600
+   ]
+  }
+ ]
+}

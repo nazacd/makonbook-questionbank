@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Power used by scene",
+ "categories": [
+  "Storm",
+  "Ballroom",
+  "Forest"
+ ],
+ "y": [
+  0,
+  33,
+  3
+ ],
+ "ylabel": "Kilowatts",
+ "xlabel": "Scene",
+ "series": [
+  {
+   "name": "Old lamps",
+   "values": [
+    24,
+    30,
+    18
+   ]
+  },
+  {
+   "name": "New lamps",
+   "values": [
+    9,
+    21,
+    6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "day": "DAY188",
+  "qid": "english-m1-22",
+  "passage": "A good picture mount does more than decorate. By holding the glass slightly away from a drawing, it keeps the paper from touching ______ surface.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "the glasses",
+   "B": "the glass is",
+   "C": "the glass’s",
+   "D": "the glasses’"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The surface belongs to one sheet of glass, so the singular possessive is needed.\n\nA fails: a plural noun cannot modify “surface” this way.\nB fails: “is” adds a verb where a possessive is needed before “surface.”\nD fails: this refers to more than one glass, but the text mentions one pane.\n\n**Answer:** C",
+  "check": "",
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "easy",
+  "action": "edit",
+  "note": "Choice B is no longer the acceptable noun modifier “the glass.”"
+ },
+ {
+  "day": "DAY188",
+  "qid": "english-m2-10",
+  "passage": "A researcher studying an invented collection of ancient coiled baskets proposes that makers in distant villages learned from one another directly rather than merely copying finished baskets that had arrived through trade. She reasons that some choices in coiling can be seen on the finished object, while others are hidden once the work is complete.",
+  "stem": "Which finding, if true, would most strongly support the researcher’s proposal?",
+  "choices": {
+   "A": "Baskets from two distant villages share a way of splicing the inner core that can be seen only when a basket is taken apart.",
+   "B": "Baskets from two distant villages share a bold and unusual zigzag pattern that covers the whole outer surface of every one of them.",
+   "C": "Baskets from one village use a splicing method hidden inside the coil that appears in no other village’s work.",
+   "D": "Baskets from two distant villages differ in their hidden splicing but have rims finished in an identical visible style."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Sharing a feature that cannot be seen on a finished basket points to direct instruction.\n\nB fails: a visible pattern could easily be copied from a traded basket.\nC fails: a feature unique to one village shows no contact between makers in distant villages.\nD fails: this pattern suggests copying of visible traits only.\n\n**Answer:** A",
+  "check": "",
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "hard",
+  "action": "edit",
+  "note": "The proposal now concerns makers in distant villages, so evidence from a single village (C) cannot support it."
+ },
+ {
+  "qid": "math-m1-07",
+  "passage": null,
+  "stem": "On the grid of an orienteering map, a winding route is modeled by the first equation below, and a straight trail is modeled by the second.\n\n\\[y=x^2-3x-4\\]\n\n\\[y=2x+10\\]\n\nThe route meets the trail at two points. What is the sum of the y-coordinates of these two points?",
+  "choices": {
+   "A": "5",
+   "B": "20",
+   "C": "30",
+   "D": "35"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Set the expressions equal: \\(x^2-5x-14=0\\), or \\((x-7)(x+2)=0\\), so \\(x=7\\) or \\(x=-2\\).\n\nUsing \\(y=2x+10\\), the y-coordinates are 24 and 6, and their sum is 30.\n\n**Answer:** C",
+  "check": "x,y=symbols('x y')\nsols=solve([y-x**2+3*x+4,y-2*x-10],[x,y])\nt=sum(s[1] for s in sols)\nv=dict(zip('ABCD',[5,20,30,35]))\ncorrect=[k for k,z in v.items() if z==t]",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "day": "DAY188",
+  "action": "edit",
+  "note": "New system with different intersection points and a different sum."
+ }
+]
