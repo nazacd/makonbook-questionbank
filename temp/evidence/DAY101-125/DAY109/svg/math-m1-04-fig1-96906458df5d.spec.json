@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "xnum": 4,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "80*0.5**(x/4)",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Dye in bath (grams)"
+}

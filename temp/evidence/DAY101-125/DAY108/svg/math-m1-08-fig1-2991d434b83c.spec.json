@@ -1,0 +1,72 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  4,
+  1
+ ],
+ "y": [
+  0,
+  360,
+  40
+ ],
+ "xnum": 1,
+ "ynum": 80,
+ "curves": [
+  {
+   "expr": "40*2**x",
+   "domain": [
+    0,
+    3
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    40
+   ],
+   "label": "(0, 40)",
+   "offset": [
+    10,
+    16
+   ]
+  },
+  {
+   "at": [
+    1,
+    80
+   ],
+   "label": "(1, 80)",
+   "offset": [
+    10,
+    10
+   ]
+  },
+  {
+   "at": [
+    2,
+    160
+   ],
+   "label": "(2, 160)",
+   "offset": [
+    10,
+    10
+   ]
+  },
+  {
+   "at": [
+    3,
+    320
+   ],
+   "label": "(3, 320)",
+   "offset": [
+    10,
+    4
+   ]
+  }
+ ],
+ "xlabel": "Days since the drive began",
+ "ylabel": "Total number of coins"
+}

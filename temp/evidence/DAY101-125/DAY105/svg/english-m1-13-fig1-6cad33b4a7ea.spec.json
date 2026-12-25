@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Words Understood and Spoken by a Model Child",
+ "categories": [
+  "12",
+  "16",
+  "20"
+ ],
+ "y": [
+  0,
+  300,
+  20
+ ],
+ "xlabel": "Age (months)",
+ "ylabel": "Number of words",
+ "series": [
+  {
+   "name": "Understood",
+   "values": [
+    60,
+    160,
+    280
+   ]
+  },
+  {
+   "name": "Spoken",
+   "values": [
+    10,
+    40,
+    180
+   ]
+  }
+ ]
+}

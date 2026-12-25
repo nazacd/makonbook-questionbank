@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  -6,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  4,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "2*x**2/25",
+   "domain": [
+    -5,
+    5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    -5,
+    2
+   ]
+  },
+  {
+   "at": [
+    5,
+    2
+   ]
+  }
+ ],
+ "xlabel": "Horizontal distance (feet)",
+ "ylabel": "Height above bench (feet)"
+}

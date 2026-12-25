@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  1000,
+  100
+ ],
+ "xnum": 2,
+ "ynum": 200,
+ "curves": [
+  {
+   "expr": "100*1.2**x",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Time (years)",
+ "ylabel": "Balance (dollars)"
+}

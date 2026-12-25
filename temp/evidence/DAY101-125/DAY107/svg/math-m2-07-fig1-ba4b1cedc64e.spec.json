@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  14,
+  1
+ ],
+ "y": [
+  0,
+  40,
+  4
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "-0.5*(x-4)**2+32",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Height above ground (meters)"
+}

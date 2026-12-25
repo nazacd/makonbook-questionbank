@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  140,
+  20
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "40+80*0.55**x",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Years since first count",
+ "ylabel": "Nesting pairs"
+}

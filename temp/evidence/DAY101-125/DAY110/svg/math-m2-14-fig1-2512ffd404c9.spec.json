@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  -80,
+  80,
+  8
+ ],
+ "xnum": 4,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "-2*(x-8)**2+72",
+   "domain": [
+    0,
+    16.7
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    -56
+   ],
+   "label": "(0, −56)",
+   "offset": [
+    12,
+    4
+   ]
+  },
+  {
+   "at": [
+    8,
+    72
+   ],
+   "label": "(8, 72)",
+   "offset": [
+    12,
+    -8
+   ]
+  }
+ ],
+ "xlabel": "Ticket price (dollars)",
+ "ylabel": "Net income (dollars)"
+}

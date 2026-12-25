@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Items Donated at Collecting Day",
+ "categories": [
+  "Photographs",
+  "Letters",
+  "Recordings",
+  "Maps"
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "ylabel": "Number of items",
+ "xlabel": "Type of item",
+ "series": [
+  {
+   "name": "Items",
+   "values": [
+    50,
+    20,
+    15,
+    10
+   ]
+  }
+ ]
+}

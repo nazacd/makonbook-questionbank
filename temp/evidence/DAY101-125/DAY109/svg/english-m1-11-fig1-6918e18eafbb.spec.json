@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Midday Temperature at Four Burrow Depths",
+ "categories": [
+  "Surface",
+  "20 cm",
+  "50 cm",
+  "100 cm"
+ ],
+ "y": [
+  0,
+  70,
+  5
+ ],
+ "ylabel": "Temperature (°C)",
+ "xlabel": "Depth",
+ "series": [
+  {
+   "name": "Temperature",
+   "values": [
+    60,
+    40,
+    30,
+    25
+   ]
+  }
+ ]
+}

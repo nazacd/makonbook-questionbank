@@ -1,0 +1,45 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  16,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 20,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     90
+    ],
+    [
+     15,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    90
+   ]
+  },
+  {
+   "at": [
+    15,
+    0
+   ]
+  }
+ ],
+ "xlabel": "Weeks since repairs began",
+ "ylabel": "Money left (thousands of dollars)"
+}

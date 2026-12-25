@@ -1,0 +1,74 @@
+{
+ "type": "graph",
+ "title": "Simulated Position Error",
+ "x": [
+  0,
+  40,
+  5
+ ],
+ "y": [
+  0,
+  9,
+  1
+ ],
+ "xnum": 10,
+ "ynum": 2,
+ "xlabel": "Distance traveled (miles)",
+ "ylabel": "Position error (miles)",
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     8
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     20,
+     4
+    ],
+    [
+     20,
+     0
+    ]
+   ],
+   "dashed": true
+  },
+  {
+   "points": [
+    [
+     20,
+     0
+    ],
+    [
+     40,
+     4
+    ]
+   ],
+   "dashed": true
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    27.5,
+    6.4
+   ],
+   "text": "No fix"
+  },
+  {
+   "at": [
+    32.5,
+    1.4
+   ],
+   "text": "With fix"
+  }
+ ]
+}

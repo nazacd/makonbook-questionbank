@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Model Station Clocks",
+ "categories": [
+  "Alder",
+  "Birch",
+  "Cedar",
+  "Dune"
+ ],
+ "y": [
+  0,
+  18,
+  2
+ ],
+ "ylabel": "Minutes ahead of standard time",
+ "xlabel": "Station",
+ "series": [
+  {
+   "name": "Before signal",
+   "values": [
+    12,
+    8,
+    16,
+    4
+   ]
+  },
+  {
+   "name": "After signal",
+   "values": [
+    2,
+    4,
+    2,
+    2
+   ]
+  }
+ ]
+}
