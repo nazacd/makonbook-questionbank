@@ -1,0 +1,40 @@
+[
+ {
+  "qid": "math-m1-02",
+  "passage": null,
+  "stem": "Point \\(P\\) lies on the straight front edge of a shell-sorting table, away from the corners. Four thin strips of wood run from \\(P\\) across the tabletop, separating it into 5 sections, one for each size of shell. Of the 5 angles formed at \\(P\\), one measures \\(52^\\circ\\), and the other four have equal measures. What is the measure, in degrees, of each of these four angles?",
+  "choices": null,
+  "key": "32",
+  "accepted": [
+   "32"
+  ],
+  "figures": [],
+  "rationale": "The 5 angles together form a straight angle along the table's edge, so their measures add to \\(180^\\circ\\). The four equal angles total \\(180 - 52 = 128\\) degrees, and \\(\\frac{128}{4} = 32\\).",
+  "distractors": {},
+  "skill": "Lines, angles, and triangles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy",
+  "day": "DAY164",
+  "action": "rewrite",
+  "note": "The old item reused the triangle PQR exterior-angle setup of DAY3 and DAY33; it is replaced by angles that share a vertex on the straight edge of a sorting table."
+ },
+ {
+  "qid": "math-m2-03",
+  "passage": null,
+  "stem": "A grower plants grapevines so that each row has 5 more vines than there are rows. The function \\(V(n) = n(n + 5)\\) gives the total number of vines in a plot with \\(n\\) rows. According to this function, how many more vines are in a plot with 12 rows than in a plot with 11 rows?",
+  "choices": null,
+  "key": "28",
+  "accepted": [
+   "28"
+  ],
+  "figures": [],
+  "rationale": "The function gives \\(V(12) = 12(17) = 204\\) and \\(V(11) = 11(16) = 176\\), and \\(204 - 176 = 28\\).",
+  "distractors": {},
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "day": "DAY164",
+  "action": "edit",
+  "note": "Finding the number of rows from a vine total was equation solving; the question now compares two values of the given quadratic function."
+ }
+]

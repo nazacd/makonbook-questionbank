@@ -873,5 +873,366 @@
    "domain": "Algebra",
    "difficulty": "easy"
   }
+ },
+ {
+  "day": "DAY161",
+  "qid": "english-m1-15",
+  "round": "r2",
+  "action": "edit",
+  "note": "The old choices with \"it\" and \"this\" turned the item into a clause-joining (Boundaries) question; all four choices are now forms of one verb, so it tests finite versus nonfinite verb form.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Boundaries; the slot needs Form, Structure, and Sense. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-15",
+   "passage": "Sailors have a name for the low fog that forms over harbors on bitterly cold mornings: sea smoke. When very cold air moves over warmer water, vapor from the surface condenses and rises in thin columns, ______ the harbor look as if it were smoking.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "it makes",
+    "B": "makes",
+    "C": "this makes",
+    "D": "making"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The participle “making” introduces a phrase that modifies the preceding clause and states its result. The other choices add a finite verb that cannot be joined with only a comma.",
+   "distractors": {
+    "A": "“It makes” starts a new independent clause, creating a comma splice.",
+    "B": "“Makes” adds a third finite verb with no conjunction to the pair “condenses and rises.”",
+    "C": "“This makes” starts a new independent clause, creating a comma splice."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY161",
+  "qid": "math-m2-18",
+  "round": "r2",
+  "action": "rewrite",
+  "note": "The old item was mainly about modeling a parabola as a function; it is replaced by a line-parabola system (a light beam crossing a water jet) in which the gap between the solutions determines a coefficient.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Nonlinear functions; the slot needs Nonlinear equations in one variable and systems of equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-18",
+   "passage": null,
+   "stem": "A jet of water in a courtyard fountain follows a parabolic path. The water leaves a nozzle at ground level and lands at ground level 8 meters away. When the water is a horizontal distance of 2 meters from the nozzle, it is 3 meters above the ground. There are two points on the path that are 3.75 meters above the ground. What is the distance, in meters, between these two points?",
+   "choices": null,
+   "key": "2",
+   "accepted": [
+    "2"
+   ],
+   "figures": [],
+   "rationale": "With \\(x\\) the horizontal distance from the nozzle, the height is \\(ax(8-x)\\). From \\(12a=3\\), \\(a=\\frac{1}{4}\\). Setting \\(\\frac{1}{4}x(8-x)=3.75\\) gives \\(x^2-8x+15=0\\), so \\(x=3\\) or \\(x=5\\), and the points are 2 meters apart.",
+   "distractors": {},
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY161",
+  "qid": "math-m2-21",
+  "round": "r2",
+  "action": "rewrite",
+  "note": "The old item shared its frame (read a line, find the input for a given output) with DAY106; it is replaced by a ticket-price graph whose fixed fee and rate must be separated and recombined for a round trip.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY106/math-m2-06",
+    "reason": "Same frame (graph of linear function f shown, find the input that gives a stated output) with only the line and the target value changed."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-21",
+   "passage": null,
+   "stem": "![Graph of line f in the xy-plane. The x-axis runs from 0 to 10 and the y-axis from 0 to 8, with grid lines every 1 unit. The line slopes downward from left to right and passes through marked points (2, 5) and (6, 3).](new:fig1)\n\nThe graph of the linear function \\(f\\) is shown. If \\(f(k)=-9\\), where \\(k\\) is a constant, what is the value of \\(k\\)?",
+   "choices": null,
+   "key": "30",
+   "accepted": [
+    "30"
+   ],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "graph",
+     "alt": "Graph of line f in the xy-plane. The x-axis runs from 0 to 10 and the y-axis from 0 to 8, with grid lines every 1 unit. The line slopes downward from left to right and passes through marked points (2, 5) and (6, 3).",
+     "spec": {
+      "type": "graph",
+      "x": [
+       0,
+       10,
+       1
+      ],
+      "y": [
+       0,
+       8,
+       1
+      ],
+      "xnum": 2,
+      "ynum": 2,
+      "curves": [
+       {
+        "expr": "-x/2+6",
+        "domain": [
+         0,
+         10
+        ]
+       }
+      ],
+      "points": [
+       {
+        "at": [
+         2,
+         5
+        ],
+        "label": "(2, 5)",
+        "offset": [
+         10,
+         -10
+        ]
+       },
+       {
+        "at": [
+         6,
+         3
+        ],
+        "label": "(6, 3)",
+        "offset": [
+         10,
+         -10
+        ]
+       }
+      ],
+      "equal": false
+     }
+    }
+   ],
+   "rationale": "The slope is \\(\\frac{3-5}{6-2}=-\\frac{1}{2}\\) and the y-intercept is 6, so \\(f(x)=-\\frac{1}{2}x+6\\). Solving \\(-\\frac{1}{2}k+6=-9\\) gives \\(k=30\\).",
+   "distractors": {},
+   "skill": "Linear functions",
+   "domain": "Algebra",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY162",
+  "qid": "english-m2-26",
+  "round": "r2",
+  "action": "rewrite",
+  "note": "The old item repeated the mechanism and wording of a DAY75 item on a water-weight funicular; it is replaced by notes on Hong Kong’s trams and the origin of their nickname.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY75/english-m2-15",
+    "reason": "Same scenario: a two-car cable funicular driven by filling a tank in the upper car and emptying it at the bottom, with near-identical wording and the same mechanism."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- A funicular in Fribourg, Switzerland, opened in 1899.\n- It connects the lower part of the town with the upper part.\n- Its two cars are joined by a cable, so one rises as the other descends.\n- At the top station, a tank in the upper car is filled with the town’s wastewater, making that car heavier.\n- At the bottom station, the tank is emptied.",
+   "stem": "The student wants to explain what makes the funicular’s cars move. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Since 1899, a funicular whose two cars are joined by a cable has connected the lower and upper parts of Fribourg.",
+    "B": "One of the Fribourg funicular’s cars rises as the other descends, carrying riders between two parts of the town.",
+    "C": "When a car of the Fribourg funicular reaches the bottom station, the wastewater that filled its tank is emptied out.",
+    "D": "Wastewater added to the upper car’s tank makes that car heavy enough to descend and pull the other car up by cable."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The choice names the cause of the motion: the weight of the added wastewater sends the upper car down, and the cable pulls the other car up.",
+   "distractors": {
+    "A": "Tells when the funicular opened and what it connects, not what moves it.",
+    "B": "Describes how the cars move in relation to each other, not what causes the movement.",
+    "C": "Describes a step after the trip, not the source of the motion."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY163",
+  "qid": "english-m1-27",
+  "round": "r2",
+  "action": "edit",
+  "note": "The stated goal asked for proof that a mistake had been made, which no choice gave; the goal is now to convince a telescope user that the loops are not ridges.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The stated goal does not match the key. The stem asks for a choice that shows the loops 'have been mistaken for ridges', but no note says anyone has mistaken them, and choice C only says the loops are no higher than the surrounding ground. C corrects such a mistake; it does not show that the mistake has been made. Read literally, no choice accomplishes the goal.",
+    "suggested": "Change the first sentence of the stem to: 'The student wants to correct a telescope user who has mistaken Reiner Gamma’s bright loops for ridges.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Reiner Gamma is a bright, looping marking on the Moon, visible even in small telescopes.\n- It lies in Oceanus Procellarum, a broad, dark plain.\n- It is the most famous of the features known as lunar swirls.\n- The ground inside a swirl is no higher than the ground outside it.\n- A local magnetic field at Reiner Gamma may shield the soil from the solar wind, which darkens exposed soil.",
+   "stem": "The student wants to show a telescope user that Reiner Gamma’s bright loops have been mistaken for ridges. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Even a small telescope will show Reiner Gamma, whose bright loops stand out in the dark plain of Oceanus Procellarum.",
+    "B": "Reiner Gamma’s loops may be bright because a magnetic field there shields the soil from the darkening solar wind.",
+    "C": "Reiner Gamma’s bright loops are a surface marking, no higher than the darker ground that lies around them.",
+    "D": "The bright loops of Reiner Gamma, found in Oceanus Procellarum, make up the most famous of the lunar swirls."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "A ridge is raised ground, so stating that the loops are no higher than their surroundings directly corrects the assumption.",
+   "distractors": {
+    "A": "Tells how and where the loops can be seen but not whether they are raised.",
+    "B": "Offers a possible cause of the brightness but does not address height.",
+    "D": "Gives the feature’s location and fame but does not address height."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY163",
+  "qid": "math-m2-17",
+  "round": "r2",
+  "action": "edit",
+  "note": "Side walls only 4 feet high are unrealistic for a garage, so the building is now a sheep shed; the mathematics is unchanged.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The key (C, 6) is right, but the dimensions are not sensible for a garage: at x = 0 and x = 24 the equation puts the eaves only 4 feet above the ground on a building 24 feet wide. Real garage side walls are about 8 feet high, so a student who pictures the building may doubt the computed low point of 4 feet.",
+    "suggested": "Change \"garage\" to a structure that can have 4-foot side walls, e.g. \"The end wall of a sheep shed is 24 feet wide\"; no numbers, choices or key change."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-17",
+   "passage": null,
+   "stem": "The end wall of a garage is 24 feet wide and is topped by a symmetric peaked roof. The equation \\(y = -0.5|x - 12| + 10\\) gives the height \\(y\\), in feet above the ground, of the roof at a point \\(x\\) feet from the left edge of the wall, where \\(0 \\le x \\le 24\\). The roof is lowest at the left and right edges of the wall. How many feet higher is the peak of the roof than these lowest points?",
+   "choices": {
+    "A": "12",
+    "B": "10",
+    "C": "6",
+    "D": "4"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The peak is at \\(x = 12\\), where \\(y = 10\\). At \\(x = 0\\) or \\(x = 24\\), \\(y = -0.5(12) + 10 = 4\\). The difference is \\(10 - 4 = 6\\) feet.",
+   "distractors": {
+    "A": "Gives the horizontal distance from an edge to the peak.",
+    "B": "Gives the height of the peak above the ground.",
+    "D": "Gives the height of the roof's lowest points above the ground."
+   },
+   "skill": "Nonlinear functions",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY164",
+  "qid": "math-m1-02",
+  "round": "r2",
+  "action": "rewrite",
+  "note": "The old item reused the triangle PQR exterior-angle setup of DAY3 and DAY33; it is replaced by angles that share a vertex on the straight edge of a sorting table.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY3/math-m2-17",
+    "reason": "Same triangle PQR with QR extended to S and the same exterior angle PRS found from angles P and Q; only numbers replace the algebraic expressions."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY33/math-m2-17",
+    "reason": "Same triangle PQR with QR extended to S and the same exterior angle PRS found from angles P and Q; only numbers replace the algebraic expressions."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-02",
+   "passage": null,
+   "stem": "In triangle \\(PQR\\), the measure of angle \\(P\\) is \\(38^\\circ\\) and the measure of angle \\(Q\\) is \\(67^\\circ\\). Side \\(QR\\) is extended past \\(R\\) to point \\(S\\). What is the measure, in degrees, of angle \\(PRS\\)?",
+   "choices": null,
+   "key": "105",
+   "accepted": [
+    "105"
+   ],
+   "figures": [],
+   "rationale": "Angle PRS is an exterior angle of the triangle at R, so it equals the sum of the two remote interior angles: 38 + 67 = 105.",
+   "distractors": {},
+   "skill": "Lines, angles, and triangles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY164",
+  "qid": "math-m2-03",
+  "round": "r2",
+  "action": "edit",
+  "note": "Finding the number of rows from a vine total was equation solving; the question now compares two values of the given quadratic function.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Nonlinear equations in one variable and systems of equations in two variables; the slot needs Nonlinear functions. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-03",
+   "passage": null,
+   "stem": "A grower plants grapevines so that each row has 5 more vines than there are rows. The function \\(V(n) = n(n + 5)\\) gives the total number of vines in a plot with \\(n\\) rows. If one such plot holds 84 vines, how many rows does it have?",
+   "choices": null,
+   "key": "7",
+   "accepted": [
+    "7"
+   ],
+   "figures": [],
+   "rationale": "Setting \\(n(n + 5) = 84\\) gives \\(n^2 + 5n - 84 = 0\\), or \\((n - 7)(n + 12) = 0\\). The number of rows must be positive, so \\(n = 7\\).",
+   "distractors": {},
+   "skill": "Nonlinear functions",
+   "domain": "Advanced Math",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY165",
+  "qid": "math-m1-06",
+  "round": "r2",
+  "action": "edit",
+  "note": "Evaluating a height at one time read as a linear-function item; the relationship is now an equation in two variables and the question asks which ordered pair satisfies it.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear functions; the slot needs Linear equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-06",
+   "passage": null,
+   "stem": "An elevator leaves the observation deck of a tower and descends without stopping. The equation \\(h = 210 - 6t\\) gives its height \\(h\\), in feet above the ground, \\(t\\) seconds after it leaves the deck. What is the elevator’s height, in feet above the ground, half a minute after it leaves the deck?",
+   "choices": {
+    "A": "30",
+    "B": "180",
+    "C": "204",
+    "D": "207"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Half a minute is 30 seconds, so \\(h = 210 - 6(30) = 30\\).",
+   "distractors": {
+    "B": "Gives the distance descended.",
+    "C": "Finds the height after 1 second.",
+    "D": "Uses \\(t = 0.5\\) without converting to seconds."
+   },
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
  }
 ]

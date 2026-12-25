@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-06",
+  "passage": null,
+  "stem": "An elevator leaves the observation deck of a tower and descends without stopping. The equation \\(h + 6t = 210\\) relates the elevator’s height \\(h\\), in feet above the ground, to the time \\(t\\), in seconds, since it left the deck. Which ordered pair \\((t, h)\\) satisfies this equation?",
+  "choices": {
+   "A": "\\((20, 90)\\)",
+   "B": "\\((20, 120)\\)",
+   "C": "\\((90, 20)\\)",
+   "D": "\\((10, 204)\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Substituting \\(t = 20\\) and \\(h = 90\\) gives \\(90 + 6(20) = 90 + 120 = 210\\), so the pair satisfies the equation.",
+  "distractors": {
+   "B": "Pairs the time with the distance descended, \\(6(20)\\), instead of the height.",
+   "C": "Reverses the order of \\(t\\) and \\(h\\).",
+   "D": "Subtracts 6 from 210 only once instead of 6 for each of the 10 seconds."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "day": "DAY165",
+  "action": "edit",
+  "note": "Evaluating a height at one time read as a linear-function item; the relationship is now an equation in two variables and the question asks which ordered pair satisfies it."
+ }
+]

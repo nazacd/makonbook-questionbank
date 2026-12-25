@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "english-m1-15",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The sentence already has its main verbs: vapor \"condenses and rises in thin columns.\" What follows the comma describes the result of that action, so it should not be a second main verb.\n\nThe -ing form \"making\" creates a participial phrase: the vapor rises, *making* the harbor look as if it were smoking.\n\n- A is wrong: \"has made\" is a finite verb, and it is not joined to the other verbs with a conjunction.\n- B is wrong: \"makes\" is also a finite verb placed after a comma with no conjunction.\n- C is wrong: \"made\" is read here as a past-tense verb, which is not joined to the rest of the sentence and clashes with the present tense.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "At the crossing points, the water and the beam have the same height:\n\n\\[ -\\frac{1}{4}x^2 + 2x = mx + 3 \\]\n\nMultiply by \\(-4\\) and collect terms on one side:\n\n\\[ x^2 + 4(m-2)x + 12 = 0 \\]\n\nLet the two solutions be \\(r\\) and \\(s\\). Then \\(r + s = 4(2-m)\\) and \\(rs = 12\\). Since the solutions differ by 1,\n\n\\[ (r-s)^2 = (r+s)^2 - 4rs = (r+s)^2 - 48 = 1 \\]\n\nso \\(r + s = 7\\) or \\(r + s = -7\\).\n\nBoth crossing points are on the water's path, where \\(0 \\le x \\le 8\\), so the sum cannot be negative. Then \\(4(2-m) = 7\\), which gives \\(m = \\frac{1}{4}\\). (The crossing points are at \\(x = 3\\) and \\(x = 4\\).)\n\n**Answer:** 1/4",
+  "explanation_source": "drafted",
+  "answer_stated": "1/4",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The booking fee is the price at a distance of 0 kilometers. The graph starts at 4, so the fee is $4.\n\nThe charge per kilometer is the slope. Using the points \\((40, 10)\\) and \\((80, 16)\\):\n\n\\[ \\frac{16-10}{80-40} = 0.15 \\]\n\nSo \\(f(d) = 0.15d + 4\\).\n\nA round trip to a station 120 kilometers away covers \\(2 \\times 120 = 240\\) kilometers, and the booking fee is charged only once:\n\n\\[ f(240) = 0.15(240) + 4 = 40 \\]\n\n**Answer:** 40",
+  "explanation_source": "drafted",
+  "answer_stated": "40",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

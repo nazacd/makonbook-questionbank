@@ -1,0 +1,42 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  100,
+  10
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "xnum": 20,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "0.15*x+4",
+   "domain": [
+    0,
+    100
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    40,
+    10
+   ]
+  },
+  {
+   "at": [
+    80,
+    16
+   ]
+  }
+ ],
+ "xlabel": "Distance (kilometers)",
+ "ylabel": "Price (dollars)",
+ "title": null,
+ "equal": false
+}

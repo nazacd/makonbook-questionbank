@@ -18,6 +18,7 @@ def check(r,slot):
     for f in r.get('figures') or []:
         fk.add(f.get('name'))
         if f.get('kind') not in review.FIGURE_KINDS or not str(f.get('alt') or '').strip(): e.append('figure kind/alt')
+        if (f.get('spec') or {}).get('type')=='bar' and f['spec'].get('y',[0])[0]!=0: e.append('a bar chart must start at 0 on the vertical axis; use another data range or a line graph')
         try: e+=review.svg_errors(figure_svg(f))
         except Exception as x: e.append(f'figure {f.get("name")}: spec error {type(x).__name__}: {x}')
     if slot['visual'] in('graph','geometry','scatterplot','chart','bar chart','line graph') and not fk: e.append(f"slot needs a figure ({slot['visual']})")

@@ -1,0 +1,116 @@
+[
+ {
+  "qid": "english-m1-15",
+  "passage": "Sailors have a name for the low fog that forms over harbors on bitterly cold mornings: sea smoke. When very cold air moves over warmer water, vapor from the surface condenses and rises in thin columns, ______ the harbor look as if it were smoking.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "has made",
+   "B": "makes",
+   "C": "made",
+   "D": "making"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The participle “making” introduces a phrase that modifies the preceding clause and states its result. Each of the other choices is a finite verb, but the clause already has its complete predicate, “condenses and rises,” and no conjunction joins a further verb to it.",
+  "distractors": {
+   "A": "“Has made” is a finite verb with no conjunction joining it to “condenses and rises.”",
+   "B": "“Makes” matches the subject and tense but is a third finite verb with no conjunction joining it to “condenses and rises.”",
+   "C": "“Made” is a finite past-tense verb with no conjunction joining it to the clause, and it also shifts the tense."
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "easy",
+  "day": "DAY161",
+  "action": "edit",
+  "note": "The old choices with \"it\" and \"this\" turned the item into a clause-joining (Boundaries) question; all four choices are now forms of one verb, so it tests finite versus nonfinite verb form."
+ },
+ {
+  "qid": "math-m2-18",
+  "passage": null,
+  "stem": "Water from a plaza fountain follows the path given by \\(y = -\\frac{1}{4}x^2 + 2x\\) for \\(0 \\le x \\le 8\\), where \\(x\\) is the horizontal distance from the nozzle and \\(y\\) is the height above the ground, both in meters. A lamp 3 meters directly above the nozzle sends out a narrow beam of light along the line \\(y = mx + 3\\), where \\(m\\) is a constant. The beam crosses the path of the water at two points whose \\(x\\)-coordinates differ by 1. What is the value of \\(m\\)?",
+  "choices": null,
+  "key": "1/4",
+  "accepted": [
+   "1/4",
+   ".25",
+   "0.25"
+  ],
+  "figures": [],
+  "rationale": "Setting \\(mx + 3 = -\\frac{1}{4}x^2 + 2x\\) gives \\(x^2 + (4m - 8)x + 12 = 0\\), so the two solutions have product 12 and differ by 1. If the smaller is \\(p\\), then \\(p(p + 1) = 12\\), and since \\(x\\) cannot be negative, \\(p = 3\\); the solutions are 3 and 4. Their sum is \\(8 - 4m = 7\\), so \\(m = \\frac{1}{4}\\).",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "hard",
+  "day": "DAY161",
+  "action": "rewrite",
+  "note": "The old item was mainly about modeling a parabola as a function; it is replaced by a line-parabola system (a light beam crossing a water jet) in which the gap between the solutions determines a coefficient."
+ },
+ {
+  "qid": "math-m2-21",
+  "passage": null,
+  "stem": "![Graph of a line in the coordinate plane. The horizontal axis is labeled Distance (kilometers) and runs from 0 to 100 with grid lines every 10. The vertical axis is labeled Price (dollars) and runs from 0 to 20 with grid lines every 2. The line begins on the vertical axis at a price of 4, rises from left to right, and passes through marked points at (40, 10) and (80, 16).](new:fig1)\n\nThe graph shows the price \\(f(d)\\), in dollars, of a one-way train ticket for a trip of \\(d\\) kilometers. The price consists of a fixed booking fee plus a constant charge per kilometer. For a round-trip ticket, the railway charges the booking fee only once and applies the same charge per kilometer to the total distance traveled in both directions. What is the price, in dollars, of a round-trip ticket to a station 120 kilometers away?",
+  "choices": null,
+  "key": "40",
+  "accepted": [
+   "40"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of a line in the coordinate plane. The horizontal axis is labeled Distance (kilometers) and runs from 0 to 100 with grid lines every 10. The vertical axis is labeled Price (dollars) and runs from 0 to 20 with grid lines every 2. The line begins on the vertical axis at a price of 4, rises from left to right, and passes through marked points at (40, 10) and (80, 16).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      100,
+      10
+     ],
+     "y": [
+      0,
+      20,
+      2
+     ],
+     "xnum": 20,
+     "ynum": 4,
+     "curves": [
+      {
+       "expr": "0.15*x+4",
+       "domain": [
+        0,
+        100
+       ]
+      }
+     ],
+     "points": [
+      {
+       "at": [
+        40,
+        10
+       ]
+      },
+      {
+       "at": [
+        80,
+        16
+       ]
+      }
+     ],
+     "xlabel": "Distance (kilometers)",
+     "ylabel": "Price (dollars)",
+     "title": null,
+     "equal": false
+    }
+   }
+  ],
+  "rationale": "The charge per kilometer is the slope, \\(\\frac{16 - 10}{80 - 40} = 0.15\\) dollar, and the booking fee is the vertical intercept, 4 dollars, so \\(f(d) = 0.15d + 4\\). A round trip covers \\(2(120) = 240\\) kilometers with one booking fee, so the price is \\(0.15(240) + 4 = 40\\) dollars.",
+  "distractors": {},
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "day": "DAY161",
+  "action": "rewrite",
+  "note": "The old item shared its frame (read a line, find the input for a given output) with DAY106; it is replaced by a ticket-price graph whose fixed fee and rate must be separated and recombined for a round trip."
+ }
+]
