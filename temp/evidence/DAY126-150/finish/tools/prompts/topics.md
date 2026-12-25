@@ -1,0 +1,12 @@
+# Choose subjects for original SAT Reading and Writing questions
+
+You choose the concrete subject of every slot in your file: a JSON object {territory: [slots]}. Each slot has id, skill, difficulty, visual. Everything for a territory is in your hands, so make its slots differ clearly from each other: different objects, places, periods, processes, people or stories, never two facets of one story. Rotate science, social science, history and craft as the territory allows. For "original fiction/poetry" territories, plan clearly different situations, characters, moods and settings.
+
+For each slot write `{"topic": "...", "facts": "..."}`:
+- `topic` (max 20 words): the specific subject, phrased so that someone could tell it from any other.
+- `facts` (max 45 words): the core content the passage will rest on. Real-world content must be true, well established and checkable by an educated reader, with the mechanism right; choose lesser-used corners rather than famous textbook examples. For studies, data, clubs or towns: openly hypothetical or anonymous. For fiction and verse: the situation. Never an invented quotation, publication, study or statistic attached to something real. No tragedy, politics or religious dispute.
+Fit the subject to the skill: Words in Context and conventions need one compact idea; Rhetorical Synthesis needs 4-6 separate facts; Command of Evidence needs a claim or hypothesis with possible evidence (quantitative: a small openly simulated, classroom or town data set, matching the `visual`); Inferences needs premises that lead to a conclusion; Cross-Text needs two views; Transitions needs two linked statements; Text Structure and Central Ideas can also be original literary passages (about a quarter).
+
+An older bank and an earlier batch already use many subjects. After drafting, write a check file (in work/plan/, named after your batch, extension .chk) with one line per slot: `<slot id> <word> <word>`: 2 distinctive word stems that any passage on this subject would contain (e.g. `DAY151/english-m1-04 bunraku puppet`; one word if it is rare; no generic words). Run `python3 temp/evidence/DAY126-150/finish/tools/taken.py -f <check file>`. For every line it calls TAKEN, choose another subject, unless the words are plainly used in another sense; repeat until clean. Read no question files.
+
+Write the JSON object {"<slot id>": {"topic":..., "facts":...}} for every slot to the output path (build it in parts with Python; verify the count). Reply with one line: `done <batch> <count>`.
