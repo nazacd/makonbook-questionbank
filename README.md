@@ -14,6 +14,10 @@ here is served to students.
   on import, under the same name.
 - `DAY2/`, `DAY3/`, …: one folder per reviewed test, with `questions.jsonl` (the import
   input), `report.md` and `preview.html`.
+- `DAY63/` to `DAY100/` come from the partner PDFs. They were made in `temp/` and moved here so
+  the import finds them. Their scans, evidence and PDFs are still in `temp/`, and paths such as
+  `evidence/DAY94/...` in their files are relative to it. `DAY61` and `DAY62` are not in this
+  repository; `temp/baseline.jsonl` has only their question text and keys.
 - `DAY1/`: the pilot. It uses an older record format, so re-run it with the current tools
   before importing.
 
