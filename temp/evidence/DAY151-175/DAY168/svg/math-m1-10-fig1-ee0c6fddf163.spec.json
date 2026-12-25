@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  16,
+  2
+ ],
+ "y": [
+  0,
+  6,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "3-2*cos(pi*x/4)",
+   "domain": [
+    0,
+    16
+   ]
+  }
+ ],
+ "xlabel": "Time (days)",
+ "ylabel": "Brightness (units)"
+}

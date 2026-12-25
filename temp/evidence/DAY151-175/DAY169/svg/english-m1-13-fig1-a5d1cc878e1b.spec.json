@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Simulated Missed Connections at a Junction",
+ "categories": [
+  "4",
+  "6",
+  "8",
+  "10",
+  "12"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "xlabel": "Minutes allowed for changing trains",
+ "ylabel": "Passengers missing connection (%)",
+ "series": [
+  {
+   "name": "Same platform",
+   "values": [
+    30,
+    14,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "name": "Footbridge",
+   "values": [
+    70,
+    46,
+    22,
+    6,
+    4
+   ]
+  }
+ ]
+}

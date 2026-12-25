@@ -1,0 +1,75 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  28,
+  4
+ ],
+ "y": [
+  0,
+  20,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     16
+    ],
+    [
+     24,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    16
+   ],
+   "label": "(0, 16)",
+   "offset": [
+    12,
+    -12
+   ]
+  },
+  {
+   "at": [
+    24,
+    0
+   ],
+   "label": "(24, 0)",
+   "offset": [
+    8,
+    -14
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     0,
+     16
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Lamp X time (hours)",
+ "ylabel": "Lamp Y time (hours)",
+ "title": null,
+ "equal": false
+}

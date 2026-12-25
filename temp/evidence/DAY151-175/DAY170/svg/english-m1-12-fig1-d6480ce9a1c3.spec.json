@@ -1,0 +1,36 @@
+{
+ "type": "line",
+ "title": "Average Evening Crossings of a Footbridge",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xlabel": "Month",
+ "ylabel": "Average crossings per evening",
+ "series": [
+  {
+   "name": "Crossings",
+   "values": [
+    40,
+    42,
+    41,
+    44,
+    75,
+    78,
+    77,
+    79
+   ]
+  }
+ ]
+}

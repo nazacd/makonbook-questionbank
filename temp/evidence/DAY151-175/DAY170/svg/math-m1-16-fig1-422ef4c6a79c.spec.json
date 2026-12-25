@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "6*x+14",
+   "domain": [
+    0,
+    7
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    2,
+    26
+   ],
+   "label": "(2, 26)",
+   "offset": [
+    12,
+    14
+   ]
+  },
+  {
+   "at": [
+    6,
+    50
+   ],
+   "label": "(6, 50)",
+   "offset": [
+    12,
+    14
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Volume of water (liters)"
+}

@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Dents in Hail Pads After One Storm (Simulated)",
+ "categories": [
+  "North",
+  "Mill",
+  "School",
+  "Harbor"
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "ylabel": "Number of dents",
+ "xlabel": "Site",
+ "series": [
+  {
+   "name": "Small dents",
+   "values": [
+    60,
+    25,
+    40,
+    30
+   ]
+  },
+  {
+   "name": "Large dents",
+   "values": [
+    6,
+    18,
+    10,
+    4
+   ]
+  }
+ ]
+}

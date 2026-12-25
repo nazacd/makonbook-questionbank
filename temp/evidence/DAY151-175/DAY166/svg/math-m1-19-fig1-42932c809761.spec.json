@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  5
+ ],
+ "y": [
+  0,
+  24,
+  3
+ ],
+ "xnum": 5,
+ "ynum": 3,
+ "curves": [
+  {
+   "expr": "0.9*x+3",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    3
+   ],
+   "label": "(0, 3)",
+   "offset": [
+    12,
+    14
+   ]
+  },
+  {
+   "at": [
+    10,
+    12
+   ],
+   "label": "(10, 12)",
+   "offset": [
+    12,
+    14
+   ]
+  }
+ ],
+ "xlabel": "True temperature (°C)",
+ "ylabel": "Thermometer reading (°C)"
+}
