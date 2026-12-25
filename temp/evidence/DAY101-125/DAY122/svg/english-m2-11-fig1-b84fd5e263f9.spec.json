@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Speed of Two Model Locomotives",
+ "categories": [
+  "0",
+  "4",
+  "8",
+  "12"
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "xlabel": "Grade of track (percent)",
+ "ylabel": "Speed (centimeters per second)",
+ "series": [
+  {
+   "name": "Ordinary",
+   "values": [
+    60,
+    45,
+    15,
+    0
+   ]
+  },
+  {
+   "name": "Rack-equipped",
+   "values": [
+    30,
+    30,
+    25,
+    25
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  0.5
+ ],
+ "y": [
+  0,
+  240,
+  20
+ ],
+ "xnum": 1,
+ "ynum": 40,
+ "curves": [
+  {
+   "expr": "-32*x*(x-5)",
+   "domain": [
+    0,
+    5
+   ]
+  }
+ ],
+ "xlabel": "Price per cup (dollars)",
+ "ylabel": "Daily takings (dollars)",
+ "title": null,
+ "equal": false
+}

@@ -1,7 +1,7 @@
 export const meta = { name: 'review-days', description: 'Blind solves (Opus, Sonnet), explanations and exact math computation for staged rounds', phases: [{ title: 'Solve' }, { title: 'Explain' }, { title: 'Compute' }] }
 // args.jobs: [step, [[batch, in, out, script?], ...]]
 const P = { solve_a: ['tools/prompts/solve.md', 'opus', 'Solve'], solve_b: ['tools/prompts/solve.md', 'sonnet', 'Solve'], explain: ['tools/prompts/explain.md', 'sonnet', 'Explain'],
- adjudicate: ['tools/prompts/adjudicate.md', 'opus', 'Solve'], mathcheck: ['temp/evidence/DAY101-125/tools/prompts/mathcheck.md', 'sonnet', 'Compute'], pairs: ['temp/evidence/DAY101-125/tools/prompts/pairs.md', 'opus', 'Solve'], revise: ['temp/evidence/DAY101-125/tools/prompts/revise.md', 'opus', 'Solve'] }
+ adjudicate: ['tools/prompts/adjudicate.md', 'opus', 'Solve'], mathcheck: ['temp/evidence/DAY101-125/tools/prompts/mathcheck.md', 'sonnet', 'Compute'], pairs: ['temp/evidence/DAY101-125/tools/prompts/pairs.md', 'opus', 'Solve'], sweep: ['temp/evidence/DAY101-125/tools/prompts/sweep.md', 'opus', 'Compute'], revise: ['temp/evidence/DAY101-125/tools/prompts/revise.md', 'opus', 'Solve'] }
 // args.days: full first review of these DAYs; args.files: {pairs|revise: [stems]}; args.jobs: explicit list
 const M = ['english-m1', 'english-m2', 'math-m1', 'math-m2'], J = [...(args.jobs || [])]
 for (const f of (args.files || {}).pairs || []) J.push(['pairs', [[f, `work/pairs/${f}.json`, `work/pairs/${f}.out.json`]]])

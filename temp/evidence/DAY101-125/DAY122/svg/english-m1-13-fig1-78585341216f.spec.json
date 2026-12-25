@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "People Entering a Station in One Hour",
+ "categories": [
+  "Main arch",
+  "Side door",
+  "Footbridge"
+ ],
+ "y": [
+  0,
+  140,
+  20
+ ],
+ "ylabel": "Number of people",
+ "xlabel": "Entrance",
+ "series": [
+  {
+   "name": "People",
+   "values": [
+    120,
+    60,
+    100
+   ]
+  }
+ ]
+}

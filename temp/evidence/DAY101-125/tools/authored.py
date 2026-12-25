@@ -143,6 +143,11 @@ def pairs(days,name,thr=.42):
         if a in focus: P.setdefault((a,b),[]).append(why)
     for k,o in (rj(EV/'seeds'/'topic-dups.json') if (EV/'seeds'/'topic-dups.json').exists() else {}).items():
         if k in new and o in new and (k in focus or o in focus) and int(k[3:6])<116: P.setdefault((k,o),[]).append('planned subjects overlap')
+    for f in sorted((WK/'plan').glob('sweep-*.json')):    # pairs named by the whole-batch semantic sweep
+        x=lambda t:'DAY'+t.strip().replace('/e-','/english-').replace('/m-','/math-')
+        for a,b,why in rj(f):
+            a,b=sorted((x(a),x(b)),key=lambda t:MAN[t]['csv_id'],reverse=True)
+            if a in new and b in new and a!=b: P.setdefault((a,b),[]).append('semantic sweep: '+why)
     sg=defaultdict(list)                                # geometry diagrams with the same structure
     for k,r in screen.drafts().items():
         for f in r.get('figures') or []:

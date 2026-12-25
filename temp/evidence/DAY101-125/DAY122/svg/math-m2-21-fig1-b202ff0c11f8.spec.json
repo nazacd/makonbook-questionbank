@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "85-5*x",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    3,
+    70
+   ],
+   "label": "(3, 70)",
+   "offset": [
+    14,
+    -12
+   ]
+  },
+  {
+   "at": [
+    9,
+    40
+   ],
+   "label": "(9, 40)",
+   "offset": [
+    14,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Time (days)",
+ "ylabel": "Snow depth (centimeters)"
+}

@@ -1,0 +1,31 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  160,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     150
+    ],
+    [
+     10,
+     50
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Days since last rainfall",
+ "ylabel": "Water depth (centimeters)"
+}

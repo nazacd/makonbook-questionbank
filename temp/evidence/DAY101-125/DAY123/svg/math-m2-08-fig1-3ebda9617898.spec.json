@@ -1,0 +1,61 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "9-0.05*(x-10)**2",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    4
+   ],
+   "label": "(0, 4)",
+   "offset": [
+    14,
+    20
+   ]
+  },
+  {
+   "at": [
+    10,
+    9
+   ],
+   "label": "(10, 9)",
+   "offset": [
+    0,
+    -14
+   ]
+  },
+  {
+   "at": [
+    20,
+    4
+   ],
+   "label": "(20, 4)",
+   "offset": [
+    -20,
+    20
+   ]
+  }
+ ],
+ "xlabel": "Distance from left edge (meters)",
+ "ylabel": "Height above platform (meters)"
+}

@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Volunteers at a Town Cleanup Group",
+ "categories": [
+  "Posters",
+  "Friends",
+  "Website"
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "ylabel": "Number of people",
+ "xlabel": "Recruitment method",
+ "series": [
+  {
+   "name": "First-time volunteers",
+   "values": [
+    80,
+    40,
+    60
+   ]
+  },
+  {
+   "name": "Returned",
+   "values": [
+    20,
+    30,
+    10
+   ]
+  }
+ ]
+}

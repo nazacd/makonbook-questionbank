@@ -1,0 +1,44 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  4,
+  1
+ ],
+ "y": [
+  0,
+  64,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 4,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     12
+    ],
+    [
+     3,
+     60
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    2,
+    44
+   ],
+   "label": "(2, 44)",
+   "offset": [
+    10,
+    14
+   ]
+  }
+ ],
+ "xlabel": "Time since opening (hours)",
+ "ylabel": "Total visitors signed in"
+}

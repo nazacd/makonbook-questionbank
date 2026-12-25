@@ -1,0 +1,51 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "20+2*x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "10+4*x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    8.5,
+    33
+   ],
+   "text": "Plan S"
+  },
+  {
+   "at": [
+    7.2,
+    45
+   ],
+   "text": "Plan T"
+  }
+ ],
+ "xlabel": "Data used (gigabytes)",
+ "ylabel": "Monthly cost (dollars)",
+ "title": null,
+ "equal": false
+}

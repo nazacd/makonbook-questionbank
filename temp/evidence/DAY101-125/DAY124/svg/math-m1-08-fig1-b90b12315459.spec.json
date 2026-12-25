@@ -1,0 +1,91 @@
+{
+ "type": "geometry",
+ "points": {
+  "P": [
+   0,
+   0
+  ],
+  "Q": [
+   60,
+   25
+  ],
+  "R": [
+   39,
+   52
+  ],
+  "H": [
+   70,
+   0
+  ],
+  "V": [
+   0,
+   60
+  ]
+ },
+ "segments": [
+  [
+   "P",
+   "H",
+   {
+    "dashed": true
+   }
+  ],
+  [
+   "P",
+   "V",
+   {
+    "dashed": true
+   }
+  ],
+  [
+   "P",
+   "Q",
+   {
+    "label": "65 m",
+    "side": -1
+   }
+  ],
+  [
+   "P",
+   "R"
+  ]
+ ],
+ "labels": [
+  {
+   "at": [
+    14.5,
+    28.5
+   ],
+   "text": "65 m"
+  }
+ ],
+ "angles": [
+  {
+   "at": "P",
+   "from": "H",
+   "to": "Q",
+   "label": "a°",
+   "r": 48,
+   "gap": 16
+  },
+  {
+   "at": "P",
+   "from": "R",
+   "to": "V",
+   "label": "b°",
+   "r": 34,
+   "gap": 16
+  }
+ ],
+ "names": {
+  "P": true,
+  "Q": true,
+  "R": true
+ },
+ "dots": [
+  "P",
+  "Q",
+  "R"
+ ],
+ "note": true
+}

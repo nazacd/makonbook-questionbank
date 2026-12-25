@@ -1,0 +1,62 @@
+{
+ "type": "geometry",
+ "points": {
+  "P": [
+   0,
+   0
+  ],
+  "Q": [
+   8,
+   0
+  ],
+  "R": [
+   0,
+   5
+  ]
+ },
+ "segments": [
+  [
+   "P",
+   "Q"
+  ],
+  [
+   "Q",
+   "R"
+  ],
+  [
+   "R",
+   "P"
+  ]
+ ],
+ "right": [
+  [
+   "P",
+   "Q",
+   "R"
+  ]
+ ],
+ "angles": [
+  {
+   "at": "Q",
+   "from": "P",
+   "to": "R",
+   "label": "x°",
+   "r": 40,
+   "gap": 16
+  },
+  {
+   "at": "R",
+   "from": "P",
+   "to": "Q",
+   "label": "(x + 26)°",
+   "r": 26,
+   "gap": 62
+  }
+ ],
+ "names": {
+  "P": true,
+  "Q": true,
+  "R": true
+ },
+ "note": true
+}

@@ -1,0 +1,43 @@
+{
+ "type": "line",
+ "title": "Average Error of a Class Tide Model",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "ylabel": "Average error (centimeters)",
+ "xlabel": "Number of wave components",
+ "series": [
+  {
+   "name": "Calm days",
+   "values": [
+    40,
+    30,
+    20,
+    10,
+    5,
+    5
+   ]
+  },
+  {
+   "name": "Windy days",
+   "values": [
+    45,
+    35,
+    30,
+    25,
+    25,
+    25
+   ]
+  }
+ ]
+}
