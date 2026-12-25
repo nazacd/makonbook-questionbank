@@ -142,7 +142,16 @@ def pairs(days,name,thr=.42):
     for a,b,why in tfidf_pairs(new,cor,thr):
         if a in focus: P.setdefault((a,b),[]).append(why)
     for k,o in (rj(EV/'seeds'/'topic-dups.json') if (EV/'seeds'/'topic-dups.json').exists() else {}).items():
-        if k in new and o in new and (k in focus or o in focus): P.setdefault((k,o),[]).append('planned subjects overlap')
+        if k in new and o in new and (k in focus or o in focus) and int(k[3:6])<116: P.setdefault((k,o),[]).append('planned subjects overlap')
+    sg=defaultdict(list)                                # geometry diagrams with the same structure
+    for k,r in screen.drafts().items():
+        for f in r.get('figures') or []:
+            z=f.get('spec') or {}
+            if k in new and z.get('type')=='geometry': sg[tuple(len(z.get(x) or []) for x in('points','segments','circles','angles','right','shade'))].append(k)
+    for v in sg.values():
+        for i,a in enumerate(v):
+            for b in v[:i]:
+                if (a in focus or b in focus) and len(v)<=6: P.setdefault((a,b),[]).append('same diagram structure')
     import pickle                                      # algebraic equivalence, with the same kind of ask
     ep=WK/'eqs.pkl'
     if ep.exists(): ce=pickle.load(open(ep,'rb'))
@@ -156,6 +165,7 @@ def pairs(days,name,thr=.42):
             for o in where[e]:
                 if o!=k and len(where[e])<=12: P.setdefault((k,o),[]).append(f'algebraically equivalent equation {e}=0')
     done=set();al={**cor,**new};out=[];seen=rj(WK/'pairs'/'decided.json') if (WK/'pairs'/'decided.json').exists() else {}
+    seen=set(seen)|{x['sig'] for q in (WK/'pairs').glob('*.json') if q.name!='decided.json' and not q.name.endswith('.out.json') for x in rj(q)}
     fp=lambda v:norm(full(v))+'|'.join(choices(v))
     for (a,b),why in sorted(P.items()):
         if (b,a) in done or a.split('#')[0]==b.split('#')[0]: continue

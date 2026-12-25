@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Squirrel Crossings by Month",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Number of crossings",
+ "xlabel": "Month",
+ "series": [
+  {
+   "name": "Rope bridge",
+   "values": [
+    5,
+    10,
+    25,
+    40
+   ]
+  },
+  {
+   "name": "Pole bridge",
+   "values": [
+    20,
+    25,
+    20,
+    25
+   ]
+  }
+ ]
+}

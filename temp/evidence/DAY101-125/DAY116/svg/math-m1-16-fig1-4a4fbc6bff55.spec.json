@@ -1,0 +1,55 @@
+{
+ "type": "scatter",
+ "x": [
+  0,
+  14,
+  2
+ ],
+ "y": [
+  0,
+  54,
+  6
+ ],
+ "xnum": 2,
+ "ynum": 6,
+ "xlabel": "Days since thaw began",
+ "ylabel": "Ice thickness (centimeters)",
+ "data": [
+  [
+   0,
+   46
+  ],
+  [
+   2,
+   41
+  ],
+  [
+   4,
+   40
+  ],
+  [
+   6,
+   35
+  ],
+  [
+   8,
+   34
+  ],
+  [
+   10,
+   29
+  ],
+  [
+   12,
+   28
+  ]
+ ],
+ "fit": [
+  -1.5,
+  45
+ ],
+ "fit_domain": [
+  0,
+  14
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  14,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "3+9*3**(-x/4)",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    12
+   ],
+   "label": "(0, 12)",
+   "offset": [
+    12,
+    -10
+   ]
+  },
+  {
+   "at": [
+    4,
+    6
+   ],
+   "label": "(4, 6)",
+   "offset": [
+    10,
+    -10
+   ]
+  },
+  {
+   "at": [
+    8,
+    4
+   ],
+   "label": "(8, 4)",
+   "offset": [
+    4,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Days since roasting",
+ "ylabel": "Carbon dioxide (mg per gram)"
+}

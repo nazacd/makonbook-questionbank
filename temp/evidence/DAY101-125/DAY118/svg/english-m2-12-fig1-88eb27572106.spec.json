@@ -1,0 +1,50 @@
+{
+ "type": "line",
+ "title": "Loudness of Three Partials After One Strike",
+ "categories": [
+  "0",
+  "2",
+  "4",
+  "6",
+  "8"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Loudness (units)",
+ "xlabel": "Time after strike (seconds)",
+ "series": [
+  {
+   "name": "Prime",
+   "values": [
+    90,
+    60,
+    30,
+    20,
+    10
+   ]
+  },
+  {
+   "name": "Tierce",
+   "values": [
+    70,
+    55,
+    45,
+    25,
+    20
+   ]
+  },
+  {
+   "name": "Hum",
+   "values": [
+    40,
+    38,
+    35,
+    33,
+    30
+   ]
+  }
+ ]
+}

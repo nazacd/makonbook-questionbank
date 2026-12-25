@@ -9,7 +9,7 @@ Each slot gives: qid, module, skill, domain, difficulty, type, key_letter (the l
 (topic, task, trap). Follow the seed's subject and reasoning; you may improve it if it is flawed, but keep it different from the others.
 
 If a slot has `change_topic_not`, its planned subject is already used elsewhere: keep the reasoning task but choose a different concrete subject in the slot's `territory`,
-distinct from every topic in that list (adapt the task's details, answer and trap to it).
+distinct from every topic in that list (adapt the task's details, answer and trap to it). Before settling on a new subject, test 2-3 characteristic words of it with `python3 temp/evidence/DAY101-125/tools/taken.py <word> <word>` (for example `taken.py oyster filter`); if it answers TAKEN, choose another subject. Prefer lesser-used corners of the territory over famous textbook examples.
 
 Temporary files: other writers run at the same time. Put any scratch file only in the folder of your output file, named after your batch, never in a shared temp folder.
 

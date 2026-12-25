@@ -1,0 +1,62 @@
+{
+ "type": "geometry",
+ "points": {
+  "P": [
+   0,
+   8
+  ],
+  "R": [
+   0,
+   0
+  ],
+  "Q": [
+   15,
+   0
+  ]
+ },
+ "segments": [
+  [
+   "P",
+   "R"
+  ],
+  [
+   "R",
+   "Q",
+   {
+    "label": "15 cm",
+    "side": -1
+   }
+  ],
+  [
+   "P",
+   "Q"
+  ]
+ ],
+ "right": [
+  [
+   "R",
+   "P",
+   "Q"
+  ]
+ ],
+ "names": {
+  "P": true,
+  "Q": true,
+  "R": true
+ },
+ "dots": [
+  "P",
+  "Q",
+  "R"
+ ],
+ "labels": [
+  {
+   "at": [
+    -1.0,
+    4
+   ],
+   "text": "8 cm"
+  }
+ ],
+ "note": false
+}

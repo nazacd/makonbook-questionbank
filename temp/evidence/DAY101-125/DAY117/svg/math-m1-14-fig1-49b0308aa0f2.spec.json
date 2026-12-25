@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  -8,
+  8,
+  1
+ ],
+ "y": [
+  -8,
+  8,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "1.5*x+3",
+   "domain": [
+    -8,
+    8
+   ]
+  },
+  {
+   "expr": "1.5*x-6",
+   "domain": [
+    -8,
+    8
+   ]
+  }
+ ],
+ "equal": true,
+ "labels": [
+  {
+   "at": [
+    2,
+    7.2
+   ],
+   "text": "k",
+   "italic": true
+  },
+  {
+   "at": [
+    7.2,
+    3.2
+   ],
+   "text": "n",
+   "italic": true
+  }
+ ]
+}

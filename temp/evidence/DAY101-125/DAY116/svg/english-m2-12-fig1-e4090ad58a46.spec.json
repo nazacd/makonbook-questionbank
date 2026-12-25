@@ -1,0 +1,42 @@
+{
+ "type": "bar",
+ "title": "Features in Student Drawings, by Examples Viewed",
+ "categories": [
+  "Asante",
+  "Kuba",
+  "Ndebele"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Percent of drawings",
+ "xlabel": "Examples viewed",
+ "series": [
+  {
+   "name": "Repeated grids",
+   "values": [
+    60,
+    50,
+    60
+   ]
+  },
+  {
+   "name": "Interlaced lines",
+   "values": [
+    20,
+    70,
+    20
+   ]
+  },
+  {
+   "name": "Bold outlines",
+   "values": [
+    30,
+    20,
+    80
+   ]
+  }
+ ]
+}

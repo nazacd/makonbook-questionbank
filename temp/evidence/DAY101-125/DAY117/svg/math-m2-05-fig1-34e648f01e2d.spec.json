@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  700,
+  100
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     20
+    ],
+    [
+     4,
+     620
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    20
+   ],
+   "label": "(0, 20)",
+   "offset": [
+    34,
+    -4
+   ]
+  },
+  {
+   "at": [
+    4,
+    620
+   ],
+   "label": "(4, 620)",
+   "offset": [
+    -36,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Temperature (degrees Celsius)"
+}

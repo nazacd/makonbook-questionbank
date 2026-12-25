@@ -1,0 +1,74 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  35,
+  5
+ ],
+ "y": [
+  0,
+  16,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     35,
+     10.5
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     14
+    ],
+    [
+     35,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    20,
+    6
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    20,
+    7.4
+   ],
+   "text": "(20, 6)"
+  },
+  {
+   "at": [
+    30,
+    10.4
+   ],
+   "text": "Ferry A"
+  },
+  {
+   "at": [
+    8,
+    12.4
+   ],
+   "text": "Ferry B"
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Distance from island (kilometers)"
+}

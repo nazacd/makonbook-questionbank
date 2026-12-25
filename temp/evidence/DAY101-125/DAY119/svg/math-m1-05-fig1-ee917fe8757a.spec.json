@@ -1,0 +1,59 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  7,
+  1
+ ],
+ "y": [
+  0,
+  22,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     2
+    ],
+    [
+     6,
+     20
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     10
+    ],
+    [
+     6,
+     16
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1.9,
+    5.2
+   ],
+   "text": "Swifts"
+  },
+  {
+   "at": [
+    1.2,
+    13
+   ],
+   "text": "Swallows"
+  }
+ ],
+ "xlabel": "Day",
+ "ylabel": "Total sightings"
+}

@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "40+5*x",
+   "domain": [
+    0,
+    6
+   ]
+  },
+  {
+   "expr": "20+10*x",
+   "domain": [
+    0,
+    6
+   ],
+   "dashed": true
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1.2,
+    52
+   ],
+   "text": "Oysters"
+  },
+  {
+   "at": [
+    1.6,
+    24
+   ],
+   "text": "Mussels"
+  }
+ ],
+ "xlabel": "Time (weeks)",
+ "ylabel": "Baskets in storage"
+}

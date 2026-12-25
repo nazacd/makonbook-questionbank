@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     20
+    ],
+    [
+     10,
+     45
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    20
+   ],
+   "label": "(0, 20)",
+   "offset": [
+    12,
+    16
+   ]
+  },
+  {
+   "at": [
+    10,
+    45
+   ],
+   "label": "(10, 45)",
+   "offset": [
+    -30,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Time (months)",
+ "ylabel": "Shell length (millimeters)"
+}

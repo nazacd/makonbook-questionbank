@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "9-(x-4)**2",
+   "domain": [
+    1,
+    7
+   ]
+  }
+ ],
+ "xlabel": "Distance from left wall (feet)",
+ "ylabel": "Height above floor (feet)"
+}
