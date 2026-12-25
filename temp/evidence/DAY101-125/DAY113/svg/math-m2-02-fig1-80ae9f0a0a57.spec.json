@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "50*0.8**(x/5)",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "50*0.2**(x/5)",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    7.8,
+    41
+   ],
+   "text": "Refrigerated"
+  },
+  {
+   "at": [
+    7.4,
+    11
+   ],
+   "text": "Room temperature"
+  }
+ ],
+ "xlabel": "Time (days)",
+ "ylabel": "Active medicine (mg per mL)"
+}

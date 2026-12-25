@@ -1,0 +1,101 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  9,
+  1
+ ],
+ "y": [
+  0,
+  14,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     6
+    ],
+    [
+     8,
+     2
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     6
+    ],
+    [
+     4,
+     14
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     6
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    8.4,
+    2
+   ],
+   "text": "p",
+   "italic": true
+  },
+  {
+   "at": [
+    8.4,
+    4
+   ],
+   "text": "q",
+   "italic": true
+  },
+  {
+   "at": [
+    4.4,
+    13.5
+   ],
+   "text": "r",
+   "italic": true
+  },
+  {
+   "at": [
+    8.4,
+    10
+   ],
+   "text": "s",
+   "italic": true
+  }
+ ],
+ "xlabel": "Time (weeks)",
+ "ylabel": "Water depth (meters)"
+}
