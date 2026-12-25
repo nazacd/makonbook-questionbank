@@ -1,0 +1,22 @@
+[
+ {
+  "qid": "math-m2-15",
+  "passage": null,
+  "stem": "The function \\(h(n) = 4(n - 12) + 83\\) gives the predicted height, in centimeters, of a bamboo shoot \\(n\\) 12-hour periods after the start of a study, where \\(n \\ge 0\\). Which of the following is the best interpretation of 83 in this context?",
+  "choices": {
+   "A": "The predicted height of the shoot at the start of the study is 83 centimeters.",
+   "B": "The predicted height of the shoot 6 days after the start of the study is 83 centimeters.",
+   "C": "The predicted height of the shoot 12 days after the start of the study is 83 centimeters.",
+   "D": "The predicted increase in the height of the shoot over the first 6 days of the study is 83 centimeters."
+  },
+  "answer": "B",
+  "explanation": "The value of \\(h(n)\\) is 83 when the term \\(4(n - 12)\\) equals 0, which happens when \\(n = 12\\).\n\nThe variable \\(n\\) counts 12-hour periods, not days. Twelve periods of 12 hours make \\(12 \\times 12 = 144\\) hours, and \\(144 \\div 24 = 6\\) days.\n\nSo 83 is the predicted height, in centimeters, 6 days after the start of the study.\n\nIt is not the height at the start, which is \\(h(0) = 4(0 - 12) + 83 = 35\\) centimeters. It is also not the growth over the first 6 days, which is \\(83 - 35 = 48\\) centimeters.\n\n**Answer:** B",
+  "traps": {
+   "A": "treated 83 as the value at n = 0, although the variable part is n - 12",
+   "C": "found n = 12 but read the 12-hour periods as days",
+   "D": "took the height after 6 days as the growth during those 6 days"
+  },
+  "check": "h=lambda n:4*(n-12)+83\nper=lambda days:Fraction(days*24,12)\nclaims={'A':h(0)==83,'B':h(per(6))==83,'C':h(per(12))==83,'D':h(per(6))-h(0)==83}\ncorrect=[k for k,v in claims.items() if v]",
+  "figures": []
+ }
+]

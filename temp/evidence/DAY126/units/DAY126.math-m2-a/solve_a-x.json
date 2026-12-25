@@ -1,0 +1,13 @@
+[
+ {"qid": "math-m2-01", "answer": "3.5", "confidence": "high", "reasoning": "The constant of proportionality is 14/4 = 21/6 = 35/10 = 3.5 kilometers per centimeter."},
+ {"qid": "math-m2-02", "answer": "7", "confidence": "high", "reasoning": "Substituting (2, 9) into y = x + k gives 9 = 2 + k, so k = 7. The point also satisfies y = -4x + 17."},
+ {"qid": "math-m2-03", "answer": "A", "confidence": "high", "reasoning": "Distributing 6 over both terms gives 6x - 30 = 23."},
+ {"qid": "math-m2-04", "answer": "A", "confidence": "high", "reasoning": "The line of best fit passes through (6, 4), so the predicted amount is 4. The value 5 is the actual data point at x = 6."},
+ {"qid": "math-m2-05", "answer": "C", "confidence": "high", "reasoning": "Angle D corresponds to angle A, so tan D = tan A = opposite/adjacent = BC/AB = 20/21."},
+ {"qid": "math-m2-06", "answer": "D", "confidence": "high", "reasoning": "The panel count gives x + y = 28, and the ratings give 320x + 450y = 10,520, since x counts small panels and y counts large panels."},
+ {"qid": "math-m2-07", "answer": "C", "confidence": "high", "reasoning": "The initial value is 6 and the weekly growth factor is 24/6 = 4, so y = 6(4)^x."},
+ {"qid": "math-m2-08", "answer": "B", "confidence": "high", "reasoning": "The slopes are equal and the y-intercept changes from 11 to 3, which is a shift of 8 units down. A shift of 8 units left would change the intercept by -32."},
+ {"qid": "math-m2-09", "answer": "A", "confidence": "high", "reasoning": "If the upper reach is u miles, then u + 4u = 60, so u = 12."},
+ {"qid": "math-m2-10", "answer": "864", "confidence": "high", "reasoning": "One square inch represents 4^2 = 16 square feet, so the actual area is 54 * 16 = 864."},
+ {"qid": "math-m2-11", "answer": "2.6", "confidence": "high", "reasoning": "Each point requires m <= (y - 5)/x, which gives 3.5, 2.6 and 3. All three hold only when m <= 2.6, so the greatest value is 2.6."}
+]

@@ -1,0 +1,43 @@
+{
+ "unit": "DAY126.english-m2-b.r1",
+ "questions": [
+  {
+   "qid": "english-m2-20",
+   "seed": "Asadbek|DAY126|english-m2|20",
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "key_letter": "C",
+   "visual": "none",
+   "lane": "colon or dash introducing an explanation or list",
+   "context": "ceramics and glass",
+   "brief": "Pyrometric cones, small ceramic pyramids that bend in the kiln as heat does its work. A complete clause says a bent cone tells potters about two things; the list follows: how hot the kiln became and how long the heat lasted. Right answer: a dash before the list. Tempting: a semicolon before the list, and a comma plus \"they were\", creating a splice.",
+   "previous_version": {
+    "qid": "english-m2-20",
+    "passage": "Potters often place small ceramic pyramids called pyrometric cones inside a kiln. The cones are made to soften and bend as heat acts on them during a firing. Once the kiln has cooled, a bent cone tells the potter about two ______ hot the kiln became and how long the heat lasted.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": {
+     "A": "things; how",
+     "B": "things how",
+     "C": "things—how",
+     "D": "things. How"
+    },
+    "answer": "C",
+    "explanation": "\"A bent cone tells the potter about two things\" is a complete clause, and what follows names the two things. A dash can introduce such a list after a complete clause.\n\n- A: A semicolon would need a complete clause after it, but the list is not one.\n- B: With no punctuation, nothing separates the complete clause from the list that explains \"two things.\"\n- D: The period leaves the list standing alone as a fragment.\n\n**Answer:** C",
+    "traps": {
+     "A": "A semicolon would need a complete clause after it, but the list is not one.",
+     "B": "With no punctuation, nothing separates the complete clause from the list that explains \"two things.\"",
+     "D": "The period leaves the list standing alone as a fragment."
+    },
+    "check": "",
+    "figures": []
+   },
+   "review_findings": [
+    "adjudicator asked for a change: {\"passage\": \"Potters often place small ceramic pyramids called pyrometric cones inside a kiln. The cones are made to soften and bend as heat acts on them during a firing. Once the kiln has cooled, a bent cone shows the potter the combined effect of two ______ hot the kiln became and how long the heat lasted.\"}",
+    "content issue: The passage says \"a bent cone tells the potter about two\" things, \"how hot the kiln became and how long the heat lasted,\" but a pyrometric cone shows only the combined effect of temperature and time, not each one separately."
+   ]
+  }
+ ],
+ "similarity_ok": []
+}

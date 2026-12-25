@@ -1,0 +1,42 @@
+{
+ "unit": "DAY126.math-m1-a.r1",
+ "questions": [
+  {
+   "qid": "math-m1-05",
+   "seed": "Asadbek|DAY126|math-m1|05",
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "easy",
+   "type": "mcq",
+   "key_letter": "D",
+   "visual": "none",
+   "lane": "graph intersection",
+   "context": "furniture and woodworking",
+   "brief": "Pure math, easy. Two lines are given in slope-intercept form, one with slope -2 and one with slope 1, and small integer intercepts. Ask at which point (x, y) the graphs intersect in the xy-plane. Set the expressions equal. Wrong choices: reversed coordinates, a point on the first line only, and the y-intercept of the second line.",
+   "previous_version": {
+    "qid": "math-m1-05",
+    "passage": null,
+    "stem": "At which point \\((x, y)\\) do the graphs of \\(y = -2x + 9\\) and \\(y = x + 3\\) intersect in the \\(xy\\)-plane?",
+    "choices": {
+     "A": "\\((0, 3)\\)",
+     "B": "\\((1, 7)\\)",
+     "C": "\\((5, 2)\\)",
+     "D": "\\((2, 5)\\)"
+    },
+    "answer": "D",
+    "explanation": "At the point of intersection, both equations give the same value of \\(y\\), so \\(-2x + 9 = x + 3\\).\n\nAdd \\(2x\\) to both sides and subtract 3 from both sides: \\(6 = 3x\\), so \\(x = 2\\).\n\nSubstitute into the second equation: \\(y = 2 + 3 = 5\\).\n\nThe graphs intersect at \\((2, 5)\\).\n\n**Answer:** D",
+    "traps": {
+     "A": "gave the y-intercept of the second line",
+     "B": "chose a point that lies on the first line only",
+     "C": "reversed the coordinates"
+    },
+    "check": "vals={'A':(0,3),'B':(1,7),'C':(5,2),'D':(2,5)}\ncorrect=[k for k,(a,b) in vals.items() if b==-2*a+9 and b==a+3]",
+    "figures": []
+   },
+   "review_findings": [
+    "similarity check: repeats DAY15/math-m1-02: Both ask for the intersection point of two lines in slope-intercept form, with only constants changed."
+   ]
+  }
+ ],
+ "similarity_ok": []
+}

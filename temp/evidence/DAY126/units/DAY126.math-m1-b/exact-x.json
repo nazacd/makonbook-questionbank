@@ -1,0 +1,68 @@
+[
+ {
+  "qid": "math-m1-12",
+  "answer": "C",
+  "code": "pts=list(zip(range(1,13),[40,35,34,29,28,23,22,17,16,11,10,5]))\nch={'A':(-3,14),'B':(3,14),'C':(-3,42),'D':(3,42)}\nerr={k:sum((y-(m*x+b))**2 for x,y in pts) for k,(m,b) in ch.items()}\ncorrect=[k for k in ch if err[k]==min(err.values())]",
+  "note": "The line y = -3x + 42 has by far the smallest squared error on the plotted points."
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "3/25",
+  "code": "value=Fraction(sum(1 for n in range(1,51) if n%8==0),50)",
+  "note": "Six multiples of 8 among 50 cards give 3/25."
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "8",
+  "code": "value=abs(Fraction(60,3)-Fraction(60,5))",
+  "note": "The rates are 20 and 12 flowers per minute, differing by 8."
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "C",
+  "code": "x=sp.Symbol('x');new=4*x+45;old=4*x+35\nt={'A':old-10,'B':old.subs(x,x-10),'C':old+10}\ncorrect=[k for k,v in t.items() if sp.expand(v-new)==0]\nif new.subs(x,0)==old.subs(x,0) and new.coeff(x)>old.coeff(x): correct.append('D')",
+  "note": "The new equation y = 4x + 45 is the original shifted up 10 units."
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "A",
+  "code": "x,k,m=symbols('x k m')\ns=solve(sp.Poly(expand((k*x-9)*(2*x+3)-(8*x**2+m*x-27)),x).coeffs(),[k,m],dict=True)\ncorrect=[c for c,v in zip('ABCD',[-6,4,12,30]) if any(d[m]==v for d in s)]",
+  "note": "Matching coefficients gives k = 4 and m = -6."
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "144",
+  "code": "s=symbols('s',positive=True)\nvalue=6*solve(Eq(6*sqrt(3)/4*s**2,864*sqrt(3)),s)[0]",
+  "note": "The hexagon side is 24, so the perimeter is 144."
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "C",
+  "code": "x=sp.Symbol('x');D=lambda t:42*Rational(7,10)**(t/sp.Integer(10))\nr1=sp.simplify(D(x+1)/D(x));r10=sp.simplify(D(x+10)/D(x));d10=sp.simplify(D(x+10)-D(x))\nt={'A':r1==Rational(7,10),'B':sp.simplify(1-r10-Rational(7,10))==0,'C':r10==Rational(7,10),'D':sp.simplify(d10+Rational(7,10))==0}\ncorrect=[k for k,v in t.items() if v]",
+  "note": "Each 10-meter increase multiplies the density by 0.7."
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "A",
+  "code": "# SSA check: B=30 deg, BC=sqrt(3), AC=1 gives two different AB\nc=symbols('c',positive=True)\nsols=solve(c**2+3-2*c*sqrt(3)*sqrt(3)/2-1,c)\ncorrect=['A'] if len(sols)==2 else []\n# B is SAS, C is AAS, D is ASA: each sufficient",
+  "note": "AC = DF gives SSA, which does not guarantee congruence, while the others give SAS, AAS or ASA."
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "B",
+  "code": "t=symbols('t',real=True);h=Rational(1,2)*(t-6)**2+4\ntv=solve(h.diff(t),t)[0];hv=h.subs(t,tv);mn=h.diff(t,2)>0\nch={'A':(not mn and hv==4 and tv==6),'B':bool(mn) and hv==4 and tv==6,'C':bool(mn) and hv==6 and tv==4,'D':h.subs(t,0)==4}\ncorrect=[k for k,v in ch.items() if v]",
+  "note": "The vertex (6, 4) is a minimum."
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "B",
+  "code": "f,L,T,m=symbols('f L T m',positive=True)\ns=solve(Eq(f,sqrt(T/m)/(2*L)),T)[0]\nch={'A':2*L**2*f**2*m,'B':4*L**2*f**2*m,'C':4*L*f**2*m,'D':4*L**2*f**2/m}\ncorrect=[k for k,v in ch.items() if simplify(v-s)==0]",
+  "note": "Squaring and solving gives T = 4L^2 f^2 m."
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "D",
+  "code": "x,a=symbols('x a')\na0=solve(a*(-1-3)**2-3-5,a)[0]\npts=solve(a0*(x-3)**2-3-(4*(x-3)-3),x)\nsecond=[p for p in pts if p!=3]\ncorrect=[k for k,v in zip('ABCD',[-5,7,8,11]) if second==[v]]",
+  "note": "The parabola y = (1/2)(x-3)^2 - 3 meets the line again at x = 11."
+ }
+]

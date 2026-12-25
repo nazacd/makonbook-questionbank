@@ -1,0 +1,8 @@
+[
+ {
+  "qid": "math-m1-05",
+  "answer": "D",
+  "code": "x=symbols('x')\noak=30-2*x; maple=24-x\no=lambda t: oak.subs(x,t); m=lambda t: maple.subs(x,t)\ntests={'A': 0<=18<=8 and o(18)==6 and m(18)==6,\n'B': o(0)-o(6)==18 and m(0)-m(6)==18,\n'C': m(6)-o(6)==18,\n'D': o(6)==18 and m(6)==18}\ncorrect=[k for k,v in tests.items() if v]",
+  "note": "At x = 6 both models give y = 18, so each board has 18 percent moisture after 6 weeks, and no other choice holds."
+ }
+]

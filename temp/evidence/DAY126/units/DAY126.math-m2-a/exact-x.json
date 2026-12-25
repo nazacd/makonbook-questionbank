@@ -1,0 +1,68 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "7/2",
+  "code": "r={Fraction(d,m) for m,d in [(4,14),(6,21),(10,35)]}\nassert len(r)==1\nvalue=r.pop()",
+  "note": "The three ratios d/m are equal."
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "7",
+  "code": "k=symbols('k'); assert -4*2+17==9\nvalue=solve(Eq(2+k,9),k)[0]",
+  "note": "Substituting (2, 9) into y = x + k; the point also lies on the second line."
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "A",
+  "code": "x=symbols('x'); t=solve(6*(x-5)-23,x)\nch={'A':6*x-30-23,'B':6*x-11-23,'C':6*x-5-23,'D':6*x+30-23}\ncorrect=[l for l,e in ch.items() if solve(e,x)==t]",
+  "note": "Only one choice has the same solution set."
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "A",
+  "code": "x1,y1,x2,y2=1,Fraction(3,2),12,7\nv=y1+Fraction(y2-y1)/(x2-x1)*(6-x1)\ncorrect=[l for l,c in {'A':4,'B':Fraction(9,2),'C':5,'D':10}.items() if c==v]",
+  "note": "Line through (1, 1.5) and (12, 7) read from the figure gives 4 at x = 6."
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "C",
+  "code": "AB,BC,AC=21,20,29; assert AB**2+BC**2==AC**2\nv=Fraction(BC,AB)\ncorrect=[l for l,c in {'A':Fraction(20,29),'B':Fraction(21,29),'C':Fraction(20,21),'D':Fraction(21,20)}.items() if c==v]",
+  "note": "tan D = tan A = BC/AB."
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "D",
+  "code": "x,y=symbols('x y')\nwant=solve([x+y-28,320*x+450*y-10520],[x,y])\nS={'A':[x+y-10520,320*x+450*y-28],'B':[x+y-10520,450*x+320*y-28],'C':[x+y-28,450*x+320*y-10520],'D':[x+y-28,320*x+450*y-10520]}\ncorrect=[l for l,s in S.items() if solve(s,[x,y])==want]",
+  "note": "Count equation and total wattage equation with matching coefficients."
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "C",
+  "code": "f={'A':lambda x:18*x+6,'B':lambda x:4*6**x,'C':lambda x:6*4**x,'D':lambda x:6*18**x}\ncorrect=[l for l,g in f.items() if g(0)==6 and g(1)==24 and g(2)*g(0)==g(1)**2]",
+  "note": "Exponential model with initial value 6 and weekly factor 4."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "B",
+  "code": "x=symbols('x'); p=-4*x+11; q=-4*x+3\nT={'A':p+8,'B':p-8,'C':p.subs(x,x+8),'D':p-3}\ncorrect=[l for l,e in T.items() if expand(e-q)==0]",
+  "note": "Each translation applied to p and compared with q."
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "A",
+  "code": "u=symbols('u'); v=solve(u+4*u-60,u)[0]\ncorrect=[l for l,c in {'A':12,'B':15,'C':45,'D':48}.items() if c==v]",
+  "note": "u + 4u = 60."
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "864",
+  "code": "value=54*4**2",
+  "note": "Area scales by the square of the linear factor 4 feet per inch."
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "13/5",
+  "code": "value=min(Fraction(y-5,x) for x,y in [(2,12),(5,18),(8,29)])",
+  "note": "m is bounded by (y-5)/x for each point; take the minimum."
+ }
+]

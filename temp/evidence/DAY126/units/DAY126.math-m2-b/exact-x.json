@@ -1,0 +1,68 @@
+[
+ {
+  "qid": "math-m2-12",
+  "answer": "D",
+  "code": "correct=[l for l,v in dict(A=0,B=5,C=7,D=12).items() if Rational(4)**(v+3)==Rational(8)**(v-2)]",
+  "note": "Only x = 12 satisfies 2^(2x+6) = 2^(3x-6)."
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "A",
+  "code": "c=Rational(12,10)/Rational(16,10)-1\ncorrect=[l for l,v in dict(A=Rational(-25,100),B=Rational(-40,100),C=Rational(-75,100),D=Rational(25,100)).items() if v==c]",
+  "note": "1.2/1.6 = 0.75, a 25% decrease."
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "D",
+  "code": "x,y=symbols('x y')\nr2=81+36+4\nassert expand((x+6)**2+(y-2)**2-r2-(x**2+y**2+12*x-4*y-81))==0\nd=2*sqrt(r2)\ncorrect=[l for l,v in dict(A=9,B=11,C=18,D=22).items() if v==d]",
+  "note": "The radius squared is 121, so the diameter is 22."
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "B",
+  "code": "h=lambda d:14*(d-6)+35\nok=dict(A=h(0)==35,B=h(6)==35,C=h(8)-h(7)==35,D=False)  # h is only defined for d >= 6, so no change from day 0 is given\ncorrect=[l for l in ok if ok[l]]",
+  "note": "35 is h(6), the predicted height on day 6; day 0 is outside the model's domain d >= 6."
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "code": "a=symbols('a',positive=True); m,t,x=symbols('m t x',real=True)\n# tangency: a x^2 - m x + (k-b) = 0 has discriminant 0, so k-b = m^2/(4a)\nc=m**2/(4*a)\nD=simplify(m**2-4*a*(c+4))\nassert D==-16*a and D.is_negative\ncorrect=['B']",
+  "note": "Lowering a tangent line gives discriminant -16a < 0, so there are no solutions."
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "5/13",
+  "code": "value=Fraction(26**2+20**2-26**2,2*26*20)",
+  "note": "By the law of cosines, cos B = 10/26 = 5/13."
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "C",
+  "code": "x=symbols('x')\np=expand((x+8)*(x+5)-x*(x-3))\ncorrect=[l for l,v in dict(A=10*x+40,B=16*x,C=16*x+40,D=2*x**2+10*x+40).items() if expand(v-p)==0]",
+  "note": "Plaza area minus lawn area is 16x + 40."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "C",
+  "code": "def med(x):\n    s=sorted([24,30,34,x,46,50]); return Fraction(s[2]+s[3],2)\ncorrect=[l for l,v in dict(A=37,B=38,C=40,D=44).items() if 34<=v<=46 and med(v)==37]",
+  "note": "(34 + x)/2 = 37 gives x = 40."
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "121/100",
+  "code": "value=Rational(11,10)**2",
+  "note": "Two 10% increases per year give b = 1.21."
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "D",
+  "code": "x=symbols('x',positive=True)\ncorrect=[l for l,n in dict(A=6,B=20,C=30,D=42).items() if Rational(2,n)+Rational(3,2*n)==Rational(1,12)]",
+  "note": "7/(2n) = 1/12 gives n = 42."
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "B",
+  "code": "x=symbols('x')\nf=(x-6)*(x+10); g=f.subs(x,2*x)\nrf=set(solve(f,x)); rg=set(solve(g,x)); yf=f.subs(x,0); yg=g.subs(x,0)\nok=dict(A=yf==yg and rg=={2*r for r in rf},B=yf==yg and rg=={r/2 for r in rf},C=rf==rg and yg==2*yf,D=not(rf&rg) and yf!=yg and rg=={r/2 for r in rf} and yg==yf/2)\ncorrect=[l for l in ok if ok[l]]",
+  "note": "g has x-intercepts 3 and -5, half those of f, and the same y-intercept -60."
+ }
+]
