@@ -13,7 +13,7 @@ Built 2026-12-25 14:10 UTC
 ## Review evidence
 
 - 2490 item versions were solved blind by Opus and by Sonnet, in separate runs that saw only the question. opus differs from key: 0, sonnet differs from key: 2, a solver below high confidence: 1, computation differs from key: 0, adjudicated: 4.
-- A separate adversarial editor pass (Opus, with keys) read all 2,450 items. It flagged 15 (two of them by the coordinator's look at the figures) that both blind solvers had passed: factual slips, a second defensible answer, unclear wording, figure flaws; they were fixed, re-solved and read again.
+- A separate adversarial pass (Opus, with keys) read all 2,450 items: for DAY126-141 mostly the critic of the parallel session, for DAY142-150 and all later changes the editor of this session. The latter flagged 15 (one of them from the coordinator's look at the figures) that both blind solvers had passed: factual slips, a second defensible answer, unclear wording, figure flaws; they were fixed, re-solved and read again.
 - DAY126-144 were solved blind in the parallel session that wrote the batch; those outputs were taken over (their transcripts could not be audited here) and all 704 of its saved computations were run again. DAY145-150 and every changed item were reviewed in this session.
 - The solvers are language models of one family, so agreement between them is weaker evidence than agreement with an outside expert. A teacher's look is still advisable.
 - Difficulty tags are estimates, not a psychometric calibration. A classifier that did not see the plan agreed with it on 1999 of 2450 items, rated 285 easier and 166 harder.
@@ -28,7 +28,7 @@ Built 2026-12-25 14:10 UTC
 
 ## Source
 
-- Base: main at 3795ae93cfc74377cfd748b7561434b93d70bdfd. Local branch claude/nifty-wright-3c3b02 at afe0c57059e15e0fe8bd59b4c793987b29775131. Nothing was pushed, merged, uploaded or imported.
+- Base: main at 3795ae93cfc74377cfd748b7561434b93d70bdfd. Local branch claude/nifty-wright-3c3b02 at 50ed163db4c13a68a0fb337a1c42891ca261a261. Nothing was pushed, merged, uploaded or imported.
 
 ## Tests
 
