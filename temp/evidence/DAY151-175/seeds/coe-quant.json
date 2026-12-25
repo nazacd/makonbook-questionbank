@@ -1,0 +1,457 @@
+{
+ "DAY151/english-m1-12": {
+  "topic": "Simulated ticket sales on a small seaside railway by season",
+  "task": "Support the claim that locals, not visitors, buy ten-rides: pick near-flat ten-ride sales (380, 400) set against single and day-return sales that multiply in summer.",
+  "trap": "Summer day returns being highest is true but irrelevant; ten-rides lowest in winter; row and season swapped."
+ },
+ "DAY151/english-m1-13": {
+  "topic": "A hypothetical textile gallery's yearly light budget in lux-hours",
+  "task": "Lux, hours, lux-hours: Hall 150, 1,000, 150,000; Prints 50, 4,000, 200,000; Lace 50, 600, 30,000; Tapestry 100, 1,500, 150,000. Weaken \"dimmer rooms are always safer\": Prints exceeds Hall.",
+  "trap": "Compares equally bright rooms; cites a dim room with low exposure, which fits the rejected idea; confuses hours with lux-hours."
+ },
+ "DAY151/english-m2-13": {
+  "topic": "A simulated visitor log of eruptions at an imaginary geyser",
+  "task": "Rows: eruption 2, 3, 4, 5 minutes; wait 55, 68, 85, 93. Complete the statement that a longer eruption signals a longer wait, using a short and a long eruption.",
+  "trap": "Reverses the direction; reads waits as eruption lengths; cites one eruption only, with no comparison."
+ },
+ "DAY152/english-m1-13": {
+  "topic": "A hypothetical open-air farm museum's attendance with and without craft demonstrations",
+  "task": "Ordinary/demonstration visitors: spring 80/104, summer 200/230, autumn 100/125, winter 20/40. Support \"demonstrations matter proportionally most in winter\": attendance doubles, though the raw gain is smallest.",
+  "trap": "Chooses summer's largest raw gain; cites highest total; gives winter's low attendance without the comparison."
+ },
+ "DAY152/english-m1-14": {
+  "topic": "Gas density and young stars in four model clouds (simulated table)",
+  "task": "Dense share, temperature, stars: A 5%, 12 K, 40; B 10%, 11 K, 85; C 20%, 12 K, 170; D 30%, 11 K, 250. Pick the same-temperature pair (A, C) showing density matters.",
+  "trap": "Compares clouds without addressing temperature; credits slight temperature change; appeals to total mass, which is equal."
+ },
+ "DAY152/english-m2-12": {
+  "topic": "How captions affect a family's ability to name people in old photographs",
+  "task": "Complete a two-part claim (caption matters little at first, increasingly later): needs year 0 (98, 97) and year 60 (90, 12) for both lines.",
+  "trap": "Gives only the final gap; describes only one line's fall; says both groups decline equally."
+ },
+ "DAY153/english-m1-12": {
+  "topic": "Simulated dust collected at increasing distances from a gravel road",
+  "task": "Milligrams, dry/damp: 5 m 90/40; 20 m 35/20; 60 m 10/8. Support \"dampness mattered most beside the road\": compare the dry-damp drop at 5 m and 60 m.",
+  "trap": "Shows dust falling with distance, a different finding; uses one week only; places biggest drop at 60 m."
+ },
+ "DAY153/english-m1-13": {
+  "topic": "A simulated classroom record of tadpole growth at three water temperatures",
+  "task": "16 C: 60 days, 34 mm; 20 C: 45, 30; 24 C: 33, 25. Support a trade-off claim: warmth brings speed at the cost of size, so both columns are needed.",
+  "trap": "Reports only speed; reports only size; says warmer tadpoles were later or larger."
+ },
+ "DAY153/english-m2-12": {
+  "topic": "A grower's notebook of first frost dates and pumpkin harvests",
+  "task": "Frost, rain, pumpkins: Sep 28, 310, 142; Oct 3, 205, 96; Oct 20, 260, 121; Oct 11, 150, 60; Oct 8, 290, 135. Weaken \"later frost means bigger harvest\": earliest-frost year yielded most.",
+  "trap": "Cites the driest year's poor crop, silent on frost; pairs that happen to fit the frost idea; misdated rows."
+ },
+ "DAY154/english-m1-12": {
+  "topic": "A hypothetical sailing club's classroom test of how much different knots weaken identical cord",
+  "task": "Breaking force, kg: unknotted 100, figure-eight 78, bowline 70, overhand 55. Complete advice naming the knot that sacrifices least strength, with its value beside unknotted cord.",
+  "trap": "Names unknotted cord, not a knot; picks the overhand by reading low force as least weakening; swaps bowline and figure-eight."
+ },
+ "DAY154/english-m1-13": {
+  "topic": "A hypothetical coin hoard whose older pieces have lost more weight",
+  "task": "Decade, coins, grams, loss: 1810s 12, 5.6, 9%; 1820s 30, 5.8, 6%; 1830s 41, 6.0, 3%; 1840s 5, 6.1, 1%. Support \"1840s coins had barely circulated before burial\".",
+  "trap": "Uses the 1830s' large count; treats 1810s' heavy loss as proof; reads heavier coins as more worn."
+ },
+ "DAY154/english-m2-12": {
+  "topic": "Classroom model comparing sunken and level planting beds of a Mughal-style garden",
+  "task": "Moisture days 1, 3, 5: sunken 38, 33, 28; level 36, 27, 16. Support \"sunken beds buy gardeners extra days\": sunken at day five matches level at day three.",
+  "trap": "Compares both beds on day one only; notes that both dry out; reverses which bed dries sooner."
+ },
+ "DAY154/english-m2-13": {
+  "topic": "A simulated classroom test of model wings with and without soft fringes",
+  "task": "Decibels, slow/fast: bare 52/66, stiff 50/62, soft 47/54. Support \"softness, not merely having a comb edge, does most of the quieting\": compare stiff's and soft's reductions at high speed.",
+  "trap": "Compares soft only with bare; reports speed raising noise; reads higher decibels as quieter."
+ },
+ "DAY155/english-m1-10": {
+  "topic": "A classroom comparison of water held by dried sphagnum and other materials",
+  "task": "Complete the statement that sphagnum outperforms even products manufactured to absorb: compare 17 with cotton balls at 13 and sponge at 10.",
+  "trap": "Compares moss with soil, true but not manufactured; ranks sponge above cotton; compares two products without moss."
+ },
+ "DAY155/english-m1-11": {
+  "topic": "Simulated town data: traffic speed before and after lanes were narrowed",
+  "task": "Support a graded relationship: streets narrowed two feet slowed 5 mph, one foot 2 mph, zero feet 0 mph. Answer must match size of change to size of slowing.",
+  "trap": "Compares after-speeds rather than changes; cites Elm alone; claims every street slowed."
+ },
+ "DAY155/english-m1-12": {
+  "topic": "Classroom auction: how far sealed bids fall below what items are worth to bidders",
+  "task": "Support \"more rivals raise bids mainly when winners pay their own bid\": first rule climbs 55 to 86 while second stays 96 to 98 across group sizes.",
+  "trap": "Shows only the rising rule; compares rules at one group size; says second-price bids also climbed."
+ },
+ "DAY155/english-m2-12": {
+  "topic": "Fog hours and ferry delays in a harbor town (simulated table)",
+  "task": "Fog hours, delayed, scheduled: June 60, 30, 600; August 40, 24, 600; October 25, 45, 300; December 20, 12, 300. Weaken \"foggiest month disrupts service most\" through October's 15% share.",
+  "trap": "Cites June's most fog hours; compares scheduled totals; picks December, whose few delays fit the rejected idea."
+ },
+ "DAY156/english-m1-13": {
+  "topic": "Simulated help line that offers callers a callback instead of holding",
+  "task": "Answer a skeptic who says hang-ups fell because later days were quieter: calls stayed at 200 daily while hang-ups fell from 24% to 6% as callbacks rose.",
+  "trap": "Restates the falling hang-ups without addressing volume; reports callback growth alone; reads percentages as caller counts."
+ },
+ "DAY156/english-m1-14": {
+  "topic": "Seabirds, fish and distance from the ice edge (simulated survey table)",
+  "task": "Kilometers 0, 10, 20, 40: fish 90, 60, 35, 10; murres 14, 40, 22, 6. Weaken \"murres gather where prey is densest\": bird and fish peaks fall at different distances.",
+  "trap": "Cites 40 km, where both are low, which fits the hypothesis; states only the fish peak; swaps columns."
+ },
+ "DAY156/english-m2-12": {
+  "topic": "Actual waistbands of trousers sharing one labeled size at five hypothetical clothing brands",
+  "task": "Centimeters, brands A-E: men's 86, 87, 88, 87, 86; women's 70, 74, 79, 73, 81. Support \"a label predicts men's measurements better\": compare each line's range (2 versus 11).",
+  "trap": "Compares average size instead of spread; cites one brand's pair; treats bigger waistbands as more variation."
+ },
+ "DAY157/english-m1-11": {
+  "topic": "Simulated class data on magnets lifting paper clips through card",
+  "task": "Clips at 0, 2, 4, 6 sheets: bar 20, 12, 6, 2; horseshoe 32, 20, 11, 4. Complete \"the horseshoe's lead shrinks yet never disappears\" with differences 12 and 2.",
+  "trap": "States both magnets weaken, no lead; says the bar magnet overtakes; gives one thickness only."
+ },
+ "DAY157/english-m1-12": {
+  "topic": "A class survey of spider webs at three heights in a school hedge",
+  "task": "Webs, mean diameter: low 9, 14 cm; middle 23, 18; high 4, 26. Complete \"numbers and size did not go together\" using the level with fewest but widest webs.",
+  "trap": "Names the middle level for widest; swaps count with diameter; mentions the count without size."
+ },
+ "DAY157/english-m1-13": {
+  "topic": "Simulated survey: how many people keep answering, with and without a progress bar",
+  "task": "Support advice that a progress bar is worth adding to a twenty-question survey but hardly to a five-question one: 95 versus 94, then 84 versus 58.",
+  "trap": "Uses only the final figures; compares early and late within one line; assigns lines wrongly."
+ },
+ "DAY157/english-m2-11": {
+  "topic": "A hypothetical teaching studio's record of how fast plain and detailed tapestry panels grow over eight weeks",
+  "task": "Weekly cumulative cm: plain rises 10 each week to 80; portrait 10, 20, 30, 34, 38, 42, 46, 50. Identify when the face began: portrait's weekly growth drops after week 3.",
+  "trap": "Reads cumulative height as weekly progress; picks week 8's widest gap as the start; says the panel shrank."
+ },
+ "DAY157/english-m2-12": {
+  "topic": "Fictional soup kitchen chalkboard comparing three broths",
+  "task": "Sold/unfinished, cool then warm: barley 40/6, 18/5; leek 28/5, 20/4; pumpkin 30/1, 24/1. Support her choice of pumpkin as the soup customers most reliably finish, adding both days.",
+  "trap": "Picks barley for cool-day sales; uses sales rather than unfinished bowls; confuses warm-day and cool-day columns."
+ },
+ "DAY158/english-m1-12": {
+  "topic": "Simulated recess log: disputes per game when rules are agreed first",
+  "task": "Support the claim that the benefit was not limited to one game: the correct choice shows fewer disputes with prior agreement in all three rows.",
+  "trap": "Cites Capture the Flag alone; ranks the games by disputes, ignoring agreement; reverses the columns."
+ },
+ "DAY158/english-m1-13": {
+  "topic": "Where a class's wooden drift cards came ashore (simulated table)",
+  "task": "North, south, unreported per 100: river mouth 52, 8, 40; pier 22, 21, 57; headland 10, 45, 45. Choose the only conclusion properly limited to reported cards.",
+  "trap": "Assumes unreported cards drifted south or sank; says most pier cards were found; swaps headland and river mouth."
+ },
+ "DAY158/english-m2-11": {
+  "topic": "Simulated heat readings along a model hillside dragon kiln",
+  "task": "Degrees C before/after: lower 1,240/1,250; middle 1,180/1,235; upper 1,090/1,230. Support \"side-stoking evens out the kiln\": top-to-bottom spread falls from 150 to 20.",
+  "trap": "Says every section got hotter, true but not evenness; names lower section as gaining most; uses one section."
+ },
+ "DAY158/english-m2-12": {
+  "topic": "A hypothetical costume workshop's timing of the same tasks by hand, treadle and electric machine",
+  "task": "Minutes hand/treadle/electric: seam 30/5/3; armhole 40/16/12; buttonhole 20/14/11. Support \"a machine's advantage depends on the task\" by comparing hand-to-electric ratios for seam and buttonhole.",
+  "trap": "Notes electric is always fastest; compares hand times only; mistakes the armhole's longest time for largest ratio."
+ },
+ "DAY159/english-m1-12": {
+  "topic": "Simulated trial: novices learning to solder by watching, practicing, or both",
+  "task": "Support \"practice protects a skill from fading\": compare week-later losses, 28 points for watching only against 8 and 6 where learners practiced.",
+  "trap": "Uses immediate scores; notes combined group is highest without loss; claims watching only faded least."
+ },
+ "DAY159/english-m1-13": {
+  "topic": "Classroom responses to an original river poem with three alternative endings",
+  "task": "Calm/surprising votes of 24: sea 20/4; waterfall 11/13; frozen pool 3/21. Support \"readers expect a river to reach the sea, so denying this startles them\": sea versus frozen pool.",
+  "trap": "Uses the near-even waterfall split; reports total voters; switches calm and surprising bars."
+ },
+ "DAY159/english-m1-14": {
+  "topic": "A stick's shadow in two schoolyards (simulated table)",
+  "task": "Centimeters at 10, 12, 2: southern 107, 78, 108; northern 129, 100, 130. Complete a likeness-plus-difference sentence: same daily pattern, consistently longer northern shadows.",
+  "trap": "Gives only the noon low; claims northern noon exceeds every southern reading; reverses towns."
+ },
+ "DAY159/english-m2-12": {
+  "topic": "A class comparison of how far ants tunnel in drier and wetter sand",
+  "task": "Complete a sentence rejecting \"the wetter, the better\": tunnels lengthen up to 10% water (31 cm), then shorten to 7 cm at 20%.",
+  "trap": "Describes only the rise; says driest sand gave longest tunnels; reads percent water as centimeters."
+ },
+ "DAY159/english-m2-13": {
+  "topic": "A hypothetical town repair café's tally of clothing and rugs brought in and successfully mended",
+  "task": "Brought, mended, minutes: jeans 60, 48, 25; knitwear 20, 18, 40; zippers 40, 16, 55; rugs 10, 7, 70. Show the most-mended item was not the most successfully mended.",
+  "trap": "Equates 48 mended with best rate; uses minutes as success; compares zippers with rugs, irrelevant to jeans."
+ },
+ "DAY160/english-m1-11": {
+  "topic": "Fictional diary count of snails in three garden beds",
+  "task": "Dry/rainy counts: lettuce 12/47, mint 3/5, marigold 10/22. Support Perpetua's suspicion most strongly: rain multiplies snails elsewhere, yet mint barely gains.",
+  "trap": "Compares lettuce and marigold only; cites lettuce's rise without mint; uses dry nights alone."
+ },
+ "DAY160/english-m1-12": {
+  "topic": "Why otters may skip starving urchins in barrens (simulated survey table)",
+  "task": "Urchins/m2, tissue, dives: kelp 6, 12%, 36; barren edge 28, 8%, 25; barren center 28, 2%, 4. Isolate food value by comparing equal-density sites.",
+  "trap": "Compares kelp with barren center, where number also differs; claims more urchins bring more dives; omits tissue."
+ },
+ "DAY160/english-m2-11": {
+  "topic": "A simulated survey of what commuters do on short, medium and long train rides",
+  "task": "Support \"on longer rides, napping rather than reading replaces most of the lost phone time\": from short to long, napping gains 30 points, reading 12, phone loses 38.",
+  "trap": "Says phones lead on short rides; uses long rides only, where reading trails; claims reading fell."
+ },
+ "DAY160/english-m2-12": {
+  "topic": "A class's counts of calling rates for two field cricket species on cool and warm evenings",
+  "task": "Chirps at 14, 18, 22, 26 C: A 50, 70, 90, 110; B 0, 60, 100, 140. Support \"B reveals small warm-evening changes better\": compare chirps gained per step.",
+  "trap": "Cites B's higher count at 26 without change; notes B's silence at 14; credits A for calling throughout."
+ },
+ "DAY161/english-m1-10": {
+  "topic": "A simulated art class comparing freehand, grid and sight-size copying",
+  "task": "First/third-attempt error, minutes: freehand 14/12%, 30; grid 5/4%, 55; sight-size 11/5%, 45. Support \"sight-size trains the eye most\" by improvement, not lowest error.",
+  "trap": "Chooses grid for smallest error; appeals to minutes; compares only third attempts, where grid still wins."
+ },
+ "DAY161/english-m1-11": {
+  "topic": "Simulated playroom data on plain blocks and single-purpose toys",
+  "task": "Minutes, stories: blocks 24, 9; engine 18, 4; dinosaur 11, 2. Complete \"the more a toy specifies, the fewer stories children invent\" from the stories column.",
+  "trap": "Quotes minutes as stories; says dinosaur drew children first; compares only the two detailed toys."
+ },
+ "DAY161/english-m1-12": {
+  "topic": "A radio club's test of recorded sounds against studio imitations",
+  "task": "Weaken a producer's sweeping claim that studio imitations are always recognized more easily than real sounds: find the single exception, door 96 real versus 94 imitation.",
+  "trap": "Cites rain's big gain, which supports the claim; hoofbeats' small gain, still a gain; compares different sounds."
+ },
+ "DAY161/english-m2-13": {
+  "topic": "A school band room's echo times with different curtain arrangements",
+  "task": "Support \"folding a curtain can matter as much as making it heavier\": thin to heavy saves 0.4 seconds, and flat to pleated saves another 0.4.",
+  "trap": "Compares none with pleated, mixing both changes; credits weight alone; reads longer time as quieter."
+ },
+ "DAY162/english-m1-11": {
+  "topic": "Classroom bicycle test: rear-wheel turns per pedal turn for different sprockets",
+  "task": "Complete a proportional rule: doubling rear teeth halves wheel turns, using 12 and 24 teeth (4 and 2 turns) or 16 and 32.",
+  "trap": "Says doubling teeth doubles turns; pairs 12 with 16; confuses pedal turns with wheel turns."
+ },
+ "DAY162/english-m1-12": {
+  "topic": "Marble drops and crater widths in a flour tray (simulated class table)",
+  "task": "Widths at 25, 50, 75, 100 cm: 3.0, 4.1, 4.8, 5.3 cm. Complete a direct reading naming the drop height that made the widest crater and its width.",
+  "trap": "Gives 25 cm height; reports 75 cm's width for 100; reads drop height as crater width."
+ },
+ "DAY162/english-m2-11": {
+  "topic": "Simulated county survey of self-service farm stands with honor boxes",
+  "task": "Daily buyers, paid: highway 60, 62%; village edge 40, 81%; side road 25, 94%. Support \"the busier the spot, the less reliably goods are paid for\" across all three.",
+  "trap": "Claims highway receipts are highest, not given; reverses payment order; uses number of buyers alone."
+ },
+ "DAY162/english-m2-12": {
+  "topic": "A hypothetical museum's study-room requests compared with what its galleries display",
+  "task": "Held, displayed, requests: ceramics 20,000, 12%, 400; drawings 3,000, 2%, 240; tools 5,000, 10%, 50; textiles 4,000, 5%, 120. Support \"drawings are most sought relative to size\": 80 per thousand.",
+  "trap": "Uses ceramics' highest total requests; stops at low display share; compares holdings rather than rates."
+ },
+ "DAY163/english-m1-13": {
+  "topic": "Simulated school plots comparing cutting height and root depth",
+  "task": "Cut 3, 6, 12 cm: roots 5, 11, 14; regrowth 2, 4, 5. Support a groundskeeper settling for 6 cm: most root gain (6 of 9 cm) comes by then.",
+  "trap": "Notes tallest grass has deepest roots, favoring 12; cites regrowth instead of roots; mixes cutting height and depth."
+ },
+ "DAY163/english-m1-14": {
+  "topic": "A simulated town survey of bats roosting in bridge crevices of different widths",
+  "task": "Joints checked, occupied: under 1 cm 50, 4; 1-3 cm 40, 22; over 3 cm 70, 14. Refute \"middle joints merely got more searching\": fewest checked, most occupied.",
+  "trap": "Gives 22 occupied without search effort; cites widest joints' high checked count; compares narrow with wide only."
+ },
+ "DAY163/english-m2-12": {
+  "topic": "Simulated study: pointing to an unseen landmark after three ways of learning a campus",
+  "task": "Support \"map study and walking each supply something the other lacks\": combined error of 15 degrees beats walking alone (24) and map alone (30).",
+  "trap": "Reads the largest error as best; compares combination with video only; compares walking with map only."
+ },
+ "DAY164/english-m1-11": {
+  "topic": "Turtle tracks with and without nests on dark and lit beaches (simulated table)",
+  "task": "Tracks, nests: dark 48, 30; partly lit 26, 13; bright 9, 2. Complete \"brightness went with less turtle activity by both measures\", naming one section's two figures against another's.",
+  "trap": "Swaps tracks and nests; places partly lit lowest; compares tracks with nests within one beach."
+ },
+ "DAY164/english-m1-12": {
+  "topic": "Simulated library checkouts after picture books were shelved with covers facing out",
+  "task": "January-June: covers 200, 205, 240, 290, 330, 350; spines 198, 202, 204, 201, 206, 203. Support causation from display: matched beforehand, only the changed shelf climbs after March.",
+  "trap": "Cites covers' June total only; notes January similarity only; says both shelves rose."
+ },
+ "DAY164/english-m1-13": {
+  "topic": "Simulated bending tests of three ways to join two beams end to end",
+  "task": "Kilograms: lap 40, pegged scarf 90, wedged scarf 150, uncut 240. Complete a concession: although interlocking is the strongest joint, it does not restore the whole beam's strength.",
+  "trap": "Compares two joints, omitting uncut beam; ranks lap strongest; says wedged joint surpasses uncut beam."
+ },
+ "DAY164/english-m2-12": {
+  "topic": "A small-town bakery ledger comparing cash and credit sales by weekday",
+  "task": "Credit Monday-Saturday 12, 20, 31, 41, 22, 9; cash 50, 42, 30, 21, 44, 60. Friday is payday. Support the claim with Thursday's credit high and cash low.",
+  "trap": "Uses Saturday, after payday; swaps cash and credit; cites Monday's low credit alone."
+ },
+ "DAY165/english-m1-12": {
+  "topic": "What retired cannery workers chose to talk about in a town museum's interviews",
+  "task": "Complete \"coworkers came to mind more often than pay or equipment\": friendships 34 of 40 against wages 21 and machinery 15.",
+  "trap": "Compares noise with smell, both irrelevant; treats counts as percentages; says wages topped the list."
+ },
+ "DAY165/english-m1-13": {
+  "topic": "Horseshoe crab egg clusters on rubble and restored sand (simulated table)",
+  "task": "Clusters before/after: Ness 3/41; Cove 5/36; untreated Point 4/5. Weaken a rival explanation, that spawning was simply good everywhere that year, using the untreated beach.",
+  "trap": "Cites restored gains, which the rival also predicts; compares before-counts; claims Point rose too."
+ },
+ "DAY165/english-m2-11": {
+  "topic": "A classroom test of paddle number on a model waterwheel",
+  "task": "Support students' decision to stop at 12 paddles though wood remained: 12 gave 36 turns, 16 gave only 35, while earlier additions had raised speed.",
+  "trap": "Shows only the early jump from 4 to 8; claims 16 is fastest; says more paddles always slow it."
+ },
+ "DAY166/english-m1-13": {
+  "topic": "Floating time and later sprouting of four shore seeds (simulated table)",
+  "task": "Floating/sprouting: A 92/8, B 70/65, C 20/80, D 15/25. Identify the seed best suited to colonizing distant shores, requiring good results in both columns.",
+  "trap": "Picks A for floating alone; C for sprouting alone; says floating longer improves sprouting."
+ },
+ "DAY166/english-m1-14": {
+  "topic": "A simulated class test of old-style gelatin sequins and modern plastic ones in warm water",
+  "task": "Percent intact at 20, 40, 60 C: gelatin 96, 40, 0; metal 100, 100, 100; polyester 100, 100, 98. Support a conservator's warning that heat endangers specifically gelatin.",
+  "trap": "Compares materials only at 20 C, nearly alike; gives gelatin at one temperature; says polyester dissolved."
+ },
+ "DAY166/english-m2-12": {
+  "topic": "Stirring speed and flashes in a dinoflagellate culture (simulated table)",
+  "task": "Flashes, first/fifth minute: slow 20/16, moderate 55/38, fast 120/22. Support \"the brightest start spends light soonest\": fast leads first but trails moderate by minute five.",
+  "trap": "Cites only fast's first-minute lead; compares slow and moderate; says fast stayed brightest."
+ },
+ "DAY167/english-m1-10": {
+  "topic": "A simulated town record of tram stop times before and after low-floor cars",
+  "task": "Support the claim that level boarding saves most time where many riders use wheels: compare Hospital's 23-second saving with School's 4.",
+  "trap": "Compares only low-floor times, nearly equal; cites Market's saving as largest; says School takes longest."
+ },
+ "DAY167/english-m1-11": {
+  "topic": "Depth lost to silt in three harbor basins (simulated town table)",
+  "task": "Silt cm, dry/flood: open 12/60, half-gated 9/38, fully gated 7/15. Support closing gates only when floods are forecast: gating saves 5 in dry years, 45 in flood years.",
+  "trap": "Shows full gating best in floods only; says floods bring more silt; mistakes low dry-year totals for gate effects."
+ },
+ "DAY167/english-m1-12": {
+  "topic": "Mapping a hidden landscape with skewers (simulated class table)",
+  "task": "Holes, hills located: 20, 35%; 40, 65%; 60, 78%; 80, 84%. A class wants at least three quarters found: complete with the fewest holes that meets the goal.",
+  "trap": "Chooses 80, best but not fewest; chooses 40, falling short; treats hole numbers as percentages."
+ },
+ "DAY167/english-m2-11": {
+  "topic": "Simulated pitch of one organ pipe at four room temperatures",
+  "task": "Support a tuner's statement that pitch shifts by the same amount for each equal warming: successive bars rise 4 hertz per 5 degrees, not merely upward.",
+  "trap": "Shows overall rise without equal steps; says pitch falls as air warms; treats 440 as peak."
+ },
+ "DAY167/english-m2-12": {
+  "topic": "Fictional island ferry log of passengers and their cargo",
+  "task": "Passengers, bicycles, crates: morning 14, 3, 40; noon 22, 6, 12; evening 57, 19, 2. Support both halves of Hedda's belief: goods leave early, people travel late.",
+  "trap": "Covers only passengers; uses noon's middle values; attributes crates to evening."
+ },
+ "DAY168/english-m1-13": {
+  "topic": "A town survey of local names for the woodlouse by age group",
+  "task": "Support replacement, not mere popularity: from over-60s to under-20s, \"woodlouse\" rises 22 to 81 while \"cheeselog\" falls 49 to 6.",
+  "trap": "Says woodlouse leads among the young, no age contrast; reverses age groups; uses the middle group only."
+ },
+ "DAY168/english-m1-14": {
+  "topic": "Simulated data from a weather club's foam hail pads",
+  "task": "Small/large dents: North 60/6, Mill 25/18, School 40/10, Harbor 30/4. Weaken \"the pad with most dents met the biggest hail\": Mill has fewer dents but most large.",
+  "trap": "Uses North's total, which restates the assumption; compares School with Harbor; reads small bars as large."
+ },
+ "DAY168/english-m2-11": {
+  "topic": "A simulated club test of whitewashing rails against summer heat",
+  "task": "Support \"whitewash works mainly by turning away sunlight\": its cooling effect tracks sun strength, 2 degrees at 9, 7 at 1, 4 at 5.",
+  "trap": "Says painted rail also warmed; notes plain rail hottest at 1 without comparison; places greatest gap at morning."
+ },
+ "DAY169/english-m1-12": {
+  "topic": "A simulated station test of what passersby recall from travel posters",
+  "task": "Show brevity helped whatever the picture's size: compare 62 with 44 for large pictures and 39 with 21 for small, holding size constant each time.",
+  "trap": "Compares 62 with 21, changing both features; shows picture size's effect; tests one size only."
+ },
+ "DAY169/english-m1-13": {
+  "topic": "A hypothetical junction's missed connections as scheduled changing time increases",
+  "task": "Percent missed at 4, 6, 8, 10, 12 minutes: same-platform 30, 12, 4, 2, 1; footbridge 70, 46, 22, 9, 8. Show footbridge transfers need longer to drop under 10%.",
+  "trap": "Says both lines fall; compares only four minutes; treats 12 as the first footbridge value under 10%."
+ },
+ "DAY169/english-m2-11": {
+  "topic": "A simulated town count of drinking-fountain use after bottle spouts were added",
+  "task": "Complete a claim that the new spout changed which fountain was busiest: Riverside was least used beforehand (60) yet most used afterward (142).",
+  "trap": "Cites Library, busiest before; compares Riverside with Old Square after only; says Old Square lost users."
+ },
+ "DAY169/english-m2-12": {
+  "topic": "A hypothetical children's museum's record of minutes spent at four exhibits by age",
+  "task": "Minutes by ages 3-5, 6-8, 9-11: pulleys 3, 6, 11; market 12, 8, 4; shadow 7, 7, 6; gears 4, 7, 9. Name the exhibit appealing about equally to every age.",
+  "trap": "Picks market for the single highest number; pulleys, which vary most; matches gears only on ages 6-8."
+ },
+ "DAY170/english-m1-12": {
+  "topic": "Simulated counts of evening walkers after a town lights its footbridge",
+  "task": "Crossings January-August: 40, 42, 41, 44, 75, 78, 77, 79. Complete a before-and-after statement: steady near 40 through April, then about 75 or more from May.",
+  "trap": "Says crossings rose steadily all year; places the jump in February; cites August's figure alone."
+ },
+ "DAY170/english-m1-13": {
+  "topic": "A hypothetical gallery's viewing times before and after benches were added",
+  "task": "Minutes before/after: A 3/6, B 4/7 facing paintings; C 3/3.2 facing a doorway; D 4/4.1 unaltered. Support \"a seat helps only with something to look at\".",
+  "trap": "Compares A with D, ignoring C's bench; claims all benches worked; uses starting times."
+ },
+ "DAY170/english-m2-11": {
+  "topic": "Simulated pottery counts from a training dig at a model river port",
+  "task": "Bottom, middle, top: local 60, 62, 59; upriver 20, 24, 22; overseas 4, 15, 38. Complete \"distant trade grew while nearby supply held steady\" from bottom to top.",
+  "trap": "Reads layers upside down; says local remained most common, true but no growth; cites upriver alone."
+ },
+ "DAY171/english-m1-12": {
+  "topic": "A classroom test of a toy locomotive climbing sloped track with different rail coatings",
+  "task": "Complete \"sand did more than undo the effect of water\": sanded wet rails reached 11 degrees, above even dry rails at 9.",
+  "trap": "Compares sanded with wet only, proving recovery not surpassing; cites oiled rails; reverses wet and dry."
+ },
+ "DAY171/english-m1-13": {
+  "topic": "A classroom comparison of dew collected overnight on four surfaces",
+  "task": "Support the idea that open sky matters, not just material: the same plastic collected 21 grams in the open but 3 under a tree.",
+  "trap": "Compares plastic with aluminum, a material difference; compares sheltered plastic with wood, changing two things."
+ },
+ "DAY171/english-m2-12": {
+  "topic": "Classroom recall test of ballad lines with and without refrain",
+  "task": "Refrain or closing/story lines: every stanza 9.1/4.2; twice 6.5/4.0; none 3.0/4.1. Weaken \"refrains help listeners remember the plot\": story recall is nearly unchanged.",
+  "trap": "Cites refrain-line gains, which concern refrains only; reports low story recall in one group; swaps the two columns."
+ },
+ "DAY172/english-m1-12": {
+  "topic": "Simulated attic temperatures through a summer day, with and without a ridge vent",
+  "task": "Locate a benefit in time: attics start equal at 24, differ by 10 degrees at 2 p.m. (48, 38). Complete \"the vent matters most in midafternoon\".",
+  "trap": "Uses the 8 a.m. equality; says the vent delayed the peak; swaps sealed and vented lines."
+ },
+ "DAY172/english-m1-13": {
+  "topic": "Simulated town festival: how seating type relates to visitors staying after lunch",
+  "task": "Support a two-step claim: sharing raises lingering (individual tables 34, shared benches 52), and shade raises it further (67). Both comparisons are required.",
+  "trap": "Compares counters with shaded benches, skipping both steps; covers shade only; says shade alone was tested."
+ },
+ "DAY172/english-m2-12": {
+  "topic": "Dry-ice blocks sliding down a sand slope (simulated laboratory table)",
+  "task": "Distance cm at 10/20 degrees: dry ice 210/260, wood 4/95. Support \"dry ice could travel slopes too gentle for ordinary blocks\", using the 10-degree column.",
+  "trap": "Uses 20 degrees, where both slide; says steepness helps both; claims wood outran ice."
+ },
+ "DAY173/english-m1-12": {
+  "topic": "Classroom tally of weather images in a class's original seasonal poems",
+  "task": "Of 20 poems, sound/touch/sight: spring 8/5/17; summer 7/6/16; autumn 9/6/15; winter 6/14/16. Support \"winter is felt almost as much as seen\": touch trails sight by two.",
+  "trap": "Says sight leads in winter, true everywhere; compares winter sound and touch; picks autumn's sound."
+ },
+ "DAY173/english-m1-13": {
+  "topic": "Simulated frog counts in stream sections with and without beaver ponds",
+  "task": "Group four bars into still and flowing water: both pond sections (46, 29) exceed both flowing sections (14, 8). Complete the statement covering all four.",
+  "trap": "Compares the two ponds only; ranks below-dam section above old pond; mentions the highest bar alone."
+ },
+ "DAY173/english-m1-14": {
+  "topic": "A classroom test of how dish shape affects drying salt water",
+  "task": "Support salt makers' preference for broad pans: equal water dried in 3 days in a wide tray but 41 in a narrow bottle.",
+  "trap": "Reads longer bars as faster drying; compares soup bowl with mug, weaker middle cases; assumes unequal water."
+ },
+ "DAY173/english-m2-12": {
+  "topic": "Classroom recall of an original poem about a lamp, by days since learning",
+  "task": "Lines on days 1, 3, 5, 7: silent 14, 9, 6, 4; aloud 15, 13, 11, 10. Complete \"after a week, reciters outperformed what silent readers managed on day three.\"",
+  "trap": "Compares both groups on day one; says reciters forgot nothing; misreads silent day three as day five."
+ },
+ "DAY174/english-m1-12": {
+  "topic": "Simulated counts of animal species in three zones of one cave",
+  "task": "Visitors/residents: entrance 22/1, dim 11/4, dark 2/7. Complete a contrast: fewer species overall deeper in, yet more that live there permanently.",
+  "trap": "States only falling totals; says visitors increase inward; assigns entrance's bar to residents."
+ },
+ "DAY174/english-m1-13": {
+  "topic": "A simulated school test of green, brown and striped clay caterpillars",
+  "task": "Of 60 each, beak marks/missing: green 9/4, striped 18/3, brown 31/5. Support \"blending with leaves protected models best\" from beak marks, since missing ones may simply have fallen.",
+  "trap": "Uses fewest missing, striped; treats most marks as best protected; compares brown and striped only."
+ },
+ "DAY174/english-m2-11": {
+  "topic": "Simulated times for putting up round tents of three sizes",
+  "task": "Minutes with three/six workers: four walls 40/26; five 60/38; six 90/52. Complete \"extra workers saved the most time on the largest tent\": 38 minutes against 14.",
+  "trap": "Picks four walls for shortest time; claims doubling workers halved time; subtracts across tent sizes."
+ },
+ "DAY175/english-m1-12": {
+  "topic": "Changing trades in one town's directories",
+  "task": "Complete a sentence naming the first directory in which garages outnumber blacksmiths: 1925, 9 against 5, after trailing in 1915.",
+  "trap": "Picks 1915, when garages first appear; picks 1935's widest gap; compares garages with bakeries."
+ },
+ "DAY175/english-m1-13": {
+  "topic": "A simulated classroom test of mussels clearing cloudy water",
+  "task": "Cloudiness at 0, 2, 4 hours: no mussels 80, 79, 78; three 80, 58, 40; six 80, 44, 24. Show doubling mussels did not double the clearing: 40 versus 56.",
+  "trap": "Shows only that six cleared more; reads remaining cloudiness as amount cleared; cites the empty tank."
+ },
+ "DAY175/english-m2-11": {
+  "topic": "A hypothetical class experiment on drawing invented flags from memory",
+  "task": "Percent correct: two colors, one shape 88; three colors, one shape 71; three colors, two shapes 52; four colors with seal or lettering 23. Support advising a town to drop its seal.",
+  "trap": "Compares two seal-free designs; says color alone explains everything; reads 23 as percent forgotten."
+ },
+ "DAY175/english-m2-12": {
+  "topic": "Simulated temperatures beneath snow of different depths",
+  "task": "Ground C, mild/very cold: 0 cm -1/-21; 10 cm -1/-9; 30 cm 0/-2; 60 cm 0/-1. Support \"deep snow disconnects ground from weather\" by comparing swings: 20 degrees versus 1 or 2.",
+  "trap": "Compares depths on the mild day only; cites bare ground's low alone; mistakes warmer readings for larger swings."
+ }
+}

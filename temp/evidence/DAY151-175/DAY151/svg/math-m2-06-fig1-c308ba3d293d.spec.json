@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  14,
+  1
+ ],
+ "y": [
+  0,
+  180,
+  20
+ ],
+ "xnum": 2,
+ "ynum": 40,
+ "curves": [
+  {
+   "expr": "10*x+40",
+   "domain": [
+    0,
+    14
+   ]
+  }
+ ],
+ "xlabel": "Number of campers",
+ "ylabel": "Total cost (dollars)"
+}

@@ -1,0 +1,31 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  100,
+  10
+ ],
+ "y": [
+  0,
+  350,
+  50
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     50
+    ],
+    [
+     100,
+     300
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Time since fire was lit (minutes)",
+ "ylabel": "Temperature (degrees Celsius)"
+}

@@ -1,0 +1,51 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  70,
+  10
+ ],
+ "y": [
+  0,
+  2000,
+  200
+ ],
+ "xnum": 10,
+ "ynum": 400,
+ "curves": [
+  {
+   "expr": "2*x*(60-x)",
+   "domain": [
+    0,
+    60
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    0
+   ]
+  },
+  {
+   "at": [
+    30,
+    1800
+   ],
+   "label": "(30, 1800)",
+   "offset": [
+    10,
+    -10
+   ]
+  },
+  {
+   "at": [
+    60,
+    0
+   ]
+  }
+ ],
+ "xlabel": "Fare (dollars)",
+ "ylabel": "Daily revenue (dollars)"
+}
