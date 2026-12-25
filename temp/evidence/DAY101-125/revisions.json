@@ -154,5 +154,402 @@
    "domain": "Algebra",
    "difficulty": "medium"
   }
+ },
+ {
+  "day": "DAY103",
+  "qid": "english-m1-06",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The Miura fold passage repeated an older question, so a new passage on crease patterns with a sentence-function question replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY67/english-m2-27",
+    "reason": "Same Miura fold facts: named for Koryo Miura, parallelograms, opens in one motion from opposite corners, used for maps and a solar array."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-06",
+   "passage": "Large, thin sheets are awkward to carry: folded in the usual way, with creases at right angles, they are slow to open and tend to wear out where the creases cross. The Miura fold, named for the Japanese astrophysicist Koryo Miura, sets its creases at slight angles instead, dividing the sheet into a grid of parallelograms. Because all the creases are linked, pulling two opposite corners apart opens the entire sheet in a single motion, and pushing them together closes it. The pattern has been used for pocket maps and for a solar array that was launched folded and then spread out in space.",
+   "stem": "Which choice best describes the overall structure of the text?",
+   "choices": {
+    "A": "It lists several uses of a folding pattern and then explains the geometry that those uses have in common.",
+    "B": "It compares two approaches to paper folding and then considers why artists have come to prefer one of them.",
+    "C": "It introduces a folding pattern, explains how it works, and then identifies problems that limit its usefulness.",
+    "D": "It presents a practical difficulty, describes a folding pattern that addresses it, and then notes ways the pattern has been used."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text moves from the problem of folding large sheets, to the geometry and motion of the Miura fold, to its use in maps and a solar array.",
+   "distractors": {
+    "A": "Reverses the order: the uses come last, after the geometry has been explained.",
+    "B": "The usual fold is mentioned as a contrast, but artists and their preferences never appear.",
+    "C": "The problems described belong to ordinary folding and come first; the text ends with uses, not limits."
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY103",
+  "qid": "english-m1-09",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The passage on repeated dips in starlight repeated another question, so a new passage on photographing planets directly, with an application question, replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m1-23",
+    "reason": "Same passage argument: a single dip in starlight may be a star spot, so astronomers wait for several matching dips at equal intervals."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-09",
+   "passage": "When a planet crosses in front of its star as seen from Earth, it blocks a little of the starlight, and the star appears to dim slightly for a few hours. A single dip of this kind, however, tells astronomers very little. A dark spot on the star’s surface or a brief fault in an instrument can also make a star seem fainter. An orbiting planet, by contrast, returns on a schedule, producing dips of the same depth at equal intervals. For this reason, astronomers generally hold off on announcing a planet until they have seen several matching dips.",
+   "stem": "According to the text, why do astronomers generally wait until they have observed several dips in a star’s brightness?",
+   "choices": {
+    "A": "Several dips are needed before the total amount of starlight that a planet blocks becomes large enough to detect.",
+    "B": "Several dips allow astronomers to correct the faults in their instruments that make a star seem fainter.",
+    "C": "A regular series of dips helps distinguish a planet from other things that can make a star appear dimmer.",
+    "D": "A regular series of dips shows how the dark spots on a star’s surface change as a planet passes."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text says that a single dip could come from a dark spot or an instrument fault, whereas an orbiting planet produces matching dips at equal intervals.",
+   "distractors": {
+    "A": "The text says that each crossing makes the star dim slightly; it does not say that the dimming must add up before it can be detected.",
+    "B": "Instrument faults are named as another possible cause of a dip, not as something that repeated dips allow astronomers to correct.",
+    "D": "Dark spots are offered as an alternative explanation for a dip, not as a feature studied by means of the dips."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY103",
+  "qid": "english-m1-16",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The view of Andromeda as a faint smudge repeated another question, so a new text on colliding galaxies testing a possessive noun replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m1-18",
+    "reason": "Both describe an observer seeing the Andromeda Galaxy as only a faint smudge to the unaided eye, in nearly the same words."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-16",
+   "passage": "Far from city lights, a patient observer can find the Andromeda galaxy without a telescope. To the unaided eye, the galaxy is only a faint smudge, yet ______ light has crossed roughly 2.5 million light-years of space to reach Earth.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "it’s",
+    "B": "their",
+    "C": "its",
+    "D": "its’"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The singular possessive “its” agrees with “the galaxy” and shows that the light belongs to it.",
+   "distractors": {
+    "A": "Confuses the contraction of “it is” with the possessive.",
+    "B": "Uses a plural pronoun for the singular “galaxy.”",
+    "D": "Uses a form that does not exist in Standard English."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY103",
+  "qid": "english-m2-07",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The moths circling a lamp repeated an older question, so new texts on why mantises sway, with a partial-agreement relationship, replace them.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY88/english-m2-10",
+    "reason": "Same scenario and explanation: moths loop around a porch lamp because they tilt their backs toward the light, not because they seek it."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-07",
+   "passage": "**Text 1**\n\nAnyone who has left a porch light on during a summer night has watched moths wheel around it, lap after lap. The obvious reading is surely correct: the insects are drawn to the lamp and steer for it, as a traveler heads for a lit window. The only puzzle is why so many go on circling when they could simply land.\n\n**Text 2**\n\nA flying insect must keep track of which way is up. At night the sky is usually a little brighter than the ground, so many insects stay level by keeping their backs turned toward the light. Beside a lamp, this habit misleads them. A moth passing the bulb tilts its back toward it, and the tilt bends the moth’s path into a loop. The insect is not aiming for the lamp at all.",
+   "stem": "How would the author of Text 2 most likely account for the looping flight that Text 1 describes?",
+   "choices": {
+    "A": "Moths lose their sense of up only after they reach the lamp they were seeking.",
+    "B": "The lamp’s warmth draws moths closer each time they begin to fly away.",
+    "C": "Moths mistake the lamp for the night sky and try to climb toward it.",
+    "D": "Moths position their bodies in response to light, which curves their course."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Text 2 says that moths tilt their backs toward the light and that this tilt bends their flight into loops.",
+   "distractors": {
+    "A": "Keeps Text 1’s idea that moths seek the lamp, which Text 2 expressly rejects.",
+    "B": "Neither text mentions warmth.",
+    "C": "Text 2 does connect lamp and sky, but it says that moths turn their backs to the light, not that they try to reach it."
+   },
+   "skill": "Cross-Text Connections",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY104",
+  "qid": "english-m2-18",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The Giant’s Causeway columns repeated another question, so a new text on lava tubes testing modifier placement replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY101/english-m1-25",
+    "reason": "Same content: the six-sided basalt columns of the Giant's Causeway formed by cracking as lava cooled and contracted."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "At the Giant’s Causeway in Northern Ireland, thousands of basalt columns, many of them six-sided, stand packed together along the shore. Geologists explain that the cracks separating the columns, which opened as a thick body of lava cooled and contracted, ______ gradually inward from the surfaces that lost heat first, dividing the hardening rock into tall, narrow blocks.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "spreading",
+    "B": "spread",
+    "C": "to spread",
+    "D": "having spread"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The “that” clause has the subject “cracks” but no main verb, so it needs the finite past-tense verb “spread.”",
+   "distractors": {
+    "A": "A participle leaves the “that” clause without a finite verb.",
+    "C": "An infinitive leaves the “that” clause without a finite verb.",
+    "D": "A perfect participle leaves the “that” clause without a finite verb."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY104",
+  "qid": "math-m1-21",
+  "round": "v2",
+  "action": "edit",
+  "note": "The question could be solved as a plain scale problem, so the square orchard became a rectangle whose width comes from solving a quadratic equation.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Ratios, rates, proportional relationships, and units; the slot needs Nonlinear equations in one variable and systems of equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-21",
+   "passage": null,
+   "stem": "On a map, 1 centimeter represents an actual distance of 50 meters. An orchard in the shape of a square has an actual area of 40,000 square meters. What is the length, in centimeters, of one side of the orchard on the map?",
+   "choices": null,
+   "key": "4",
+   "accepted": [
+    "4"
+   ],
+   "figures": [],
+   "rationale": "If a side on the map is \\(x\\) centimeters, the actual side is \\(50x\\) meters, so \\((50x)^2 = 40{,}000\\). Then \\(50x = 200\\), since length is positive, and \\(x = 4\\).",
+   "distractors": {},
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY104",
+  "qid": "math-m2-01",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The equation gave height as a linear function of time, so it was replaced with an equation in two variables in standard form and a question about one of its terms.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear functions; the slot needs Linear equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-01",
+   "passage": null,
+   "stem": "A child on a balcony releases a toy balloon, which then rises at a steady rate. The equation \\(h = 1.4t + 6\\) gives the balloon’s height \\(h\\), in meters above the ground, \\(t\\) seconds after its release. What is the best interpretation of 1.4 in this context?",
+   "choices": {
+    "A": "The balloon is 1.4 meters above the ground when it is released.",
+    "B": "The balloon’s height increases by 1.4 meters each second.",
+    "C": "The balloon rises a total of 1.4 meters during its flight.",
+    "D": "The balloon takes 1.4 seconds to rise each meter."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "In the equation, 1.4 multiplies the time t, so each additional second adds 1.4 meters to the height.",
+   "distractors": {
+    "A": "confuses the rate with the starting height, which is 6 meters",
+    "C": "reads a rate as a total rise",
+    "D": "inverts the rate into seconds per meter"
+   },
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY105",
+  "qid": "english-m1-12",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The study of frogs beside a stream repeated an older question, so a new proposal about seal mothers recognizing pups by their calls replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY84/english-m2-13",
+    "reason": "Same study, hypothesis and ask: frogs by a noisy stream raise call pitch, supported by higher pitch when the water is loud."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-12",
+   "passage": "In a hypothetical study, a biologist records frogs that live beside a mountain stream. Their calls are higher in pitch than those of the same species at a still pond. The rushing water makes a low rumble, and the biologist proposes that the stream frogs raise the pitch of their calls so that the calls can be heard over that noise.",
+   "stem": "Which finding, if true, would most directly support the biologist’s proposal?",
+   "choices": {
+    "A": "The stream frogs call more often in weeks when the stream is loud than in weeks when it is quiet.",
+    "B": "The stream frogs call at a lower pitch in weeks when the stream is quiet than in weeks when it is loud.",
+    "C": "The stream frogs call at the same high pitch in weeks when the stream is quiet as in weeks when it is loud.",
+    "D": "The larger frogs at the stream call at a lower pitch than the smaller frogs do, however loud the stream is."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "If the frogs raise their pitch because of the noise, the pitch should fall when the noise fades, as this finding reports.",
+   "distractors": {
+    "A": "This concerns how often the frogs call, not their pitch.",
+    "C": "A pitch that does not change with the noise would count against the proposal.",
+    "D": "This links pitch to body size, not to stream noise."
+   },
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY105",
+  "qid": "english-m1-18",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The oyster reef text repeated another question, so a new text on young salmon testing the comma after an opening dependent clause replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m2-24",
+    "reason": "Same frame and facts: an oyster reef does more than one thing, filtering the water clearer and giving young fish hiding places."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-18",
+   "passage": "An oyster reef does more than shelter small fish. As they feed, oysters filter algae from the surrounding ______ allows more sunlight to reach the grasses growing on the estuary floor. Those grasses, in turn, give young crabs and fish places to hide.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "estuary, clearer water",
+    "B": "estuary clearer water",
+    "C": "estuary clearer water,",
+    "D": "estuary; clearer water"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "“Oysters filter algae from the surrounding estuary” and “clearer water allows more sunlight...” are both independent clauses, and a semicolon correctly joins them.",
+   "distractors": {
+    "A": "A comma alone cannot join two independent clauses (comma splice).",
+    "B": "With no punctuation, the two independent clauses form a run-on.",
+    "C": "Leaves the clauses unseparated and wrongly splits the subject “water” from its verb “allows.”"
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY105",
+  "qid": "english-m2-08",
+  "round": "v2",
+  "action": "rewrite",
+  "note": "The early-season burning in northern Australia repeated another question, so a new passage on burning hazel for basketry replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY103/english-m1-20",
+    "reason": "Same scenario: northern Australian fire managers burn small patches while grasses hold moisture, leaving little fuel for later wildfires."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "In parts of northern Australia, Aboriginal land managers light many small fires early in the dry season. At that time the grasses still hold some moisture and the nights are cool, so the flames stay low and often go out by themselves. What remains is a patchwork of burned and unburned ground. Months later, when the grass is parched and the winds are hot, a wildfire that reaches one of the burned patches finds little left to feed on. Such a fire is less likely to grow into a blaze that sweeps across the whole landscape.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": {
+    "A": "Fires in northern Australia tend to stay small because grasses there hold moisture and nights are cool.",
+    "B": "Land managers in northern Australia wait for hot, dry winds so that burning will clear grass completely.",
+    "C": "Small fires set deliberately early in the dry season can help keep later fires from becoming widespread.",
+    "D": "Burned patches of ground in northern Australia stop wildfires from starting late in the dry season."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text explains why early burns stay small and how the patches they leave deprive later fires of fuel, making widespread blazes less likely.",
+   "distractors": {
+    "A": "Applies conditions of the early dry season to all fires, though the text describes possible sweeping blazes later",
+    "B": "Reverses the timing: the burning is done early, when conditions are cool and moist",
+    "D": "Overstates the effect: patches make spreading less likely; they do not prevent fires from starting"
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY105",
+  "qid": "math-m2-03",
+  "round": "v2",
+  "action": "edit",
+  "note": "The stem made students set up a volume formula, so it read as Area and volume; it now gives the quadratic equation and asks for its solution that fits the context, with choices and key unchanged.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Area and volume; the slot needs Nonlinear equations in one variable and systems of equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-03",
+   "passage": null,
+   "stem": "A potter rolls clay into a slab with a uniform thickness of 3 centimeters. The top of the slab is a square with side length \\(s\\) centimeters, and the volume of the slab is 588 cubic centimeters. What is the value of \\(s\\)?",
+   "choices": {
+    "A": "14",
+    "B": "42",
+    "C": "98",
+    "D": "196"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The volume gives 3s² = 588, so s² = 196 and, since s is positive, s = 14.",
+   "distractors": {
+    "B": "multiplies 588 by the thickness instead of dividing, then takes the square root",
+    "C": "halves 196 instead of taking its square root",
+    "D": "gives s², the area of the top, instead of s"
+   },
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "easy"
+  }
  }
 ]

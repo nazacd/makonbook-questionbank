@@ -1,0 +1,73 @@
+[
+ {
+  "day": "DAY104",
+  "qid": "english-m2-18",
+  "passage": "A lava tube begins as a stream of molten rock whose surface cools and hardens into a solid roof. Insulated by this roof, ______ When the eruption ends and the stream drains away, a long, hollow tunnel may be left behind.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "little heat is lost by the lava below, which can flow for many kilometers.",
+   "B": "the lava below loses little heat and can flow for many kilometers.",
+   "C": "many kilometers can be covered by the lava below, which loses little heat.",
+   "D": "there is little heat lost by the lava below, which can flow for many kilometers."
+  },
+  "rationale": "The opening phrase “Insulated by this roof” must describe the subject that follows it, and what the roof insulates is “the lava below.”",
+  "distractors": {
+   "A": "Makes the phrase describe “little heat,” which is not what the roof insulates.",
+   "C": "Makes the phrase describe “many kilometers,” which cannot be insulated.",
+   "D": "Begins with “there is,” leaving the phrase with no noun to describe."
+  },
+  "action": "rewrite",
+  "note": "The Giant’s Causeway columns repeated another question, so a new text on lava tubes testing modifier placement replaces it.",
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY104",
+  "qid": "math-m1-21",
+  "passage": null,
+  "stem": "On a map, 1 centimeter represents an actual distance of 50 meters. A rectangular orchard is \\(w\\) centimeters wide on the map, and its length on the map is 3 centimeters greater than its width. The orchard has an actual area of 70,000 square meters, so \\((50w)(50w + 150) = 70{,}000\\). What is the width, in centimeters, of the orchard on the map?",
+  "choices": null,
+  "rationale": "Dividing both sides of the equation by 2,500 gives \\(w(w + 3) = 28\\), so \\(w^2 + 3w - 28 = 0\\), or \\((w + 7)(w - 4) = 0\\). A width must be positive, so \\(w = 4\\).",
+  "distractors": {},
+  "action": "edit",
+  "note": "The question could be solved as a plain scale problem, so the square orchard became a rectangle whose width comes from solving a quadratic equation.",
+  "key": "4",
+  "accepted": [
+   "4"
+  ],
+  "figures": [],
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY104",
+  "qid": "math-m2-01",
+  "passage": null,
+  "stem": "A hot-air balloon climbed at 40 meters per minute for \\(x\\) minutes and then at 25 meters per minute for \\(y\\) minutes, for a total climb of 600 meters. The equation \\(40x + 25y = 600\\) represents this situation. What is the best interpretation of \\(25y\\) in this context?",
+  "choices": {
+   "A": "The number of minutes the balloon climbed at 25 meters per minute",
+   "B": "The number of meters the balloon climbed at 25 meters per minute",
+   "C": "The number of meters the balloon climbed during the entire flight",
+   "D": "The number of meters the balloon climbed each minute, on average"
+  },
+  "rationale": "Multiplying the rate, 25 meters per minute, by the time, \\(y\\) minutes, gives the number of meters climbed at that rate.",
+  "distractors": {
+   "A": "interprets \\(y\\) alone rather than \\(25y\\)",
+   "C": "confuses one term with the total of 600 meters",
+   "D": "treats the product of a rate and a time as a rate"
+  },
+  "action": "rewrite",
+  "note": "The equation gave height as a linear function of time, so it was replaced with an equation in two variables in standard form and a question about one of its terms.",
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

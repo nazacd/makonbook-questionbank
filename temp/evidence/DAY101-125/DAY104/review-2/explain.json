@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "english-m2-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "1. The sentence begins with the modifying phrase *Insulated by this roof*. The noun right after the comma must be the thing that is insulated.\n\n2. The roof insulates the molten lava underneath it, so the main clause must begin with *the lava below*.\n\n3. Only choice B does this: *Insulated by this roof, the lava below loses little heat and can flow for many kilometers.*\n\n- A is wrong because it says that *little heat* is insulated by the roof.\n- C is wrong because it says that *many kilometers* are insulated by the roof.\n- D is wrong because *there* follows the phrase, leaving it with nothing to describe.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "1. Start with the given equation and multiply out the left side.\n\n\\[ (50w)(50w + 150) = 70{,}000 \\]\n\n\\[ 2{,}500w^2 + 7{,}500w = 70{,}000 \\]\n\n2. Divide every term by 2,500 and move everything to one side.\n\n\\[ w^2 + 3w - 28 = 0 \\]\n\n3. Factor.\n\n\\[ (w + 7)(w - 4) = 0 \\]\n\nSo \\(w = -7\\) or \\(w = 4\\).\n\n4. A width cannot be negative, so \\(w = 4\\). As a check, the actual sides are 200 meters and 350 meters, and \\(200 \\times 350 = 70{,}000\\).\n\n**Answer:** 4",
+  "explanation_source": "drafted",
+  "answer_stated": "4",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-01",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "1. In \\(40x + 25y = 600\\), the number 25 is a rate in meters per minute, and \\(y\\) is the number of minutes spent climbing at that rate.\n\n2. Multiplying a rate by a time gives a distance:\n\n\\[ 25 \\; \\frac{\\text{meters}}{\\text{minute}} \\times y \\; \\text{minutes} = 25y \\; \\text{meters} \\]\n\n3. So \\(25y\\) is the number of meters the balloon climbed while going 25 meters per minute. The number of minutes at that rate is just \\(y\\), and the total climb is 600 meters.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

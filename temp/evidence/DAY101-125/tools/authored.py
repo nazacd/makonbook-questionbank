@@ -174,6 +174,13 @@ def decisions():
     return D
 def record_decisions():
     D=decisions();wj(WK/'pairs'/'decided.json',{d['sig']:dict(new=d['new'],other=d['other'],repeat=d['repeat'],reason=d['reason'],why=d['why']) for d in D});print(len(D),'decided,',sum(d['repeat'] for d in D),'repeats')
+def topics_used(t,_c={}):
+    if not _c:
+        for p in (EV/'seeds').glob('*.json'):
+            if p.stem not in('wic-avoid','retopic'):
+                for k,v in rj(p).items():
+                    if 'pure math' not in v['topic'].lower(): _c.setdefault(MAN[k]['territory'],[]).append(v['topic'])
+    return _c.get(t,[])
 def problems(Ts,name):
     L=latest();out=[];cur={}
     rep=defaultdict(list)
@@ -202,7 +209,7 @@ def problems(Ts,name):
             if P:
                 r=screen.drafts().get(k) if not cur else cur.get(k)
                 if not cur: cur=screen.drafts();r=cur[k]
-                out.append(dict(day=day,qid=q,slot={**{z:MAN[k][z] for z in('module','skill','domain','difficulty','type','key_letter','visual')},'territory':MAN[k]['territory']},current=r,problems=P))
+                out.append(dict(day=day,qid=q,slot={**{z:MAN[k][z] for z in('module','skill','domain','difficulty','type','key_letter','visual')},'territory':MAN[k]['territory'],'topics_used':topics_used(MAN[k]['territory'])},current=r,problems=P))
     fs=[]
     for i in range(0,len(out),10): f=WK/'revise'/'in'/f'{name}-{i//10+1}.json';wj(f,out[i:i+10]);fs.append(f.name)
     print(len(out),'items to revise',fs,Counter(p['kind'] for o in out for p in o['problems']))
@@ -252,6 +259,13 @@ def jobs(step,a):
 from finalize import finalize
 if __name__=='__main__':
     c,*a=sys.argv[1:]
+    def ex(L):      # 101-110 -> DAY101 .. DAY110; '+' after a DAY adds its revision rounds
+        o=[]
+        for x in L:
+            m=re.fullmatch(r'(\d+)-(\d+)(\+?)',x)
+            for d in ([f'DAY{i}{m[3]}' for i in range(int(m[1]),int(m[2])+1)] if m else [x]): o+=rounds(d[:-1]) if d.endswith('+') else [d]
+        return o
+    a=ex(a)
     if c=='batches': [batches(d) for d in a]
     elif c=='prep': [prep(d) for d in a]
     elif c=='jobs': jobs(a[0],a[1:])
