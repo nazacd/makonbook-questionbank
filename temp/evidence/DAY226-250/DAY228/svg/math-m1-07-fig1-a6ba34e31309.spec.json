@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  3
+ ],
+ "xnum": 1,
+ "ynum": 9,
+ "curves": [
+  {
+   "expr": "33+3*x",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    33
+   ]
+  },
+  {
+   "at": [
+    4,
+    45
+   ]
+  },
+  {
+   "at": [
+    7,
+    54
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Netting mended (meters)"
+}

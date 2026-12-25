@@ -1,0 +1,61 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  80,
+  10
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "xnum": 20,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "0.01*(x-40)**2+23",
+   "domain": [
+    0,
+    80
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    39
+   ],
+   "label": "(0, 39)",
+   "offset": [
+    30,
+    -12
+   ]
+  },
+  {
+   "at": [
+    40,
+    23
+   ],
+   "label": "(40, 23)",
+   "offset": [
+    0,
+    18
+   ]
+  },
+  {
+   "at": [
+    80,
+    39
+   ],
+   "label": "(80, 39)",
+   "offset": [
+    -30,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Horizontal distance (feet)",
+ "ylabel": "Height (feet)"
+}

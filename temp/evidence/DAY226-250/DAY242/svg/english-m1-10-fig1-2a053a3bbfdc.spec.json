@@ -1,0 +1,30 @@
+{
+ "type": "line",
+ "title": "Snow depth on the pass",
+ "categories": [
+  "Mon",
+  "Tue",
+  "Wed",
+  "Thu",
+  "Fri"
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "ylabel": "Depth (cm)",
+ "xlabel": "Day",
+ "series": [
+  {
+   "name": "Depth",
+   "values": [
+    80,
+    60,
+    45,
+    20,
+    5
+   ]
+  }
+ ]
+}

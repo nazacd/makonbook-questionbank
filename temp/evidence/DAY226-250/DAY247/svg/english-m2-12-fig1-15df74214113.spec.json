@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Sharks Circling Before Biting",
+ "categories": [
+  "Day",
+  "Night"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Percent of visits",
+ "xlabel": "Time of day",
+ "series": [
+  {
+   "name": "Clear water",
+   "values": [
+    20,
+    45
+   ]
+  },
+  {
+   "name": "Murky water",
+   "values": [
+    55,
+    70
+   ]
+  }
+ ]
+}

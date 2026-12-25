@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Kayaks stored at a rental shop",
+ "categories": [
+  "May",
+  "June",
+  "July",
+  "Aug.",
+  "Sept."
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of kayaks",
+ "xlabel": "Month",
+ "series": [
+  {
+   "name": "Indoor rack",
+   "values": [
+    40,
+    25,
+    10,
+    15,
+    35
+   ]
+  },
+  {
+   "name": "Outdoor rack",
+   "values": [
+    5,
+    15,
+    20,
+    20,
+    10
+   ]
+  }
+ ]
+}

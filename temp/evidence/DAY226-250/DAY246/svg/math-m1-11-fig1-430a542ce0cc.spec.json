@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  30,
+  2
+ ],
+ "y": [
+  0,
+  8,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "(x-14)**2/49+2",
+   "domain": [
+    0,
+    28
+   ]
+  }
+ ],
+ "xlabel": "Horizontal distance (meters)",
+ "ylabel": "Height (meters)"
+}

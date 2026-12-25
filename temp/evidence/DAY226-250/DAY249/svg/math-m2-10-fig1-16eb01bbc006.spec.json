@@ -1,0 +1,54 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  25,
+  5
+ ],
+ "y": [
+  0,
+  150,
+  15
+ ],
+ "xnum": 5,
+ "ynum": 30,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     15
+    ],
+    [
+     25,
+     140
+    ]
+   ],
+   "dashed": true
+  }
+ ],
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     15
+    ],
+    [
+     25,
+     140
+    ],
+    [
+     25,
+     150
+    ],
+    [
+     0,
+     150
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Run x (meters)",
+ "ylabel": "Cable length y (meters)"
+}

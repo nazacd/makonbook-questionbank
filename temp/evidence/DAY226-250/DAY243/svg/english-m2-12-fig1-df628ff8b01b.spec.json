@@ -1,0 +1,42 @@
+{
+ "type": "bar",
+ "title": "Weekday ferry departures",
+ "categories": [
+  "Morning",
+  "Midday",
+  "Evening"
+ ],
+ "y": [
+  0,
+  8,
+  1
+ ],
+ "ylabel": "Departures",
+ "xlabel": "Time of day",
+ "series": [
+  {
+   "name": "1990",
+   "values": [
+    6,
+    5,
+    3
+   ]
+  },
+  {
+   "name": "2005",
+   "values": [
+    6,
+    3,
+    5
+   ]
+  },
+  {
+   "name": "2020",
+   "values": [
+    6,
+    2,
+    7
+   ]
+  }
+ ]
+}

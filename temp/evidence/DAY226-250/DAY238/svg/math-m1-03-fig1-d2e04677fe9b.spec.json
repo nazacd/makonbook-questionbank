@@ -1,0 +1,39 @@
+{
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "53*0.9**x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    53
+   ],
+   "label": "(0, 53)",
+   "offset": [
+    30,
+    -6
+   ]
+  }
+ ],
+ "xlabel": "Time (weeks)",
+ "ylabel": "Fuel (thousands of liters)",
+ "type": "graph"
+}

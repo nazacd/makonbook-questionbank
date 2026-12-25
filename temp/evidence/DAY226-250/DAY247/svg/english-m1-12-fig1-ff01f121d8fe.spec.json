@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Problems Found in a Port Audit",
+ "categories": [
+  "Wrong weight",
+  "Damaged seal",
+  "Wrong code",
+  "No label"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of containers",
+ "xlabel": "Problem",
+ "series": [
+  {
+   "name": "Containers",
+   "values": [
+    48,
+    22,
+    15,
+    9
+   ]
+  }
+ ]
+}

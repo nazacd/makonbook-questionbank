@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Lanterns sold in one week",
+ "categories": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "ylabel": "Number sold",
+ "xlabel": "Store",
+ "series": [
+  {
+   "name": "Sold",
+   "values": [
+    15,
+    20,
+    25,
+    30,
+    55
+   ]
+  }
+ ]
+}

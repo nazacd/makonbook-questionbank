@@ -1,0 +1,43 @@
+{
+ "type": "line",
+ "title": "Sand temperature",
+ "categories": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Temperature (°C)",
+ "xlabel": "Time (hours)",
+ "series": [
+  {
+   "name": "Shells",
+   "values": [
+    20,
+    21,
+    22,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "name": "Bare",
+   "values": [
+    20,
+    24,
+    27,
+    30,
+    32,
+    34
+   ]
+  }
+ ]
+}

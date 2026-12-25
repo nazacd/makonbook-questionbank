@@ -1,0 +1,544 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=Rational(36,100)*Rational(21,100)*100\ncorrect=[k for k,c in zip('ABCD',['0.0756','0.756','7.56','57']) if Rational(c)==v]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "t=symbols('t')\nE=[6*(t+7)+16,6*(t-7)+58,6*(t-7)+16,6*(t-7)+100]\ncons=[16,58,16,100]\ncorrect=[k for k,e,c in zip('ABCD',E,cons) if expand(e-(6*t+58))==0 and c==6*7+58]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "172.5",
+  "choice_results": null,
+  "all_answers": [
+   "172.5"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=Rational(46,4)*15"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "f=lambda t:t*t+15*t+48\ncorrect=[k for k,c in zip('ABCD',[264,375,498,501]) if c==f(12+3)]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=Rational(23+37,25+6+29)*60\ncorrect=[k for k,c in zip('ABCD',[60,Rational(200,3),75,600]) if c==v]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=Rational(21*4,12)\ncorrect=[k for k,c in zip('ABCD',[7,13,29,63]) if c==v]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "6",
+  "choice_results": null,
+  "all_answers": [
+   "6"
+  ],
+  "method": "writer code, run again by script",
+  "code": "b=symbols('b')\nvalue=solve(11*b+38-8*b-56,b)"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=Rational(3,5)*115*pi/180\ncorrect=[k for k,c in zip('ABCD',[23*pi/120,23*pi/90,23*pi/60,23*pi/36]) if simplify(c-v)==0]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "4",
+  "choice_results": null,
+  "all_answers": [
+   "4"
+  ],
+  "method": "writer code, run again by script",
+  "code": "D=[[1, 16.5], [2, 19.5], [3, 24.5], [4, 27.5], [5, 32], [6, 36.5], [7, 39.5], [8, 44]]\nvalue=min(range(-20,21),key=lambda k:sum((y-k*x-12)**2 for x,y in D))"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "c=lambda t:-Rational(1,4)*(t-4)*(t-19)\ncorrect=[k for k,p in zip('ABCD',[(-19,-4),(4,19),(-19,4),(0,19)]) if all(c(x)==0 and 0<=x<=24 for x in p)]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "395",
+  "choice_results": null,
+  "all_answers": [
+   "395"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=Rational(174-55,7)*Rational(1200,60)+55"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "12",
+  "choice_results": null,
+  "all_answers": [
+   "12"
+  ],
+  "method": "writer code, run again by script",
+  "code": "x,y,d=symbols('x y d')\nvalue=solve(4*(x-42)+14*(y+d)-(4*x+14*y),d)"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "a=lambda t:47*3**(Rational(t,14))\ncorrect=[k for k,c in zip('ABCD',[6,9,27,81]) if simplify(a(5+28)/a(5)-c)==0]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "t=symbols('t')\ns=solve(-t**2+16*t+71-6*t-92,t)\ncorrect=[k for k,c in zip('ABCD',[3,7,8,10]) if c==min(s)]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "w,r=symbols('w r')\ns=solve([w+r-59,w+2*r-101],[w,r])\ncorrect=[k for k,c in zip('ABCD',[17,21,34,42]) if c==s[r]]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x')\ntrue=23*x+2*5-37\nE=[23*x+5-37,5*x+46-37,23*x+10-37,23*(x+10)-37]\ncorrect=[k for k,e in zip('ABCD',E) if expand(e-true)==0]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=72*(tan(pi*41/180)-tan(pi*25/180))\nr=pi/180\nE=[72*(cos(25*r)-cos(41*r)),72*(sin(41*r)-sin(25*r)),72*tan(16*r),72*(tan(41*r)-tan(25*r))]\ncorrect=[k for k,e in zip('ABCD',E) if abs(N(e-v))<1e-9]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "V=[[15, 47, 75], [16, 48, 76], [14, 46, 74], [16, 46, 76]]\ncorrect=[k for k,v in zip('ABCD',V) if all(4*x-y<25 for x,y in zip([10,18,25],v))]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "h=symbols('h')\ns=solve(2*(68*55+68*h+55*h)-14860,h)[0]\ncorrect=[k for k,c in zip('ABCD',[30,60,90,121]) if c==s]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "n=symbols('n')\nE=[24*n-13,4*n**2+35,19*n**2+4,4*n**2+19]\ncorrect=[k for k,e in zip('ABCD',E) if e.subs(n,2)==35 and e.subs(n,4)==83 and Poly(e,n).coeff_monomial(n)==0]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "d=symbols('d')\ns=[x for x in solve(d**2+41*d+134-584,d) if x>=0]\ncorrect=[k for k,c in zip('ABCD',[9,41,50,450]) if c in s]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "T=Rational(84-25,4)\nopts=[((0,T),(25,84)),((0,T),(0,59)),((0,21),(0,84)),((0,59),(0,T))]\ncorrect=[k for k,o in zip('ABCD',opts) if o==((0,T),(0,4*T))]"
+ },
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=Rational(38*60,12)\ncorrect=[k for k,c in zip('ABCD',[Rational(19,6),Rational(38,5),Rational(190,3),190]) if c==v]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x')\ncorrect=[k for k,c in zip('ABCD',[8,Rational(17,2),9,32]) if expand(4*x*(c*x+9)+2*x**2-34*x**2-36*x)==0]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[k for k,c in zip('ABCD',[Rational(42,11),Rational(33,7),6,Rational(66,7)]) if 7*c+4*3==54]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x')\ncorrect=[k for k,c in zip('ABCD',[-275,-25,25,275]) if expand(11*(3*x-25)-33*x-c)==0]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x')\ncorrect=[k for k,e in zip('ABCD',[31-3*x,52-3*x,52+3*x,22-3*x]) if e.subs(x,7)==31 and e.subs(x,10)==22]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "-200",
+  "choice_results": null,
+  "all_answers": [
+   "-200"
+  ],
+  "method": "writer code, run again by script",
+  "code": "x,a,b,c=symbols('x a b c')\nf=a*x**2+b*x+c\ns=solve([f.subs(x,3),f.subs(x,0)-138,-b/(2*a)-13],[a,b,c],dict=True)[0]\nvalue=f.subs(s).subs(x,13)"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "P=48;Qa=180-96;R=180-P-Qa\ncorrect=[k for k,t in zip('ABCD',[R==P,R==Qa,Qa==P,R==84]) if t]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "AD=sqrt(82**2-18**2)\nv=sqrt(AD**2+60**2)\ncorrect=[k for k,c in zip('ABCD',[82,100,140,142]) if c==v]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "a,k,x=symbols('a k x')\ns=solve([a*4+k-123,a+k-129],[a,k])\nkind='max' if s[a]<0 else 'min'\nopts=[('max',129,41),('max',42,131),('max',131,42),('min',131,42)]\ncorrect=[l for l,o in zip('ABCD',opts) if o==(kind,s[k],42)]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "39",
+  "choice_results": null,
+  "all_answers": [
+   "39"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=min(n for n in range(200) if 12*n+43>510)"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "d=[51]*3+[52]*4+[53]*5+[54]*3+[57]\ne=d[:-1]\nmed=lambda s:Rational(s[(len(s)-1)//2]+s[len(s)//2],2)\nsg=lambda a,b:int(bool(b>a))-int(bool(b<a))\nr=(sg(Rational(sum(d),16),Rational(sum(e),15)),sg(med(d),med(e)))\ncorrect=[k for k,o in zip('ABCD',[(-1,0),(-1,-1),(0,-1),(0,0)]) if o==r]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "f=lambda x:9*x+55\ncorrect=[k for k,t in zip('ABCD',[f(1)-f(0)==55,f(55)==55,f(0)==55,f(1)==55]) if t]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=Rational(119*4,850)*100\ncorrect=[k for k,c in zip('ABCD',[14,56,75,86]) if c==v]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "50",
+  "choice_results": null,
+  "all_answers": [
+   "50"
+  ],
+  "method": "writer code, run again by script",
+  "code": "r,t=symbols('r t',positive=True)\ns=solve([r*t*pi/180-5*pi,t*pi*r**2/360-45*pi],[r,t],dict=True)\nvalue=s[0][t]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x')\ncorrect=[k for k,c in zip('ABCD',[324,1296,2916,11664]) if len(real_roots(Poly(9*x**2-108*x+c,x),multiple=False))==1]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "f=lambda w:w*(w+28)\ncorrect=[k for k,c in zip('ABCD',[9605,9611,10283,10829]) if c==f(85+6)]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "V,h=symbols('V h',positive=True)\nE=[sqrt(V/(pi*h)),2*sqrt(V/(pi*h)),4*V/(pi*h),2*sqrt(pi*h/V)]\ncorrect=[k for k,d in zip('ABCD',E) if simplify(pi*d**2*h/4-V)==0]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[k for k,c in zip('ABCD',[44,47,49,50]) if Rational(c-29,18)==Rational(36-29,6)]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "n,d=symbols('n d')\nE=[4*n*(3*d+4),4*n*(12*d+16+n),4*n*(3*d+4+n),4*n*(3*d+4+4*n)]\ncorrect=[k for k,e in zip('ABCD',E) if expand(e-12*n*d-16*n-4*n**2)==0]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=54*sqrt(9)**3\ncorrect=[k for k,c in zip('ABCD',[162,486,972,1458]) if c==v]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "60",
+  "choice_results": null,
+  "all_answers": [
+   "60"
+  ],
+  "method": "writer code, run again by script",
+  "code": "a,b=symbols('a b')\ns=solve([3*a+5*b-61,5*a+3*b-59],[a,b])\nvalue=4*s[a]+4*s[b]"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "35",
+  "choice_results": null,
+  "all_answers": [
+   "35"
+  ],
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x')\nvalue=[r for r in solve(x**2-46*x+385,x) if sqrt(2*r+99)==r-22]"
+ }
+]

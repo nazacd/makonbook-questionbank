@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Average snow density after falling",
+ "categories": [
+  "0",
+  "2",
+  "4",
+  "6"
+ ],
+ "y": [
+  0,
+  400,
+  50
+ ],
+ "ylabel": "Density (kg per cubic meter)",
+ "xlabel": "Days after snowfall",
+ "series": [
+  {
+   "name": "Fluffy snow",
+   "values": [
+    100,
+    150,
+    200,
+    250
+   ]
+  },
+  {
+   "name": "Wet snow",
+   "values": [
+    200,
+    250,
+    300,
+    350
+   ]
+  }
+ ]
+}

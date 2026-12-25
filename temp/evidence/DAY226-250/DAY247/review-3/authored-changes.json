@@ -1,0 +1,64 @@
+[
+ {
+  "day": "DAY247",
+  "qid": "english-m2-11",
+  "passage": "![Bar chart of clay jar fragments at a hypothetical wreck site by later use and area. Reused as net weights: stern 6, midship 10. Reused as drain pipes: stern 4, midship 3. No sign of reuse: stern 30, midship 12.](new:fig1)\n\nDivers at a hypothetical wreck site sorted broken jar pieces by whether they showed signs of a second use. Comparing two areas of the wreck, a student concludes that although the stern held more pieces with no sign of reuse, reuse as net weights was more common amidships: ______",
+  "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+  "choices": {
+   "A": "the stern had 30 pieces with no sign of reuse, and the midship area had 10 net weights.",
+   "B": "the midship area had 10 net weights but only 3 drain pipes.",
+   "C": "the stern had 6 net weights and 4 drain pipes, for 10 reused pieces.",
+   "D": "the stern led 30 to 12 in pieces with no sign of reuse but trailed 6 to 10 in net weights."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar chart of clay jar fragments at a hypothetical wreck site by later use and area. Reused as net weights: stern 6, midship 10. Reused as drain pipes: stern 4, midship 3. No sign of reuse: stern 30, midship 12.",
+    "spec": {
+     "type": "bar",
+     "title": "Jar Fragments by Later Use",
+     "categories": [
+      "Net weights",
+      "Drain pipes",
+      "No reuse"
+     ],
+     "y": [
+      0,
+      35,
+      5
+     ],
+     "ylabel": "Number of fragments",
+     "xlabel": "Later use",
+     "series": [
+      {
+       "name": "Stern",
+       "values": [
+        6,
+        4,
+        30
+       ]
+      },
+      {
+       "name": "Midship",
+       "values": [
+        10,
+        3,
+        12
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "explanation": "Both halves of the claim need a stern-to-midship comparison: 30 to 12 and 6 to 10.\n\nA fails: it gives no comparison between areas for either half.\nB fails: it compares two uses in one area, not two areas.\nC fails: it reports only the stern.\n\n**Answer:** D",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "check": "",
+  "action": "edit",
+  "note": "Reworded a wrong choice after the editor’s check of the repair."
+ }
+]

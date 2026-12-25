@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  30,
+  5
+ ],
+ "y": [
+  0,
+  450,
+  50
+ ],
+ "xnum": 5,
+ "ynum": 100,
+ "curves": [
+  {
+   "expr": "10*x+100",
+   "domain": [
+    0,
+    30
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    100
+   ],
+   "label": "(0, 100)",
+   "offset": [
+    34,
+    10
+   ]
+  },
+  {
+   "at": [
+    30,
+    400
+   ],
+   "label": "(30, 400)",
+   "offset": [
+    -38,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Depth (meters)",
+ "ylabel": "Pressure (kilopascals)"
+}

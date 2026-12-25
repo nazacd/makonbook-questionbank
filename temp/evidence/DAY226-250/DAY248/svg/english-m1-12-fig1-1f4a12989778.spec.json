@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Buyers who mailed the card the same day",
+ "categories": [
+  "June",
+  "July",
+  "August"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Percent of buyers",
+ "xlabel": "Month",
+ "series": [
+  {
+   "name": "Card alone",
+   "values": [
+    30,
+    35,
+    40
+   ]
+  },
+  {
+   "name": "Card with stamp",
+   "values": [
+    55,
+    65,
+    70
+   ]
+  }
+ ]
+}

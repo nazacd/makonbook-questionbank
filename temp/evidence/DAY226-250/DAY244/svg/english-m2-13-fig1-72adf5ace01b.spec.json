@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Minor mishaps by cause",
+ "categories": [
+  "Tripping",
+  "Rope burns",
+  "Bumps"
+ ],
+ "y": [
+  0,
+  26,
+  2
+ ],
+ "ylabel": "Number of mishaps",
+ "xlabel": "Cause",
+ "series": [
+  {
+   "name": "First season",
+   "values": [
+    24,
+    12,
+    10
+   ]
+  },
+  {
+   "name": "Second season",
+   "values": [
+    8,
+    18,
+    6
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Panel votes on the summit trail",
+ "categories": [
+  "Monday",
+  "Tuesday",
+  "Wednesday"
+ ],
+ "y": [
+  0,
+  5,
+  1
+ ],
+ "ylabel": "Number of guides",
+ "xlabel": "Day",
+ "series": [
+  {
+   "name": "Close",
+   "values": [
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Keep open",
+   "values": [
+    1,
+    3,
+    2
+   ]
+  }
+ ]
+}

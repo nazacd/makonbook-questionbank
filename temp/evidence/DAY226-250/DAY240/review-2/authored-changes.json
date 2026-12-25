@@ -1,0 +1,86 @@
+[
+ {
+  "day": "DAY240",
+  "qid": "english-m2-12",
+  "passage": "![Bar chart of votes cast by the five members of a fictional guides’ panel on whether to close a summit trail on three days. Monday: close 4, keep open 1. Tuesday: close 2, keep open 3. Wednesday: close 3, keep open 2.](new:fig1)\n\nIn a fictional mountain park, a panel of five guides decides whether weather makes the summit trail unsafe, and the trail closes only when a majority of the five vote to close it. The data show that ______",
+  "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+  "choices": {
+   "A": "the trail closed on Monday and Wednesday but not on Tuesday.",
+   "B": "the trail closed on all three days, since some guides voted to close it each time.",
+   "C": "the trail closed on Tuesday, when the most guides voted to keep it open.",
+   "D": "the trail closed on Wednesday only, when all five guides voted to close it."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar chart of votes cast by the five members of a fictional guides’ panel on whether to close a summit trail on three days. Monday: close 4, keep open 1. Tuesday: close 2, keep open 3. Wednesday: close 3, keep open 2.",
+    "spec": {
+     "type": "bar",
+     "title": "Panel votes on the summit trail",
+     "categories": [
+      "Monday",
+      "Tuesday",
+      "Wednesday"
+     ],
+     "y": [
+      0,
+      5,
+      1
+     ],
+     "ylabel": "Number of guides",
+     "xlabel": "Day",
+     "series": [
+      {
+       "name": "Close",
+       "values": [
+        4,
+        2,
+        3
+       ]
+      },
+      {
+       "name": "Keep open",
+       "values": [
+        1,
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "explanation": "A majority of five is at least three. Votes to close were 4 on Monday, 2 on Tuesday and 3 on Wednesday.\n\nB fails: some votes are not enough; Tuesday had only 2 votes to close.\nC fails: Tuesday’s 3 votes to keep it open mean it stayed open.\nD fails: Wednesday had 3 votes to close, not 5, and Monday also had a majority.\n\n**Answer:** A",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "easy",
+  "check": "",
+  "action": "edit",
+  "note": "Added the chart values to the alt text."
+ },
+ {
+  "day": "DAY240",
+  "qid": "english-m2-18",
+  "passage": "People learning to identify snow are often told to start with a dark card and a small magnifying ______ these two tools, a beginner can tell branched new flakes from the rounded grains of older snow.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "lens, with",
+   "B": "lens with",
+   "C": "lens. With",
+   "D": "lens and, with"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "“With these two tools” opens a new independent clause, so a period and a capital letter are needed.\n\nA fails: a comma alone creates a comma splice.\nB fails: no punctuation produces a run-on sentence.\nD fails: “and,” misplaces the comma and leaves the clauses wrongly joined.\n\n**Answer:** C",
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "check": "",
+  "action": "edit",
+  "note": "Moved “with” into the choices so that the key capitalizes the new sentence."
+ }
+]

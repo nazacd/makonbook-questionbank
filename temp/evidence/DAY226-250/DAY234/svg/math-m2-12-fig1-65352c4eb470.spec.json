@@ -1,0 +1,58 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  -6,
+  14,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "(x-2)*(x-6)",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    12
+   ],
+   "label": "",
+   "open": false
+  },
+  {
+   "at": [
+    2,
+    0
+   ],
+   "label": "",
+   "open": false
+  },
+  {
+   "at": [
+    6,
+    0
+   ],
+   "label": "",
+   "open": false
+  },
+  {
+   "at": [
+    4,
+    -4
+   ],
+   "label": "",
+   "open": false
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Students choosing each explanation of two daily high tides",
+ "categories": [
+  "Before lesson",
+  "After lesson"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Number of students",
+ "xlabel": "Time of survey",
+ "series": [
+  {
+   "name": "Moon pulls only near side",
+   "values": [
+    30,
+    10
+   ]
+  },
+  {
+   "name": "Differences in pull",
+   "values": [
+    15,
+    35
+   ]
+  }
+ ]
+}

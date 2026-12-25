@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  30,
+  3
+ ],
+ "y": [
+  0,
+  180,
+  30
+ ],
+ "xnum": 6,
+ "ynum": 30,
+ "curves": [
+  {
+   "expr": "30+5*x",
+   "domain": [
+    0,
+    30
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Bearing (degrees)"
+}

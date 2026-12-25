@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  16,
+  1
+ ],
+ "y": [
+  0,
+  72,
+  8
+ ],
+ "xnum": 2,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "64-4*x",
+   "domain": [
+    0,
+    16
+   ]
+  },
+  {
+   "expr": "8+3*x",
+   "domain": [
+    0,
+    16
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    2,
+    62
+   ],
+   "text": "R"
+  },
+  {
+   "at": [
+    14,
+    56
+   ],
+   "text": "S"
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Volume (liters)"
+}

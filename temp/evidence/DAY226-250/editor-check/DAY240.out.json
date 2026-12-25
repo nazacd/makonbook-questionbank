@@ -1,0 +1,14 @@
+[
+ {
+  "qid": "english-m2-18",
+  "kind": "finish",
+  "detail": "The key \"lens.\" ends the sentence, but the word after the blank is lowercase (\"with these two tools\"), so the completed text has an uncapitalized sentence and no choice is fully correct.",
+  "fix": "Move \"with\" into the choices: passage \"a small magnifying ______ these two tools, a beginner can tell\"; choices A \"lens, with\", B \"lens with\", C \"lens. With\", D \"lens and, with\"."
+ },
+ {
+  "qid": "english-m2-12",
+  "kind": "finish",
+  "detail": "The figure image is correct, but its alt text gives no values, unlike every other figure in the set, so a student relying on the text description cannot answer.",
+  "fix": "Add to the alt text: \"Monday: close 4, keep open 1. Tuesday: close 2, keep open 3. Wednesday: close 3, keep open 2.\""
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  180,
+  15
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "xnum": 30,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "80-(x-90)**2/90",
+   "domain": [
+    10,
+    170
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    90,
+    80
+   ],
+   "label": "(90, 80)",
+   "offset": [
+    0,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Bearing (degrees)",
+ "ylabel": "Signal strength (units)"
+}

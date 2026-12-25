@@ -1,0 +1,101 @@
+[
+ {
+  "day": "DAY248",
+  "qid": "english-m1-07",
+  "accepted": [],
+  "passage": "Local stories say that the line of stones off a certain fishing village was once the breakwater of an ancient harbor. Others call it a natural reef. The question need not rest on opinion. A diver could examine the faces where neighboring stones meet: tool marks or traces of mortar would point to human builders, while unbroken rock running through the whole line, with no true joints, would suggest that nature formed it.",
+  "stem": "Which choice best states the main purpose of the text?",
+  "choices": {
+   "A": "To propose a way of checking which of two accounts of some stones is correct",
+   "B": "To report the results of a dive that settled a dispute in a fishing village",
+   "C": "To defend the local belief that the stones were once part of an ancient harbor",
+   "D": "To describe the methods that ancient builders used to construct breakwaters"
+  },
+  "key": "A",
+  "figures": [],
+  "explanation": "The text gives two accounts and then describes what a diver could look for to decide between them.\n\nB fails: the dive is only proposed (\"could examine\"), and no results are reported.\nC fails: the text does not favor either account.\nD fails: tool marks and mortar are mentioned as evidence to seek, not as an account of building methods.\n\n**Answer:** A",
+  "skill": "Text Structure and Purpose",
+  "domain": "Craft and Structure",
+  "difficulty": "medium",
+  "check": "",
+  "action": "edit",
+  "note": "Corrected the evidence that would point to a natural reef."
+ },
+ {
+  "day": "DAY248",
+  "qid": "english-m1-13",
+  "accepted": [],
+  "passage": "Cuttlefish can change both the color and the texture of their skin, raising small bumps that make it feel and look rough. In a hypothetical experiment, a student recorded how often cuttlefish raised these bumps when placed over different floors. The student concluded that the animals respond to how a floor looks rather than how it feels, since ______\n\n![Bar chart of percent of trials with raised bumps for four floors: smooth sand 10, real gravel 72, photo of gravel under clear glass 69, gray glass 12](new:fig1)",
+  "stem": "Which choice most effectively uses data from the graph to complete the text?",
+  "choices": {
+   "A": "the photo of gravel under glass, smooth to the touch, produced bumps nearly as often as real gravel did.",
+   "B": "real gravel produced bumps far more often than smooth sand did in the recorded trials.",
+   "C": "gray glass led the animals to raise bumps in a slightly higher percent of trials than smooth sand did.",
+   "D": "real gravel produced bumps in a higher percent of trials than any other floor that was tested."
+  },
+  "key": "A",
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar chart of percent of trials with raised bumps for four floors: smooth sand 10, real gravel 72, photo of gravel under clear glass 69, gray glass 12",
+    "spec": {
+     "type": "bar",
+     "title": "Trials with raised skin bumps",
+     "categories": [
+      "Sand",
+      "Gravel",
+      "Photo+glass",
+      "Gray glass"
+     ],
+     "y": [
+      0,
+      80,
+      10
+     ],
+     "ylabel": "Percent of trials",
+     "xlabel": "Floor",
+     "series": [
+      {
+       "name": "Cuttlefish",
+       "values": [
+        10,
+        72,
+        69,
+        12
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "explanation": "The photo under glass looks like gravel but feels like glass. It gave 69 percent, close to 72 percent for real gravel, so appearance drives the response.\n\nB fails: gravel and sand differ in both look and feel, so this cannot separate the two.\nC fails: a small gap between two floors that both look plain does not show whether look or feel matters.\nD fails: the highest value for real gravel is consistent with a response to touch as well.\n\n**Answer:** A",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "check": "",
+  "action": "edit",
+  "note": "Replaced choice C, which gave partial support to the conclusion, with a true but irrelevant comparison."
+ },
+ {
+  "qid": "english-m2-20",
+  "accepted": [],
+  "passage": "A brown pelican dives for fish and surfaces with a pouch full of water. Before swallowing, it performs a routine that observers come to ______ its bill downward to let the water drain, it then tosses its head back to swallow the catch.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "expect, tipping",
+   "B": "expect tipping",
+   "C": "expect. Tipping",
+   "D": "expect and, tipping"
+  },
+  "key": "C",
+  "figures": [],
+  "explanation": "The first sentence ends at “expect.” The next sentence opens with the participial phrase “Tipping its bill downward to let the water drain,” followed by its main clause.\n\nA fails: a comma leaves two independent clauses spliced.\nB fails: with no punctuation, the sentences run together.\nD fails: \"and, tipping..., it then tosses\" lacks a comma before \"and\" joining independent clauses.\n\n**Answer:** C",
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "day": "DAY248",
+  "action": "edit",
+  "note": "Moved the first word of the second sentence into the choices so that the keyed period is followed by a capital letter."
+ }
+]

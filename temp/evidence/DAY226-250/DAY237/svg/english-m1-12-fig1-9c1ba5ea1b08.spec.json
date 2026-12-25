@@ -1,0 +1,42 @@
+{
+ "type": "bar",
+ "title": "Den choices by body size",
+ "categories": [
+  "Small",
+  "Medium",
+  "Large"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Percentage of trials",
+ "xlabel": "Octopus size",
+ "series": [
+  {
+   "name": "Narrow",
+   "values": [
+    70,
+    15,
+    5
+   ]
+  },
+  {
+   "name": "Medium",
+   "values": [
+    20,
+    65,
+    25
+   ]
+  },
+  {
+   "name": "Wide",
+   "values": [
+    10,
+    20,
+    70
+   ]
+  }
+ ]
+}

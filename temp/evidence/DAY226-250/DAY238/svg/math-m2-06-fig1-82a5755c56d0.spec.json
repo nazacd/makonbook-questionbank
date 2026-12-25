@@ -1,0 +1,49 @@
+{
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  90,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 15,
+ "curves": [
+  {
+   "expr": "15*x",
+   "domain": [
+    0,
+    6
+   ]
+  },
+  {
+   "expr": "9*x+18",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    5.5,
+    89
+   ],
+   "text": "Shop A"
+  },
+  {
+   "at": [
+    5.6,
+    62
+   ],
+   "text": "Shop B"
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Cost (dollars)",
+ "type": "graph"
+}

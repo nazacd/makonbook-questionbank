@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  -6,
+  16,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "-0.5*(x-6)**2+14",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    6,
+    14
+   ],
+   "label": "(6, 14)",
+   "offset": [
+    0,
+    -12
+   ]
+  },
+  {
+   "at": [
+    0,
+    -4
+   ],
+   "label": "(0, −4)",
+   "offset": [
+    34,
+    6
+   ]
+  }
+ ],
+ "xlabel": "Hours after 8 a.m.",
+ "ylabel": "Temperature (°C)"
+}

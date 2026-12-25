@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Hikers counted at one trail sign",
+ "categories": [
+  "Saturday",
+  "Sunday",
+  "Monday"
+ ],
+ "y": [
+  0,
+  250,
+  50
+ ],
+ "ylabel": "Hikers counted",
+ "series": [
+  {
+   "name": "Volunteer",
+   "values": [
+    180,
+    150,
+    40
+   ]
+  },
+  {
+   "name": "Counter",
+   "values": [
+    230,
+    190,
+    42
+   ]
+  }
+ ]
+}

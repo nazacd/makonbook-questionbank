@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Votes for a High-Water Marker Site",
+ "categories": [
+  "Town Pier",
+  "Library Wall",
+  "School Gate",
+  "Market Square"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of votes",
+ "xlabel": "Site",
+ "series": [
+  {
+   "name": "Votes",
+   "values": [
+    42,
+    27,
+    18,
+    13
+   ]
+  }
+ ]
+}

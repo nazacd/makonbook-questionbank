@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Iceberg height above water",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  20,
+  44,
+  4
+ ],
+ "ylabel": "Height (meters)",
+ "xlabel": "Week",
+ "series": [
+  {
+   "name": "Iceberg P",
+   "values": [
+    40,
+    36,
+    33,
+    29,
+    26
+   ]
+  },
+  {
+   "name": "Iceberg Q",
+   "values": [
+    30,
+    27,
+    24,
+    31,
+    28
+   ]
+  }
+ ]
+}

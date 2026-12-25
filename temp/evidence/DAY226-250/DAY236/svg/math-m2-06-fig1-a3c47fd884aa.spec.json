@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  50,
+  5
+ ],
+ "y": [
+  0,
+  20,
+  5
+ ],
+ "xnum": 5,
+ "ynum": 5,
+ "curves": [
+  {
+   "expr": "15-x/3",
+   "domain": [
+    0,
+    45
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    15
+   ],
+   "label": "(0, 15)",
+   "offset": [
+    30,
+    -10
+   ]
+  },
+  {
+   "at": [
+    45,
+    0
+   ],
+   "label": "(45, 0)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Number of small boats",
+ "ylabel": "Number of large boats"
+}

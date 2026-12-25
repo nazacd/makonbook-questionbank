@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  30,
+  3
+ ],
+ "xnum": 1,
+ "ynum": 3,
+ "curves": [
+  {
+   "expr": "24-1.5*x**2",
+   "domain": [
+    0,
+    4
+   ]
+  }
+ ],
+ "xlabel": "Time (days)",
+ "ylabel": "Water (liters)"
+}

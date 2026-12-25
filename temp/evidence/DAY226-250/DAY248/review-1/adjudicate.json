@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "english-m2-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "With the key “expect.” the next sentence starts with a lowercase letter: “expect. tipping its bill downward”."
+   }
+  ],
+  "proposed_fix": {
+   "choices.C": "expect;"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "“Tipping its bill ...” modifies the following “it”, so a full break is needed after “expect” and only C gives one, but the lowercase “tipping” after the period is a capitalization error that a semicolon in C would remove."
+ }
+]

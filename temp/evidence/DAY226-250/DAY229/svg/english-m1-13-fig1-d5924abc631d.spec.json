@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Flashes per minute from glowing plankton",
+ "categories": [
+  "Still",
+  "Gently swirled",
+  "Briskly shaken"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Flashes per minute",
+ "xlabel": "Condition of jar",
+ "series": [
+  {
+   "name": "Flashes",
+   "values": [
+    5,
+    40,
+    70
+   ]
+  }
+ ]
+}

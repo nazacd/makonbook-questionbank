@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  7,
+  1
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "-5*(x-3)**2+45",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "xlabel": "Hours after opening",
+ "ylabel": "Number of kayaks"
+}

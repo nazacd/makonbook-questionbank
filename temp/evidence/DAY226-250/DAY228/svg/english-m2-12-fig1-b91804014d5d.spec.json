@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Members carrying each tool",
+ "categories": [
+  "2000",
+  "2010",
+  "2020"
+ ],
+ "y": [
+  0,
+  100,
+  20
+ ],
+ "ylabel": "Percent of members",
+ "series": [
+  {
+   "name": "Compass",
+   "values": [
+    80,
+    60,
+    45
+   ]
+  },
+  {
+   "name": "Phone app",
+   "values": [
+    0,
+    30,
+    90
+   ]
+  }
+ ]
+}

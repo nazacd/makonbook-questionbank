@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  48,
+  6
+ ],
+ "y": [
+  0,
+  60,
+  6
+ ],
+ "xnum": 12,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "54-1.5*x",
+   "domain": [
+    0,
+    36
+   ]
+  }
+ ],
+ "xlabel": "Wide beam (hours)",
+ "ylabel": "Narrow beam (hours)"
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "day": "DAY233",
+  "qid": "english-m1-22",
+  "passage": "Sandpipers feeding on a mudflat may later cough up small pellets of shell bits and other hard parts that they cannot digest. These leftovers are not useless to researchers. ______ scientists can examine the pellets to learn what the birds have been eating.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "By contrast,",
+   "B": "In fact,",
+   "C": "Nevertheless,",
+   "D": "Previously,"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The last sentence strengthens the claim that the pellets are useful, so “In fact” fits.\n\nA fails: there is no contrast between the two ideas.\nC fails: nothing is conceded that “Nevertheless” could push against.\nD fails: no earlier time is being described.\n\n**Answer:** B",
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "check": "",
+  "action": "edit",
+  "note": "Corrected the biology: the birds cough up pellets of indigestible prey parts, which show what they ate."
+ },
+ {
+  "day": "DAY233",
+  "qid": "english-m2-24",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- River barges are flat-bottomed boats built to carry heavy loads.\n- In a fictional city, an old barge is moored by a riverside park.\n- Its deck was covered with soil.\n- Residents now grow vegetables there.",
+  "stem": "The student wants to highlight a surprising use of the barge. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "An old barge moored by a city park now serves, surprisingly, as a vegetable garden.",
+   "B": "River barges are flat-bottomed boats that are built to carry heavy loads.",
+   "C": "In a fictional city, an old barge is moored beside a park along the river.",
+   "D": "The deck of an old barge in a fictional city has been covered with a layer of soil."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Only A states the unexpected use.\n\nB fails: it describes barges’ ordinary purpose.\nC fails: it gives location only.\nD fails: it mentions the soil but not the gardening, so no use is stated.\n\n**Answer:** A",
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "check": "",
+  "action": "edit",
+  "note": "Completed the truncated sentence in choice D."
+ },
+ {
+  "day": "DAY233",
+  "qid": "math-m2-19",
+  "passage": null,
+  "stem": "A fishing cooperative in a hypothetical village recorded whether each of its nets needed repair last season. The table gives some of the results.\n\n| Material | Repaired | Not repaired | Total |\n|---|---|---|---|\n| Nylon | 32 | 58 | 90 |\n| Cotton | | | 72 |\n| Total | 62 | | 162 |\n\nIf one of the nets that was not repaired is selected at random, what is the probability that the net is made of cotton?",
+  "choices": null,
+  "key": "0.42",
+  "accepted": [
+   "0.42",
+   ".42",
+   "21/50"
+  ],
+  "figures": [],
+  "explanation": "The number of repaired cotton nets is \\(62 - 32 = 30\\), so the number not repaired is \\(72 - 30 = 42\\).\n\nThe total not repaired is \\(162 - 62 = 100\\).\n\nThe probability is \\(\\frac{42}{100}\\), or 0.42.\n\n**Answer:** 0.42",
+  "check": "value=Fraction(72-(62-32),162-62)",
+  "skill": "Probability and conditional probability",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "hard",
+  "action": "edit",
+  "note": "The rounded answers were valid, but one total was changed so that the answer is exact and leaves no rounding doubt."
+ }
+]

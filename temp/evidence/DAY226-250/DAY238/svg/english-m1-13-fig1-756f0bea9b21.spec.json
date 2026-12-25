@@ -1,0 +1,36 @@
+{
+ "type": "bar",
+ "title": "Hours spent on submarine repairs",
+ "categories": [
+  "Hull",
+  "Pumps",
+  "Wiring",
+  "Seals"
+ ],
+ "y": [
+  0,
+  140,
+  20
+ ],
+ "ylabel": "Hours",
+ "series": [
+  {
+   "name": "2022",
+   "values": [
+    120,
+    60,
+    80,
+    40
+   ]
+  },
+  {
+   "name": "2023",
+   "values": [
+    90,
+    100,
+    80,
+    70
+   ]
+  }
+ ]
+}

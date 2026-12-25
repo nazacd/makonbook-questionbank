@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Visitors who correctly explained each item",
+ "categories": [
+  "Carabiner",
+  "Harness",
+  "Belay device",
+  "Chalk bag"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Visitors (percent)",
+ "xlabel": "Item",
+ "series": [
+  {
+   "name": "Visitors",
+   "values": [
+    70,
+    80,
+    20,
+    50
+   ]
+  }
+ ]
+}

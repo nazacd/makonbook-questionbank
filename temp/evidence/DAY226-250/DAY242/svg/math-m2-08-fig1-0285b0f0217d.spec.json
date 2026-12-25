@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  96,
+  8
+ ],
+ "xnum": 2,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "5*x+32",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    32
+   ],
+   "label": "(0, 32)",
+   "offset": [
+    30,
+    10
+   ]
+  },
+  {
+   "at": [
+    8,
+    72
+   ],
+   "label": "(8, 72)",
+   "offset": [
+    10,
+    18
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Depth (centimeters)"
+}

@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Surf clubs by county",
+ "categories": [
+  "1960",
+  "1970",
+  "1980",
+  "1990",
+  "2000"
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "ylabel": "Number of clubs",
+ "xlabel": "Year",
+ "series": [
+  {
+   "name": "North",
+   "values": [
+    2,
+    8,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "South",
+   "values": [
+    1,
+    3,
+    6,
+    12,
+    18
+   ]
+  }
+ ]
+}

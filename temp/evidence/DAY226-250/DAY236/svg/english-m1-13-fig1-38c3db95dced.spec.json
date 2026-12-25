@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Surviving Seedlings (out of 100 Planted)",
+ "categories": [
+  "Open",
+  "Stone ring",
+  "Fence",
+  "Ring + fence"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Seedlings",
+ "xlabel": "Treatment",
+ "series": [
+  {
+   "name": "Survivors",
+   "values": [
+    14,
+    41,
+    16,
+    43
+   ]
+  }
+ ]
+}

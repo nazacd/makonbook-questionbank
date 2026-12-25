@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Sand reaching a road in one month",
+ "categories": [
+  "No treatment",
+  "Gravel cover",
+  "Straw grid"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Sand (kg per meter of road)",
+ "xlabel": "Treatment of dune",
+ "series": [
+  {
+   "name": "Sand",
+   "values": [
+    90,
+    60,
+    30
+   ]
+  }
+ ]
+}

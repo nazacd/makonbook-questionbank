@@ -1,0 +1,64 @@
+{
+ "type": "geometry",
+ "points": {
+  "A": [
+   4,
+   3.01
+  ],
+  "B": [
+   0,
+   0
+  ],
+  "C": [
+   8,
+   0
+  ]
+ },
+ "segments": [
+  [
+   "A",
+   "B",
+   {
+    "label": "51",
+    "side": -1,
+    "ticks": 1
+   }
+  ],
+  [
+   "A",
+   "C",
+   {
+    "label": "51",
+    "side": 1,
+    "ticks": 1
+   }
+  ],
+  [
+   "B",
+   "C"
+  ]
+ ],
+ "angles": [
+  {
+   "at": "B",
+   "from": "C",
+   "to": "A",
+   "label": "37°",
+   "r": 30,
+   "gap": 22
+  },
+  {
+   "at": "A",
+   "from": "B",
+   "to": "C",
+   "label": "x°",
+   "r": 22,
+   "gap": 18
+  }
+ ],
+ "names": {
+  "A": true,
+  "B": true,
+  "C": true
+ }
+}

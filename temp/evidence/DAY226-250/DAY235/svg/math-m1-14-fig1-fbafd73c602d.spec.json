@@ -1,0 +1,43 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  30,
+  3
+ ],
+ "xnum": 1,
+ "ynum": 3,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     20
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     27
+    ],
+    [
+     5,
+     2
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Distance (kilometers)"
+}

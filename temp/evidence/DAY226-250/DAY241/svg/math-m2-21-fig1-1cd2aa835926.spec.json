@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  7
+ ],
+ "xnum": 2,
+ "ynum": 14,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     28
+    ],
+    [
+     8,
+     56
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    28
+   ],
+   "label": "(0, 28)",
+   "offset": [
+    32,
+    12
+   ]
+  },
+  {
+   "at": [
+    8,
+    56
+   ],
+   "label": "(8, 56)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Snow depth (centimeters)"
+}

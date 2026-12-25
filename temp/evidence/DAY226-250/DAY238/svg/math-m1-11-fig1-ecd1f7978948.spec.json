@@ -1,0 +1,49 @@
+{
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "6*x+14",
+   "domain": [
+    0,
+    8
+   ]
+  },
+  {
+   "expr": "54-4*x",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    7,
+    60
+   ],
+   "text": "P"
+  },
+  {
+   "at": [
+    7,
+    22
+   ],
+   "text": "Q"
+  }
+ ],
+ "xlabel": "Hours after noon",
+ "ylabel": "Depth (decimeters)",
+ "type": "graph"
+}

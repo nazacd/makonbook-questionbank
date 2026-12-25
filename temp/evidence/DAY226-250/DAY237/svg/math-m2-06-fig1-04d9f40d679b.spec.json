@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  336,
+  48
+ ],
+ "xnum": 1,
+ "ynum": 48,
+ "curves": [
+  {
+   "expr": "48*x+96",
+   "domain": [
+    0,
+    5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    96
+   ],
+   "label": "(0, 96)",
+   "offset": [
+    34,
+    12
+   ]
+  },
+  {
+   "at": [
+    4,
+    288
+   ],
+   "label": "(4, 288)",
+   "offset": [
+    -36,
+    -8
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Angle (degrees)"
+}

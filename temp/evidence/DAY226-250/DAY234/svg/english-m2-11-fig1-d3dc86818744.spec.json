@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Plant Matter Eaten per Hour",
+ "categories": [
+  "Enclosure 1",
+  "Enclosure 2"
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "ylabel": "Grams",
+ "series": [
+  {
+   "name": "Floating clippings",
+   "values": [
+    50,
+    30
+   ]
+  },
+  {
+   "name": "Rooted seagrass",
+   "values": [
+    20,
+    40
+   ]
+  }
+ ]
+}

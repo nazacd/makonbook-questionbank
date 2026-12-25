@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Days Hollis used each gift",
+ "categories": [
+  "Spyglass",
+  "Wool cap",
+  "Journal"
+ ],
+ "y": [
+  0,
+  16,
+  2
+ ],
+ "ylabel": "Days used (of 15)",
+ "xlabel": "Gift",
+ "series": [
+  {
+   "name": "First half",
+   "values": [
+    2,
+    14,
+    12
+   ]
+  },
+  {
+   "name": "Second half",
+   "values": [
+    13,
+    12,
+    3
+   ]
+  }
+ ]
+}

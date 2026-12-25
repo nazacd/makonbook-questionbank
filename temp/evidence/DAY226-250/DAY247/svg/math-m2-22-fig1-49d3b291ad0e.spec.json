@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  130,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "118-8*x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "16+9*x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1.6,
+    115
+   ],
+   "text": "Site P"
+  },
+  {
+   "at": [
+    1.8,
+    20
+   ],
+   "text": "Site Q"
+  }
+ ],
+ "xlabel": "Days",
+ "ylabel": "Snow depth (cm)"
+}

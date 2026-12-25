@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "-5*(x-4)**2+90",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Number of swimmers"
+}

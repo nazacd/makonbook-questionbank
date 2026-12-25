@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Boat horn use at four canal bends",
+ "categories": [
+  "Blind, sign",
+  "Blind, no sign",
+  "Open, sign",
+  "Open, no sign"
+ ],
+ "y": [
+  0,
+  100,
+  20
+ ],
+ "ylabel": "Boats sounding horn (%)",
+ "xlabel": "Type of bend",
+ "series": [
+  {
+   "name": "Boats",
+   "values": [
+    72,
+    44,
+    30,
+    8
+   ]
+  }
+ ]
+}

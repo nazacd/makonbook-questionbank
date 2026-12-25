@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Drivers who braked for the mirage",
+ "categories": [
+  "No briefing",
+  "Written warning",
+  "Video briefing"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Percent",
+ "xlabel": "Preparation",
+ "series": [
+  {
+   "name": "Drivers",
+   "values": [
+    46,
+    31,
+    12
+   ]
+  }
+ ]
+}

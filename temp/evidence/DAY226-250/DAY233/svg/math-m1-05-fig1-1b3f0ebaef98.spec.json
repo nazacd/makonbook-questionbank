@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  36,
+  66,
+  3
+ ],
+ "xnum": 1,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "3*x+42",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "xlabel": "Hours after noon",
+ "ylabel": "Depth (decimeters)"
+}
