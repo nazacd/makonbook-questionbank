@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY122",
+  "qid": "math-m1-20",
+  "passage": null,
+  "stem": "The function \\(W(n) = 5n + 15\\) gives the total weight, in grams, of a letter made up of one envelope and \\(n\\) sheets of paper. A letter with 9 sheets weighs twice as much as a letter with 3 sheets. Which equation expresses this fact?",
+  "choices": {
+   "A": "\\(W(9) = 2 \\cdot W(3)\\)",
+   "B": "\\(W(9) = W(3) + 2\\)",
+   "C": "\\(W(9) = W(2 \\cdot 3)\\)",
+   "D": "\\(W(3) = 2 \\cdot W(9)\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The weights of the two letters are \\(W(9)\\) and \\(W(3)\\), and the first is 2 times the second, so \\(W(9) = 2 \\cdot W(3)\\). The function confirms this: \\(W(9) = 60\\) and \\(W(3) = 30\\).",
+  "distractors": {
+   "B": "Reads “twice as much as” as “2 more than.”",
+   "C": "Doubles the number of sheets instead of the weight of the letter.",
+   "D": "Reverses the comparison, making the 3-sheet letter the heavier one."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The old item shared its template (output difference divided by slope) with DAY110/math-m1-12; replaced with a new letter-and-envelope situation that asks for a verbal comparison of two outputs to be written in function notation."
+ }
+]

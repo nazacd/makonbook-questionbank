@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "\\(W(n)\\) is the total weight, in grams, of a letter with \\(n\\) sheets. So a letter with 9 sheets weighs \\(W(9)\\), and a letter with 3 sheets weighs \\(W(3)\\).\n\n\"Weighs twice as much as\" means the weight of the 9-sheet letter equals 2 times the weight of the 3-sheet letter: \\(W(9) = 2 \\cdot W(3)\\).\n\nCheck: \\(W(9) = 5(9) + 15 = 60\\) and \\(W(3) = 5(3) + 15 = 30\\), and \\(60 = 2 \\cdot 30\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

@@ -11531,5 +11531,42 @@
    "action": "edit",
    "note": "The passage wrongly said that sound pushed the needle across the disc; it now says that sound made the needle vibrate as it cut the groove."
   }
+ },
+ {
+  "day": "DAY122",
+  "qid": "math-m1-20",
+  "round": "v10",
+  "action": "rewrite",
+  "note": "The old item shared its template (output difference divided by slope) with DAY110/math-m1-12; replaced with a new letter-and-envelope situation that asks for a verbal comparison of two outputs to be written in function notation.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY110/math-m1-12",
+    "reason": "Same template and ask: a given linear function in context, a known difference in output, and find the difference in input by dividing by the slope."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-20",
+   "passage": null,
+   "stem": "A courier uses the function \\(C(w) = 2.5w + 5\\) to find the charge, in dollars, for delivering a parcel that weighs \\(w\\) kilograms. The charge for one parcel is $10 more than the charge for a second parcel. How many kilograms heavier is the first parcel than the second?",
+   "choices": {
+    "A": "4",
+    "B": "6",
+    "C": "25",
+    "D": "30"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Each additional kilogram adds $2.50 to the charge, and the fixed $5 is part of both charges. The difference in weight is \\(\\frac{10}{2.5} = 4\\) kilograms.",
+   "distractors": {
+    "B": "Adds the fixed $5 to the difference before dividing by 2.5.",
+    "C": "Multiplies 10 by 2.5 instead of dividing.",
+    "D": "Evaluates \\(C(10)\\)."
+   },
+   "skill": "Linear functions",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
  }
 ]
