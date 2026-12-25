@@ -11,8 +11,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 7. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 76 of 98 and rated 15 items easier and 7 harder (see audit.csv).
+- Revised after review or similarity inspection: 10. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 77 of 98 and rated 15 items easier and 6 harder (see audit.csv).
 
 ## Unresolved
 
@@ -26,6 +26,9 @@ None.
 - english-m1-23 (similarity): The pictorialist soft-focus scenario matched DAY104/english-m1-06; replaced with a new item on choosing black-and-white film when color was available.
 - english-m1-27 (similarity): The Mercator comparison of Greenland and Africa matched DAY104/english-m2-03; replaced with new notes on the tallow-filled lead line and a how-it-worked goal.
 - english-m2-08 (similarity): The early-season burning in northern Australia repeated another question, so a new passage on burning hazel for basketry replaces it.
+- english-m2-24 (editor): “For example” could be defended; choice B is now “Similarly,” which the text rules out.
+- english-m2-25 (editor): The last note and choice D overstated the sestina’s pattern; both now refer to each later six-line stanza.
+- math-m1-16 (similarity): The item repeated another item’s factored quadratic and answer; it is replaced by a phone tree modeled by a power of 3, with the input to be found.
 - math-m2-03 (classification): The stem made students set up a volume formula, so it read as Area and volume; it now gives the quadratic equation and asks for its solution that fits the context, with choices and key unchanged.
 
 ## Blueprint
@@ -51,9 +54,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY105/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY105 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.15s)
+--- PASS: TestPartnerOffline (0.03s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.261s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.060s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

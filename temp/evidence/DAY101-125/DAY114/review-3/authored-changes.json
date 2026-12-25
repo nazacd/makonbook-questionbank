@@ -1,0 +1,229 @@
+[
+ {
+  "day": "DAY114",
+  "qid": "english-m1-19",
+  "passage": "The index of a cookbook can take longer to plan than readers might expect. The same dish may be looked up by its name, by its main ingredient, or by its place in a meal. For a recipe called “Harvest Bake,” a cheerful name that reveals none of the dish’s ______ may need to add entries under “squash,” “rice,” and “side dishes.”",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "ingredients, the indexer",
+   "B": "ingredients; the indexer",
+   "C": "ingredients. The indexer",
+   "D": "ingredients the indexer"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "“A cheerful name that reveals none of the dish’s ingredients” is a nonessential phrase describing “Harvest Bake.” It opens with a comma and must close with one before the main clause, “the indexer may need to add entries.”",
+  "distractors": {
+   "B": "A semicolon leaves an introductory phrase, with no main clause, standing before it.",
+   "C": "A period turns the introductory phrase into a sentence fragment.",
+   "D": "Omits the comma that must close the nonessential phrase, running it into the main clause."
+  },
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "Same argument and example as DAY104/english-m1-23 (vague old recipes); rewrote on indexing a cookbook, testing the comma that closes a nonessential phrase."
+ },
+ {
+  "day": "DAY114",
+  "qid": "english-m2-18",
+  "passage": "For riders who are blind or have low vision, the textured tiles on a station floor can work like signs. A shoe sole or the tip of a cane can pick up the patterns, and each pattern carries its own message. In one widely used system, the small domes along a subway platform’s edge—unlike the long raised bars that mark a safe walking ______ a rider to stop.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "route, tell",
+   "B": "route tell",
+   "C": "route—tell",
+   "D": "route; tell"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The dash after “edge” opens an interrupting phrase, so a matching dash must close it after “route,” before the main verb “tell.”",
+  "distractors": {
+   "A": "Closes with a comma an interruption that was opened with a dash.",
+   "B": "Leaves the interrupting phrase unclosed.",
+   "D": "A semicolon cannot close the interruption, and it separates the subject “domes” from its verb."
+  },
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "Restated the Beck map facts of DAY109/english-m2-25; rewrote on tactile floor tiles in stations, testing a matching pair of dashes."
+ },
+ {
+  "day": "DAY114",
+  "qid": "math-m1-02",
+  "passage": null,
+  "stem": "To make a dry concrete mix, a worker combines cement, sand, and gravel. The mass of the sand is \\(\\frac{7}{4}\\) times the mass of the cement, and the mass of the gravel is \\(\\frac{5}{2}\\) times the mass of the cement. If the worker uses \\(c\\) kilograms of cement, which expression represents the total mass, in kilograms, of the mix?",
+  "choices": {
+   "A": "\\(\\frac{21}{4}c\\)",
+   "B": "\\(\\frac{35}{8}c\\)",
+   "C": "\\(\\frac{17}{4}c\\)",
+   "D": "\\(\\frac{13}{6}c\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The total mass is \\(c + \\frac{7}{4}c + \\frac{5}{2}c = \\frac{4}{4}c + \\frac{7}{4}c + \\frac{10}{4}c = \\frac{21}{4}c\\).",
+  "distractors": {
+   "B": "Multiplies \\(\\frac{7}{4}\\) and \\(\\frac{5}{2}\\) instead of adding.",
+   "C": "Leaves out the mass of the cement.",
+   "D": "Adds the numbers across: \\(\\frac{7 + 5 + 1}{4 + 2}\\)."
+  },
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Same bare P + Q template as DAY108/math-m1-09; rewrote as a concrete mix whose total mass combines like terms with fractional coefficients."
+ },
+ {
+  "day": "DAY114",
+  "qid": "math-m1-05",
+  "passage": null,
+  "stem": "From each crate of 96 ceramic tiles, an inspector tests 6 tiles for strength. The other tiles in the crate are not tested. For each crate, what is the ratio of the number of tiles tested to the number of tiles not tested?",
+  "choices": {
+   "A": "1 to 15",
+   "B": "1 to 16",
+   "C": "1 to 90",
+   "D": "15 to 1"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "In each crate, \\(96 - 6 = 90\\) tiles are not tested, and the ratio 6 to 90 is equivalent to 1 to 15.",
+  "distractors": {
+   "B": "Compares the tested tiles with all 96 tiles.",
+   "C": "Finds the 90 untested tiles but writes 1 for the tested tiles instead of 6.",
+   "D": "Reverses the order of the ratio."
+  },
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Same scale-up-the-sample template as DAY101/math-m2-16; rewrote to ask for the part-to-part ratio of tested to untested tiles."
+ },
+ {
+  "day": "DAY114",
+  "qid": "math-m1-14",
+  "passage": null,
+  "stem": "A language school has 236 students enrolled. Each evening class has 12 students, and each weekend class has 8 students. In addition, 20 students take only private lessons. No student is enrolled in more than one class. If the school has \\(e\\) evening classes and \\(w\\) weekend classes, and no other students, which equation represents this situation?",
+  "choices": {
+   "A": "\\(12e + 8w = 256\\)",
+   "B": "\\(8e + 12w + 20 = 236\\)",
+   "C": "\\(12e + 8w + 20 = 236\\)",
+   "D": "\\(20(e + w) + 20 = 236\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The evening classes have \\(12e\\) students, the weekend classes have \\(8w\\) students, and 20 students take private lessons, so \\(12e + 8w + 20 = 236\\).",
+  "distractors": {
+   "A": "Adds the 20 private students to the total instead of subtracting them from it.",
+   "B": "Swaps the two class sizes.",
+   "D": "Adds the class sizes and multiplies by the total number of classes."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Same line-through-the-origin item as DAY113/math-m1-05; rewrote as choosing the equation that models a language school’s enrollment."
+ },
+ {
+  "day": "DAY114",
+  "qid": "math-m1-17",
+  "passage": null,
+  "stem": "A concert hall crew is setting out chairs for a lobby recital. If the crew puts 16 chairs in each row, 12 chairs will be left over. If the crew instead puts 18 chairs in each of the same number of rows, the crew will be 10 chairs short. The system of equations below represents this situation, where \\(c\\) is the number of chairs the crew has and \\(r\\) is the number of rows.\n\n\\[c = 16r + 12\\]\n\n\\[c = 18r - 10\\]\n\nWhat is the number of rows?",
+  "choices": {
+   "A": "1",
+   "B": "11",
+   "C": "22",
+   "D": "188"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Setting the expressions for \\(c\\) equal gives \\(16r + 12 = 18r - 10\\), so \\(2r = 22\\) and \\(r = 11\\).",
+  "distractors": {
+   "A": "Subtracts 10 from 12 instead of adding, giving \\(2r = 2\\).",
+   "C": "Gives \\(2r\\) instead of \\(r\\).",
+   "D": "Gives the number of chairs instead of the number of rows."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Same total-and-difference template as DAY102/math-m1-10; rewrote as a leftover-or-short chair arrangement with two equations set equal."
+ },
+ {
+  "day": "DAY114",
+  "qid": "math-m1-20",
+  "passage": null,
+  "stem": "The label on a bottle of antiseptic lists 320 milligrams of active ingredient. Because the ingredient slowly breaks down, the bottle is filled with 5% more of the ingredient than the amount on the label. After the bottle is filled, 1.5 milligrams of the ingredient break down each month. How many months after the bottle is filled will the amount of the ingredient be exactly 90% of the amount on the label?",
+  "choices": null,
+  "key": "32",
+  "accepted": [
+   "32"
+  ],
+  "figures": [],
+  "rationale": "The bottle starts with \\(1.05(320) = 336\\) milligrams, and 90% of the label amount is \\(0.90(320) = 288\\) milligrams. The loss of \\(336 - 288 = 48\\) milligrams takes \\(48 \\div 1.5 = 32\\) months.",
+  "distractors": {},
+  "skill": "Percentages",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "Same three-period percent-decay template as DAY112/math-m1-21; rewrote as two percents of a label amount combined with a constant monthly loss."
+ },
+ {
+  "day": "DAY114",
+  "qid": "math-m2-14",
+  "passage": null,
+  "stem": "Only geese and ducks were on a lake when a volunteer estimated the number of each. The volunteer’s estimate of the number of geese was 12% less than the actual number of geese, and the estimate of the number of ducks was 8% greater than the actual number of ducks. The sum of the two estimates was 3% greater than the actual total number of birds on the lake. What percent of the birds on the lake were ducks?",
+  "choices": {
+   "A": "25%",
+   "B": "40%",
+   "C": "60%",
+   "D": "75%"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Let \\(g\\) and \\(d\\) be the actual numbers of geese and ducks. Then \\(-0.12g + 0.08d = 0.03(g + d)\\), so \\(0.05d = 0.15g\\) and \\(d = 3g\\). Ducks were \\(\\frac{3}{4}\\), or 75%, of the birds.",
+  "distractors": {
+   "A": "Finds the percent of the birds that were geese.",
+   "B": "Sets the shortage of geese equal to the excess of ducks, ignoring the 3% overall difference, and then gives the share of geese.",
+   "C": "Sets the shortage of geese equal to the excess of ducks, \\(0.12g = 0.08d\\), ignoring the 3% overall difference."
+  },
+  "skill": "Percentages",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "hard",
+  "action": "rewrite",
+  "note": "The chained-percent question repeated an existing frame; replaced it with a problem that finds a group’s share from two estimation errors and the overall error."
+ },
+ {
+  "day": "DAY114",
+  "qid": "math-m2-17",
+  "passage": null,
+  "stem": "A closed water tank in the shape of a right circular cylinder lies on its side, so that its circular ends are vertical. The inside diameter of each circular end is 50 inches. The tank is partly filled, and the water is 10 inches deep at its deepest point. At one circular end, the surface of the water forms a horizontal line segment whose endpoints are on the circle. What is the length, in inches, of this segment?",
+  "choices": {
+   "A": "\\(10\\sqrt{21}\\)",
+   "B": "40",
+   "C": "30",
+   "D": "20"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The surface is \\(25 - 10 = 15\\) inches below the center of the circle. A right triangle with hypotenuse 25 and one leg 15 has another leg of \\(\\sqrt{25^2 - 15^2} = 20\\), which is half the segment, so the segment is 40 inches long.",
+  "distractors": {
+   "A": "Uses the water’s depth, 10, as the leg of the right triangle, which gives \\(2\\sqrt{25^2 - 10^2}\\).",
+   "C": "Doubles the distance from the center to the water’s surface instead of the other leg.",
+   "D": "Finds only half of the segment."
+  },
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The slanted-length problem shared a template with an existing item; replaced it with the width of the water’s surface in a cylindrical tank lying on its side."
+ }
+]

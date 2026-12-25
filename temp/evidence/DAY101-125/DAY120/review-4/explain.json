@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The two sections are \\(x\\) and \\(x + 6\\) centimeters long on the map, so the whole path is \\(2x + 6\\) centimeters long on the map.\n\nEach centimeter represents 50 meters, so the total horizontal distance is \\(50(2x + 6) = 100x + 300\\) meters.\n\nThe total elevation gain is \\(30 + 60 = 90\\) meters.\n\nThe average steepness is total gain divided by total distance:\n\\[ \\frac{90}{100x + 300} = \\frac{9}{10x + 30} \\]\n\nDo not average the steepness of the two sections, because the sections have different lengths.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

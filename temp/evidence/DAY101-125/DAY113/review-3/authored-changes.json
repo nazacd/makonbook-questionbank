@@ -1,0 +1,187 @@
+[
+ {
+  "day": "DAY113",
+  "qid": "english-m2-02",
+  "passage": "Metal-rich lumps called manganese nodules grow on the deep-sea floor, typically by only a few millimeters in a million years. The sediment that settles around them builds up far faster. At those rates, the nodules should have been buried long ago. The fact that so many still lie exposed on the seafloor is therefore ______, and researchers have proposed several competing explanations, including the idea that burrowing animals nudge the nodules upward.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "predictable",
+   "B": "inconsequential",
+   "C": "perplexing",
+   "D": "exaggerated"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The growth and burial rates suggest that the nodules should be hidden, yet many are exposed, and researchers offer competing explanations; the fact is therefore perplexing.",
+  "distractors": {
+   "A": "Reverses the logic: the rates lead one to expect buried nodules, not exposed ones.",
+   "B": "Conflicts with researchers’ efforts to explain the fact.",
+   "D": "Suggests that the number of exposed nodules is overstated, but the text accepts it as a fact."
+  },
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "Too similar to an item on another day; replaced with a completely new question about manganese nodules that tests a different word through different reasoning."
+ },
+ {
+  "day": "DAY113",
+  "qid": "english-m2-15",
+  "passage": "Among the Luba people of Central Africa, a lukasa is a hand-sized wooden board covered with beads, shells, or carved marks. Trained specialists touched the board as they recited histories of rulers, places, and journeys. The same cluster of beads might bring to mind a ruler in one recitation and a journey in another, and a specialist chose what to recount to suit the audience and the occasion. Suppose that a museum owns a lukasa but has no record of any recitation performed with it. The museum’s staff therefore ______",
+  "stem": "Which choice most logically completes the text?",
+  "choices": {
+   "A": "cannot tell from the board alone exactly which histories a specialist recounted with it.",
+   "B": "can recover those recitations by working out the one meaning assigned to each cluster of beads.",
+   "C": "should conclude that the board was made for display rather than for reciting histories.",
+   "D": "can assume that every specialist who used the board recounted the same histories with it."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Because the same beads could prompt different content depending on the specialist, audience, and occasion, the board without a record of its use does not reveal exactly what was recited.",
+  "distractors": {
+   "B": "Assumes fixed meanings, but the text says that one cluster could call up different things.",
+   "C": "Treats a missing record as evidence that no recitation took place.",
+   "D": "Contradicts the statement that specialists chose what to recount for each audience and occasion."
+  },
+  "skill": "Inferences",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "Too similar to an item on another day; replaced with a completely new question about a Luba memory board, with an inference about what the object alone can reveal."
+ },
+ {
+  "day": "DAY113",
+  "qid": "math-m1-04",
+  "passage": null,
+  "stem": "In an estimation game, a player guesses the number of beads in a jar. The player’s penalty, in points, is equal to how far the guess is from the actual number of beads, whether the guess is too high or too low. Rosa’s guess of 64 earned her a penalty of 21 points. The equation \\(|n - 64| = 21\\) represents this situation. Which of the following is the best interpretation of the two solutions to this equation?",
+  "choices": {
+   "A": "The two penalties, in points, that Rosa could have received",
+   "B": "The two guesses that Rosa could have made",
+   "C": "The two numbers of beads that the jar could have held",
+   "D": "The two amounts, in beads, by which Rosa’s guess could have been wrong"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The guess, 64, and the penalty, 21, are already given in the equation, so \\(n\\) is the actual number of beads. The solutions, 43 and 85, are the two numbers of beads that the jar could have held.",
+  "distractors": {
+   "A": "The penalty is fixed at 21 points in the equation.",
+   "B": "The guess is fixed at 64 in the equation.",
+   "D": "The size of the error is the penalty, which is known to be 21."
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Same doubling template and ask as DAY109/math-m1-08; rewrote as an interpretation question about an absolute value equation from a bead-guessing game."
+ },
+ {
+  "day": "DAY113",
+  "qid": "math-m1-08",
+  "passage": null,
+  "stem": "In a certain freight elevator, a counterweight moves down as the car moves up, and the car always moves twice as far as the counterweight does. The equation \\(c + 2w = 78\\) relates the height \\(c\\), in feet, of the car and the height \\(w\\), in feet, of the counterweight, where both heights are measured from the same level. At one moment, the car and the counterweight are at the same height. What is this height, in feet?",
+  "choices": {
+   "A": "26",
+   "B": "39",
+   "C": "52",
+   "D": "78"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "When the heights are equal, \\(c = w\\), so \\(w + 2w = 78\\). Then \\(3w = 78\\) and \\(w = 26\\).",
+  "distractors": {
+   "B": "Divides 78 by 2, ignoring the car’s own term.",
+   "C": "Gives \\(2w\\) instead of \\(w\\).",
+   "D": "Gives the constant in the equation."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Same evaluate-at-a-time template as DAY101/math-m1-08; rewrote as a car-and-counterweight equation asking for the height at which the two variables are equal."
+ },
+ {
+  "day": "DAY113",
+  "qid": "math-m2-02",
+  "passage": null,
+  "stem": "A pharmacist stored one bottle of a liquid antibiotic in a refrigerator and an identical bottle at room temperature. The graph models the amount of active medicine, in milligrams per milliliter, in each bottle over 10 days.\n\n![Graph of amount of medicine, in milligrams per milliliter (0 to 60), against time, in days (0 to 10). Two decreasing curves start at (0, 50). The upper curve, labeled Refrigerated, passes through (5, 40). The lower curve, labeled Room temperature, passes through (5, 10).](new:fig1)\n\nAccording to the graph, 5 days after storage began, how much greater was the amount of active medicine, in milligrams per milliliter, in the refrigerated bottle than in the bottle kept at room temperature?",
+  "choices": {
+   "A": "5",
+   "B": "10",
+   "C": "30",
+   "D": "40"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of amount of medicine, in milligrams per milliliter (0 to 60), against time, in days (0 to 10). Two decreasing curves start at (0, 50). The upper curve, labeled Refrigerated, passes through (5, 40). The lower curve, labeled Room temperature, passes through (5, 10).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      10,
+      1
+     ],
+     "y": [
+      0,
+      60,
+      10
+     ],
+     "xnum": 1,
+     "ynum": 1,
+     "curves": [
+      {
+       "expr": "50*0.8**(x/5)",
+       "domain": [
+        0,
+        10
+       ]
+      },
+      {
+       "expr": "50*0.2**(x/5)",
+       "domain": [
+        0,
+        10
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "at": [
+        7.8,
+        41
+       ],
+       "text": "Refrigerated"
+      },
+      {
+       "at": [
+        7.4,
+        11
+       ],
+       "text": "Room temperature"
+      }
+     ],
+     "xlabel": "Time (days)",
+     "ylabel": "Active medicine (mg per mL)"
+    }
+   }
+  ],
+  "rationale": "At 5 days, the refrigerated bottle has 40 milligrams per milliliter and the other bottle has 10, and \\(40 - 10 = 30\\).",
+  "distractors": {
+   "A": "Reports the number of days.",
+   "B": "Reads only the room-temperature curve at 5 days.",
+   "D": "Reads only the refrigerated curve at 5 days."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Figure and read-the-time ask nearly matched DAY109/math-m1-04; rewrote with two storage curves and a difference between their values at one time."
+ }
+]

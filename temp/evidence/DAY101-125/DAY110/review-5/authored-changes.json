@@ -1,0 +1,54 @@
+[
+ {
+  "day": "DAY110",
+  "qid": "english-m2-12",
+  "passage": "“Locker 214” is an original short story written for this test. It follows two friends, Dev and Marcus, in the weeks after Marcus joins the school’s robotics club. A student claims that Dev becomes aware of the growing distance between them through a small change in an everyday habit.",
+  "stem": "Which quotation from “Locker 214” most effectively illustrates the student’s claim?",
+  "choices": {
+   "A": "“Dev still tore his sandwich in two and set the larger half between them, but these days, when the bell rang, he found himself staring at that untouched half.”",
+   "B": "“‘You never told me practice was on Fridays,’ Dev said, louder than he meant to, and Marcus shut the locker and walked off without him.”",
+   "C": "“Dev went to see the robot on Thursday, and he had to admit that the arm Marcus had built could lift a cup without spilling a drop.”",
+   "D": "“‘The team needs me every day until the contest,’ Marcus said, and Dev nodded as if he had been told the time of the next bus.”"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Sharing a sandwich is an everyday habit. Dev now finds himself staring at the half that Marcus no longer eats, so a small change in that habit makes him aware of their distance.",
+  "distractors": {
+   "B": "The distance appears in an open quarrel about a schedule, not in a changed habit that Dev notices.",
+   "C": "Dev admires Marcus’s work here; no distance or changed habit is shown.",
+   "D": "Marcus announces his commitment directly; no change in an everyday habit reveals the distance to Dev."
+  },
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "Dev’s awareness was only implied in A and D also changed a daily habit; A now shows Dev noticing, and D no longer involves a habit."
+ },
+ {
+  "day": "DAY110",
+  "qid": "math-m1-12",
+  "passage": null,
+  "stem": "At an outdoor concert, an extra loudspeaker is set up on the lawn. Its sound is delayed slightly so that it does not reach listeners before the sound from the stage does. The equation \\(D = 3x + 12\\) gives the delay \\(D\\), in milliseconds, when the extra loudspeaker is \\(x\\) meters from the stage. The crew moves the extra loudspeaker farther from the stage, and the delay given by the equation increases by 24 milliseconds. By how many meters does the extra loudspeaker’s distance from the stage increase?",
+  "choices": {
+   "A": "72",
+   "B": "21",
+   "C": "12",
+   "D": "8"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "In \\(D = 3x + 12\\), the delay increases by 3 milliseconds for each additional meter. An increase of 24 milliseconds therefore corresponds to \\(\\frac{24}{3} = 8\\) additional meters.",
+  "distractors": {
+   "A": "Multiplies 24 by 3 instead of dividing.",
+   "B": "Subtracts 3 from 24 instead of dividing by 3.",
+   "C": "Adds the constant 12 to the increase before dividing by 3, or simply reports the constant."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item repeated the point-interpretation task of a DAY103 item; a new item gives the increase in a loudspeaker’s delay and asks for the matching change in its distance."
+ }
+]

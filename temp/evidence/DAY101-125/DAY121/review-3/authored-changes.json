@@ -1,0 +1,100 @@
+[
+ {
+  "qid": "english-m1-26",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- Borobudur is a Buddhist monument on the island of Java in Indonesia.\n- It was built of volcanic stone, in the eighth and ninth centuries.\n- Its lower terraces are square.\n- Its upper terraces are round.\n- Carved panels line the walls of the lower terraces.",
+  "stem": "The student wants to describe how the shape of the monument changes from bottom to top. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "Built of volcanic stone, Borobudur has several terraces, some lower and others higher.",
+   "B": "Borobudur’s terraces are round at the lower levels but become square toward the top.",
+   "C": "On the lower terraces of Borobudur, the walls are lined with panels of carved stone.",
+   "D": "As Borobudur rises, its square terraces give way to round ones at the upper levels."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "This choice states the change in shape in the correct order: square terraces below, round terraces above.",
+  "distractors": {
+   "A": "Mentions the material and the levels but says nothing about their shapes.",
+   "B": "Reverses the notes, which place the square terraces below and the round ones above.",
+   "C": "Describes the decoration of the lower levels rather than a change in shape."
+  },
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "day": "DAY121",
+  "action": "edit",
+  "note": "“Largely in the ninth century” was doubtful; the note now gives the accepted eighth and ninth centuries."
+ },
+ {
+  "qid": "english-m2-10",
+  "passage": "In a hypothetical city, volunteers signed up this past summer to keep fallen leaves off the storm drains on their own blocks. This fall, streets on the blocks with volunteers flooded far less often than they had the previous fall. City officials credit the volunteers, reasoning that cleared drains carried rainwater away before it could pool.",
+  "stem": "Which finding, if true, would most directly weaken the officials’ explanation?",
+  "choices": {
+   "A": "Blocks without volunteers flooded about as often this fall as they had the previous fall.",
+   "B": "Inspections showed that drains on most of the volunteers’ blocks stayed covered with leaves all fall.",
+   "C": "Total rainfall this fall was slightly greater than total rainfall the previous fall had been.",
+   "D": "Many of the volunteers reported that clearing leaves took more time than they had expected."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If the drains on these blocks were in fact still covered, cleared drains cannot be what reduced the flooding.",
+  "distractors": {
+   "A": "This supports the officials, since flooding fell only where there were volunteers.",
+   "C": "More rain would make the drop in flooding more impressive, not easier to explain by other causes.",
+   "D": "How long the work took does not show whether it was done or whether it helped."
+  },
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "day": "DAY121",
+  "action": "edit",
+  "note": "“Last year” could overlap the baseline fall; the volunteers now sign up this past summer, after the baseline and before this fall."
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m1-16",
+  "action": "rewrite",
+  "note": "Same per-item length idea as another question (size of one item from a formula in n); replaced with a table-saw item that rewrites a linear equation for a new unit and a new starting point.",
+  "passage": null,
+  "stem": "Turning a crank raises the blade of a table saw at a constant rate, which lets a woodworker cut deeper grooves. The equation \\(h = 2.4t + 6\\) gives the height \\(h\\), in millimeters, of the blade above the table after \\(t\\) full turns of the crank. After 5 full turns, the woodworker pauses to cut a groove and then continues turning the crank in the same direction. The equation \\(h = mq + b\\), where \\(m\\) and \\(b\\) are constants, gives the height \\(h\\), in millimeters, of the blade \\(q\\) quarter turns after the pause. What is the value of \\(m + b\\)?",
+  "choices": null,
+  "key": "18.6",
+  "accepted": [
+   "18.6",
+   "93/5"
+  ],
+  "figures": [],
+  "rationale": "Each full turn raises the blade 2.4 millimeters, so each quarter turn raises it \\(\\frac{2.4}{4} = 0.6\\) millimeter, and \\(m = 0.6\\). The height at the pause is \\(2.4(5) + 6 = 18\\) millimeters, so \\(b = 18\\). Therefore, \\(m + b = 18.6\\).",
+  "distractors": {},
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m2-11",
+  "action": "rewrite",
+  "note": "Ordering the sides of a triangle from its angles duplicated another question; replaced with choosing a possible set of angle measures for an obtuse isosceles patch.",
+  "passage": null,
+  "stem": "A quilter is designing a triangular patch to sew onto a plain background. The patch must have two sides of equal length and one obtuse angle. Which of the following could be the measures of the three angles of the patch?",
+  "choices": {
+   "A": "\\(50^\\circ\\), \\(50^\\circ\\), and \\(80^\\circ\\)",
+   "B": "\\(30^\\circ\\), \\(48^\\circ\\), and \\(102^\\circ\\)",
+   "C": "\\(34^\\circ\\), \\(34^\\circ\\), and \\(112^\\circ\\)",
+   "D": "\\(40^\\circ\\), \\(40^\\circ\\), and \\(110^\\circ\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Two equal sides mean two equal angles, and the three measures must have a sum of \\(180^\\circ\\). Only \\(34^\\circ\\), \\(34^\\circ\\), and \\(112^\\circ\\) include two equal angles and an angle greater than \\(90^\\circ\\) and have a sum of \\(180^\\circ\\).",
+  "distractors": {
+   "A": "Has two equal angles and the correct sum, but no angle is greater than \\(90^\\circ\\).",
+   "B": "Has an obtuse angle and the correct sum, but no two angles are equal, so no two sides are equal.",
+   "D": "Has two equal angles and an obtuse angle, but the sum is \\(190^\\circ\\), not \\(180^\\circ\\)."
+  },
+  "skill": "Lines, angles, and triangles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ }
+]

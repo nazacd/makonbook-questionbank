@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "english-m1-15",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The subject is *The two loudest spots on the map*, and its verb is *are shaded*.\n\nBetween them, *a school playground at recess and a bus depot where engines idle before dawn* names the two spots. This extra information opens with a comma after *map*, so it must close with a matching comma after *dawn*.\n\n- B is wrong because it never closes the extra information that began with a comma.\n- C is wrong because a semicolon would split the subject from its verb.\n- D is wrong because information that opens with a comma cannot close with a dash.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "english-m2-04",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The text says that countries have chosen different zero levels, none more correct than the others. Nothing in the ocean picks out the zero; it works only because people *have agreed to use it*.\n\nSomething that rests on agreement is *conventional*.\n\n- A is wrong because *approximate* means close but not exact, and the point is not about precision.\n- B is wrong because *provisional* means temporary, and nothing says the level is expected to change.\n- D is wrong because *universal* means the same everywhere, but different countries use different levels.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "english-m2-07",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Text 1 claims that a very thin glass thread should be weaker than a rod, even allowing for size, because thinning a brittle material only makes it more fragile.\n\nText 2 says strength is usually limited by tiny surface cracks, and that more surface makes a serious crack more likely. A fresh, thin fiber has little surface, so for its thickness it can withstand a far greater pull than a rod. Choice A states this.\n\n- B is wrong because Text 2 says the thin fiber is stronger for its thickness, not weaker.\n- C is wrong because Text 2 says cracks concentrate the force of a pull; they do not spread it out.\n- D is wrong because Text 2 says cracks do not affect both equally: the larger surface of a rod makes a serious crack likelier.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-11",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Find the current cost by using \\(n = 10\\):\n\n\\[4(10) + \\frac{600}{10} = 100\\]\n\nSet the cost expression equal to 100:\n\n\\[4n + \\frac{600}{n} = 100\\]\n\nMultiply by \\(n\\) and rearrange: \\(4n^2 - 100n + 600 = 0\\). Divide by 4: \\(n^2 - 25n + 150 = 0\\).\n\nFactor: \\((n - 10)(n - 15) = 0\\), so \\(n = 10\\) or \\(n = 15\\). The other value is 15.\n\n**Answer:** 15",
+  "explanation_source": "drafted",
+  "answer_stated": "15",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The battery starts at 100% and ends at 34%, so it lost \\(100 - 34 = 66\\) percentage points.\n\nWith vibration on, it loses 8 points per hour, for a total of \\(8x\\). With vibration off, it loses 5 points per hour, for a total of \\(5y\\).\n\nThe two losses add to 66:\n\n\\[8x + 5y = 66\\]\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-15",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Factor the first expression:\n\n\\[5x^2 + 35x = 5x(x + 7)\\]\n\nFactor the second as a difference of squares:\n\n\\[x^2 - 49 = (x - 7)(x + 7)\\]\n\nThe factor that appears in both is \\(x + 7\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "\\(f(4)\\) is undefined, so the denominator is 0 when \\(x = 4\\): \\(4 + c = 0\\), which gives \\(c = -4\\).\n\nUse \\(f(10) = 7\\):\n\n\\[\\frac{k}{10 - 4} = 7\\]\n\nso \\(k = 42\\).\n\nNow use \\(f(p) = -3\\):\n\n\\[\\frac{42}{p - 4} = -3\\]\n\nThen \\(p - 4 = -14\\), so \\(p = -10\\).\n\n**Answer:** -10",
+  "explanation_source": "drafted",
+  "answer_stated": "-10",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "day": "DAY117",
+  "qid": "english-m1-17",
+  "passage": "A traditional cuckoo clock makes its call with air. When the hour arrives inside the ______ lift two small bellows and let them fall. The falling bellows push air through a pair of whistles, one pitched higher than the other.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "clock, levers",
+   "B": "clock. Levers",
+   "C": "clock; levers",
+   "D": "clock levers"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "“When the hour arrives inside the clock” is an introductory dependent clause, so a comma must separate it from the main clause that begins with “levers.”",
+  "distractors": {
+   "B": "Leaves the dependent clause “When the hour arrives inside the clock” as a sentence fragment.",
+   "C": "Uses a semicolon after a dependent clause, although a semicolon must follow an independent clause here.",
+   "D": "Omits the comma needed between the introductory dependent clause and the main clause."
+  },
+  "action": "rewrite",
+  "note": "The candle-clock passage repeated another item’s opening and fact; it is replaced by a cuckoo-clock sentence that tests a comma after an introductory clause.",
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY117",
+  "qid": "english-m2-16",
+  "passage": "At the entrance to some harbors, two lights stand on shore in line with the center of the safe channel. One is low and near the water; the other is higher and farther inland. When an incoming ship is in the middle of the channel, its pilot sees one light directly above the other. If the ship drifts to either side of the center line, the upper light appears to move toward that same side of the lower one. So if a pilot entering such a harbor notices that the upper light is now to the left of the lower light, the pilot can conclude that ______",
+  "stem": "Which choice most logically completes the text?",
+  "choices": {
+   "A": "the ship is to the right of the channel’s center and should move left.",
+   "B": "the ship is in the channel’s center but should wait to come any closer.",
+   "C": "the ship is to the left of the channel’s center and should move right.",
+   "D": "the ship is to the left of the channel’s center and should move farther left."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The upper light shifts toward the side to which the ship has drifted, so an upper light on the left means the ship is left of center and must move right to line the lights up again.",
+  "distractors": {
+   "A": "Reverses the stated rule: the upper light moves toward the same side as the ship, not the opposite side.",
+   "B": "In the center of the channel, the lights would appear one directly above the other.",
+   "D": "Identifies the ship’s position correctly, but moving farther left would take it farther from the center."
+  },
+  "action": "rewrite",
+  "note": "The flash-pattern argument repeated another item on telling lighthouses apart; it is replaced by an inference from two aligned channel lights.",
+  "skill": "Inferences",
+  "domain": "Information and Ideas",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY117",
+  "qid": "english-m2-17",
+  "passage": "Contour lines on a hiking map connect points that have the same elevation. The spacing of these lines ______ how steep the ground is: lines drawn close together mark a sharp slope, while lines set far apart mark gentler land.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "show",
+   "B": "shows",
+   "C": "have shown",
+   "D": "are showing"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The subject is the singular noun “spacing,” not “lines,” so the singular verb “shows” is needed.",
+  "distractors": {
+   "A": "A plural verb that agrees with “lines” instead of the subject, “spacing.”",
+   "C": "A plural verb form that does not agree with “spacing.”",
+   "D": "A plural verb form that does not agree with “spacing.”"
+  },
+  "action": "rewrite",
+  "note": "The passage on Beck’s Underground map repeated several other items; it is replaced by a subject-verb agreement question about contour lines.",
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY117",
+  "qid": "math-m1-19",
+  "passage": null,
+  "stem": "A bus company’s fuel budget for its fleet is $400,000 this year. The company is considering four plans for the budget in future years. Under which plan would the yearly fuel budget be an exponential function of the number of years from now?",
+  "choices": {
+   "A": "The budget increases by $20,000 each year.",
+   "B": "The budget decreases by $16,000 each year.",
+   "C": "The budget increases each year by 5% of this year’s budget.",
+   "D": "The budget increases each year by 5% of the previous year’s budget."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Increasing by 5% of the previous year’s budget multiplies the budget by 1.05 each year, so after \\(t\\) years it is \\(400{,}000(1.05)^t\\) dollars, an exponential function. Each of the other plans changes the budget by a constant amount.",
+  "distractors": {
+   "A": "Adds a constant amount each year, which is linear growth.",
+   "B": "Subtracts a constant amount each year, which is linear decrease.",
+   "C": "5% of this year’s budget is always $20,000, so the growth is linear despite the percent."
+  },
+  "action": "rewrite",
+  "note": "Finding the zeros of a factorable quadratic repeated two other items; it is replaced by identifying which budget plan is exponential.",
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY117",
+  "qid": "math-m2-15",
+  "passage": null,
+  "stem": "A knitter has exactly enough money to buy 12 skeins of lace yarn at $6 per skein. The same amount of money is also exactly enough to buy 8 skeins of bulky yarn, all at one price. If there is no tax on either purchase, what is the price of one skein of bulky yarn?",
+  "choices": {
+   "A": "$4",
+   "B": "$9",
+   "C": "$10",
+   "D": "$12"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If \\(p\\) is the price, in dollars, of one skein of bulky yarn, then \\(8p = 12(6)\\). So \\(8p = 72\\) and \\(p = 9\\).",
+  "distractors": {
+   "A": "Multiplies $6 by 8/12 instead of 12/8.",
+   "C": "Adds the difference in the numbers of skeins, 4, to $6.",
+   "D": "Uses the number of lace skeins as the price."
+  },
+  "action": "rewrite",
+  "note": "The two-price, total-count setup repeated another yarn item; it is replaced by finding a price when one amount of money buys either of two quantities.",
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

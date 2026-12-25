@@ -11,8 +11,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 14. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 78 of 98 and rated 15 items easier and 5 harder (see audit.csv).
+- Revised after review or similarity inspection: 20. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 77 of 98 and rated 16 items easier and 5 harder (see audit.csv).
 
 ## Unresolved
 
@@ -20,6 +20,7 @@ None.
 
 ## Revisions
 
+- english-m1-09 (similarity): The item repeated another item’s argument about twelve fifths and seven octaves; it is replaced by a new item on how a clavichord’s mechanism lets a player vary pitch.
 - english-m1-10 (similarity): The item reused the classroom token game with visible contributions; it is replaced by a new item on a refund promise in a town’s footbridge campaign.
 - english-m1-13 (similarity): The item repeated vent tubeworms fed by internal bacteria; it is replaced by a new inference about how an uncabled deep-sea vehicle sends messages.
 - english-m1-14 (similarity): The item reused madder with alum and iron from one dye bath; it is replaced by a new inference about dyers who gather only fallen lichen.
@@ -29,11 +30,16 @@ None.
 - english-m1-23 (similarity): The narrow-ring drought inference repeated an older question, so a new passage on preparing a tree core, with a sequence transition, replaces it.
 - english-m1-25 (similarity): The coral bleaching notes repeated an older question’s facts and point, so new notes on how two mangroves handle salt, with a contrast goal, replace them.
 - english-m2-06 (similarity): The passage repeated the argument about ready-made epic phrases found in another item; replaced it with a new text on a folktale opening and a sentence-function question.
+- english-m2-16 (editor): Choice D was a sensible literal comparison of widths; the text now compares depth, which makes D illogical.
 - english-m2-20 (similarity): The passage repeated the “went”/“goed” example of another item; replaced it with a new one on infant pointing that tests agreement in an inverted sentence.
-- math-m1-11 (classification): Finding a cube’s edge from its volume was tagged as geometry, so a new item that solves a stated quadratic equation about rows of photographs replaces it.
-- math-m1-12 (classification): The second condition made the item a system of equations, so the question now asks how the two variables trade off within the single equation.
+- math-m1-04 (similarity): The item repeated another item’s falling repair-fund graph and y-intercept ask; it is replaced by a rising cost graph read from a given cost to a number of miles.
+- math-m1-11 (classification similarity): Finding a cube’s edge from its volume was tagged as geometry, so a new item that solves a stated quadratic equation about rows of photographs replaces it. / The equation and answer matched a DAY102 item, so a new system about the areas of two exhibit boards replaces it.
+- math-m1-12 (classification similarity): The second condition made the item a system of equations, so the question now asks how the two variables trade off within the single equation. / The trade-off between two counts with a fixed total repeated a DAY103 item, so a new item that uses the slope to find an unknown price and then an intercept replaces it.
+- math-m1-13 (similarity): The item repeated another item’s bare number puzzle and answer; it is replaced by a shelter-credit situation with a different equation and answer.
+- math-m1-14 (similarity): The y-intercept question copied the form of a DAY102 item, so a new item about how a tube’s flow rate scales with its diameter replaces it.
 - math-m1-22 (classification): The surface-area wording made the item look like geometry, so it now gives a quadratic function with an unknown constant and asks for a function value.
 - math-m2-13 (classification): An absolute value equation belongs to the nonlinear equations skill, so a new item that requires setting up and solving a linear equation from a midpoint replaces it.
+- math-m2-20 (similarity): The setup of distance left to travel repeated a DAY105 ferry item, so a new item about fuel used on a loaded crossing and an empty return replaces it.
 
 ## Blueprint
 
@@ -58,9 +64,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY107/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY107 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.05s)
+--- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.077s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.038s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 8, missing or mismatched assets [] -> ok

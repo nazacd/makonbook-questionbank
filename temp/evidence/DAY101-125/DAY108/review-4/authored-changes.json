@@ -1,0 +1,54 @@
+[
+ {
+  "day": "DAY108",
+  "qid": "english-m1-06",
+  "passage": "Halfway up a handmade carpet, a field of deep blue may suddenly turn a shade paler and stay that way for several inches. A shopper might suspect sun damage or a careless repair. More often, the band, known as abrash, records an ordinary moment in the weaving: the weaver finished one batch of hand-dyed wool and began another. Because batches dyed by hand seldom match exactly, a change of yarn can leave a visible line across the carpet. Some collectors enjoy the effect, and certain modern workshops even imitate it by using wool in deliberately uneven tones.",
+  "stem": "Which choice best states the main purpose of the text?",
+  "choices": {
+   "A": "To explain the usual cause of a feature that might be mistaken for damage",
+   "B": "To describe how weavers keep a carpet’s color from changing as they work",
+   "C": "To suggest that modern workshops produce more even colors than older ones did",
+   "D": "To question the idea that a carpet’s color is affected by how its wool is dyed"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The text says that a shopper might suspect sun damage or a poor repair when seeing a color band, and then explains that the band usually comes from a change to a new batch of hand-dyed wool.",
+  "distractors": {
+   "B": "The text explains why color changes occur, not how weavers prevent them.",
+   "C": "The text says that some modern workshops imitate uneven color, not that they avoid it.",
+   "D": "The text says the opposite: differences between dyed batches cause the bands."
+  },
+  "skill": "Text Structure and Purpose",
+  "domain": "Craft and Structure",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The content on knot density repeated a DAY104 passage, so a new passage about color bands in handmade carpets replaces it."
+ },
+ {
+  "day": "DAY108",
+  "qid": "math-m2-05",
+  "passage": null,
+  "stem": "\\[x + y = 60\\]\n\n\\[x = 3y\\]\n\nAt a factory, a quality control plan states two requirements for each sample of jars. The given equations represent the requirements, where \\(x\\) is the number of jars taken from line A and \\(y\\) is the number of jars taken from line B. An inspector takes a sample of 40 jars from line A and 20 jars from line B. Which statement about this sample is true?",
+  "choices": {
+   "A": "It meets both requirements.",
+   "B": "It meets neither requirement.",
+   "C": "It meets the requirement represented by \\(x + y = 60\\) but not the one represented by \\(x = 3y\\).",
+   "D": "It meets the requirement represented by \\(x = 3y\\) but not the one represented by \\(x + y = 60\\)."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "For \\(x = 40\\) and \\(y = 20\\), \\(x + y = 60\\) is true. Since \\(3y = 60\\), which is not 40, \\(x = 3y\\) is false.",
+  "distractors": {
+   "A": "Checks only the total and assumes that the second equation is also true.",
+   "B": "Makes an error in checking the total.",
+   "D": "Reverses the results of the two checks."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The request for the intersection of two lines repeated a DAY102 item, so a new item that checks a sample against each equation of a system replaces it."
+ }
+]

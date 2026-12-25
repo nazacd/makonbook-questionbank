@@ -7,9 +7,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY109/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY109 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.01s)
+--- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.029s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.044s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

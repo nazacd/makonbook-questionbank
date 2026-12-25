@@ -1,0 +1,42 @@
+[
+ {
+  "qid": "math-m1-11",
+  "answer": "4",
+  "choice_results": null,
+  "all_answers": [
+   "4"
+  ],
+  "method": "exhaustive search of integers (f increasing)"
+ },
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "compare tons sorted per hour (negative slope)"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "320",
+  "choice_results": null,
+  "all_answers": [
+   "320"
+  ],
+  "method": "solve 25% of capacity = 80"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "solve total receipts for price, evaluate night two"
+ }
+]

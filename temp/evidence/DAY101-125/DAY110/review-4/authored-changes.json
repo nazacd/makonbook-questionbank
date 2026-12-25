@@ -1,0 +1,125 @@
+[
+ {
+  "day": "DAY110",
+  "qid": "english-m1-22",
+  "passage": "Much of the soil in the Amazon rainforest is pale and poor in nutrients. ______ some patches of ground near old settlement sites are dark and remarkably fertile. Indigenous communities enriched these places over many generations by adding charcoal, food scraps, and other household waste to the earth.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "For this reason,",
+   "B": "However,",
+   "C": "For example,",
+   "D": "Similarly,"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The first sentence says that much of the region’s soil is poor in nutrients, and the second describes patches that are dark and fertile. “However” signals this contrast.",
+  "distractors": {
+   "A": "Signals a result, but poor soil does not cause some patches to be fertile.",
+   "C": "Signals an illustration, but fertile patches are not an example of poor soil.",
+   "D": "Signals a likeness, but the two kinds of soil are described as opposites."
+  },
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The scenario of burning hazel for basketry repeated two other items, so a new passage about Amazonian dark earth, with a different logical link, replaces it."
+ },
+ {
+  "day": "DAY110",
+  "qid": "math-m1-12",
+  "passage": null,
+  "stem": "A signal cannon is fired beside a large lake. The equation \\(d = 0.34t\\) gives the approximate distance \\(d\\), in kilometers, that the sound of the cannon has traveled \\(t\\) seconds after the cannon is fired. The graph of the equation in the \\(td\\)-plane passes through the point \\((5, 1.7)\\). Which statement is the best interpretation of this point?",
+  "choices": {
+   "A": "It takes the sound about 1.7 seconds to travel 5 kilometers.",
+   "B": "The sound travels about 1.7 kilometers every second.",
+   "C": "The sound can be heard for 5 seconds at a distance of 1.7 kilometers.",
+   "D": "The sound has traveled about 1.7 kilometers after 5 seconds."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "In the \\(td\\)-plane, the first coordinate is \\(t\\), the time in seconds, and the second is \\(d\\), the distance in kilometers. So 5 seconds after the cannon is fired, the sound has traveled about 1.7 kilometers.",
+  "distractors": {
+   "A": "Reverses the meanings of the two coordinates.",
+   "B": "Treats the distance traveled in 5 seconds as the distance traveled in 1 second.",
+   "C": "Treats t as how long the sound lasts instead of the time since the cannon was fired."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The question about a point on a line with slope -7 repeated a DAY106 item, so a new item that interprets a point on a graph of sound’s travel distance replaces it."
+ },
+ {
+  "day": "DAY110",
+  "qid": "math-m1-22",
+  "passage": null,
+  "stem": "A straight railway line joins two towns. On one map, 1 centimeter represents an actual distance of 2 kilometers. On a second map, 1 centimeter represents an actual distance of 5 kilometers. The line drawn for the railway is 13.5 centimeters longer on the first map than on the second map. What is the actual length, in kilometers, of the railway line?",
+  "choices": null,
+  "key": "45",
+  "accepted": [
+   "45"
+  ],
+  "figures": [],
+  "rationale": "If the actual length is \\(d\\) kilometers, the drawn lengths are \\(\\frac{d}{2}\\) and \\(\\frac{d}{5}\\) centimeters. Then \\(\\frac{d}{2} - \\frac{d}{5} = 0.3d = 13.5\\), so \\(d = 45\\).",
+  "distractors": {},
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "Too similar to an item on another day; replaced with a completely new question that compares drawn lengths on two maps of different scale."
+ },
+ {
+  "day": "DAY110",
+  "qid": "math-m2-02",
+  "passage": null,
+  "stem": "During a school library fundraiser, a local business gives $2 for every $1 that the students raise. The library receives all the money that the students raise and all the money that the business gives. Which equation gives the total amount \\(T\\), in dollars, that the library receives when the students raise \\(s\\) dollars?",
+  "choices": {
+   "A": "\\(T = s + 2\\)",
+   "B": "\\(T = \\frac{3}{2}s\\)",
+   "C": "\\(T = 2s\\)",
+   "D": "\\(T = 3s\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The students raise \\(s\\) dollars and the business gives \\(2s\\) dollars, so \\(T = s + 2s = 3s\\).",
+  "distractors": {
+   "A": "Adds a single $2 gift instead of $2 for every dollar raised",
+   "B": "Treats the business as giving $1 for every $2 raised",
+   "C": "Counts only the money from the business"
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Too similar to an item on another day; replaced with a completely new question about a business that gives a multiple of what students raise, asking for an equation rather than an interpretation."
+ },
+ {
+  "day": "DAY110",
+  "qid": "math-m2-05",
+  "passage": null,
+  "stem": "On three collection days, a school recycled \\(2x + 11\\), \\(3x - 2\\), and \\(4x + 9\\) kilograms of glass, where \\(x\\) is a constant greater than 1. Which expression represents the mean mass of glass, in kilograms, that the school recycled per collection day?",
+  "choices": {
+   "A": "\\(3x + 18\\)",
+   "B": "\\(9x + 6\\)",
+   "C": "\\(3x + 6\\)",
+   "D": "\\(9x + 18\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The sum of the three masses is \\(9x + 18\\). Dividing by 3 gives \\(\\frac{9x + 18}{3} = 3x + 6\\).",
+  "distractors": {
+   "A": "Divides only the \\(x\\)-term of the sum by 3",
+   "B": "Divides only the constant term of the sum by 3",
+   "D": "Gives the total for the three days instead of the mean"
+  },
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Too similar to an item on another day; replaced with a completely new question asking for the mean of three linear expressions in a recycling context."
+ }
+]

@@ -11,8 +11,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 9. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 80 of 98 and rated 13 items easier and 5 harder (see audit.csv).
+- Revised after review or similarity inspection: 12. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 79 of 98 and rated 14 items easier and 5 harder (see audit.csv).
 
 ## Unresolved
 
@@ -21,10 +21,13 @@ None.
 ## Revisions
 
 - english-m1-01 (similarity): The sand-filter scenario matched DAY104/english-m2-19; replaced with a new item on pipes and freezing soil.
+- english-m1-17 (similarity): The item repeated another item’s hump-yard scenario; it is replaced by a new item on twistlocks that hinges on what an introductory modifier belongs to.
 - english-m1-21 (similarity): The item reused the quick-change costume with false buttons and hidden snaps; it is replaced by a new item on lace-front stage wigs that tests a semicolon with an interrupting “however.”
-- english-m2-02 (similarity): The item reused the hidden ha-ha ditch; it is replaced by a new item on espaliered fruit trees with a different contrast and tested word.
+- english-m2-02 (similarity): The item reused the hidden ha-ha ditch; it is replaced by a new item on espaliered fruit trees with a different contrast and tested word. / The item repeated another item’s facts about espalier; it is replaced by a new item on borrowed scenery with a different tested word.
+- english-m2-05 (similarity): The item repeated another item’s hazel-burning scenario; it is replaced by a new item on prairie burning that drew bison, with a different tested word.
 - english-m2-14 (similarity): The item reused old recipes that say “until done” for experienced readers; it is replaced by a new inference about fund-raising cookbooks paid for by advertisements.
 - english-m2-16 (similarity): The Archaeopteryx passage repeated the facts of an older question, so a new passage on megalodon teeth, testing the boundary between two independent clauses, replaces it.
+- english-m2-18 (editor): “They” had no clear antecedent; all four choices now use “the frescoes.”
 - english-m2-19 (similarity): The item repeated the medieval apprentice in a master’s household; it is replaced by a new item on knockers-up in mill towns that tests agreement and tense across an interrupting phrase.
 - english-m2-25 (similarity): The item reused marram grass building a dune; it is replaced by a new set of notes on how a raised boardwalk’s design lets plants live beneath it.
 - math-m1-08 (similarity): The item repeated the trail-map scale equation with new constants; it is replaced by a new item on interpreting a function value for a map wheel’s counter.
@@ -53,9 +56,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY106/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY106 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.17s)
+--- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.225s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.042s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

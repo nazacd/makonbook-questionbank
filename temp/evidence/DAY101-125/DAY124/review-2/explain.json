@@ -1,0 +1,80 @@
+[
+ {
+  "qid": "english-m1-04",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The sentence with the blank ends with *however*, and the next sentences say that the starch coat is washed out once the cloth leaves the loom.\n\nSo the coat is not meant to last. *Endure* means to last.\n\n- A is wrong because the coat is meant to stiffen the threads; the text says it dries into a stiff coat.\n- B is wrong because the coat is meant to adhere; it clings to each thread until weaving ends.\n- D is wrong because protecting the warps is exactly why the weaver applies it.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "english-m1-06",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The text first describes hachures, which made mountains look striking and showed steepness at a glance.\n\nIt then gives their limits: they could not tell exact height and could crowd out place names. Contour lines looked plainer but gave the needed heights, and they became the usual choice. The purpose is to explain why one method gave way to the other.\n\n- A is wrong because it covers only the first part of the text, about hachures.\n- B is wrong because the text says contour lines look plainer, not more vivid.\n- D is wrong because the text does not say each was preferred for a different landscape; contour lines became the usual choice.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "english-m2-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The first two sentences explain a danger: the ledges are very narrow, and a chick that wandered could fall into the sea.\n\nBecause of this, the chicks stay in the nest until they can fly. *For this reason* shows that cause and effect.\n\n- A is wrong because *Even so* signals a contrast, but staying put fits with the danger.\n- B is wrong because staying in the nest is not an example of the danger of falling.\n- D is wrong because *In other words* introduces a restatement, but the last sentence adds a new point.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let the lesser solution be \\(r\\). Then the greater solution is \\(4r\\).\n\nFor \\(ax^2 + bx + c = 0\\), the sum of the solutions is \\(-\\frac{b}{a}\\). Here that is \\(\\frac{45}{2}\\), so\n\n\\[r + 4r = \\frac{45}{2}\\]\n\nwhich gives \\(r = \\frac{9}{2}\\). The other solution is \\(4r = 18\\).\n\nThe product of the solutions is \\(\\frac{c}{a}\\), so\n\n\\[\\frac{9}{2} \\cdot 18 = \\frac{c}{2}\\]\n\nThen \\(81 = \\frac{c}{2}\\), so \\(c = 162\\).\n\n**Answer:** 162",
+  "explanation_source": "drafted",
+  "answer_stated": "162",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "A cut parallel to a face creates two new faces, each the same size as that face. So the surface area increases by twice the area of that face.\n\nThe three different face areas are therefore \\(80 \\div 2 = 40\\), \\(120 \\div 2 = 60\\), and \\(192 \\div 2 = 96\\) square centimeters.\n\nIf the edges are \\(l\\), \\(w\\), and \\(h\\), these areas are \\(lw\\), \\(lh\\), and \\(wh\\). Multiplying them gives the square of the volume:\n\n\\[(lw)(lh)(wh) = (lwh)^2 = 40 \\cdot 60 \\cdot 96 = 230{,}400\\]\n\nTake the square root: the volume is \\(\\sqrt{230{,}400} = 480\\) cubic centimeters.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The circle is tangent to the parallel vertical lines \\(x = -5\\) and \\(x = 19\\). Its center is halfway between them:\n\n\\[h = \\frac{-5 + 19}{2} = 7\\]\n\nThe radius is half the distance between those lines: \\(\\frac{19 - (-5)}{2} = 12\\).\n\nThe circle is also tangent to \\(y = 4\\), so the center is 12 units from that line. Since \\(k > 4\\), \\(k = 4 + 12 = 16\\).\n\nSo \\(h + k = 7 + 16 = 23\\).\n\n**Answer:** 23",
+  "explanation_source": "drafted",
+  "answer_stated": "23",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Circles",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

@@ -11,8 +11,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 8. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 74 of 98 and rated 17 items easier and 7 harder (see audit.csv).
+- Revised after review or similarity inspection: 10. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 75 of 98 and rated 16 items easier and 7 harder (see audit.csv).
 
 ## Unresolved
 
@@ -21,7 +21,9 @@ None.
 ## Revisions
 
 - english-m1-04 (similarity): The chilies-reaching-Asia argument matched DAY102/english-m2-05; replaced with a new item on long pepper and black pepper.
+- english-m1-20 (similarity): The item repeated another item’s account of a wetland soaking up and slowly releasing rain; it is replaced by an agreement item on artesian wells.
 - english-m1-22 (similarity): The Aboriginal low-intensity burning passage matched DAY103/english-m1-20; replaced with a new item on cedar bark harvesting that tests an introductory dependent clause.
+- english-m2-04 (similarity): The item repeated another item’s contrast between predictable tides and changeable wind; it is replaced by a new item on when a turbine turns to face the wind.
 - english-m2-18 (similarity): The Giant’s Causeway columns repeated another question, so a new text on lava tubes testing modifier placement replaces it.
 - english-m2-20 (similarity): The deep sound channel explanation matched DAY102/english-m1-15; replaced with a new item on bubble curtains that tests the boundary before a sentence-opening “because” clause.
 - english-m2-24 (similarity): The interlocking-levers scenario matched DAY101/english-m2-21; replaced with a new contrast item on fog warnings placed on rails.
@@ -52,9 +54,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY104/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY104 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.02s)
+--- PASS: TestPartnerOffline (0.03s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.037s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.079s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

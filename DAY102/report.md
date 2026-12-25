@@ -11,12 +11,16 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 0. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 1. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 76 of 98 and rated 14 items easier and 8 harder (see audit.csv).
 
 ## Unresolved
 
 None.
+
+## Revisions
+
+- english-m2-22 (similarity): The item repeated another item’s argument about light damage to watercolors; it is replaced by a new item on accession numbers with an example relationship.
 
 ## Blueprint
 
@@ -41,9 +45,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY102/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY102 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.02s)
+--- PASS: TestPartnerOffline (0.04s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.049s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.082s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

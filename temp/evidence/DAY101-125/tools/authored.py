@@ -198,6 +198,14 @@ def topics_used(t,_c={}):
                 for k,v in rj(p).items():
                     if 'pure math' not in v['topic'].lower(): _c.setdefault(MAN[k]['territory'],[]).append(v['topic'])
     return _c.get(t,[])
+def etext(x): return re.sub(r'\s+',' ',json.dumps([x.get('passage'),x.get('stem'),x.get('choices'),x.get('key'),x.get('accepted') or []],ensure_ascii=False))
+def edits(day,_c={}):
+    if day not in _c:
+        _c[day]=[]
+        for f in(day,day+'-math',day+'-changed'):
+            o=WK/'edit'/f'{f}.out.json'
+            if o.exists(): i={x['qid']:etext(x) for x in rj(WK/'edit'/f'{f}.json')};_c[day]+=[dict(x,_text=i[x['qid']]) for x in rj(o)]
+    return _c[day]
 def problems(Ts,name):
     L=latest();out=[];cur={}
     rep=defaultdict(list)
@@ -219,8 +227,10 @@ def problems(Ts,name):
                     P.append(dict(kind='review',verdict=a['verdict'],reason=a['reason'],proof=a.get('proof'),issues=a['issues'],proposed_fix=a.get('proposed_fix'),proposed_key=a.get('proposed_key'),solvers=[g[s][q] for s in('solve_a','solve_b')],flags=aq.get(q)))
                 elif any(g[s][q]['answer']!=rv.source(T,q)['bank_key'] for s in('solve_a','solve_b')) and x['type']=='mcq' and x['subject']=='english':
                     P.append(dict(kind='solver split',reason='A blind solver chose another answer; sharpen the question so that only the key can be defended. '+a['reason'],solvers=[g[s][q] for s in('solve_a','solve_b')]))
+            for e in edits(day):
+                if e['qid']==q and e['_text']==etext(view(T,q)): P.append(dict(kind='editor',detail=f"{e['kind']}: {e['detail']}",suggested=e.get('fix')))
             m=math_problem(T,q)
-            if m: P.append(dict(kind='computation',detail=m))
+            if m and m!='computation missing': P.append(dict(kind='computation',detail=m))
             ex=g['explain'].get(q)
             if ex and ex['skill']!=MAN[k]['skill']: P.append(dict(kind='classification',detail=f"An independent classifier tagged this question {ex['skill']}; the slot needs {MAN[k]['skill']}. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."))
             if P:

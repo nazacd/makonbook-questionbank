@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY120",
+  "qid": "math-m2-16",
+  "passage": null,
+  "stem": "A topographic map shows horizontal distances at a scale of 1 centimeter to 50 meters. On the map, the first section of a hillside path is \\(x\\) centimeters long, where \\(x > 0\\), and the second section is 6 centimeters longer than the first. The path gains 30 meters of elevation in the first section and 60 meters in the second. The average steepness of a path is its total elevation gain divided by its total horizontal distance, with both measured in meters. Which expression represents the average steepness of the whole path, made up of these two sections?",
+  "choices": {
+   "A": "\\(\\frac{9}{10x + 30}\\)",
+   "B": "\\(\\frac{9}{5x + 30}\\)",
+   "C": "\\(\\frac{45}{x + 3}\\)",
+   "D": "\\(\\frac{9x + 18}{10x^2 + 60x}\\)"
+  },
+  "rationale": "The two sections are \\(x + (x + 6) = 2x + 6\\) centimeters long on the map, which represents \\(50(2x + 6) = 100x + 300\\) meters. The total elevation gain is 90 meters, so the average steepness is \\(\\frac{90}{100x + 300} = \\frac{9}{10x + 30}\\).",
+  "distractors": {
+   "B": "Counts \\(x\\) only once when adding the two map lengths, using \\(x + 6\\) instead of \\(2x + 6\\).",
+   "C": "Divides by the map length in centimeters without converting it to meters.",
+   "D": "Finds the steepness of each section and takes the mean of the two, although the sections have different lengths."
+  },
+  "note": "The one-route-on-two-maps scenario matched another item; replaced it with the average steepness of a two-section path read from a topographic map.",
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "action": "rewrite"
+ }
+]

@@ -11,7 +11,7 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 10. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 12. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 79 of 98 and rated 16 items easier and 3 harder (see audit.csv).
 
 ## Unresolved
@@ -26,8 +26,10 @@ None.
 - english-m1-27 (similarity): The Mira comparison-star scenario duplicated another item; replaced with a new contrast between Algol and Betelgeuse.
 - english-m2-06 (similarity): The Australian cool-season burning passage duplicated another item; replaced with a function question on tending sedge patches for basket weaving.
 - english-m2-08 (similarity): The argument about casts preserving weathered details repeated an older item, so it is replaced with a text on playable replicas of old flutes.
+- english-m2-16 (similarity): The idea of a chart reversed as if seen from outside a globe repeated a DAY104 passage, so a new sentence about a different atlas and a different punctuation point replaces it.
 - english-m2-17 (similarity): The apprentice-in-a-master’s-household scenario duplicated another item; replaced with a new sentence on typesetters that tests closing a paired comma.
 - english-m2-22 (similarity): The astrolabe procedure repeated another item, so it is replaced with a text on medieval Easter tables and a transition that introduces a justification.
+- english-m2-26 (similarity): The contrast between alum and iron on madder repeated a DAY105 item, so new notes and a new goal about logwood dye replace it.
 - math-m1-03 (similarity): The oak-growth evaluation duplicated another item; replaced with a decreasing gap between a trunk and its guard, asking when the gap reaches zero.
 - math-m1-12 (classification): The old item had only one unknown, so it is replaced with a two-variable equation for a shop's spending on paper and toner.
 
@@ -54,9 +56,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY109/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY109 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.01s)
+--- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.029s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.044s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

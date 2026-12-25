@@ -11,8 +11,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 7. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 73 of 98 and rated 21 items easier and 4 harder (see audit.csv).
+- Revised after review or similarity inspection: 10. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 72 of 98 and rated 22 items easier and 4 harder (see audit.csv).
 
 ## Unresolved
 
@@ -22,11 +22,14 @@ None.
 
 - english-m1-01 (similarity): The passage repeated the pleated-cactus content of another item; replaced it with a new one on the ocotillo’s leaves and a different target word.
 - english-m1-04 (similarity): The passage repeated the kintsugi scenario and point of another item; replaced it with a new one on netsuke with a different target word.
+- english-m1-06 (similarity): The content on knot density repeated a DAY104 passage, so a new passage about color bands in handmade carpets replaces it.
 - english-m1-21 (similarity): The passage repeated the narrow-ring, dry-region opening of another item; replaced it with a new one on matching rings between living trees and sunken logs that tests possessives.
 - english-m1-24 (similarity): The passage repeated the acoustic-horn scenario already used elsewhere in the set; replaced it with a new one on copying wax cylinders that tests time order.
 - english-m1-26 (similarity): The tubeworm notes repeated an older question’s explanation and answer, so new notes comparing underwater robots with crewed submersibles, with an advantage goal, replace them.
+- english-m2-17 (editor similarity): “Straight across at a slant” contradicted itself; the tip is now “cut to a flat, slanted edge,” and an awkward “between them both” is gone. / The reed-pen subject repeated DAY75/english-m2-17; replaced with a new item on the ampersand’s origin that tests modifier placement instead of parallelism.
 - math-m1-10 (similarity): The extended-side triangle PQR setup repeated an older item, so it is replaced with a parcel hung from two strings, using perpendicular lines and a triangle's angle sum.
 - math-m1-17 (classification): The old item tested only radian conversion and an angle sum, so it is replaced with a tilted candle that requires sine, cosine, and a right triangle.
+- math-m2-05 (similarity): The request for the intersection of two lines repeated a DAY102 item, so a new item that checks a sample against each equation of a system replaces it.
 
 ## Blueprint
 
@@ -51,9 +54,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY108/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY108 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.05s)
+--- PASS: TestPartnerOffline (0.03s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.106s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.061s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

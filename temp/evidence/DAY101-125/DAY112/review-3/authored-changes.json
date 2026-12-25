@@ -1,0 +1,48 @@
+[
+ {
+  "day": "DAY112",
+  "qid": "math-m2-03",
+  "passage": null,
+  "stem": "A drone is programmed to hover at a height of 45 meters, but gusts of wind move it up and down. The drone sends an alert whenever its actual height \\(h\\), in meters, satisfies the equation \\(|h - 45| = 2.5\\). What is the lesser of the two heights, in meters, at which the drone sends an alert?",
+  "choices": null,
+  "key": "42.5",
+  "accepted": [
+   "42.5",
+   "85/2"
+  ],
+  "figures": [],
+  "rationale": "The equation means that \\(h - 45 = 2.5\\) or \\(h - 45 = -2.5\\), so \\(h = 47.5\\) or \\(h = 42.5\\). The lesser height is 42.5 meters.",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Too similar to an item on another day; replaced with a completely new question that solves an absolute value equation about a hovering drone."
+ },
+ {
+  "day": "DAY112",
+  "qid": "math-m2-05",
+  "passage": null,
+  "stem": "At a food pantry, every sorting shift lasts \\(x\\) hours and every delivery shift lasts \\(y\\) hours. The system of equations represents the total volunteer hours of two people.\n\n\\[5x + 2y = 31\\]\n\n\\[x + 4y = 17\\]\n\nAccording to the system, what is the value of \\(6x + 6y\\), the total number of volunteer hours the two people worked together?",
+  "choices": {
+   "A": "8",
+   "B": "48",
+   "C": "96",
+   "D": "288"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Adding the two equations gives \\(6x + 6y = 31 + 17 = 48\\).",
+  "distractors": {
+   "A": "Gives the value of \\(x + y\\) instead of \\(6x + 6y\\)",
+   "C": "Doubles the sum of the two totals",
+   "D": "Multiplies the sum of the two totals by 6, treating 48 as the value of \\(x + y\\)"
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Too similar to an item on another day; replaced with a completely new question about volunteer shifts, where adding the equations gives the requested total."
+ }
+]

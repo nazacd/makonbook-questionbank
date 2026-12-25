@@ -1,0 +1,21 @@
+[
+ {
+  "day": "DAY105",
+  "qid": "math-m1-16",
+  "passage": null,
+  "stem": "A volunteer group uses a phone tree to spread urgent news. The function \\(N(r) = 3^r\\) gives the number of volunteers who are called in round \\(r\\) of the phone tree. In which round are 243 volunteers called?",
+  "choices": null,
+  "key": "5",
+  "accepted": [
+   "5"
+  ],
+  "figures": [],
+  "rationale": "Set \\(3^r = 243\\). Since \\(3^5 = 243\\), \\(r = 5\\).",
+  "distractors": {},
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item repeated another item’s factored quadratic and answer; it is replaced by a phone tree modeled by a power of 3, with the input to be found."
+ }
+]

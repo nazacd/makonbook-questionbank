@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "english-m2-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "- The text says that sand and mud sink to the bottom when a river slows down in a reservoir.\n- The last sentence says the reservoir gradually fills with sediment. This happens because the material keeps sinking there.\n- A cause followed by its effect calls for \"As a result.\"\n\nB is wrong because \"Even so\" signals that something happens despite what came before.\nC is wrong because the filling of the reservoir is not an example of material sinking; it is the effect of it.\nD is wrong because \"Meanwhile\" signals a separate event happening at the same time, not an effect.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "english-m2-27",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "- The goal is to emphasize a *difference* between the tides in two regions.\n- The notes say most of the US Atlantic coast usually has two high tides a day, while parts of the northern Gulf Coast usually have only one.\n- Choice C names both regions and contrasts them with \"but.\"\n\nA is wrong because it describes only the Atlantic coast, so it shows no difference.\nB is wrong because it stresses something boaters in both regions can do, which is a similarity.\nD is wrong because it describes what tide tables list and says nothing about how the regions differ.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-12",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "- The tick marks show that \\(PQ = QR\\), and \\(PR = 46\\), so \\(QR = \\frac{46}{2} = 23\\) miles.\n- Point \\(R\\) lies between \\(Q\\) and \\(S\\), so \\(QS = QR + RS\\).\n- Therefore \\(QS = 23 + 17 = 40\\) miles.\n\n**Answer:** 40",
+  "explanation_source": "drafted",
+  "answer_stated": "40",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "- Distribute the 3: \\(3(60 - n) = 180 - 3n\\).\n- The expression becomes \\(2n + 180 - 3n\\).\n- Combine like terms: \\(2n - 3n = -n\\), so the expression equals \\(180 - n\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "- Multiply both sides of \\(V = \\frac{P}{1 + kt}\\) by \\(1 + kt\\): \\(V(1 + kt) = P\\).\n- Divide both sides by \\(V\\): \\(1 + kt = \\frac{P}{V}\\).\n- Subtract 1: \\(kt = \\frac{P}{V} - 1 = \\frac{P - V}{V}\\).\n- Divide by \\(k\\): \\(t = \\frac{P - V}{kV}\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-01",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "- Since \\(S(n) = 40n + 14\\) and \\(n\\) is a positive integer, subtracting 14 from a possible value must give a positive multiple of 40.\n- Check the choices: \\(240 - 14 = 226\\), \\(254 - 14 = 240\\), \\(268 - 14 = 254\\), and \\(280 - 14 = 266\\).\n- Only 240 is a multiple of 40. It gives \\(n = 6\\), so \\(S(n)\\) could be 254.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "- In a triangle, the shortest side is opposite the smallest angle, and the longest side is opposite the largest angle.\n- The angles from smallest to largest are \\(Q\\) (47°), \\(P\\) (64°), and \\(R\\) (69°).\n- The sides opposite these angles are \\(PR\\), \\(QR\\), and \\(PQ\\), in that order.\n- So \\(PR < QR < PQ\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

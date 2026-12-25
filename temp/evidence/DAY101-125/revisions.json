@@ -10175,5 +10175,1361 @@
    "domain": "Standard English Conventions",
    "difficulty": "medium"
   }
+ },
+ {
+  "day": "DAY101",
+  "qid": "english-m2-07",
+  "round": "v7",
+  "action": "edit",
+  "note": "The text wrongly said tomato anthers open through pores at the tip; the sentence and choice D now describe the cone of joined anthers with one small opening.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage says tomato pollen 'sits inside tube-shaped anthers that open only through tiny pores at the tip.' That describes most Solanum species (e.g., eggplant, potato), but not the tomato: tomato anthers open by lengthwise slits on their inner sides, shedding pollen into the narrow cone formed by the joined anthers, and the pollen leaves through the opening at the cone's tip. Only the cone as a whole works like a pore.",
+    "suggested": "Replace the sentence with: 'The anthers are joined in a narrow cone and shed their pollen on the inside, so the grains can leave only through a small opening at the tip.' Change choice D to: 'The flower’s pollen is enclosed in a structure with only a small opening.' The key stays D."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-07",
+   "passage": "Many flowers dust a visiting bee with loose pollen, but the small yellow blossoms of a tomato plant hold theirs back. The pollen sits inside tube-shaped anthers that open only through tiny pores at the tip. A bumblebee solves the problem by gripping the flower and rapidly vibrating its flight muscles, which shakes the grains out like salt from a shaker. Honeybees do not use this technique, so they gather far less. Since the blossoms offer no nectar, pollen is the only reward for any bee that lands.",
+   "stem": "According to the text, what makes a tomato flower’s pollen difficult for some bees to collect?",
+   "choices": {
+    "A": "The flower produces too little nectar to hold a bee’s attention.",
+    "B": "The flower’s small yellow petals are hard for a bee to notice.",
+    "C": "The flower is too delicate to support a bee that grips it tightly.",
+    "D": "The flower’s pollen is enclosed in parts with only tiny openings."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text says that the pollen is inside tube-shaped anthers “that open only through tiny pores at the tip.”",
+   "distractors": {
+    "A": "The lack of nectar is mentioned only to say that pollen is the sole reward, not to explain why pollen is hard to get.",
+    "B": "Color and size are mentioned, but the text does not say that bees overlook the flowers.",
+    "C": "Contradicted by the bumblebee, which grips the flower successfully."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY103",
+  "qid": "english-m1-07",
+  "round": "v7",
+  "action": "edit",
+  "note": "The text misstated Foote’s apparatus as one thermometer per cylinder; it now says “thermometers in each.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The text says Foote \"placed a thermometer in each\" cylinder. Her 1856 paper describes two cylindrical receivers of the same size with two thermometers placed in each, so the singular misstates the apparatus.",
+    "suggested": "Change \"placed a thermometer in each\" to \"placed thermometers in each\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-07",
+   "passage": "In a study presented in 1856, the American scientist Eunice Foote filled glass cylinders with different gases, placed a thermometer in each, and set them in the sun. The cylinder of carbon dioxide grew hotter than the others and took far longer to cool. Foote suggested that an atmosphere rich in this gas would make Earth warmer. Her work then dropped out of view for well over a century, and only recently have historians come to recognize it as an early step in the study of climate.",
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices": {
+    "A": "To describe the equipment that scientists of the 1850s used to measure heat",
+    "B": "To point out an error in an early experiment on the warming of gases",
+    "C": "To explain how an experiment brought its author immediate and lasting fame",
+    "D": "To introduce an early experiment whose importance was long overlooked"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text describes Foote’s experiment and its result, then says that it was forgotten for over a century before historians recognized its importance.",
+   "distractors": {
+    "A": "The cylinders and thermometers are details of one experiment, not the point of the text.",
+    "B": "The text presents Foote’s result as significant and never says that it was mistaken.",
+    "C": "Contradicts the statement that the work dropped out of view for well over a century."
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY103",
+  "qid": "english-m2-22",
+  "round": "v7",
+  "action": "edit",
+  "note": "“For example” was defensible and “Otherwise” lacked a clean antecedent; the preceding sentence now says the step must be done.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The blank follows \"skipping it would be a mistake.\" After that sentence \"For example,\" is defensible, since color rinsing away is one instance of the harm that skipping causes. The key is also loose: \"Otherwise\" should mean \"if this is not done,\" but the preceding clause is about skipping, not doing, the step, so it has no clean antecedent.",
+    "suggested": "Change \"This early step may seem minor, but skipping it would be a mistake.\" to \"This early step may seem minor, but it must be done.\" Then \"Otherwise,\" follows directly and \"For example,\" no longer works."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-22",
+   "passage": "Before coloring wool with madder root, dyers commonly soak the yarn in a solution of alum, a mineral salt that helps the red dye bond to the fibers. This early step may seem minor, but skipping it would be a mistake. ______ much of the color would rinse away when the wool was washed.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Likewise,",
+    "B": "Otherwise,",
+    "C": "For example,",
+    "D": "As a result,"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The second idea tells what would happen if the alum step were not done, which “Otherwise” signals.",
+   "distractors": {
+    "A": "The sentence does not add a similar case.",
+    "C": "The sentence states a consequence of skipping the step, not one example among several.",
+    "D": "Doing the step keeps the color in; losing the color results from not doing it."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY105",
+  "qid": "english-m2-24",
+  "round": "v7",
+  "action": "edit",
+  "note": "“For example” could be defended; choice B is now “Similarly,” which the text rules out.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B, 'For example,' can be defended: the preceding sentence is a general claim about collections meant to last for decades, and the blank sentence turns to seed banks, a specific kind of such collection, showing how they avoid simple shelf storage. 'Consequently' is the better fit (need, then response), but the text does not exclude the general-to-specific reading.",
+    "suggested": "Replace choice B 'For example,' with 'Similarly,'. The key stays D."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "Warmth and moisture quickly rob most crop seeds of the ability to sprout. A collection meant to last for decades, then, cannot simply sit in bags on a storeroom shelf. ______ seed banks dry their samples thoroughly, seal them in airtight containers, and keep them well below freezing.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Conversely,",
+    "B": "For example,",
+    "C": "Regardless,",
+    "D": "Consequently,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Seed banks dry and freeze their samples because warmth and moisture ruin seeds. “Consequently” presents the practice as a result of that fact.",
+   "distractors": {
+    "A": "Signals an opposite, but the practice follows from the problem described.",
+    "B": "Signals an example, but drying and freezing is a response to the problem, not an instance of it.",
+    "C": "Signals that the earlier information does not matter, but it is the reason for the practice."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY105",
+  "qid": "english-m2-25",
+  "round": "v7",
+  "action": "edit",
+  "note": "The last note and choice D overstated the sestina’s pattern; both now refer to each later six-line stanza.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The last note says the six end-words return 'at the line ends of each later stanza'. That is true of the later six-line stanzas but not of the closing three-line envoi (included in the 39 lines), where the six words are normally packed two to a line, so some fall inside the lines. Choice D repeats the overstatement in milder form ('in each later stanza').",
+    "suggested": "In the last note, change 'each later stanza' to 'each later six-line stanza'; in choice D, change 'in each later stanza' to 'in each later six-line stanza'. The key stays C."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The villanelle and the sestina are fixed forms of verse.\n- A villanelle has 19 lines.\n- Two full lines from its opening stanza return several times in the poem.\n- A sestina has 39 lines.\n- The six words that end the lines of its first stanza return in a new order at the line ends of each later stanza.",
+   "stem": "The student wants to emphasize a difference in what the two forms repeat. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "At 39 lines, a sestina is a little more than twice as long as a villanelle, which has only 19.",
+    "B": "Both the villanelle and the sestina are fixed forms of verse that bring back material from the opening stanza.",
+    "C": "A villanelle brings back two entire lines, whereas a sestina brings back only the six words that end its first lines.",
+    "D": "In a sestina, the words that end the lines of the first stanza return in a new order in each later stanza."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The goal concerns what each form repeats. This choice contrasts the villanelle’s full lines with the sestina’s end words.",
+   "distractors": {
+    "A": "Contrasts the lengths of the forms, not what they repeat.",
+    "B": "States a similarity rather than a difference.",
+    "D": "Describes repetition in the sestina only, so it makes no comparison."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY106",
+  "qid": "english-m2-18",
+  "round": "v7",
+  "action": "edit",
+  "note": "“They” had no clear antecedent; all four choices now use “the frescoes.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: In the keyed version, 'They show farmers, miners, teachers, and dancers' has no clear antecedent. The nearest noun is 'the public' and the subject of the preceding sentence is 'He/his art'; the intended antecedent, 'frescoes', is a full sentence back. A student could read the public as doing the showing.",
+    "suggested": "Replace the pronoun with a noun in all four choices: A 'public, the frescoes', B 'public the frescoes', C 'public. The frescoes', D 'public, the frescoes,'. The key stays C."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "In the 1920s, the Mexican artist Diego Rivera painted a large series of frescoes on the walls of a government building in Mexico City. He wanted his art to be seen by the ______ show farmers, miners, teachers, and dancers rather than only famous leaders.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "public, they",
+    "B": "public they",
+    "C": "public. They",
+    "D": "public, they,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "“He wanted his art to be seen by the public” and “They show farmers . . .” are both complete sentences, so a period correctly separates them.",
+   "distractors": {
+    "A": "Joins two complete sentences with only a comma.",
+    "B": "Runs two complete sentences together with no punctuation.",
+    "D": "Creates a comma splice and also separates the subject “they” from its verb."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY107",
+  "qid": "english-m2-16",
+  "round": "v7",
+  "action": "edit",
+  "note": "Choice D was a sensible literal comparison of widths; the text now compares depth, which makes D illogical.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice D (\"the burrows of a typical fiddler crab are narrower than an adult Atlantic ghost crab\") is grammatical and makes a sensible, true literal comparison: a burrow's width can be compared with the width of an animal's body, and a fiddler crab's burrow (roughly 1-2 cm wide) is narrower than an adult ghost crab (about 5 cm across). The usual illogical-comparison reason for rejecting D therefore does not hold, and a careful expert could defend it alongside B.",
+    "suggested": "In the passage, change \"are narrower than\" to \"are shallower than\". Depth applies to burrows but not to a crab's body, so D becomes illogical and only B works; the claim stays true, since ghost crab burrows commonly reach much deeper than fiddler crab burrows."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-16",
+   "passage": "When fiddler crabs dig into the dense mud of a salt marsh, they open channels that carry air and water to plant roots below the surface. The tunnels need not be large to have this effect. In fact, the burrows of a typical fiddler crab are narrower than ______",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "that of an adult Atlantic ghost crab, a larger animal that digs in sandy beaches.",
+    "B": "those of an adult Atlantic ghost crab, a larger animal that digs in sandy beaches.",
+    "C": "them of an adult Atlantic ghost crab, a larger animal that digs in sandy beaches.",
+    "D": "an adult Atlantic ghost crab, a larger animal that digs in sandy beaches."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The plural pronoun “those” stands for the plural noun “burrows,” so burrows are compared with burrows.",
+   "distractors": {
+    "A": "Uses a singular pronoun for the plural “burrows,” perhaps matching the nearby “crab.”",
+    "C": "Uses an object pronoun that cannot be modified by “of an adult Atlantic ghost crab.”",
+    "D": "Illogically compares burrows with an animal."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY108",
+  "qid": "english-m2-17",
+  "round": "v7",
+  "action": "edit",
+  "note": "“Straight across at a slant” contradicted itself; the tip is now “cut to a flat, slanted edge,” and an awkward “between them both” is gone.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: \"Cut straight across at a slant\" contradicts itself: \"straight across\" normally means square, not slanted, so a student cannot picture the tip whose slant the rest of the passage depends on.",
+    "suggested": "Change \"is cut straight across at a slant\" to \"is cut to a flat, slanted edge\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-17",
+   "passage": "The tip of a reed pen is cut straight across at a slant, so a single tool can produce both broad strokes and hairlines. A calligrapher controls the contrast between them both by turning the pen slightly as a letter curves and ______ the slant of the tip whenever a script calls for a different balance of thick and thin.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "to recut",
+    "B": "recuts",
+    "C": "by recutting",
+    "D": "has recut"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The pair “both ... and” must join parallel elements, so “by turning” must be matched by “by recutting.”",
+   "distractors": {
+    "A": "An infinitive does not parallel the prepositional phrase “by turning.”",
+    "B": "A finite verb does not parallel “by turning”; the nearby subject “calligrapher” makes it tempting.",
+    "D": "A finite perfect-tense verb does not parallel “by turning.”"
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY110",
+  "qid": "english-m2-12",
+  "round": "v7",
+  "action": "edit",
+  "note": "Dev’s awareness was only implied in A and D also changed a daily habit; A now shows Dev noticing, and D no longer involves a habit.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The claim requires that Dev become aware of the distance. In key A nothing shows Dev noticing or reacting; the uneaten half is reported only by the narrator, so awareness must be inferred. Choice D also involves an altered everyday habit (where Marcus eats lunch), and it shows Dev being told of the change directly; his flat nod can be read as masking the realization. A careful reader could therefore defend D as the option in which Dev actually learns of the growing distance.",
+    "suggested": "Make Dev's noticing explicit in A: “Dev still tore his sandwich in two and set the larger half on the napkin between them, but these days, when the bell rang, he found himself staring at the half still lying there.”"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-12",
+   "passage": "“Locker 214” is an original short story written for this test. It follows two friends, Dev and Marcus, in the weeks after Marcus joins the school’s robotics club. A student claims that Dev becomes aware of the growing distance between them through a small change in an everyday habit.",
+   "stem": "Which quotation from “Locker 214” most effectively illustrates the student’s claim?",
+   "choices": {
+    "A": "“Dev still tore his sandwich in two and set the larger half on the napkin between them, but these days the bell rang and the half was there.”",
+    "B": "“‘You never told me practice was on Fridays,’ Dev said, louder than he meant to, and Marcus shut the locker and walked off without him.”",
+    "C": "“Dev went to see the robot on Thursday, and he had to admit that the arm Marcus had built could lift a cup without spilling a drop.”",
+    "D": "“‘I’ll be eating in the workshop from now on,’ Marcus said, and Dev nodded as if he had been told the time of the next bus.”"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The shared sandwich half that now goes untouched is a small daily habit whose change reveals the friends’ distance to Dev.",
+   "distractors": {
+    "B": "The distance appears in an open quarrel about a schedule, not in a changed habit that Dev notices.",
+    "C": "Dev admires Marcus’s work here; no distance or changed habit is shown.",
+    "D": "A change at lunch is mentioned, but Marcus announces it directly, so Dev does not become aware of it through the habit itself."
+   },
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY110",
+  "qid": "math-m1-12",
+  "round": "v7",
+  "action": "rewrite",
+  "note": "The item repeated the point-interpretation task of a DAY103 item; a new item gives the increase in a loudspeaker’s delay and asks for the matching change in its distance.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY103/math-m2-01",
+    "reason": "Both give d = rate x t for a signal or sound traveling and ask to interpret one point, with matching swapped-units and speed distractors."
+   }
+  ],
+  "before": {
+   "day": "DAY110",
+   "qid": "math-m1-12",
+   "passage": null,
+   "stem": "A signal cannon is fired beside a large lake. The equation \\(d = 0.34t\\) gives the approximate distance \\(d\\), in kilometers, that the sound of the cannon has traveled \\(t\\) seconds after the cannon is fired. The graph of the equation in the \\(td\\)-plane passes through the point \\((5, 1.7)\\). Which statement is the best interpretation of this point?",
+   "choices": {
+    "A": "It takes the sound about 1.7 seconds to travel 5 kilometers.",
+    "B": "The sound travels about 1.7 kilometers every second.",
+    "C": "The sound can be heard for 5 seconds at a distance of 1.7 kilometers.",
+    "D": "The sound has traveled about 1.7 kilometers after 5 seconds."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "In the \\(td\\)-plane, the first coordinate is \\(t\\), the time in seconds, and the second is \\(d\\), the distance in kilometers. So 5 seconds after the cannon is fired, the sound has traveled about 1.7 kilometers.",
+   "distractors": {
+    "A": "Reverses the meanings of the two coordinates.",
+    "B": "Treats the distance traveled in 5 seconds as the distance traveled in 1 second.",
+    "C": "Treats t as how long the sound lasts instead of the time since the cannon was fired."
+   },
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "action": "rewrite",
+   "note": "The question about a point on a line with slope -7 repeated a DAY106 item, so a new item that interprets a point on a graph of sound’s travel distance replaces it."
+  }
+ },
+ {
+  "day": "DAY111",
+  "qid": "english-m2-27",
+  "round": "v7",
+  "action": "edit",
+  "note": "The period stood outside the closing quotation mark in the stem; moved it inside.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: In the stem, the period stands outside the closing quotation mark (the English word “algorithm”. Which choice ...). American standard punctuation, used elsewhere in this test (e.g., “fi.” in m2-25 and “Algoritmi.” in this item's own notes), puts the period inside.",
+    "suggested": "Change “algorithm”. to “algorithm.” in the stem."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Al-Khwarizmi was a scholar who worked in Baghdad in the ninth century.\n- He wrote about astronomy, geography, and mathematics.\n- One of his works explained calculation with Hindu numerals.\n- That work became known in Europe through Latin translation.\n- His name was written in Latin as “Algoritmi.”\n- The English word “algorithm” comes from this Latin form of his name.\n- The word “algebra” comes from a term in the title of another of his books.",
+   "stem": "The student wants to explain the origin of the English word “algorithm”. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Al-Khwarizmi, a ninth-century scholar in Baghdad, wrote a work that explained how to calculate with Hindu numerals.",
+    "B": "The word “algorithm” comes from a term in the title of one of the books that al-Khwarizmi wrote in Baghdad.",
+    "C": "The word “algorithm” comes from “Algoritmi,” the Latin form of the name of the scholar al-Khwarizmi.",
+    "D": "Through Latin translation, a work by the ninth-century scholar al-Khwarizmi became known to readers in Europe."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The notes trace “algorithm” to “Algoritmi,” the Latin form of al-Khwarizmi’s name, and only this choice states that origin accurately.",
+   "distractors": {
+    "A": "Describes one of his works without mentioning the word.",
+    "B": "Gives the origin of “algebra” as if it were the origin of “algorithm.”",
+    "D": "Tells how his work spread but does not explain the word."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY112",
+  "qid": "english-m1-26",
+  "round": "v7",
+  "action": "edit",
+  "note": "The period stood outside the closing quotation mark in the stem; moved it inside.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: In the stem, the period stands outside the closing quotation mark (in “Platform Nine”.). Standard American punctuation puts it inside, as the choices do with the comma in “Platform Nine,”.",
+    "suggested": "Change the stem's first sentence to end: the order of events in “Platform Nine.”"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- “Platform Nine” is a short story in a fictional magazine invented for a class project.\n- It follows a traveler named Ilse on a train journey to the coast.\n- The first scene shows Ilse’s arrival at the seaside station.\n- Each later scene takes place earlier than the one before it.\n- The last scene shows Ilse buying her ticket.",
+   "stem": "The student wants to emphasize what is unusual about the order of events in “Platform Nine”. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "In “Platform Nine,” a traveler named Ilse buys a ticket, takes a train journey, and arrives at a station by the sea.",
+    "B": "“Platform Nine,” a short story told in a series of scenes, follows a traveler named Ilse on a train journey to the coast.",
+    "C": "One scene in “Platform Nine” shows Ilse arriving at the seaside station, while another scene shows her buying a ticket.",
+    "D": "“Platform Nine” tells of Ilse’s journey in reverse, opening with her arrival and ending with the purchase of her ticket."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice states directly that the story runs backward and supports the point with its first and last scenes.",
+   "distractors": {
+    "A": "This retells the journey in normal time order, hiding the story’s reversed structure.",
+    "B": "This describes the plot and form in general but not the order of the scenes.",
+    "C": "This names two scenes without saying which comes first in the story."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY113",
+  "qid": "english-m1-25",
+  "round": "v7",
+  "action": "edit",
+  "note": "The first note wrongly said a 12-hour timetable lists every time twice; it now describes the 12-hour clock, and the second note names the 12-hour timetable so the key stays supported.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The first note says that a 12-hour timetable \"lists each clock time twice, once with a.m. and once with p.m.\" This is false as written: a timetable lists only the times at which trains run, so 8:15 a.m. may appear with no 8:15 p.m. It is the 12-hour clock, not the timetable, on which each time occurs twice a day.",
+    "suggested": "Change the first note to: \"On the 12-hour clock, each clock time occurs twice a day, once with a.m. and once with p.m.\" and, so that the key stays supported, begin the second note: \"On a 12-hour timetable, a traveler who overlooks the label can confuse a morning train with an evening one.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- A timetable that uses the 12-hour clock lists each clock time twice, once with a.m. and once with p.m.\n- A traveler who overlooks the label can confuse a morning train with an evening one.\n- The 24-hour clock numbers the hours of the day from 0 to 23.\n- On a 24-hour timetable, a train leaving at 8:15 p.m. is listed at 20:15.\n- Railways in many European countries print 24-hour timetables.",
+   "stem": "The student wants to explain the problem that 24-hour timetables address. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "On a 12-hour timetable, a traveler who overlooks the a.m. or p.m. label can confuse a morning train with an evening one.",
+    "B": "Railways in many European countries print timetables that use the 24-hour clock, which numbers the hours of the day from 0 to 23.",
+    "C": "A train that leaves at 8:15 p.m. is listed at 20:15 on a timetable that uses the 24-hour clock.",
+    "D": "Some railway timetables use the 12-hour clock, while others number the hours of the day from 0 to 23."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Only this choice states the difficulty that arises without the 24-hour clock: morning and evening trains can be confused.",
+   "distractors": {
+    "B": "Says where 24-hour timetables are used and how they work, not what problem they address",
+    "C": "Gives an example of the 24-hour format without naming a problem",
+    "D": "Notes that two systems exist without explaining any problem"
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY114",
+  "qid": "math-m2-17",
+  "round": "v7",
+  "action": "rewrite",
+  "note": "The width-of-water-in-a-circular-cross-section scenario matched another item; replaced it with the change in surface circumference as a cone-shaped tank drains, found with a tangent ratio.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY112/math-m1-12",
+    "reason": "Same distinctive scenario of water lying in a horizontal circular cross-section, linking radius, surface width and depth by the same right triangle; only the unknown is switched."
+   }
+  ],
+  "before": {
+   "day": "DAY114",
+   "qid": "math-m2-17",
+   "passage": null,
+   "stem": "A closed water tank in the shape of a right circular cylinder lies on its side, so that its circular ends are vertical. The inside diameter of each circular end is 50 inches. The tank is partly filled, and the water is 10 inches deep at its deepest point. At one circular end, the surface of the water forms a horizontal line segment whose endpoints are on the circle. What is the length, in inches, of this segment?",
+   "choices": {
+    "A": "\\(10\\sqrt{21}\\)",
+    "B": "40",
+    "C": "30",
+    "D": "20"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The surface is \\(25 - 10 = 15\\) inches below the center of the circle. A right triangle with hypotenuse 25 and one leg 15 has another leg of \\(\\sqrt{25^2 - 15^2} = 20\\), which is half the segment, so the segment is 40 inches long.",
+   "distractors": {
+    "A": "Uses the water’s depth, 10, as the leg of the right triangle, which gives \\(2\\sqrt{25^2 - 10^2}\\).",
+    "C": "Doubles the distance from the center to the water’s surface instead of the other leg.",
+    "D": "Finds only half of the segment."
+   },
+   "skill": "Right triangles and trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium",
+   "action": "rewrite",
+   "note": "The slanted-length problem shared a template with an existing item; replaced it with the width of the water’s surface in a cylindrical tank lying on its side."
+  }
+ },
+ {
+  "day": "DAY115",
+  "qid": "english-m2-14",
+  "round": "v7",
+  "action": "edit",
+  "note": "The passage wrongly said that sound pushed the needle across the disc; it now says that sound made the needle vibrate as it cut the groove.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage says the sound supplied the force that 'moved a cutting needle across a wax disc.' In acoustic recording, a motor (spring or falling weight) turned the disc and a mechanical feed carried the cutter across it; the energy of the sound only made the needle vibrate as it cut the groove.",
+    "suggested": "Change 'the force that moved a cutting needle across a wax disc' to 'the force that made a cutting needle vibrate as it traced a groove in a wax disc'; in the next sentence, 'moved the needle easily' can stay."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-14",
+   "passage": "Before microphones came into use in the 1920s, musicians made records by playing into a large horn. The sound itself had to supply the force that moved a cutting needle across a wax disc. Loud brass instruments moved the needle easily, while the softer sound of violins and cellos often barely registered. Bands preparing to record therefore sometimes left out stringed instruments or replaced them with brass. For this reason, a record from this period on which few strings are heard ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "suggests that listeners of the time had little interest in string music.",
+    "B": "may not reflect the mix of instruments that the same band used in concert.",
+    "C": "shows that the band had no violinists or cellists among its members.",
+    "D": "gives a dependable picture of how the band sounded in front of an audience."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Strings could be dropped because of the recording equipment alone, so their absence from a record does not show that they were absent from concerts.",
+   "distractors": {
+    "A": "The text traces the scarcity of strings to the equipment and says nothing about listeners’ tastes.",
+    "C": "String players may simply have been left out of the session, so their absence from the record does not show that the band had none.",
+    "D": "The opposite follows: a band might change its instruments specifically for recording."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY116",
+  "qid": "english-m1-15",
+  "round": "v7",
+  "action": "edit",
+  "note": "“Alignment” suggested the positions that cause the strongest tides; replaced it with “relative positions.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage says output sags 'when the alignment of the Sun and Moon produces weaker tides.' In tidal science, alignment of the Sun and Moon (new and full moon) produces the strongest (spring) tides; weaker (neap) tides come when the Sun and Moon are at about right angles as seen from Earth. As worded, the sentence reads as the reverse of the fact and could mislead or confuse a student who knows it. The answer is unaffected.",
+    "suggested": "Change 'when the alignment of the Sun and Moon produces weaker tides' to 'when the relative positions of the Sun and Moon produce weaker tides'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-15",
+   "passage": "Suppose that a small island plans to power its desalination plant with either underwater turbines or wind turbines. Output from the underwater turbines would sag for several days about every two weeks, when the alignment of the Sun and Moon produces weaker tides; those dates can be calculated years ahead. Wind turbines would also have slack periods, but these could be forecast only a few days in advance. The plant must sometimes shut down for cleaning, and the specialists who do this work must be booked six months early. An advantage of choosing the underwater turbines, then, is that the plant could ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "arrange for its cleanings to fall in periods when little power is expected.",
+    "B": "count on receiving the same amount of power on every day of the year.",
+    "C": "go for longer stretches between cleanings than it could under the wind plan.",
+    "D": "draw more total power over a year than it could under the wind plan."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Weak tides can be dated years ahead, well beyond the six-month booking window, while slack winds cannot, so only the tidal plan lets cleanings be booked for low-power days.",
+   "distractors": {
+    "B": "Assumes predictable output is constant output; the text says tidal output also sags.",
+    "C": "Confuses choosing when to clean with needing to clean less often.",
+    "D": "The text compares predictability, never total output."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY118",
+  "qid": "english-m2-12",
+  "round": "v7",
+  "action": "edit",
+  "note": "Prime, tierce, and hum are partials of a large church bell, not a typical handbell; changed the bell and left the data as they were.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: Hum, prime and tierce are the tuned partials of a large tower or church bell, not of an ordinary handbell. A typical English handbell is tuned to a fundamental and an overtone about a twelfth above it, and does not have a separate audible prime an octave above a hum plus a minor-third tierce. The behavior described (the hum outlasting the prime) is that of a tower bell, so the passage misdescribes handbells.",
+    "suggested": "Change 'A handbell sounds several pitches' to 'A large church bell sounds several pitches' and 'a student struck a handbell once' to 'a student struck a church bell once'. The figure, choices and key need no change."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-12",
+   "passage": "![Line graph titled Loudness of Three Partials After One Strike. Horizontal axis: time in seconds, 0 to 8 by 2. Vertical axis: loudness in units, 0 to 100 by 10. Prime: 90, 60, 30, 20, 10. Tierce: 70, 55, 45, 25, 20. Hum: 40, 38, 35, 33, 30.](new:fig1)\n\nA handbell sounds several pitches, called partials, at the same moment. For a class project, a student struck a handbell once and measured the loudness of three of its partials, the prime, the tierce, and the hum, as the sound faded. From the results, the student claims that a partial that is easily overlooked when a bell is struck can come to dominate the sound that lingers.",
+   "stem": "Which choice best describes data from the graph that support the student’s claim?",
+   "choices": {
+    "A": "The hum grew from about 30 units at the strike to about 40 units after 8 seconds, while the other two partials faded.",
+    "B": "The hum was the softest partial at the strike, at about 40 units, but the loudest after 8 seconds, at about 30 units.",
+    "C": "The prime was the softest partial at the strike, at about 40 units, but the loudest after 8 seconds, at about 30 units.",
+    "D": "The prime was the loudest partial at the strike, at about 90 units, but the softest after 8 seconds, at about 10 units."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "chart",
+     "alt": "Line graph titled Loudness of Three Partials After One Strike. Horizontal axis: time in seconds, 0 to 8 by 2. Vertical axis: loudness in units, 0 to 100 by 10. Prime: 90, 60, 30, 20, 10. Tierce: 70, 55, 45, 25, 20. Hum: 40, 38, 35, 33, 30.",
+     "spec": {
+      "type": "line",
+      "title": "Loudness of Three Partials After One Strike",
+      "categories": [
+       "0",
+       "2",
+       "4",
+       "6",
+       "8"
+      ],
+      "y": [
+       0,
+       100,
+       10
+      ],
+      "ylabel": "Loudness (units)",
+      "xlabel": "Time after strike (seconds)",
+      "series": [
+       {
+        "name": "Prime",
+        "values": [
+         90,
+         60,
+         30,
+         20,
+         10
+        ]
+       },
+       {
+        "name": "Tierce",
+        "values": [
+         70,
+         55,
+         45,
+         25,
+         20
+        ]
+       },
+       {
+        "name": "Hum",
+        "values": [
+         40,
+         38,
+         35,
+         33,
+         30
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "rationale": "The hum starts lowest (about 40) and ends highest (about 30), so the partial easiest to overlook at first dominates later.",
+   "distractors": {
+    "A": "Reverses the hum’s values; it faded slowly and never grew louder.",
+    "C": "Gives the hum’s values to the prime.",
+    "D": "True, but it describes the most prominent partial fading, not an overlooked one becoming dominant."
+   },
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY120",
+  "qid": "math-m2-16",
+  "round": "v7",
+  "action": "rewrite",
+  "note": "The one-route-on-two-maps scenario matched another item; replaced it with the average steepness of a two-section path read from a topographic map.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY110/math-m1-22",
+    "reason": "Same distinctive scenario: one straight route drawn on two maps of different scale, compared by how much longer it is on the first map."
+   }
+  ],
+  "before": {
+   "day": "DAY120",
+   "qid": "math-m2-16",
+   "action": "rewrite",
+   "note": "The item repeated the actual-area-of-a-map-rectangle situation, so this is a new question about the difference between a trail's lengths on maps with two scales.",
+   "passage": null,
+   "stem": "A straight trail is 30 kilometers long. On one map, each centimeter represents an actual distance of \\(x\\) kilometers, where \\(x > 0\\). On a second map, each centimeter represents an actual distance of \\(x + 5\\) kilometers. Which expression represents how much longer, in centimeters, the trail is on the first map than on the second map?",
+   "choices": {
+    "A": "\\(\\frac{150}{x^2 + 5x}\\)",
+    "B": "\\(\\frac{150}{2x + 5}\\)",
+    "C": "\\(\\frac{30}{x^2 + 5x}\\)",
+    "D": "\\(\\frac{60x + 150}{x^2 + 5x}\\)"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The trail is \\(\\frac{30}{x}\\) centimeters long on the first map and \\(\\frac{30}{x + 5}\\) centimeters long on the second. The difference is \\(\\frac{30(x + 5) - 30x}{x(x + 5)} = \\frac{150}{x^2 + 5x}\\).",
+   "distractors": {
+    "B": "Adds the denominators instead of multiplying them to get a common denominator.",
+    "C": "Uses the common denominator but leaves out the factor of 5 in the numerator.",
+    "D": "Adds the two map lengths instead of subtracting them."
+   },
+   "skill": "Equivalent expressions",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY121",
+  "qid": "english-m1-26",
+  "round": "v7",
+  "action": "edit",
+  "note": "“Largely in the ninth century” was doubtful; the note now gives the accepted eighth and ninth centuries.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The note says Borobudur was built \"largely in the ninth century.\" Standard accounts put the start of work around 760-780 and completion around 825-850, with substantial stages in the late eighth century (UNESCO: \"8th and 9th centuries\"), so \"largely in the ninth century\" is doubtful.",
+    "suggested": "Change the second note to \"It was built of volcanic stone in the eighth and ninth centuries.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Borobudur is a Buddhist monument on the island of Java in Indonesia.\n- It was built of volcanic stone, largely in the ninth century.\n- Its lower terraces are square.\n- Its upper terraces are round.\n- Carved panels line the walls of the lower terraces.",
+   "stem": "The student wants to describe how the shape of the monument changes from bottom to top. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Built of volcanic stone, Borobudur has several terraces, some lower and others higher.",
+    "B": "Borobudur’s terraces are round at the lower levels but become square toward the top.",
+    "C": "On the lower terraces of Borobudur, the walls are lined with panels of carved stone.",
+    "D": "As Borobudur rises, its square terraces give way to round ones at the upper levels."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice states the change in shape in the correct order: square terraces below, round terraces above.",
+   "distractors": {
+    "A": "Mentions the material and the levels but says nothing about their shapes.",
+    "B": "Reverses the notes, which place the square terraces below and the round ones above.",
+    "C": "Describes the decoration of the lower levels rather than a change in shape."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY121",
+  "qid": "english-m2-10",
+  "round": "v7",
+  "action": "edit",
+  "note": "“Last year” could overlap the baseline fall; the volunteers now sign up this past summer, after the baseline and before this fall.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The timeline undercuts the comparison: the volunteers signed up \"last year,\" so they may already have been clearing drains during \"the previous fall,\" the baseline the officials treat as the time before the program. A careful student could be confused about whether this is a before-and-after comparison.",
+    "suggested": "Change \"volunteers signed up last year to keep\" to \"volunteers signed up this past summer to keep\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-10",
+   "passage": "In a hypothetical city, volunteers signed up last year to keep fallen leaves off the storm drains on their own blocks. This fall, streets on the blocks with volunteers flooded far less often than they had the previous fall. City officials credit the volunteers, reasoning that cleared drains carried rainwater away before it could pool.",
+   "stem": "Which finding, if true, would most directly weaken the officials’ explanation?",
+   "choices": {
+    "A": "Blocks without volunteers flooded about as often this fall as they had the previous fall.",
+    "B": "Inspections showed that drains on most of the volunteers’ blocks stayed covered with leaves all fall.",
+    "C": "Total rainfall this fall was slightly greater than total rainfall the previous fall had been.",
+    "D": "Many of the volunteers reported that clearing leaves took more time than they had expected."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "If the drains on these blocks were in fact still covered, cleared drains cannot be what reduced the flooding.",
+   "distractors": {
+    "A": "This supports the officials, since flooding fell only where there were volunteers.",
+    "C": "More rain would make the drop in flooding more impressive, not easier to explain by other causes.",
+    "D": "How long the work took does not show whether it was done or whether it helped."
+   },
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m1-16",
+  "round": "v7",
+  "action": "rewrite",
+  "note": "Same per-item length idea as another question (size of one item from a formula in n); replaced with a table-saw item that rewrites a linear equation for a new unit and a new starting point.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY121/math-m1-12",
+    "reason": "Both give a linear formula for the total size of n identical items and ask for the size of one item, solved by the same n = 1 idea."
+   }
+  ],
+  "before": {
+   "day": "DAY121",
+   "qid": "math-m1-16",
+   "action": "edit",
+   "note": "The question reduced to an equation in one variable; it now gives a linear equation relating length and number of teeth and asks what its constants imply about the tooth width.",
+   "passage": null,
+   "stem": "A woodworker makes combs of different sizes by cutting slots into thin pieces of maple. On every comb, all the teeth have the same width, all the slots have the same width, and there is one slot between each pair of neighboring teeth. Each row of teeth begins and ends with a tooth. The equation \\(L = 4n - 1.5\\) gives the length \\(L\\), in millimeters, of a row with \\(n\\) teeth. What is the width, in millimeters, of each tooth?",
+   "choices": null,
+   "key": "2.5",
+   "accepted": [
+    "2.5",
+    "5/2"
+   ],
+   "figures": [],
+   "rationale": "Each additional tooth comes with one additional slot, so the slope, 4, is the combined width of a tooth and a slot. A row with \\(n\\) teeth has only \\(n - 1\\) slots, so the \\(-1.5\\) accounts for one missing slot, and each slot is 1.5 millimeters wide. The width of each tooth is \\(4 - 1.5 = 2.5\\) millimeters.",
+   "distractors": {},
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m2-11",
+  "round": "v7",
+  "action": "rewrite",
+  "note": "Ordering the sides of a triangle from its angles duplicated another question; replaced with choosing a possible set of angle measures for an obtuse isosceles patch.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY118/math-m2-18",
+    "reason": "Both give the three angles of triangle PQR and ask for the correct order of its side lengths; only the angle values and wording change."
+   }
+  ],
+  "before": {
+   "day": "DAY121",
+   "qid": "math-m2-11",
+   "action": "rewrite",
+   "note": "The equal-wedges central angle matched another item; replaced with a question that compares the side lengths of a triangular patch from its angles.",
+   "passage": null,
+   "stem": "A quilter cuts a patch of fabric in the shape of triangle \\(PQR\\). The measures of angles \\(P\\), \\(Q\\), and \\(R\\) are \\(48^\\circ\\), \\(75^\\circ\\), and \\(57^\\circ\\), respectively. Which inequality correctly compares the side lengths of the patch?",
+   "choices": {
+    "A": "\\(PQ > PR > QR\\)",
+    "B": "\\(QR > PR > PQ\\)",
+    "C": "\\(PR > PQ > QR\\)",
+    "D": "\\(QR > PQ > PR\\)"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "In a triangle, a longer side lies opposite a larger angle. Side \\(PR\\) is opposite the \\(75^\\circ\\) angle at \\(Q\\), side \\(PQ\\) is opposite the \\(57^\\circ\\) angle at \\(R\\), and side \\(QR\\) is opposite the \\(48^\\circ\\) angle at \\(P\\), so \\(PR > PQ > QR\\).",
+   "distractors": {
+    "A": "Switches the sides opposite angles \\(Q\\) and \\(R\\).",
+    "B": "Matches each side with an angle at one of its endpoints instead of the opposite angle.",
+    "D": "Reverses the relationship, placing the longest side opposite the smallest angle."
+   },
+   "skill": "Lines, angles, and triangles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY122",
+  "qid": "english-m1-06",
+  "round": "v7",
+  "action": "rewrite",
+  "note": "Shared the scenario of a protective sheet between metal and cloth with another question; replaced with a new text and a purpose question about padding a mannequin to fit an old dress.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY115/english-m1-16",
+    "reason": "Same distinctive scenario: a metal fastener on an old garment stains the cloth and a museum worker slips a thin clear or plastic sheet between metal and fabric."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-06",
+   "passage": "Old coats and dresses often close with small iron hooks. In damp air, the iron rusts, and the rust spreads into the surrounding cloth, leaving brown stains and weakening the threads. To limit the harm, conservators keep such garments in dry storage rooms. They may also slip a thin sheet of clear film between each hook and the fabric, so that the metal no longer touches the threads.",
+   "stem": "Which choice best describes the overall structure of the text?",
+   "choices": {
+    "A": "It traces the history of a garment and then explains why it was put in storage.",
+    "B": "It compares two kinds of fasteners and then recommends one of them.",
+    "C": "It lists methods of removing stains and then judges which works best.",
+    "D": "It describes a cause of damage and then presents ways to reduce it."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The first part explains how rusting hooks harm cloth; the rest gives two protective measures.",
+   "distractors": {
+    "A": "No particular garment’s history is told.",
+    "B": "Only iron hooks are discussed.",
+    "C": "The measures limit damage; no stain removal is described."
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY123",
+  "qid": "english-m1-02",
+  "round": "v7",
+  "action": "edit",
+  "note": "The text wrongly said that photographs make Hyperion look like solid rock; the opening now describes its spongelike look.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The opening says that in photographs Hyperion could easily be mistaken for a lump of solid rock. This is misleading: spacecraft images (Cassini, 2005) are famous for showing a strikingly spongelike, deeply pitted surface, so photographs suggest the opposite of solid rock. The rest (low density, mostly water ice, very porous, little rock) is correct.",
+    "suggested": "Replace the first two sentences with: “In close-up photographs, Hyperion, one of Saturn’s moons, looks something like a giant sponge. Its low density suggests that the material inside is full of holes as well.” Keep the last sentence and the key unchanged."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-02",
+   "passage": "Seen in photographs, Hyperion, one of Saturn’s moons, could easily be mistaken for a lump of solid rock. Its low density tells a different story about the material inside. The moon is mostly ______ water ice, with many empty spaces running through it and only a modest share of rock mixed in.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "composed of",
+    "B": "shielded from",
+    "C": "attracted to",
+    "D": "heavier than"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The sentence corrects a mistaken idea about what the moon is made of by naming its ingredients: ice, empty spaces, and some rock.",
+   "distractors": {
+    "B": "Protection from ice would not describe the material inside the moon.",
+    "C": "A pull toward ice does not say what the moon contains.",
+    "D": "A weight comparison does not fit a list of what is mixed together inside, and the moon is said to have a low density."
+   },
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY124",
+  "qid": "english-m1-15",
+  "round": "v7",
+  "action": "edit",
+  "note": "Choice D was defensible because the text did not say that growth stops only when dripping stops; that premise is now stated.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice D can be defended. The passage says stalagmites grow as dripping water leaves minerals, but never says that dripping water always adds a layer. In reality, a stalagmite can stop growing while water still drips on it (the water may carry too little dissolved mineral, or may even dissolve the stone). So from the gap alone a careful reader could also say that the researcher 'cannot determine whether water dripped onto the stalagmite during those years.' The key (B) is true, but D needs to be ruled out by the text.",
+    "suggested": "Add one premise to the setup sentence: change 'Suppose a researcher finds that one stalagmite added no layers for several thousand years and has no other evidence about the region’s past.' to 'Suppose a researcher finds that one stalagmite added no layers for several thousand years because water had stopped dripping onto it, and has no other evidence about the region’s past.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-15",
+   "passage": "Stalagmites grow as water dripping from a cave ceiling leaves minerals on the floor below. That water begins as rain or melted snow that soaks through the ground above the cave. Dripping stops when too little water falls to soak in, but it also stops when the ground stays frozen and seals the water out. Suppose a researcher finds that one stalagmite added no layers for several thousand years and has no other evidence about the region’s past. From the gap alone, the researcher ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "can conclude that the region received very little rain or snow during those years.",
+    "B": "cannot determine whether the region was very dry or very cold during those years.",
+    "C": "can conclude that the water reaching the cave held few minerals during those years.",
+    "D": "cannot determine whether water dripped onto the stalagmite during those years."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Either drought or frozen ground would stop the dripping and so the growth, which means a gap by itself fits both causes.",
+   "distractors": {
+    "A": "Treats drought as the only possible cause, ignoring frozen ground.",
+    "C": "Introduces a change in mineral content that the text never offers as a cause.",
+    "D": "The text ties growth to dripping, so what is uncertain is why the dripping stopped, not whether it did."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY124",
+  "qid": "math-m1-01",
+  "round": "v7",
+  "action": "rewrite",
+  "note": "Finding the empty mass from two loaded masses repeated another question’s situation; replaced with translating a comparison of two boxcar loads into an equation.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY115/math-m2-02",
+    "reason": "Same situation of a carrier loaded with identical concrete items with total masses for two loads, solved by the same system; only the unknown asked for differs."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-01",
+   "passage": null,
+   "stem": "A flatcar is being loaded with concrete railroad crossties that all have the same mass. The combined mass of the flatcar and its load is 50 tons when it holds 50 crossties and 62 tons when it holds 80 crossties. What is the mass, in tons, of the flatcar when it holds no crossties?",
+   "choices": {
+    "A": "12",
+    "B": "30",
+    "C": "42",
+    "D": "50"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The 30 additional crossties add 12 tons, so each has a mass of \\(\\frac{12}{30} = 0.4\\) ton. The empty flatcar has a mass of \\(50 - 50(0.4) = 30\\) tons.",
+   "distractors": {
+    "A": "Gives the difference between the two combined masses.",
+    "C": "Subtracts the mass of only 50 crossties from the combined mass for 80 crossties.",
+    "D": "Ignores the crossties and reports the first combined mass."
+   },
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY125",
+  "qid": "english-m1-16",
+  "round": "v7",
+  "action": "edit",
+  "note": "The tense shifted between past and present without reason; the description is now in the present, with the historical sentence at the end.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Unmotivated tense shifts in a conventions item: sentence 1 is past ('families kept milk'), sentence 2 is present ('Cold water crosses the floor'), and sentence 3 needs present 'lie' but then uses past 'could stand'. After a past-tense opening about life before refrigerators, a student expects 'lay', which is not offered, so the keyed sentence reads as an error.",
+    "suggested": "Keep the key and make the description present throughout: 'In a springhouse, a small stone building set directly over a natural spring, cold water crosses the floor in a narrow channel. Along the channel ______ several shallow basins, where jars can stand in the moving water and stay cool through the summer.' (If the historical sentence is kept, move it to the end: 'Before refrigerators, many farm families kept milk and butter in such buildings.')"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-16",
+   "passage": "Before refrigerators, many farm families kept milk and butter in a springhouse, a small stone building set directly over a natural spring. Cold water crosses the floor in a narrow channel. Along the channel ______ several shallow basins, where jars could stand in the moving water and stay cool through the summer.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "lie",
+    "B": "lies",
+    "C": "has lain",
+    "D": "is lying"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "In this inverted sentence the subject is the plural “several shallow basins,” which requires the plural verb “lie.”",
+   "distractors": {
+    "B": "Singular verb agreeing with “channel,” the object of “Along.”",
+    "C": "Changing the tense does not help: “has lain” is still singular.",
+    "D": "Singular “is lying” does not agree with “basins.”"
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY125",
+  "qid": "english-m2-08",
+  "round": "v7",
+  "action": "edit",
+  "note": "The adjustable opening was wrongly placed behind the lens; it is now inside the lens.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: Text 1 says cameras let you change 'the size of the opening behind the lens'. The adjustable aperture (diaphragm) is normally inside the lens, among its elements, not behind it. This is not the error that Text 2 corrects, so it is an unintended false statement.",
+    "suggested": "Change 'the opening behind the lens' to 'the opening inside the lens'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "**Text 1**\n\nMany cameras let you change the size of the opening behind the lens. To photograph a landscape, make that opening as small as it will go. With each step down, more of the scene comes into focus at once, from the nearest pebble to the farthest ridge. Every part of the picture also gains crispness, so the tiniest setting is always the sharpest.\n\n**Text 2**\n\nLight passing through a small gap spreads out slightly, and the tighter the gap, the greater the spread. Photographers meet this effect at their cameras’ smallest settings. Pebble and ridge may both be in focus, just as intended, yet fine textures throughout the frame, such as bark or gravel, turn faintly soft. A middle setting often records them better.",
+   "stem": "How would the author of Text 2 most likely view the photography advice offered in Text 1?",
+   "choices": {
+    "A": "By agreeing that the smallest opening gives the crispest textures but doubting that it brings near and far objects into focus together",
+    "B": "By accepting that a smaller opening brings more of a scene into focus but denying that the smallest one gives the crispest textures",
+    "C": "By arguing that the smallest opening keeps distant objects in focus but leaves nearby objects out of focus",
+    "D": "By suggesting that the size of the opening affects how much of a scene is in focus but not how crisp its textures look"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Text 2 grants that near and far objects may both be in focus at the smallest settings, but says that spreading light softens fine textures, which a middle setting often records better.",
+   "distractors": {
+    "A": "Reverses the two points: Text 2 grants the wide range of focus and disputes the crispness.",
+    "C": "Text 2 says that near and far objects may both be in focus; the softness affects the whole frame.",
+    "D": "Text 2 says that the smallest openings do change how crisp textures look: they soften them."
+   },
+   "skill": "Cross-Text Connections",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY125",
+  "qid": "english-m2-09",
+  "round": "v7",
+  "action": "edit",
+  "note": "The thumb seemed to move to an earlier year although the story needs the following one; it now moves back out one ring.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Ines counts inward, i.e. back in time from the bark, and stops at the thin ring. 'Her thumb moved to the next ring' then naturally means the next ring inward, which is an EARLIER year, yet the story needs the following year ('He came back that year'). As written, Abel seems to return before he left.",
+    "suggested": "Change 'Her thumb moved to the next ring, a wide one.' to 'Her thumb moved back out one ring, to a wide one.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-09",
+   "passage": "The following text is from an original short story. Ines is showing a boy the stump of a pear tree from her family’s orchard.\n\nShe counted inward with her thumb. The rings ran wide and even until she reached one as thin as thread, and there the thumb stopped.\n\n“Uncle Abel,” she said.\n\nThe boy waited. That spring, she told him at last, the ditches were dust by May, and the pears dropped while they were still the size of walnuts. There was nothing to pick, and so nobody was paid for picking. By August the cot on the porch had been folded away, and the letters from Abel bore the postmark of a mill town up the coast.\n\nHer thumb moved to the next ring, a wide one. “He came back that year,” she said, “but only to visit.”",
+   "stem": "Based on the text, what does the thin ring most likely call to mind for Ines?",
+   "choices": {
+    "A": "The year in which her uncle planted the pear tree",
+    "B": "A summer when her uncle returned to help with a poor harvest",
+    "C": "A dry year that led her uncle to leave home for work",
+    "D": "A year when her uncle’s letters stopped reaching the orchard"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Dusty ditches and undersized pears point to drought; with no paid picking, Abel’s cot was folded away and his letters came from a mill town, so he had left to find work.",
+   "distractors": {
+    "A": "The text never says who planted the tree, and the ring is linked to a failed crop.",
+    "B": "Abel returned in the following, wide-ring year, and only to visit.",
+    "D": "His letters did arrive, bearing a distant postmark."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY125",
+  "qid": "english-m2-24",
+  "round": "v7",
+  "action": "edit",
+  "note": "“For example,” could be defended; it is replaced with “In other words,”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: D ('For example,') can be defended: the last sentence describes halls whose curtains are drawn for a lecture and pulled away for a symphony, which is a concrete instance of halls that serve both kinds of events, the claim just before the blank. 'Therefore' is better but does not cleanly exclude it.",
+    "suggested": "Replace choice D 'For example,' with 'In other words,'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "Sound that lingers in a concert hall can make an orchestra seem rich and full, but the same lingering sound blurs the words of a speaker using a microphone. Many halls must serve both kinds of events. ______ some designers install heavy curtains that can be drawn across the walls to soak up sound for a lecture and pulled away for a symphony.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Nevertheless,",
+    "B": "Therefore,",
+    "C": "Conversely,",
+    "D": "For example,"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The need to serve events with opposite requirements is the reason designers install adjustable curtains, so a cause-and-effect transition fits.",
+   "distractors": {
+    "A": "The curtains answer the need just described; they do not occur in spite of it.",
+    "C": "The sentence offers a solution to the problem, not an opposite situation.",
+    "D": "The curtains are a response to the need, not an instance of a hall serving both kinds of events."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY117",
+  "qid": "math-m1-18",
+  "round": "v8",
+  "action": "edit",
+  "note": "The accepted list lacked valid equivalent entries; added 4.50, 54/12 and the partly reduced fractions 27/6 and 18/4.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The key 4.5 is right, but the accepted list is missing correct forms. Solving 12x = 54 leads directly to 54/12, and 4.50 is also a valid entry; if entries are matched against this list, both would be marked wrong. The parallel items math-m2-06 (51/6, 8.50) and math-m1-01 (0.20) do list such forms.",
+    "suggested": "Add \"4.50\" and \"54/12\" to accepted."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-18",
+   "passage": null,
+   "stem": "A pottery studio charges each visitor a single fee of $17 for clay plus $12 for each hour the visitor uses a workbench. The equation \\(y = 12x + 17\\) gives the total charge \\(y\\), in dollars, for using a workbench for \\(x\\) hours. If a visitor’s total charge was $71, for how many hours did the visitor use a workbench?",
+   "choices": null,
+   "key": "4.5",
+   "accepted": [
+    "4.5",
+    "9/2"
+   ],
+   "figures": [],
+   "rationale": "Substituting 71 for \\(y\\) gives \\(12x + 17 = 71\\), so \\(12x = 54\\) and \\(x = 4.5\\).",
+   "distractors": {},
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m2-06",
+  "round": "v8",
+  "action": "edit",
+  "note": "The stem called a difference of revenues “one day’s sales” and never explained 117; it now states that alpaca sales were $117 more than mohair sales.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The stem says the equation 9a - 9m = 117 'represents one day's sales', but a day's sales from two items would be the sum 9a + 9m. The equation gives the difference between the two revenues, and the stem never says what 117 is, so the minus sign can look like an error to a student. The key 13 is correct.",
+    "suggested": "Replace 'The equation \\(9a - 9m = 117\\) represents one day’s sales, where' with 'On one day, the shop’s sales of alpaca yarn were $117 more than its sales of mohair yarn. The equation \\(9a - 9m = 117\\) represents this situation, where'."
+   }
+  ],
+  "before": {
+   "day": "DAY121",
+   "qid": "math-m2-06",
+   "action": "rewrite",
+   "note": "The unknown-coordinate question matched another item; replaced with a yarn sales equation that asks for a difference between its two variables.",
+   "passage": null,
+   "stem": "A yarn shop charges $9 for each ball of alpaca yarn and $9 for each ball of mohair yarn. The equation \\(9a - 9m = 117\\) represents one day’s sales, where \\(a\\) is the number of balls of alpaca yarn sold and \\(m\\) is the number of balls of mohair yarn sold. How many more balls of alpaca yarn than balls of mohair yarn did the shop sell that day?",
+   "choices": null,
+   "key": "13",
+   "accepted": [
+    "13"
+   ],
+   "figures": [],
+   "rationale": "The question asks for \\(a - m\\). Dividing both sides of \\(9a - 9m = 117\\) by 9 gives \\(a - m = 13\\).",
+   "distractors": {},
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY108",
+  "qid": "english-m2-17",
+  "round": "v9",
+  "action": "rewrite",
+  "note": "The reed-pen subject repeated DAY75/english-m2-17; replaced with a new item on the ampersand’s origin that tests modifier placement instead of parallelism.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY75/english-m2-17",
+    "reason": "Same scenario and same point: a reed pen's tip is cut flat and slanted, and that slant governs the thick and thin parts of letters."
+   }
+  ],
+  "before": {
+   "day": "DAY108",
+   "qid": "english-m2-17",
+   "passage": "The tip of a reed pen is cut to a flat, slanted edge, so a single tool can produce both broad strokes and hairlines. A calligrapher controls their contrast both by turning the pen slightly as a letter curves and ______ the slant of the tip whenever a script calls for a different balance of thick and thin.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "to recut",
+    "B": "recuts",
+    "C": "by recutting",
+    "D": "has recut"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The pair “both ... and” must join parallel elements, so “by turning” must be matched by “by recutting.”",
+   "distractors": {
+    "A": "An infinitive does not parallel the prepositional phrase “by turning.”",
+    "B": "A finite verb does not parallel “by turning”; the nearby subject “calligrapher” makes it tempting.",
+    "D": "A finite perfect-tense verb does not parallel “by turning.”"
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "action": "edit",
+   "note": "“Straight across at a slant” contradicted itself; the tip is now “cut to a flat, slanted edge,” and an awkward “between them both” is gone."
+  }
+ },
+ {
+  "day": "DAY112",
+  "qid": "english-m2-05",
+  "round": "v9",
+  "action": "rewrite",
+  "note": "The fiddler crab subject repeated DAY107/english-m2-16; replaced with a new item on saltmarsh sparrow nesting that asks for the function of an underlined sentence.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY107/english-m2-16",
+    "reason": "Same scenario and same central finding: fiddler crab burrows in a salt marsh carry air and water to plant roots."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-05",
+   "passage": "A fiddler crab digging in a salt marsh leaves behind a tunnel hardly wider than a thumb. At high tide, water flushes through the opening; at low tide, air enters. Either way, oxygen reaches mud that would otherwise hold very little of it. Cordgrass roots near the burrows can then grow more vigorously, sending up taller stems. Multiplied across thousands of burrows, this effect can raise the plant growth of an entire marsh, and with it the supply of food and shelter on which many other animals rely.",
+   "stem": "Which choice best describes the overall structure of the text?",
+   "choices": {
+    "A": "It introduces an animal and then follows the successive stages of its life.",
+    "B": "It identifies a threat to a habitat and then explains how one animal removes that threat.",
+    "C": "It surveys a whole habitat and then narrows its focus to the behavior of a single animal.",
+    "D": "It describes an animal’s activity and then traces its effects on a widening scale."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text moves from one burrow, to nearby roots, to the productivity of the whole marsh.",
+   "distractors": {
+    "A": "Digging is described, but not the crab’s growth or life stages",
+    "B": "Low oxygen is a normal condition of the mud here, not a threat that is introduced and then removed",
+    "C": "Reverses the direction: the text widens from one crab to the marsh"
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY115",
+  "qid": "english-m2-14",
+  "round": "v9",
+  "action": "rewrite",
+  "note": "The recording-horn-and-strings subject repeated DAY103/english-m2-09; replaced with a new item in which a pitch pipe’s known note reveals a wax cylinder’s correct playback speed.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY103/english-m2-09",
+    "reason": "Same scenario and same point: before microphones, musicians played into a large horn driving a cutting needle, loud sounds were favored over violins, and players had to adapt."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-14",
+   "passage": "Before microphones came into use in the 1920s, musicians made records by playing into a large horn. The sound itself had to supply the force that made a cutting needle vibrate as it traced a groove in a wax disc. Loud brass instruments moved the needle easily, while the softer sound of violins and cellos often barely registered. Bands preparing to record therefore sometimes left out stringed instruments or replaced them with brass. For this reason, a record from this period on which few strings are heard ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "suggests that listeners of the time had little interest in string music.",
+    "B": "may not reflect the mix of instruments that the same band used in concert.",
+    "C": "shows that the band had no violinists or cellists among its members.",
+    "D": "gives a dependable picture of how the band sounded in front of an audience."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Strings could be dropped because of the recording equipment alone, so their absence from a record does not show that they were absent from concerts.",
+   "distractors": {
+    "A": "The text traces the scarcity of strings to the equipment and says nothing about listeners’ tastes.",
+    "C": "String players may simply have been left out of the session, so their absence from the record does not show that the band had none.",
+    "D": "The opposite follows: a band might change its instruments specifically for recording."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "day": "DAY115",
+   "action": "edit",
+   "note": "The passage wrongly said that sound pushed the needle across the disc; it now says that sound made the needle vibrate as it cut the groove."
+  }
  }
 ]

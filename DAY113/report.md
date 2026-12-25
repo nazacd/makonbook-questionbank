@@ -11,8 +11,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 8. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 72 of 98 and rated 19 items easier and 7 harder (see audit.csv).
+- Revised after review or similarity inspection: 14. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 73 of 98 and rated 18 items easier and 7 harder (see audit.csv).
 
 ## Unresolved
 
@@ -24,9 +24,15 @@ None.
 - english-m1-16 (similarity): The labeled recordings at a neighborhood archive repeated another question, so a new agreement question about donated recipe cards replaces it.
 - english-m1-20 (similarity): The ha-ha repeated another question's scene, so a new question on plural and possessive nouns, about espaliered fruit trees, replaces it.
 - english-m1-23 (similarity): The waggle-dance passage repeated another question almost word for word, so a new example transition about caddisfly larvae replaces it.
+- english-m1-25 (editor): The first note wrongly said a 12-hour timetable lists every time twice; it now describes the 12-hour clock, and the second note names the 12-hour timetable so the key stays supported.
+- english-m2-02 (similarity): Too similar to an item on another day; replaced with a completely new question about manganese nodules that tests a different word through different reasoning.
 - english-m2-05 (similarity): The madder, alum and iron example duplicated another item; replaced it with a function question about rinsing safflower petals.
+- english-m2-15 (similarity): Too similar to an item on another day; replaced with a completely new question about a Luba memory board, with an inference about what the object alone can reveal.
 - english-m2-22 (similarity): The set of carved blocks duplicated another item; replaced it with a paired-comma question about discharge printing.
+- math-m1-04 (similarity): Same doubling template and ask as DAY109/math-m1-08; rewrote as an interpretation question about an absolute value equation from a bead-guessing game.
 - math-m1-07 (similarity): The jar seller with a $60 stall fee duplicated another item; replaced it with a tea-tin price found from one value and a rate of change.
+- math-m1-08 (similarity): Same evaluate-at-a-time template as DAY101/math-m1-08; rewrote as a car-and-counterweight equation asking for the height at which the two variables are equal.
+- math-m2-02 (similarity): Figure and read-the-time ask nearly matched DAY109/math-m1-04; rewrote with two storage curves and a difference between their values at one time.
 - math-m2-03 (classification): The question tested a proportional relationship; replaced it with the interpretation of a solution to a linear equation in two variables.
 
 ## Blueprint
@@ -54,7 +60,7 @@ $ REVIEW_JSONL=DAY113/questions.jsonl go test -count=1 ./internal/practice -run 
     partner_offline_test.go:24: DAY113 98 items, 0 yellow
 --- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.037s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.068s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

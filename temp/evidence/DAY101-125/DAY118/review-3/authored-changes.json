@@ -1,0 +1,325 @@
+[
+ {
+  "day": "DAY118",
+  "qid": "english-m2-22",
+  "passage": "A river carries sand and mud as it flows. When the river enters the still water of a reservoir behind a dam, it slows down, and much of this material sinks to the bottom. ______ the reservoir gradually fills with sediment, leaving less room for water.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "As a result,",
+   "B": "Even so,",
+   "C": "For instance,",
+   "D": "Meanwhile,"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The filling of the reservoir is the effect of the sand and mud that sink there.",
+  "distractors": {
+   "B": "The filling follows from the sinking material; it does not contrast with it.",
+   "C": "The filling is a consequence of the process, not one example of it.",
+   "D": "The filling is caused by the sinking, not a separate event at the same time."
+  },
+  "action": "rewrite",
+  "note": "The bottom-water temperature passage repeated another item; it is replaced by a cause-and-effect passage on sediment building up in reservoirs.",
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY118",
+  "qid": "english-m2-27",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- Tide tables list the predicted times and heights of high and low tides at particular places.\n- Boaters use them to decide when to enter shallow harbors.\n- On most of the Atlantic coast of the United States, there are usually two high tides and two low tides each day.\n- On parts of the northern Gulf Coast, there is usually only one high tide and one low tide each day.",
+  "stem": "The student wants to emphasize a difference between the tides in two regions. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "On most of the Atlantic coast of the United States, a tide table will usually list two high tides and two low tides for each day.",
+   "B": "Boaters on the Atlantic and Gulf coasts can use tide tables, which list predicted tides, to decide when to enter shallow harbors.",
+   "C": "Most of the US Atlantic coast usually has two high tides a day, but parts of the northern Gulf Coast usually have only one.",
+   "D": "For particular places in different regions, tide tables list the predicted times and the predicted heights of high and low tides."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "It names two regions and states how the usual number of daily high tides differs between them.",
+  "distractors": {
+   "A": "Describes the tides in only one region, so no difference is shown.",
+   "B": "Mentions both coasts but gives something they share, not a difference in their tides.",
+   "D": "Describes what tide tables contain without comparing any regions."
+  },
+  "action": "rewrite",
+  "note": "The stilling-well notes repeated another item’s point; they are replaced by notes on the number of daily tides on two coasts.",
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY118",
+  "qid": "math-m1-12",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "![A horizontal line segment with four points marked on it, labeled P, Q, R, and S in order from left to right. The part from P to Q and the part from Q to R each have one tick mark. The part from R to S is labeled 17.](new:fig1)\n\nThe figure is a map of four train stations, \\(P\\), \\(Q\\), \\(R\\), and \\(S\\), along a straight track. The tick marks show that the distance from \\(P\\) to \\(Q\\) is equal to the distance from \\(Q\\) to \\(R\\). The distance from \\(P\\) to \\(R\\) is 46 miles, and the distance from \\(R\\) to \\(S\\) is 17 miles. What is the distance, in miles, from \\(Q\\) to \\(S\\)?",
+  "choices": null,
+  "key": "40",
+  "accepted": [
+   "40"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "A horizontal line segment with four points marked on it, labeled P, Q, R, and S in order from left to right. The part from P to Q and the part from Q to R each have one tick mark. The part from R to S is labeled 17.",
+    "spec": {
+     "type": "geometry",
+     "points": {
+      "P": [
+       0,
+       0
+      ],
+      "Q": [
+       23,
+       0
+      ],
+      "R": [
+       46,
+       0
+      ],
+      "S": [
+       63,
+       0
+      ]
+     },
+     "segments": [
+      [
+       "P",
+       "Q",
+       {
+        "ticks": 1
+       }
+      ],
+      [
+       "Q",
+       "R",
+       {
+        "ticks": 1
+       }
+      ],
+      [
+       "R",
+       "S",
+       {
+        "label": "17",
+        "side": 1
+       }
+      ]
+     ],
+     "names": {
+      "P": [
+       0,
+       20
+      ],
+      "Q": [
+       0,
+       20
+      ],
+      "R": [
+       0,
+       20
+      ],
+      "S": [
+       0,
+       20
+      ]
+     },
+     "dots": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ],
+     "note": true
+    }
+   }
+  ],
+  "rationale": "Because PQ = QR and PR = 46, QR is half of 46, or 23. Then QS = QR + RS = 23 + 17 = 40.",
+  "distractors": {},
+  "note": "The angles-around-a-point figure repeated DAY116/math-m2-09, so it was replaced with segment lengths along a straight track with equal parts marked.",
+  "skill": "Lines, angles, and triangles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY118",
+  "qid": "math-m1-16",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "An instrument maker is stringing a small upright piano that has 60 keys. Each of \\(n\\) keys sounds 2 strings, and each of the other \\(60 - n\\) keys sounds 3 strings. The total number of strings is \\(2n + 3(60 - n)\\). Which expression is equivalent to \\(2n + 3(60 - n)\\)?",
+  "choices": {
+   "A": "\\(180 + 5n\\)",
+   "B": "\\(60 - n\\)",
+   "C": "\\(180 + n\\)",
+   "D": "\\(180 - n\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Distributing the 3 gives 2n + 180 − 3n, and combining like terms gives 180 − n.",
+  "distractors": {
+   "A": "Treats −3n as +3n when combining like terms.",
+   "B": "Multiplies only the n, not the 60, by 3.",
+   "C": "Multiplies only the 60, not the n, by 3."
+  },
+  "note": "The shortened guitar string repeated DAY101/math-m1-20, so it was replaced with distributing and combining like terms in a count of piano strings.",
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY118",
+  "qid": "math-m1-22",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "For a class project, students model the value of a used car by the equation \\[V = \\frac{P}{1 + kt}\\] where \\(P\\) is the price paid for the car, in dollars, \\(V\\) is the car’s value, in dollars, \\(t\\) years after the purchase, and \\(k\\) is a positive constant. Which equation correctly expresses \\(t\\) in terms of \\(P\\), \\(V\\), and \\(k\\)?",
+  "choices": {
+   "A": "\\(t = \\frac{P}{kV} - 1\\)",
+   "B": "\\(t = \\frac{P - V}{kP}\\)",
+   "C": "\\(t = \\frac{V - P}{kV}\\)",
+   "D": "\\(t = \\frac{P - V}{kV}\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Multiplying both sides by 1 + kt gives V + kVt = P. Subtracting V and then dividing by kV gives t = (P − V)/(kV).",
+  "distractors": {
+   "A": "Divides P/V by k but does not divide the 1 by k.",
+   "B": "Divides by kP instead of kV in the last step.",
+   "C": "Reverses the order of subtraction when isolating the term with t."
+  },
+  "note": "The equal yearly percent change repeated DAY111/math-m2-19, so it was replaced with solving a rational value model for the car's age.",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY118",
+  "qid": "math-m2-01",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "A tour company’s fleet consists of one van with 14 passenger seats and \\(n\\) identical buses with 40 passenger seats each, where \\(n\\) is a positive integer. The function \\(S(n) = 40n + 14\\) gives the total number of passenger seats in the fleet. Which of the following could be the value of \\(S(n)\\)?",
+  "choices": {
+   "A": "240",
+   "B": "254",
+   "C": "268",
+   "D": "280"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "A possible value must be 14 more than a multiple of 40. Since 254 − 14 = 240 = 40(6), S(6) = 254; subtracting 14 from each other choice does not give a multiple of 40.",
+  "distractors": {
+   "A": "Counts the seats on 6 buses but leaves out the van.",
+   "C": "Adds the van’s 14 seats twice.",
+   "D": "Chooses a multiple of 40, as if the van had no seats."
+  },
+  "note": "The slope-from-two-changes item repeated DAY116/math-m2-08, so it was replaced with identifying a possible output of a linear function for a bus fleet.",
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY118",
+  "qid": "math-m2-18",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "![Triangle PQR with side PQ at the bottom and vertex R at the top. Angle P is labeled 64 degrees, angle Q is labeled 47 degrees, and angle R is labeled 69 degrees.](new:fig1)\n\nThe figure shows triangle \\(PQR\\) and the measures of its three angles. Which of the following correctly orders the side lengths of the triangle from shortest to longest?",
+  "choices": {
+   "A": "\\(PQ < QR < PR\\)",
+   "B": "\\(QR < PR < PQ\\)",
+   "C": "\\(QR < PQ < PR\\)",
+   "D": "\\(PR < QR < PQ\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "geometry",
+    "alt": "Triangle PQR with side PQ at the bottom and vertex R at the top. Angle P is labeled 64 degrees, angle Q is labeled 47 degrees, and angle R is labeled 69 degrees.",
+    "spec": {
+     "type": "geometry",
+     "points": {
+      "P": [
+       0,
+       0
+      ],
+      "Q": [
+       9.335804264972017,
+       0
+      ],
+      "R": [
+       3.206043608872325,
+       6.573363527541678
+      ]
+     },
+     "segments": [
+      [
+       "P",
+       "Q",
+       {}
+      ],
+      [
+       "Q",
+       "R",
+       {}
+      ],
+      [
+       "P",
+       "R",
+       {}
+      ]
+     ],
+     "angles": [
+      {
+       "at": "P",
+       "from": "Q",
+       "to": "R",
+       "label": "64°",
+       "r": 26,
+       "gap": 20
+      },
+      {
+       "at": "Q",
+       "from": "R",
+       "to": "P",
+       "label": "47°",
+       "r": 30,
+       "gap": 20
+      },
+      {
+       "at": "R",
+       "from": "P",
+       "to": "Q",
+       "label": "69°",
+       "r": 26,
+       "gap": 18
+      }
+     ],
+     "names": {
+      "P": true,
+      "Q": true,
+      "R": true
+     },
+     "note": true
+    }
+   }
+  ],
+  "rationale": "In a triangle, a longer side is opposite a larger angle. The angles 47°, 64°, and 69° are opposite sides PR, QR, and PQ, respectively, so PR < QR < PQ.",
+  "distractors": {
+   "A": "Orders the sides from longest to shortest.",
+   "B": "Finds the longest side correctly but switches the sides opposite the 47° and 64° angles.",
+   "C": "Pairs each angle with the side named by starting at that vertex (Q with QR, P with PQ, R with PR) instead of with the opposite side."
+  },
+  "note": "The similar-triangles proportion repeated DAY112/math-m1-11, so it was replaced with ordering a triangle's sides from its angle measures.",
+  "skill": "Lines, angles, and triangles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ }
+]

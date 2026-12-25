@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "english-m2-25",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The goal is to explain **why** type makers cast “fi” as a ligature, so the sentence must give the reason.\n\nThe notes say that the top of an f curves to the right and could strike the dot of a following i. Casting the pair on one block avoided this problem.\n\nChoice B states exactly that reason: putting “fi” on one block kept the top of the f from striking the dot of the i.\n\n- A is wrong because it defines a ligature and gives an example but no reason.\n- C is wrong because it says that “fi” was cast on one block but not why.\n- D is wrong because it is about where ligatures have been used, not why “fi” was made one.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The function \\(P(n) = \\frac{400}{n}\\) gives the percent of scratched tiles when the sample has \\(n\\) tiles.\n\nThere were 160 tiles, so substitute \\(n = 160\\).\n\n\\[P(160) = \\frac{400}{160} = 2.5\\]\n\nSo 2.5% of the tiles were scratched. As a check, 4 out of 160 is 0.025, which is 2.5%.\n\n**Answer:** 2.5",
+  "explanation_source": "drafted",
+  "answer_stated": "2.5",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(a\\) be the distance to the nearer cliff and \\(b\\) the distance to the farther cliff, in meters. The cliffs are 680 meters apart, so \\(a + b = 680\\).\n\nAn echo travels to the cliff and back. The echo times are therefore \\(\\frac{2a}{340}\\) and \\(\\frac{2b}{340}\\) seconds.\n\nThe farther echo arrives 1.2 seconds later:\n\\[\\frac{2b}{340} - \\frac{2a}{340} = 1.2\\]\nThis gives \\(b - a = 204\\).\n\nSubtract \\(b - a = 204\\) from \\(a + b = 680\\) to get \\(2a = 476\\), so \\(a = 238\\).\n\n**Answer:** 238",
+  "explanation_source": "drafted",
+  "answer_stated": "238",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

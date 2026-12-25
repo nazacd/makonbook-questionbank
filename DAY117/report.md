@@ -11,8 +11,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 2. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 84 of 98 and rated 10 items easier and 4 harder (see audit.csv).
+- Revised after review or similarity inspection: 7. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 83 of 98 and rated 10 items easier and 5 harder (see audit.csv).
 
 ## Unresolved
 
@@ -20,8 +20,13 @@ None.
 
 ## Revisions
 
-- math-m1-19 (classification): The equation f(x) = g(x) tested solving an equation; it now asks for the x-intercepts of the graph of a quadratic function.
+- english-m1-17 (similarity): The candle-clock passage repeated another item’s opening and fact; it is replaced by a cuckoo-clock sentence that tests a comma after an introductory clause.
+- english-m2-16 (similarity): The flash-pattern argument repeated another item on telling lighthouses apart; it is replaced by an inference from two aligned channel lights.
+- english-m2-17 (similarity): The passage on Beck’s Underground map repeated several other items; it is replaced by a subject-verb agreement question about contour lines.
+- math-m1-18 (editor): The accepted list lacked valid equivalent entries; added 4.50, 54/12 and the partly reduced fractions 27/6 and 18/4.
+- math-m1-19 (classification similarity): The equation f(x) = g(x) tested solving an equation; it now asks for the x-intercepts of the graph of a quadratic function. / Finding the zeros of a factorable quadratic repeated two other items; it is replaced by identifying which budget plan is exponential.
 - math-m2-08 (classification): The original was a percent-change question; replaced it with a question about the surface area of a rectangular prism.
+- math-m2-15 (similarity): The two-price, total-count setup repeated another yarn item; it is replaced by finding a price when one amount of money buys either of two quantities.
 
 ## Blueprint
 
@@ -46,9 +51,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY117/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY117 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.02s)
+--- PASS: TestPartnerOffline (0.03s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.039s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.051s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 7, missing or mismatched assets [] -> ok

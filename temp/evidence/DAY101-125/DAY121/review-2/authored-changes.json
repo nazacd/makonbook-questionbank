@@ -1,0 +1,217 @@
+[
+ {
+  "day": "DAY121",
+  "qid": "english-m1-03",
+  "action": "rewrite",
+  "note": "The six-knots retention scenario matched another item; replaced with a new passage on recalling material learned in a fixed order.",
+  "passage": "Ask people who know a song by heart to begin at its fifth line, and many will hesitate, murmur the first four lines, and only then arrive at the fifth. Asked which letter comes just before Q, adults often do much the same with a stretch of the alphabet. Material learned in a fixed order may not resemble a box of separate cards, any of which can be pulled out at will. Instead, each part seems to be ______ the part before it.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "obscured by",
+   "B": "cued by",
+   "C": "independent of",
+   "D": "interchangeable with"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "People reach the fifth line or the letter before Q by running through what comes earlier, so each part seems to be called up, or cued, by the part before it.",
+  "distractors": {
+   "A": "Tempting because people hesitate, but going through the earlier lines helps them reach the later one rather than hiding it.",
+   "C": "Describes the box of separate cards, the picture that the text rejects.",
+   "D": "The examples depend on a fixed order, so one part cannot stand in for another."
+  },
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY121",
+  "qid": "english-m2-15",
+  "action": "rewrite",
+  "note": "The snowshed subject matched another item; replaced with a new passage on sand used for wheel grip and a different sentence structure.",
+  "passage": "Steel wheels can lose their grip on a wet steel rail, a serious matter for a small locomotive hauling a train up a mountain. For this reason, many locomotives carry a supply of dry sand. When the wheels begin to slip, sand is released through pipes that end just above the ______ by the turning wheels, the grains roughen the surface enough to restore the grip.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "rails, crushed",
+   "B": "rails crushed",
+   "C": "rails crushed,",
+   "D": "rails; crushed"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The first independent clause ends at “rails,” and “crushed by the turning wheels” introduces the second one by describing “the grains.” A semicolon correctly separates the two clauses.",
+  "distractors": {
+   "A": "Joins two independent clauses with only a comma, creating a comma splice.",
+   "B": "Runs the two independent clauses together by treating “crushed” as a description of the rails.",
+   "C": "Leaves the two clauses without a proper boundary and splits “crushed” from “by the turning wheels.”"
+  },
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY121",
+  "qid": "english-m2-22",
+  "action": "rewrite",
+  "note": "The wood-movement argument matched another item; replaced with a new passage on marquetry that tests a different transition.",
+  "passage": "The roses on some antique tabletops look so lifelike, with petals that shade from pale gold to deep brown, that people assume they were painted. In the craft known as marquetry, however, the picture is not made with paint. ______ the maker cuts thin slices from woods of different natural colors and fits the pieces together like a puzzle.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Instead,",
+   "B": "Likewise,",
+   "C": "Even so,",
+   "D": "Meanwhile,"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The last sentence tells what the maker does in place of painting, so “Instead” is the logical transition.",
+  "distractors": {
+   "B": "Signals a similarity, but fitting pieces of wood together is presented as a different method from painting.",
+   "C": "Signals that something happens despite the previous point, but using colored woods fits with the statement that no paint is used.",
+   "D": "Signals two events happening at the same time, but the sentences rule out one method and then describe the real one."
+  },
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m1-13",
+  "action": "rewrite",
+  "note": "The circumference-to-area task matched another item; replaced with a question about the perimeter of two joined squares of known area.",
+  "passage": null,
+  "stem": "Two identical squares each have an area of 49 square inches. The squares are placed side by side so that they share one full side, forming a rectangle. What is the perimeter, in inches, of the rectangle?",
+  "choices": {
+   "A": "28",
+   "B": "42",
+   "C": "56",
+   "D": "98"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Each square has a side length of \\(\\sqrt{49} = 7\\) inches, so the rectangle is 14 inches long and 7 inches wide. Its perimeter is \\(2(14 + 7) = 42\\) inches.",
+  "distractors": {
+   "A": "Gives the perimeter of only one square.",
+   "C": "Adds the perimeters of both squares, counting the shared side twice.",
+   "D": "Gives the area of the rectangle, in square inches, instead of its perimeter."
+  },
+  "skill": "Area and volume",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m1-16",
+  "action": "edit",
+  "note": "The question reduced to an equation in one variable; it now gives a linear equation relating length and number of teeth and asks what its constants imply about the tooth width.",
+  "passage": null,
+  "stem": "A woodworker makes combs of different sizes by cutting slots into thin pieces of maple. On every comb, all the teeth have the same width, all the slots have the same width, and there is one slot between each pair of neighboring teeth. Each row of teeth begins and ends with a tooth. The equation \\(L = 4n - 1.5\\) gives the length \\(L\\), in millimeters, of a row with \\(n\\) teeth. What is the width, in millimeters, of each tooth?",
+  "choices": null,
+  "key": "2.5",
+  "accepted": [
+   "2.5",
+   "5/2"
+  ],
+  "figures": [],
+  "rationale": "Each additional tooth comes with one additional slot, so the slope, 4, is the combined width of a tooth and a slot. A row with \\(n\\) teeth has only \\(n - 1\\) slots, so the \\(-1.5\\) accounts for one missing slot, and each slot is 1.5 millimeters wide. The width of each tooth is \\(4 - 1.5 = 2.5\\) millimeters.",
+  "distractors": {},
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m1-18",
+  "action": "edit",
+  "note": "The question tested the Pythagorean theorem; the length is now given as a radical expression, so the task is to find an equivalent expression.",
+  "passage": null,
+  "stem": "A straight drainage channel crosses a rectangular section of a train station platform from one corner to the opposite corner. The length of the channel, in feet, is \\(\\sqrt{(6x)^2 + (18x)^2}\\), where \\(x > 0\\). Which expression is equivalent to \\(\\sqrt{(6x)^2 + (18x)^2}\\)?",
+  "choices": {
+   "A": "\\(6x\\sqrt{10}\\)",
+   "B": "\\(12x\\sqrt{2}\\)",
+   "C": "\\(24x\\)",
+   "D": "\\(36x\\sqrt{10}\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Squaring and adding gives \\(\\sqrt{36x^2 + 324x^2} = \\sqrt{360x^2}\\). Since \\(360x^2 = 36x^2 \\cdot 10\\) and \\(x > 0\\), this equals \\(6x\\sqrt{10}\\).",
+  "distractors": {
+   "B": "Subtracts the squares instead of adding them.",
+   "C": "Takes the square root of each term separately and adds \\(6x\\) and \\(18x\\).",
+   "D": "Takes the factor 36 out of the radical without taking its square root."
+  },
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m2-03",
+  "action": "rewrite",
+  "note": "The vertex-form maximum question matched older items; replaced with a tide model that asks for the depth at high tide.",
+  "passage": null,
+  "stem": "The function \\(d(t) = 0.25(t - 6)^2 + 0.5\\) models the depth of the water, in feet, beside a mooring post \\(t\\) hours after a high tide, where \\(0 \\le t \\le 12\\). According to the model, what was the depth of the water, in feet, at the time of that high tide?",
+  "choices": null,
+  "key": "9.5",
+  "accepted": [
+   "9.5",
+   "19/2"
+  ],
+  "figures": [],
+  "rationale": "The time of the high tide is 0 hours after the high tide, so \\(t = 0\\). Then \\(d(0) = 0.25(-6)^2 + 0.5 = 9 + 0.5 = 9.5\\).",
+  "distractors": {},
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m2-06",
+  "action": "rewrite",
+  "note": "The unknown-coordinate question matched another item; replaced with a yarn sales equation that asks for a difference between its two variables.",
+  "passage": null,
+  "stem": "A yarn shop charges $9 for each ball of alpaca yarn and $9 for each ball of mohair yarn. The equation \\(9a - 9m = 117\\) represents one day’s sales, where \\(a\\) is the number of balls of alpaca yarn sold and \\(m\\) is the number of balls of mohair yarn sold. How many more balls of alpaca yarn than balls of mohair yarn did the shop sell that day?",
+  "choices": null,
+  "key": "13",
+  "accepted": [
+   "13"
+  ],
+  "figures": [],
+  "rationale": "The question asks for \\(a - m\\). Dividing both sides of \\(9a - 9m = 117\\) by 9 gives \\(a - m = 13\\).",
+  "distractors": {},
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY121",
+  "qid": "math-m2-11",
+  "action": "rewrite",
+  "note": "The equal-wedges central angle matched another item; replaced with a question that compares the side lengths of a triangular patch from its angles.",
+  "passage": null,
+  "stem": "A quilter cuts a patch of fabric in the shape of triangle \\(PQR\\). The measures of angles \\(P\\), \\(Q\\), and \\(R\\) are \\(48^\\circ\\), \\(75^\\circ\\), and \\(57^\\circ\\), respectively. Which inequality correctly compares the side lengths of the patch?",
+  "choices": {
+   "A": "\\(PQ > PR > QR\\)",
+   "B": "\\(QR > PR > PQ\\)",
+   "C": "\\(PR > PQ > QR\\)",
+   "D": "\\(QR > PQ > PR\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "In a triangle, a longer side lies opposite a larger angle. Side \\(PR\\) is opposite the \\(75^\\circ\\) angle at \\(Q\\), side \\(PQ\\) is opposite the \\(57^\\circ\\) angle at \\(R\\), and side \\(QR\\) is opposite the \\(48^\\circ\\) angle at \\(P\\), so \\(PR > PQ > QR\\).",
+  "distractors": {
+   "A": "Switches the sides opposite angles \\(Q\\) and \\(R\\).",
+   "B": "Matches each side with an angle at one of its endpoints instead of the opposite angle.",
+   "D": "Reverses the relationship, placing the longest side opposite the smallest angle."
+  },
+  "skill": "Lines, angles, and triangles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ }
+]

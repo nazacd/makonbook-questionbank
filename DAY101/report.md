@@ -11,7 +11,7 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 3. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 4. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 71 of 98 and rated 20 items easier and 7 harder (see audit.csv).
 
 ## Unresolved
@@ -22,6 +22,7 @@ None.
 
 - english-m1-23 (similarity): The kelp holdfast passage repeated an existing item, so a new cause-and-effect transition question about barnacles on a rocky shore replaces it.
 - english-m1-26 (similarity): The Miura fold notes repeated an existing item, so a new notes set on modular origami with a similarity goal replaces it.
+- english-m2-07 (editor): The text wrongly said tomato anthers open through pores at the tip; the sentence and choice D now describe the cone of joined anthers with one small opening.
 - math-m2-13 (classification): The question asked for a slope interpretation, which tests linear functions; it now asks for the two-variable linear equation that matches the same graph.
 
 ## Blueprint
@@ -49,7 +50,7 @@ $ REVIEW_JSONL=DAY101/questions.jsonl go test -count=1 ./internal/practice -run 
     partner_offline_test.go:24: DAY101 98 items, 0 yellow
 --- PASS: TestPartnerOffline (0.03s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.065s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.070s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 7, missing or mismatched assets [] -> ok

@@ -1,0 +1,54 @@
+[
+ {
+  "day": "DAY124",
+  "qid": "english-m1-15",
+  "action": "edit",
+  "note": "Choice D was defensible because the text did not say that growth stops only when dripping stops; that premise is now stated.",
+  "passage": "Stalagmites grow as water dripping from a cave ceiling leaves minerals on the floor below. That water begins as rain or melted snow that soaks through the ground above the cave. Consider a cave in which stalagmites stop growing only when the dripping stops. Dripping stops when too little water falls to soak in, but it also stops when the ground stays frozen and seals the water out. A researcher finds that one stalagmite there added no layers for several thousand years and has no other evidence about the region’s past. From the gap alone, the researcher ______",
+  "stem": "Which choice most logically completes the text?",
+  "choices": {
+   "A": "can conclude that the region received very little rain or snow during those years.",
+   "B": "cannot determine whether the region was very dry or very cold during those years.",
+   "C": "can conclude that the water reaching the cave held few minerals during those years.",
+   "D": "cannot determine whether water dripped onto the stalagmite during those years."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "A gap in growth in this cave means that the dripping stopped. Either drought or frozen ground could have stopped it, so the gap by itself fits both causes.",
+  "distractors": {
+   "A": "Treats drought as the only possible cause, ignoring frozen ground.",
+   "C": "Growth in this cave stops only when dripping stops, so a change in mineral content does not explain the gap.",
+   "D": "In this cave, growth stops only when dripping stops, so the gap shows that no water dripped; what is uncertain is why."
+  },
+  "skill": "Inferences",
+  "domain": "Information and Ideas",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY124",
+  "qid": "math-m1-01",
+  "action": "rewrite",
+  "note": "Finding the empty mass from two loaded masses repeated another question’s situation; replaced with translating a comparison of two boxcar loads into an equation.",
+  "passage": null,
+  "stem": "Two boxcars are loaded with lumber. The first boxcar holds \\(x\\) tons of lumber, and the second boxcar holds \\(y\\) tons. If 5 tons of lumber were unloaded from the first boxcar, it would then hold 3 times as much lumber as the second boxcar. Which equation represents this situation?",
+  "choices": {
+   "A": "\\(3x - 5 = y\\)",
+   "B": "\\(x - 5 = 3y\\)",
+   "C": "\\(x + 5 = 3y\\)",
+   "D": "\\(x - 5 = \\frac{y}{3}\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "After 5 tons are unloaded, the first boxcar holds \\(x - 5\\) tons. This amount equals 3 times the \\(y\\) tons in the second boxcar, so \\(x - 5 = 3y\\).",
+  "distractors": {
+   "A": "Multiplies the first boxcar’s original load by 3 and subtracts 5 to get the second load.",
+   "C": "Adds the 5 tons to the first boxcar instead of removing them.",
+   "D": "Reverses the comparison, making the second boxcar’s load 3 times the first boxcar’s remaining load."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

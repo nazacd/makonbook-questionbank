@@ -1,0 +1,42 @@
+[
+ {
+  "qid": "math-m1-11",
+  "answer": "15",
+  "choice_results": null,
+  "all_answers": [
+   "15"
+  ],
+  "method": "exhaustive search over positive integers n != 10"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "compare line with 100-8x-5y=34"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "polynomial remainder test"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "-10",
+  "choice_results": null,
+  "all_answers": [
+   "-10"
+  ],
+  "method": "c from undefined point, k from f(10)=7, solve f(p)=-3"
+ }
+]

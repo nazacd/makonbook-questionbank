@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "english-m2-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The subject of the sentence is *A rill*. The words between the commas, *a narrow channel that carries a shallow stream between flower beds or down the center of a terrace*, are an extra description of a rill.\n\nThat description opens with a comma after *A rill*, so it must close with a comma after *terrace*. Then the main verb, *takes up*, follows its subject. Choice C does this.\n\n- A is wrong because without any punctuation, the description that began with a comma is never closed.\n- B is wrong because a description that opens with a comma cannot close with a dash.\n- D is wrong because a semicolon would separate the subject *A rill* from its verb *takes up*, leaving no complete sentence before it.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "english-m2-23",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The first two sentences describe a problem: in the dark, a stagehand could trip or fall off a platform.\n\nThe last sentence gives what crews do because of that danger: they mark those places with glowing tape. The link is cause and effect, so *For this reason* fits.\n\n- A is wrong because *In other words* introduces a restatement, but the tape is a new action, not a rewording.\n- B is wrong because *Similarly* introduces a comparable case, and no comparison is being made.\n- D is wrong because *For instance* introduces an example, but marking with tape is a response to the danger, not an example of it.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-12",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Write the ratio and cancel the factors that the top and bottom share:\n\n\\[\\frac{2\\pi rh}{\\pi r^2h}\\]\n\nThe factor \\(\\pi\\) cancels, the factor \\(h\\) cancels, and one factor of \\(r\\) cancels.\n\nWhat is left is 2 on top and \\(r\\) on the bottom:\n\n\\[\\frac{2}{r}\\]\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "An equation has exactly the same solutions if you multiply or divide every term on both sides by the same nonzero number.\n\nEvery number in \\(6x + 9y = 72\\) is divisible by 3. Divide each term by 3:\n\n\\[2x + 3y = 24\\]\n\nThis is choice C. The other choices are not a multiple of the whole original equation.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Start with the given equation:\n\n\\[2.5(c + 4) = 50\\]\n\nDivide both sides by 2.5:\n\n\\[c + 4 = 20\\]\n\nSubtract 4 from both sides: \\(c = 16\\). The canal is 16 centimeters long on the map.\n\n**Answer:** 16",
+  "explanation_source": "drafted",
+  "answer_stated": "16",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-06",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The water is 6 meters deep when the thaw begins (time 0), so the line must start at \\((0, 6)\\). That rules out line \\(q\\), which starts at \\((0, 0)\\).\n\nThe depth increases by 1 meter every 2 weeks, so the line must rise. That rules out line \\(p\\), which falls.\n\nAfter 2 weeks the depth should be 7 meters, and after 8 weeks it should be \\(6 + 4 = 10\\) meters. Line \\(s\\) goes from \\((0, 6)\\) to \\((8, 10)\\).\n\nLine \\(r\\) rises to 14 meters in only 4 weeks, which is 2 meters per week, so it is too steep.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(m\\) be the mass of the fabric in grams. The dye powder has mass \\(0.05m\\) and the salt has mass \\(0.45m\\).\n\nThe salt is 120 grams more than the dye powder:\n\n\\[0.45m - 0.05m = 120\\]\n\nThis gives \\(0.40m = 120\\).\n\nDivide by 0.40: \\(m = 300\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Percentages",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

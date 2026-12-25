@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY114",
+  "qid": "math-m2-17",
+  "passage": null,
+  "stem": "A water tank has the shape of a right circular cone with its tip pointing straight down. Every straight line along the tank’s wall from the rim to the tip makes an angle of \\(30^\\circ\\) with the cone’s vertical axis. As the tank drains, the depth of the water, measured from the tip to the water’s surface, falls from 15 feet to 6 feet. By how many feet does the circumference of the water’s circular surface decrease?",
+  "choices": {
+   "A": "\\(9\\pi\\)",
+   "B": "\\(6\\pi\\sqrt{3}\\)",
+   "C": "\\(12\\pi\\sqrt{3}\\)",
+   "D": "\\(18\\pi\\sqrt{3}\\)"
+  },
+  "rationale": "The depth and the radius of the water’s surface are the legs of a right triangle, so the radius is the depth times \\(\\tan 30^\\circ = \\frac{\\sqrt{3}}{3}\\). The depth falls by 9 feet, so the radius decreases by \\(3\\sqrt{3}\\) feet and the circumference decreases by \\(2\\pi(3\\sqrt{3}) = 6\\pi\\sqrt{3}\\) feet.",
+  "distractors": {
+   "A": "Uses \\(\\sin 30^\\circ\\) instead of \\(\\tan 30^\\circ\\), treating the depth as the hypotenuse.",
+   "C": "Uses the diameter in place of the radius in \\(2\\pi r\\).",
+   "D": "Uses \\(\\tan 60^\\circ\\) instead of \\(\\tan 30^\\circ\\), interchanging the two legs."
+  },
+  "note": "The width-of-water-in-a-circular-cross-section scenario matched another item; replaced it with the change in surface circumference as a cone-shaped tank drains, found with a tangent ratio.",
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "action": "rewrite"
+ }
+]

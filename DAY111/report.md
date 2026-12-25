@@ -11,7 +11,7 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 7. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 11. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 78 of 98 and rated 16 items easier and 4 harder (see audit.csv).
 
 ## Unresolved
@@ -27,6 +27,10 @@ None.
 - english-m2-10 (similarity): The argument about Dutch flower studies matched another item, so it was replaced with a new one about the order of work in a fresco.
 - english-m2-12 (similarity): The deer and fox survey matched another item, so it was replaced with a new chart and claim about squirrels using two road bridges.
 - english-m2-15 (similarity): The inference about lock water per boat matched an older item, so it was replaced with a new one that locates a lost towpath from rope grooves.
+- english-m2-25 (similarity): Too similar to an item on another day; replaced with a completely new question about the fi ligature in metal type, with a goal of explaining a reason instead of contrasting two pens.
+- english-m2-27 (editor): The period stood outside the closing quotation mark in the stem; moved it inside.
+- math-m1-14 (similarity): Too similar to an item on another day; replaced with a completely new question that evaluates a rational function in a sampling context instead of reading an extreme value.
+- math-m2-20 (similarity): Too similar to an item on another day; replaced with a completely new question about echoes from two cliffs, where both equations must be built from the situation.
 
 ## Blueprint
 
@@ -51,9 +55,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY111/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY111 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.02s)
+--- PASS: TestPartnerOffline (0.05s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.047s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.108s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 7, missing or mismatched assets [] -> ok

@@ -1,0 +1,196 @@
+[
+ {
+  "day": "DAY119",
+  "qid": "english-m1-18",
+  "action": "rewrite",
+  "passage": "Many ancient inscriptions remain outdoors, far from the scholars who hope to read them. One traditional way of copying them, called a squeeze, takes little more than water, paper, and a stiff brush. Pressed wet into the carved letters and peeled away once dry, ______",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "a sheet of paper keeps the shape of every line.",
+   "B": "scholars get a paper copy that shows every line.",
+   "C": "the shape of every line is kept by a sheet of paper.",
+   "D": "every line leaves its shape in a sheet of paper."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The opening phrase “Pressed wet into the carved letters and peeled away once dry” must describe the subject that follows it, and only the sheet of paper is pressed and peeled away.",
+  "distractors": {
+   "B": "This illogically states that the scholars are pressed into the letters and peeled away.",
+   "C": "This illogically states that a shape is pressed wet into the letters and peeled away.",
+   "D": "This illogically states that every line of the inscription is pressed wet into the letters and peeled away."
+  },
+  "note": "The heavy-fossil-versus-light-replica contrast repeated DAY114/english-m1-21, so it was replaced with an introductory modifier about paper squeezes of inscriptions.",
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY119",
+  "qid": "english-m1-20",
+  "action": "rewrite",
+  "passage": "Cranes can lift a loaded shipping container without wrapping a single chain around it. Into each of the box’s eight corners ______ a hollow steel fitting with openings on its outer faces. Locking pins on the lifting frame slip into the openings at the top, turn, and hold the container firmly while it is moved.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "is built",
+   "B": "are built",
+   "C": "were built",
+   "D": "have been built"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "In this inverted sentence, the subject is the singular “a hollow steel fitting,” which follows the verb, so the singular “is built” is needed.",
+  "distractors": {
+   "B": "The plural verb agrees with “corners,” which is not the subject.",
+   "C": "The plural verb “were built” does not agree with the singular subject “fitting.”",
+   "D": "The plural verb “have been built” does not agree with the singular subject “fitting.”"
+  },
+  "note": "The reverse-order loading scenario repeated DAY109/english-m1-05, so it was replaced with agreement in an inverted sentence about container corner fittings.",
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY119",
+  "qid": "english-m2-03",
+  "action": "rewrite",
+  "passage": "In drypoint, an artist scratches a picture directly into a metal plate with a sharp needle. Each scratch throws up a ragged ridge of metal, called a burr, that holds extra ink and gives the printed line a soft, velvety edge. The effect is ______, however. Every trip through the press flattens the ridges a little more, and after a few dozen impressions the lines print thin and hard.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "unpredictable",
+   "B": "negligible",
+   "C": "indistinct",
+   "D": "short-lived"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The text goes on to explain that the burr is steadily flattened until, after a few dozen impressions, the velvety edge is gone, so the effect does not last long.",
+  "distractors": {
+   "A": "The text describes a steady, regular loss, not an effect that varies in ways no one can foresee.",
+   "B": "The burr clearly changes how the line looks, so the effect is not too small to matter.",
+   "C": "This word echoes the soft edge of the line, but the next sentence is about how long the effect lasts, not how clear it is."
+  },
+  "note": "The guide-mark alignment argument repeated DAY109/english-m2-20, so it was replaced with a word-in-context item on the fading burr of drypoint plates.",
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY119",
+  "qid": "english-m2-22",
+  "action": "rewrite",
+  "passage": "The fringe at each end of a hand-knotted carpet looks like a decoration that was sewn on at the last minute. ______ it is part of the carpet’s structure: its strands are the ends of the warp, the lengthwise yarns around which all the knots are tied.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Similarly,",
+   "B": "For example,",
+   "C": "In fact,",
+   "D": "As a result,"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The first sentence tells how the fringe looks, and the second corrects that impression with what is really true, so “In fact” fits.",
+  "distractors": {
+   "A": "Presents the second sentence as a comparable point, although it contradicts the impression in the first.",
+   "B": "Presents the fringe’s structural role as an instance of its looking sewn on.",
+   "D": "Presents the fringe’s structural role as an effect of how it looks."
+  },
+  "note": "The short-versus-long pile contrast repeated DAY114/english-m1-18 and DAY118/english-m2-15, so it was replaced with a transition about the fringe being the warp ends.",
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY119",
+  "qid": "math-m1-11",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = 2(5)^x\\). What is the least integer \\(n\\) for which \\(f(n)\\) is greater than 1,000?",
+  "choices": null,
+  "key": "4",
+  "accepted": [
+   "4"
+  ],
+  "figures": [],
+  "rationale": "f(3) = 2(125) = 250 and f(4) = 2(625) = 1,250. Since f is increasing, 4 is the least integer for which the value is greater than 1,000.",
+  "distractors": {},
+  "note": "The square-root equation repeated DAY106/math-m2-19, so it was replaced with finding the first integer input at which an exponential function passes a given value.",
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY119",
+  "qid": "math-m2-01",
+  "action": "rewrite",
+  "note": "The item repeated an older find-the-intercept question, so this is a new question that compares the rates of four linear functions.",
+  "passage": null,
+  "stem": "Four recycling centers start sorting their glass at the same time, and each works at its own constant rate. The choices give, for each center, the amount of unsorted glass, in tons, that is left \\(h\\) hours after sorting begins, where \\(0 \\le h \\le 4\\). Which function represents the center that sorts its glass at the greatest rate?",
+  "choices": {
+   "A": "\\(p(h) = 96 - 4h\\)",
+   "B": "\\(q(h) = 75 - 7h\\)",
+   "C": "\\(r(h) = 40 - 8h\\)",
+   "D": "\\(s(h) = 52 - 9h\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The number multiplied by \\(h\\) is the number of tons sorted each hour. The four rates are 4, 7, 8, and 9 tons per hour, so the center represented by \\(s\\) sorts glass at the greatest rate.",
+  "distractors": {
+   "A": "Chooses the greatest starting amount instead of the greatest hourly decrease.",
+   "B": "Chooses the second-greatest starting amount, which does not determine the rate.",
+   "C": "Chooses the center with the least glass left after 4 hours instead of the greatest hourly decrease."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY119",
+  "qid": "math-m2-03",
+  "action": "rewrite",
+  "note": "The item shared its frame with another percent-of-n question, so this is a new question about a tank's capacity found from a rise in its percent-full reading.",
+  "passage": null,
+  "stem": "The gauge on a rainwater tank shows what percent of the tank’s capacity is filled. During a storm, 80 liters of rainwater flowed into the tank, and the reading rose from 30% to 55%. No water left the tank during the storm. What is the capacity, in liters, of the tank?",
+  "choices": null,
+  "key": "320",
+  "accepted": [
+   "320"
+  ],
+  "figures": [],
+  "rationale": "The 80 liters account for \\(55\\% - 30\\% = 25\\%\\) of the capacity, so the capacity is \\(\\frac{80}{0.25} = 320\\) liters.",
+  "distractors": {},
+  "skill": "Percentages",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY119",
+  "qid": "math-m2-13",
+  "action": "rewrite",
+  "note": "The item reused the regroup-240-objects template, so this is a new question about total receipts from two nights when a price falls and sales rise.",
+  "passage": null,
+  "stem": "On the opening night of a play, all tickets were sold at the same price, and the number of tickets sold was 8 times the price, in dollars, of one ticket. On the second night, the price of each ticket was $5 less than on opening night, and 40 more tickets were sold than on opening night. The receipts from ticket sales for the two nights totaled $3,400. What were the receipts from ticket sales on the second night?",
+  "choices": {
+   "A": "$1,600",
+   "B": "$1,700",
+   "C": "$1,800",
+   "D": "$2,000"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If the opening-night price was \\(p\\) dollars, then \\(8p^2 + (p - 5)(8p + 40) = 3{,}400\\), which simplifies to \\(16p^2 - 200 = 3{,}400\\), so \\(p = 15\\). On the second night, 160 tickets were sold at $10 each, for receipts of $1,600.",
+  "distractors": {
+   "B": "Splits the total evenly between the two nights.",
+   "C": "Gives the receipts for opening night, 120 tickets at $15 each.",
+   "D": "Adds the $200 difference between the nights to the opening-night receipts instead of subtracting it."
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ }
+]

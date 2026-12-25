@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The water forms a smaller cone with its tip down. Cut it vertically through the axis: the depth \\(h\\), the surface radius \\(r\\), and the tank wall form a right triangle with a \\(30^\\circ\\) angle at the tip.\n\nThe radius is opposite the \\(30^\\circ\\) angle and the depth is adjacent to it, so \\(\\tan 30^\\circ = \\frac{r}{h}\\), which gives \\(r = \\frac{h}{\\sqrt{3}}\\).\n\nThe circumference of the water's surface is therefore \\(C = 2\\pi r = \\frac{2\\pi h}{\\sqrt{3}}\\).\n\nThe depth falls by \\(15 - 6 = 9\\) feet. Since \\(C\\) is proportional to \\(h\\), the circumference decreases by\n\\[ \\frac{2\\pi (9)}{\\sqrt{3}} = \\frac{18\\pi}{\\sqrt{3}} = 6\\pi\\sqrt{3} \\]\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

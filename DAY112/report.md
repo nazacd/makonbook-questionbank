@@ -11,7 +11,7 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 9. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 12. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 79 of 98 and rated 14 items easier and 5 harder (see audit.csv).
 
 ## Unresolved
@@ -26,9 +26,12 @@ None.
 - english-m1-17 (similarity): The oyster-reef passage repeated another day's content, so a new modifier-placement question about pipefish in eelgrass replaces it.
 - english-m1-21 (similarity): The Rance tidal station repeated another day's subject, so a new question on joining clauses, about a windmill's fantail, replaces it.
 - english-m1-25 (similarity): Call and response repeated another day's content, so a new set of notes on shape-note singing with a different goal replaces it.
+- english-m1-26 (editor): The period stood outside the closing quotation mark in the stem; moved it inside.
+- english-m2-05 (similarity): The fiddler crab subject repeated DAY107/english-m2-16; replaced with a new item on saltmarsh sparrow nesting that asks for the function of an underlined sentence.
 - english-m2-17 (similarity): The khipu passage repeated two other questions, so a new subject-verb punctuation question about Guna molas replaces it.
 - math-m1-08 (similarity): The average-cost-per-booklet model repeated another question, so a new quadratic function for the material cost of a square sign replaces it.
-- math-m2-03 (classification): The old question mainly tested the Pythagorean theorem, so a new question that requires solving a quadratic equation about a drone formation replaces it.
+- math-m2-03 (classification similarity): The old question mainly tested the Pythagorean theorem, so a new question that requires solving a quadratic equation about a drone formation replaces it. / Too similar to an item on another day; replaced with a completely new question that solves an absolute value equation about a hovering drone.
+- math-m2-05 (similarity): Too similar to an item on another day; replaced with a completely new question about volunteer shifts, where adding the equations gives the requested total.
 
 ## Blueprint
 
@@ -55,7 +58,7 @@ $ REVIEW_JSONL=DAY112/questions.jsonl go test -count=1 ./internal/practice -run 
     partner_offline_test.go:24: DAY112 98 items, 0 yellow
 --- PASS: TestPartnerOffline (0.05s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.109s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.090s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 9, missing or mismatched assets [] -> ok

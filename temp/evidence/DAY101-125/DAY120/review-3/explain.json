@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "english-m1-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The text first describes mullet leaping out of the water. It then offers possible reasons: escaping a larger fish, gulping air, and knocking off parasites.\n\nIt does not settle on one, saying the last two ideas could both be right. So the structure is a behavior followed by several possible explanations.\n\n- B is wrong because no theory is disproved.\n- C is wrong because the text does not argue that any idea is stronger; it says neither rules out the other.\n- D is wrong because the text does not break the leap into stages or explain a purpose for each.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "english-m1-23",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The sentence before describes one coral releasing eggs on its own night: most would probably be eaten.\n\nThe sentence with the blank describes the opposite situation, a whole reef releasing eggs together, with the opposite outcome: many eggs escape. *By contrast* marks that difference.\n\n- B is wrong because a reef-wide release is not an example of a single coral releasing alone.\n- C is wrong because the reef-wide release does not result from what would happen to a lone coral.\n- D is wrong because the second sentence does not restate the first.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "english-m2-12",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The methods described find a planet by noticing the changes it causes in the star it circles.\n\nA lone planet has no star, so there is no star in which to notice changes. These methods therefore are not well suited to finding such planets.\n\n- A is wrong because a lone planet is not circling any star.\n- C is wrong because nothing in the text is about how large planets appear.\n- D is wrong because the methods depend on changes that a circling planet causes, so a star with no planets gives them nothing to detect.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-09",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Use \\(y = 3x + 10\\) to find the predicted number for each day, then compare it with the actual number.\n\n- Monday: predicted 58, actual 55 (less)\n- Tuesday: predicted 70, actual 70 (equal)\n- Wednesday: predicted 85, actual 83 (less)\n- Thursday: predicted 76, actual 79 (greater)\n\nOnly on Thursday was the actual number greater than the predicted number.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Two-variable data: models and scatterplots",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Outer-ring marbles earn \\(6x\\) points and inner-ring marbles earn \\(9y\\) points.\n\nIncluding the 10 starting points, the score is \\(10 + 6x + 9y = 64\\).\n\nSubtract 10 from both sides: \\(6x + 9y = 54\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The midpoint of \\((2, 3)\\) and \\((10, 7)\\) is \\((6, 5)\\).\n\nThe slope of the segment joining the points is \\(\\frac{7 - 3}{10 - 2} = \\frac{1}{2}\\), so the perpendicular crease has slope \\(-2\\).\n\nThe line through \\((6, 5)\\) with slope \\(-2\\) is \\(y - 5 = -2(x - 6)\\), which simplifies to \\(2x + y = 17\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Length on a map is the actual distance divided by the kilometers per centimeter. The trail is \\(\\frac{30}{x}\\) cm on the first map and \\(\\frac{30}{x + 5}\\) cm on the second.\n\nSubtract using the common denominator \\(x(x + 5)\\):\n\n\\[ \\frac{30}{x} - \\frac{30}{x + 5} = \\frac{30(x + 5) - 30x}{x(x + 5)} = \\frac{150}{x^2 + 5x} \\]\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]
