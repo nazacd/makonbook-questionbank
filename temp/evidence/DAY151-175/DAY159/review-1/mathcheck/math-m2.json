@@ -1,0 +1,234 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "8",
+  "choice_results": null,
+  "all_answers": [
+   "8"
+  ],
+  "method": "graph read: cost=24/n; solve cost=3"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "symbolic equivalence"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "constant slope across table"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "substitute into 3d+6=42"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "limit and daily differences of G"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "exhaustive integer search; linear abs value"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "check slope and x-intercept"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "map points (u,|u|) to (u-9,|u|-5)"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "graph read: region under (0,800)-(2000,0)"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "corresponding angles equal; supplement"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "13",
+  "choice_results": null,
+  "all_answers": [
+   "13"
+  ],
+  "method": "search k: (k-4)x=48 with x integer; k=4 has no solution"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "compute medians"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "solve 2L+3W=72, LW=210, L>2W"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "test expression for h=1..49"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "linear rate"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "four walls minus four windows"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "Pythagorean hypotenuse"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "constant speed"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "17",
+  "choice_results": null,
+  "all_answers": [
+   "17"
+  ],
+  "method": "solve both roots r, r+7/3 with b>0"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "arc length equals rim circumference"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "29",
+  "choice_results": null,
+  "all_answers": [
+   "29"
+  ],
+  "method": "masses equal after 8 hours"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "25",
+  "choice_results": null,
+  "all_answers": [
+   "25"
+  ],
+  "method": "solve a in terms of b"
+ }
+]

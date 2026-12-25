@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "english-m1-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In the clause \"a sheet of smoke-blackened paper wrapped around a drum ______ slowly,\" the subject is \"a sheet,\" and it needs a main verb. (\"Wrapped around a drum\" only describes the sheet.)\n\n\"Turned\" is a finite past-tense verb, which matches the past tense of \"wrote\" and \"scratched.\"\n\n- A is wrong because \"turning\" cannot serve as the main verb, so the sentence would be incomplete.\n- B is wrong because the infinitive \"to turn\" cannot serve as the main verb.\n- C is wrong because \"having turned\" is also a non-finite form and leaves the clause without a main verb.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Factor each equation: \\( x(x+y) = 126 \\) and \\( y(x+y) = 99 \\).\n\nAdd the equations: \\( (x+y)(x+y) = 225 \\), so \\( x + y = 15 \\) or \\( x + y = -15 \\).\n\nBecause \\( x > 0 \\) and \\( x(x+y) = 126 \\) is positive, \\( x + y \\) must be positive, so \\( x + y = 15 \\).\n\nSubtract the second equation from the first: \\( (x-y)(x+y) = 27 \\). Then \\( x - y = \\frac{27}{15} = \\frac{9}{5} \\), which can also be entered as 1.8.\n\n**Answer:** 9/5",
+  "explanation_source": "drafted",
+  "answer_stated": "9/5",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

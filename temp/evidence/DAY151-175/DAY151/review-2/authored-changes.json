@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m2-05",
+  "passage": null,
+  "stem": "As the blades of a wind turbine turn, they sweep out a circular region. The area of this region, in square meters, is given by the expression \\(\\pi(7k)^2\\), where \\(k\\) is a positive constant. Which expression is equivalent to \\(\\pi(7k)^2\\)?",
+  "choices": {
+   "A": "\\(14\\pi k\\)",
+   "B": "\\(49\\pi k^2\\)",
+   "C": "\\(14\\pi k^2\\)",
+   "D": "\\(7\\pi k^2\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Squaring the product \\(7k\\) squares both factors: \\((7k)^2 = 7^2k^2 = 49k^2\\). Therefore, \\(\\pi(7k)^2 = 49\\pi k^2\\).",
+  "distractors": {
+   "A": "Multiplies 7k by the exponent 2 instead of squaring it.",
+   "C": "Doubles 7 instead of squaring it.",
+   "D": "Squares only k, not the factor 7."
+  },
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "day": "DAY151",
+  "action": "edit",
+  "note": "The item turned on recalling the circle area formula, so the area expression is now given and the question asks only for an equivalent expression."
+ }
+]

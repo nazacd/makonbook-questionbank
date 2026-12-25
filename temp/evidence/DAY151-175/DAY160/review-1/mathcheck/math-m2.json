@@ -1,0 +1,232 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "substitute both points"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "solution set over y=0..45 equals passing set; note B is a tautology (true for every y), so it is trivially also 'necessary' under a literal reading of 'must be true'"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "slope=-3"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "income equals charge"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "compare with two more multiplications for several n"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "largest residual, both leave-one-out fit and fit of unlabeled points (values read from figure): K"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "U(0)-U(5)"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "0.28",
+  "choice_results": null,
+  "all_answers": [
+   "0.28"
+  ],
+  "method": "cos B = BC/AB = sin A = 7/25 (also 7/25)"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "f=10*4^x, g(x)=0"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "simulate two stops"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "cup=21-can"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "29",
+  "choice_results": null,
+  "all_answers": [
+   "29"
+  ],
+  "method": "minimum of quadratic with positive leading coefficient"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "variance zero"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "216",
+  "choice_results": null,
+  "all_answers": [
+   "216"
+  ],
+  "method": "evaluate at both roots"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "solve a,b={a: 6, b: 8}, x^2 coefficient -5"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "2.5",
+  "choice_results": null,
+  "all_answers": [
+   "2.5"
+  ],
+  "method": "time difference equation (5/2 = 2.5)"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "shift points left 6"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "15",
+  "choice_results": null,
+  "all_answers": [
+   "15"
+  ],
+  "method": "corner (s,s) lies on x/24+y/40=1"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "discriminant of difference is zero"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "b^3=1/4, M(3)-M(6)=15"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "hemisphere r=8, curved area 2*pi*r^2 (coefficient of pi)"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "reasoned: only waits over 20 min sampled, excluding shorter waits, so mean is biased upward; large n does not fix selection bias"
+ }
+]

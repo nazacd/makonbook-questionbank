@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "english-m1-11",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The claim has two parts: the horseshoe magnet's lead over the bar magnet shrinks as card is added, and it never disappears.\n\nThe graph shows 32 and 20 clips with no card (a lead of 12) and 4 and 2 clips with six sheets (a lead of 2). The lead has shrunk but is still there, which choice C states.\n\n- A is wrong because it gives data only for the bar magnet, so it says nothing about the lead.\n- B is wrong because it misreads the graph: through six sheets the horseshoe magnet lifts 2 more clips, not 2 fewer.\n- D is wrong because it compares the magnets at only one thickness, so it cannot show that the lead shrinks.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Information and Ideas",
+  "skill": "Command of Evidence (Quantitative)",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "english-m1-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "\"Clumsy and exposed to predators on land but swift and well protected in water\" is an introductory phrase that describes the beavers. A comma is needed after it, before the subject.\n\nThe subject is \"beavers that live in ponds,\" and its verb is \"dig.\" No comma should separate the essential clause \"that live in ponds\" from \"beavers\" or separate the subject from the verb.\n\n- B is wrong because a semicolon cannot separate an introductory phrase from its main clause.\n- C is wrong because the comma after the introductory phrase is missing.\n- D is wrong because the comma after \"beavers\" wrongly splits it from the essential clause \"that live in ponds.\"\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Time equals distance divided by speed, so the two trips take \\( \\frac{24}{w} \\) seconds and \\( \\frac{24}{w+0.5} \\) seconds.\n\nTheir total is 40 seconds:\n\\[ \\frac{24}{w} + \\frac{24}{w+0.5} = 40 \\]\n\nMultiply by \\( w(w+0.5) \\): \\( 24(w+0.5) + 24w = 40w(w+0.5) \\), which simplifies to \\( 40w^2 - 28w - 12 = 0 \\), or \\( 10w^2 - 7w - 3 = 0 \\).\n\nFactor: \\( (w-1)(10w+3) = 0 \\). A speed must be positive, so \\( w = 1 \\). This is choice A.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

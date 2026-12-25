@@ -1,0 +1,123 @@
+[
+ {
+  "qid": "english-m1-11",
+  "passage": "![Bar chart titled Paper Clips Lifted Through Card (Simulated Data). Horizontal axis: sheets of card, 0, 2, 4, and 6. Vertical axis: number of paper clips, 0 to 34. Bar magnet: 20, 12, 6, 2. Horseshoe magnet: 32, 20, 10, 4.](new:fig1)\n\nTo practice reading graphs, a physics class studied simulated data on how many paper clips a bar magnet and a horseshoe magnet could lift through sheets of card. A student noted that the horseshoe magnet’s lead over the bar magnet shrinks as card is added, yet never disappears: ______",
+  "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+  "choices": {
+   "A": "the bar magnet lifts 20 clips through no card, 12 through two sheets, 6 through four sheets, and only 2 through six sheets.",
+   "B": "the horseshoe magnet lifts 12 more clips than the bar magnet through no card, but 2 fewer clips than the bar magnet through six sheets.",
+   "C": "the horseshoe magnet lifts 12 more clips than the bar magnet through no card and still lifts 2 more through six sheets.",
+   "D": "the horseshoe magnet lifts 20 clips through two sheets of card, while the bar magnet lifts only 12 clips through the same two sheets."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar chart titled Paper Clips Lifted Through Card (Simulated Data). Horizontal axis: sheets of card, 0, 2, 4, and 6. Vertical axis: number of paper clips, 0 to 34. Bar magnet: 20, 12, 6, 2. Horseshoe magnet: 32, 20, 10, 4.",
+    "spec": {
+     "type": "bar",
+     "title": "Paper Clips Lifted Through Card (Simulated Data)",
+     "categories": [
+      "0",
+      "2",
+      "4",
+      "6"
+     ],
+     "y": [
+      0,
+      34,
+      2
+     ],
+     "ylabel": "Number of paper clips",
+     "xlabel": "Sheets of card",
+     "series": [
+      {
+       "name": "Bar magnet",
+       "values": [
+        20,
+        12,
+        6,
+        2
+       ]
+      },
+      {
+       "name": "Horseshoe magnet",
+       "values": [
+        32,
+        20,
+        10,
+        4
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "rationale": "The lead is 32 − 20 = 12 clips with no card and 4 − 2 = 2 clips with six sheets, so it shrinks but remains.",
+  "distractors": {
+   "A": "These figures are accurate, but they describe only the bar magnet and say nothing about the horseshoe magnet’s lead.",
+   "B": "At six sheets the horseshoe magnet lifts 4 clips and the bar magnet 2, so it is still ahead.",
+   "D": "This gives the lead at a single thickness, which cannot show that the lead shrinks."
+  },
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "day": "DAY157",
+  "action": "edit",
+  "note": "Choice A gave all four values needed to support the claim; it now describes only the bar magnet’s decline."
+ },
+ {
+  "qid": "english-m1-20",
+  "passage": "Dams are not the only things that beavers construct. Clumsy and exposed to predators on land but swift and well protected in ______ that live in ponds often dig narrow canals leading toward nearby stands of trees. The canals fill with water, letting the animals float heavy branches home instead of dragging them. These channels also give the beavers a quick route to safety.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "water, beavers",
+   "B": "water; beavers",
+   "C": "water beavers",
+   "D": "water, beavers,"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The long descriptive phrase “Clumsy ... in water” modifies “beavers” and must be set off from the main clause by one comma. No punctuation belongs between “beavers” and the essential clause “that live in ponds.”",
+  "distractors": {
+   "B": "Uses a semicolon after a phrase that is not an independent clause.",
+   "C": "Omits the comma needed after a long introductory modifier.",
+   "D": "Adds a comma that separates the noun “beavers” from the essential clause that identifies it."
+  },
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "hard",
+  "day": "DAY157",
+  "action": "edit",
+  "note": "The last sentence could be misread because of its two parallel “-ing” phrases and shifting “them”; it is now split into two clear sentences."
+ },
+ {
+  "qid": "math-m1-19",
+  "passage": null,
+  "stem": "An escalator is 24 meters long. In the morning, the escalator is switched off, and Nadia walks up its full length at a constant speed of \\(w\\) meters per second. In the afternoon, its steps move upward at 0.5 meter per second, and Nadia walks up at the same speed \\(w\\) relative to the steps, so she travels the full length at \\(w + 0.5\\) meters per second. The two trips take a total of 40 seconds. What is the value of \\(w\\)?",
+  "choices": {
+   "A": "1",
+   "B": "1.2",
+   "C": "1.5",
+   "D": "1.7"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The times add to 40 seconds, so \\(\\frac{24}{w} + \\frac{24}{w + 0.5} = 40\\). Clearing the denominators gives \\(10w^2 - 7w - 3 = 0\\), or \\((w - 1)(10w + 3) = 0\\). Since \\(w\\) is positive, \\(w = 1\\).",
+  "distractors": {
+   "B": "Divides the total distance by the total time, 48/40, ignoring the motion of the steps",
+   "C": "Gives the afternoon speed, \\(w + 0.5\\), instead of \\(w\\)",
+   "D": "Adds 0.5 to the average speed of 1.2"
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "day": "DAY157",
+  "action": "edit",
+  "note": "The equation reduced at once to a linear one; the rider now makes two trips with a total time, which leads to a quadratic equation."
+ }
+]

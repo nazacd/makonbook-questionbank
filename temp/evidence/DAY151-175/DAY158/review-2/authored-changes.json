@@ -1,0 +1,125 @@
+[
+ {
+  "qid": "english-m1-19",
+  "passage": "Some road signs in Ireland include a small mark that resembles the numeral 7. The mark is far older than the signs. In a system of Roman shorthand traditionally credited to Cicero’s secretary Tiro, the Latin word “et,” meaning ______ written with this sign. Medieval scribes kept the mark in use, and in Irish it stands for “agus,” a word with the same meaning.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "“and,” was",
+   "B": "“and” was",
+   "C": "“and”; was",
+   "D": "“and”—was"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The phrase “meaning ‘and’” interrupts the subject “the Latin word ‘et’” and its verb “was written.” It opens with a comma, so it must close with a comma.",
+  "distractors": {
+   "B": "Leaves the interrupting phrase open, so one comma splits the subject from the verb.",
+   "C": "A semicolon cannot separate a subject from its verb.",
+   "D": "A dash cannot close an interrupting phrase that a comma opened."
+  },
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "day": "DAY158",
+  "action": "edit",
+  "note": "The claim that the mark is older than the roads was doubtful; it now compares the mark with the signs."
+ },
+ {
+  "qid": "english-m1-20",
+  "passage": "Albums filled with bright pictures were a popular pastime in the nineteenth century, and printers sold embossed images, known as scraps, for the purpose. A typical sheet contained several figures already cut to shape and ______ together by narrow paper strips, some of which bore the maker’s name. Children snipped the strips and pasted the figures into their albums.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "held",
+   "B": "holding",
+   "C": "were held",
+   "D": "to hold"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The past participle “held” is parallel to “cut”; both describe the figures, which the strips kept together.",
+  "distractors": {
+   "B": "An active participle makes the figures do the holding, which conflicts with “by narrow paper strips” and is not parallel to “cut.”",
+   "C": "Adds a plural finite verb that has no plural subject, since the subject is “sheet.”",
+   "D": "An infinitive is not parallel to the participle “cut.”"
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "day": "DAY158",
+  "action": "edit",
+  "note": "“Dozens of figures” overstated the contents of a typical scrap sheet, so it now says “several figures.”"
+ },
+ {
+  "qid": "english-m2-27",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- The Beaufort scale rates the strength of wind from 0 (calm) to 12 (hurricane).\n- Francis Beaufort, a British naval officer, drafted an early version in 1805.\n- Beaufort soon tied the scale to the amount of sail a warship could carry.\n- The Royal Navy adopted the scale in the 1830s.\n- In 1906, George Simpson added signs that can be seen on land, such as moving leaves.",
+  "stem": "The student wants to show how the scale was extended from use at sea to use on land. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "Francis Beaufort’s scale, which was drafted in 1805 and adopted by the Royal Navy in the 1830s, rates the strength of wind.",
+   "B": "On the Beaufort scale, a rating of 0 stands for calm, while a rating of 12, the highest, stands for the winds of a hurricane.",
+   "C": "The scale was once tied to the sail a warship could carry, but in 1906 George Simpson added land signs such as moving leaves.",
+   "D": "Early in its history, the scale was tied to a sight familiar to naval officers: the amount of sail that a warship could carry."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "This choice gives both the early use at sea (a warship’s sail) and the later signs for use on land (moving leaves).",
+  "distractors": {
+   "A": "Gives the scale’s early naval history but nothing about land.",
+   "B": "Gives the endpoints of the scale, not its extension to land.",
+   "D": "Covers only the use of the scale at sea."
+  },
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "day": "DAY158",
+  "action": "edit",
+  "note": "The notes wrongly tied the 1805 draft to a warship’s sail; the third note and choices C and D now place that link soon afterward."
+ },
+ {
+  "qid": "math-m1-19",
+  "passage": null,
+  "stem": "On the underside of a round tabletop, the centers of four legs are attached at points on a circle. The four points are equally spaced around the circle. The length of the arc of the circle from one of these points to the next is \\(6\\pi\\) inches. What is the diameter, in inches, of the circle?",
+  "choices": null,
+  "key": "24",
+  "accepted": [
+   "24"
+  ],
+  "figures": [],
+  "rationale": "Four equally spaced points divide the circle into 4 equal arcs, so the circumference is \\(4 \\cdot 6\\pi = 24\\pi\\) inches. Since the circumference is \\(\\pi d\\), the diameter is 24 inches.",
+  "distractors": {},
+  "skill": "Circles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "day": "DAY158",
+  "action": "edit",
+  "note": "A leg circle 24 inches across is too large for a stool seat, so the object is now a round tabletop."
+ },
+ {
+  "qid": "math-m2-09",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = a \\cdot b^x\\), where \\(a\\) and \\(b\\) are positive constants. If \\(f(3) \\cdot f(-3) = 49\\), at which point does the graph of \\(y = f(x)\\) in the \\(xy\\)-plane cross the \\(y\\)-axis?",
+  "choices": {
+   "A": "\\((0, 49)\\)",
+   "B": "\\((0, 24.5)\\)",
+   "C": "\\((0, 7)\\)",
+   "D": "\\((0, 1)\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The product is \\(f(3) \\cdot f(-3) = ab^3 \\cdot ab^{-3} = a^2\\), so \\(a^2 = 49\\). Since \\(a\\) is positive, \\(a = 7\\). The graph crosses the \\(y\\)-axis at \\((0, f(0))\\), and \\(f(0) = a \\cdot b^0 = 7\\).",
+  "distractors": {
+   "A": "Cancels the powers of b but treats the product as a rather than a squared.",
+   "B": "Halves 49, as if the two outputs had been added, instead of taking the square root.",
+   "D": "Uses b to the power 0 equals 1 but leaves out the factor a."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "day": "DAY158",
+  "action": "rewrite",
+  "note": "The shifted base-2 exponential repeated older items, so a new question uses the product of two outputs at opposite inputs to find the y-intercept."
+ }
+]

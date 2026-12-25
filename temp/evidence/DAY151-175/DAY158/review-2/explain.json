@@ -1,0 +1,67 @@
+[
+ {
+  "qid": "english-m1-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The sentence's subject is \"the Latin word 'et,'\" and its verb is \"was written.\"\n\nThe phrase \"meaning 'and'\" is extra information placed between the subject and the verb. It opens with a comma after \"et,\" so it must close with a matching comma after \"and.\"\n\n- B is wrong because it leaves out the comma that closes the extra phrase.\n- C is wrong because a semicolon cannot close the phrase or separate a subject from its verb.\n- D is wrong because a dash cannot pair with the comma that opened the phrase.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "english-m1-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The verb of the main clause is \"contained.\" The figures are described as \"already cut to shape and ______ together by narrow paper strips.\"\n\nThe blank must be parallel to the past participle \"cut.\" The figures were cut and held, so \"held\" is correct.\n\n- B is wrong because \"holding\" would mean the figures were doing the holding, not the strips.\n- C is wrong because \"were held\" adds a finite verb that does not fit with \"already cut to shape,\" which describes the figures.\n- D is wrong because \"to hold\" is not parallel to \"cut\" and suggests the figures were meant to hold something.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "english-m2-27",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The goal is to show how the scale was extended from use at sea to use on land, so the sentence needs both the sea use and the land addition.\n\nChoice C gives the earlier tie to a warship's sails and then George Simpson's 1906 addition of land signs such as moving leaves.\n\n- A is wrong because it mentions the Royal Navy but nothing about use on land.\n- B is wrong because it only describes the ends of the rating range.\n- D is wrong because it covers only the use at sea.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The four equally spaced points divide the circle into 4 equal arcs, each \\( 6\\pi \\) inches long.\n\nThe circumference is \\( 4 \\cdot 6\\pi = 24\\pi \\) inches.\n\nSince \\( C = \\pi d \\), we have \\( \\pi d = 24\\pi \\), so the diameter is \\( d = 24 \\) inches.\n\n**Answer:** 24",
+  "explanation_source": "drafted",
+  "answer_stated": "24",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Circles",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-09",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Write the two values: \\( f(3) = a \\cdot b^3 \\) and \\( f(-3) = a \\cdot b^{-3} \\).\n\nMultiply them: \\( f(3) \\cdot f(-3) = a^2 \\cdot b^{3-3} = a^2 \\). So \\( a^2 = 49 \\), and because \\( a \\) is positive, \\( a = 7 \\).\n\nThe graph crosses the \\( y \\)-axis where \\( x = 0 \\): \\( f(0) = a \\cdot b^0 = 7 \\). The point is \\( (0, 7) \\), which is choice C.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

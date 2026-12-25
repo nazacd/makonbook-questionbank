@@ -1,0 +1,48 @@
+[
+ {
+  "qid": "english-m1-17",
+  "passage": "Some early seismographs wrote in soot rather than in ink. On these instruments, a sheet of smoke-blackened paper wrapped around a drum ______ slowly beneath a fine stylus, which scratched a pale line through the soot. Operators then coated the finished sheet with varnish so that the record would not smudge.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "turning",
+   "B": "to turn",
+   "C": "having turned",
+   "D": "turned"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The subject “a sheet of smoke-blackened paper” needs a main verb, and the past tense “turned” supplies one that matches “scratched” and “coated.”",
+  "distractors": {
+   "A": "The participle “turning” leaves the sentence without a main verb.",
+   "B": "The infinitive “to turn” cannot serve as the main verb of the sentence.",
+   "C": "The participle phrase “having turned” leaves the sentence without a main verb."
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "easy",
+  "day": "DAY155",
+  "action": "rewrite",
+  "note": "The Inge Lehmann story repeated an older item; replaced with a new passage on soot-covered seismograph paper that tests a finite verb."
+ },
+ {
+  "qid": "math-m2-17",
+  "passage": null,
+  "stem": "\\[x^2 + xy = 126\\]\n\n\\[xy + y^2 = 99\\]\n\nThe ordered pair \\((x, y)\\) is a solution to the given system of equations, where \\(x > 0\\). What is the value of \\(x - y\\)?",
+  "choices": null,
+  "key": "9/5",
+  "accepted": [
+   "9/5",
+   "1.8"
+  ],
+  "figures": [],
+  "rationale": "Adding the equations gives \\((x + y)^2 = 225\\). Since \\(x(x + y) = 126\\) and \\(x > 0\\), the sum \\(x + y\\) is positive, so \\(x + y = 15\\). Subtracting the equations gives \\(x^2 - y^2 = 27\\), or \\((x - y)(x + y) = 27\\), so \\(x - y = \\frac{27}{15} = \\frac{9}{5}\\).",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "hard",
+  "day": "DAY155",
+  "action": "rewrite",
+  "note": "The system and its three intersection points matched an older item; replaced with a new system solved by adding and subtracting the equations, with a different ask (work/plan/digest-m.txt was missing, so overlap within this batch was checked only by the linter)."
+ }
+]
