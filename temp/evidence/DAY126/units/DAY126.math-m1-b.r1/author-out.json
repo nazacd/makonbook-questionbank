@@ -1,0 +1,29 @@
+[
+ {
+  "qid": "math-m1-22",
+  "passage": null,
+  "stem": "![Parabola with two labeled points and a line through its vertex](fig:fig1)\n\nThe graph shows part of a parabola, with its vertex and one other point labeled, and part of a line that passes through the vertex. The slope of the line is 6. The line and the parabola also intersect at a second point, which lies outside the part of the \\(xy\\)-plane shown. What is the \\(x\\)-coordinate of this second point?",
+  "choices": {
+   "A": "9",
+   "B": "19",
+   "C": "24",
+   "D": "27"
+  },
+  "answer": "D",
+  "explanation": "The vertex is \\((3, 2)\\), so the parabola has equation \\(y = a(x - 3)^2 + 2\\).\n\nUse the other labeled point, \\((-1, 6)\\): \\(6 = a(-1 - 3)^2 + 2\\), so \\(16a = 4\\) and \\(a = \\frac{1}{4}\\).\n\nThe line has slope 6 and passes through \\((3, 2)\\), so its equation is \\(y = 6(x - 3) + 2\\).\n\nSet the two expressions for \\(y\\) equal and subtract 2 from both sides: \\(\\frac{1}{4}(x - 3)^2 = 6(x - 3)\\). One solution is \\(x = 3\\), which is the vertex.\n\nFor the second point, \\(x \\neq 3\\), so divide both sides by \\(x - 3\\): \\(\\frac{1}{4}(x - 3) = 6\\). Then \\(x - 3 = 24\\) and \\(x = 27\\).\n\n**Answer:** D",
+  "traps": {
+   "A": "assumed that a = 1, giving x - 3 = 6",
+   "B": "ignored the vertex's y-coordinate when finding a (16a = 6, a = 3/8), giving x - 3 = 16",
+   "C": "found x - 3 = 24 but forgot to add 3"
+  },
+  "check": "x,a=symbols('x a')\na0=solve(Eq(a*(-1-3)**2+2,6),a)[0]\nS=[s for s in solve(Eq(a0*(x-3)**2+2,6*(x-3)+2),x) if s!=3]\nvals={'A':9,'B':19,'C':24,'D':27}\ncorrect=[k for k,v in vals.items() if S==[v]]",
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph in the xy-plane, with x from -4 to 6 and y from -2 to 9. A parabola opens upward with its vertex labeled (3, 2) and passes through a second labeled point, (-1, 6). A straight line passes through the vertex and rises steeply to the right, leaving the top of the grid. The parabola leaves the right side of the grid below the line.",
+    "py": "fig=XY(-4,6,-2,9).curve(lambda x:.25*(x-3)**2+2).line(6,-16).pt(3,2,'(3, 2)',dx=10,dy=20).pt(-1,6,'(−1, 6)',dx=-10,dy=16)"
+   }
+  ]
+ }
+]

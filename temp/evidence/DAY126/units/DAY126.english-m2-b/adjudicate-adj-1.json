@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "english-m2-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "The passage says \"a bent cone tells the potter about two\" things, \"how hot the kiln became and how long the heat lasted,\" but a pyrometric cone shows only the combined effect of temperature and time, not each one separately."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "Potters often place small ceramic pyramids called pyrometric cones inside a kiln. The cones are made to soften and bend as heat acts on them during a firing. Once the kiln has cooled, a bent cone shows the potter the combined effect of two ______ hot the kiln became and how long the heat lasted."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key C is the only correct choice (a dash introduces the list after a complete clause, while A and D leave a fragment and B is a run-together sentence), but the passage misstates what a cone can show, so a small wording fix is proposed; the explanation's quotation of that sentence must be updated to match."
+ }
+]

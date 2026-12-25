@@ -1,0 +1,1 @@
+[{"qid": "math-m2-15", "answer": "B", "code": "h=lambda n:4*(n-12)+83\nday=lambda d:Fraction(d*24,12)\ncorrect=[k for k,v in {'A':h(0)==83,'B':h(day(6))==83,'C':h(day(12))==83,'D':h(day(6))-h(0)==83}.items() if v]", "note": "h(n)=83 at n=12, which is 12 twelve-hour periods, or 6 days, after the start."}]

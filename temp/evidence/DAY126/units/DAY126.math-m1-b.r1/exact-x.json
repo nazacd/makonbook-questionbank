@@ -1,0 +1,8 @@
+[
+ {
+  "qid": "math-m1-22",
+  "answer": "D",
+  "code": "x,a=symbols('x a')\na0=solve(Eq(a*(-1-3)**2+2,6),a)[0]\nsols=[s for s in solve(a0*(x-3)**2+2-(6*(x-3)+2),x) if s!=3]\ncorrect=[k for k,v in {'A':9,'B':19,'C':24,'D':27}.items() if [v]==sols]\n",
+  "note": "Parabola y=(x-3)^2/4+2 meets y=6(x-3)+2 again at x=27."
+ }
+]

@@ -1,0 +1,78 @@
+{
+ "unit": "DAY126.english-m1-b.r1",
+ "questions": [
+  {
+   "qid": "english-m1-17",
+   "seed": "Asadbek|DAY126|english-m1|17",
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "medium",
+   "type": "mcq",
+   "key_letter": "D",
+   "visual": "none",
+   "lane": "finite vs nonfinite verb forms",
+   "context": "archaeology",
+   "brief": "Topic: the prehistoric wooden wheel found in the Ljubljana Marshes of Slovenia in 2002, about 5,000 years old and recovered with its axle. A long appositive separates the subject \"the wheel\" from the blank, which must be a finite main verb such as \"offers.\" Tempting errors: \"offering\" and \"having offered,\" because the appositive's own participle makes the sentence feel as if it already has a verb.",
+   "previous_version": {
+    "qid": "english-m1-17",
+    "passage": "In 2002, archaeologists working in the Ljubljana Marshes of Slovenia uncovered a remarkable piece of woodwork. The wheel, a wooden disk preserved in waterlogged ground for about 5,000 years and recovered together with its axle, ______ researchers rare physical evidence of how early vehicles were built.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": {
+     "A": "offering",
+     "B": "having offered",
+     "C": "to offer",
+     "D": "offers"
+    },
+    "answer": "D",
+    "explanation": "The subject of the sentence is \"The wheel.\" Everything between the two commas (\"a wooden disk preserved ... with its axle\") only describes the wheel, and \"preserved\" and \"recovered\" are participles inside that description. The sentence still needs a main verb, and \"offers\" is the only finite verb among the choices.\n\n- A: \"Offering\" is a participle, so the sentence would have no main verb.\n- B: \"Having offered\" is also a participle phrase and leaves the sentence a fragment.\n- C: \"To offer\" is an infinitive, which cannot serve as the main verb.\n\n**Answer:** D",
+    "traps": {
+     "A": "\"Offering\" is a participle, so the sentence would have no main verb.",
+     "B": "\"Having offered\" is also a participle phrase and leaves the sentence a fragment.",
+     "C": "\"To offer\" is an infinitive, which cannot serve as the main verb."
+    },
+    "check": "",
+    "figures": []
+   },
+   "review_findings": [
+    "an independent reviewer rated this item easy, but the form needs it medium. Keep the subject if it serves, but make the reasoning clearly medium on the real SAT: finer distinctions between choices, each wrong choice right about part of the text (R&W), or an extra linked step or non-obvious approach (Math). Still exactly one defensible answer."
+   ]
+  },
+  {
+   "qid": "english-m1-18",
+   "seed": "Asadbek|DAY126|english-m1|18",
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "key_letter": "B",
+   "visual": "none",
+   "lane": "no punctuation between subject and verb, verb and object or preposition and object",
+   "context": "board games and puzzles",
+   "brief": "Peg solitaire, a one-player jumping game recorded in France by the late seventeenth century. Sentence: the standard goal is leaving one peg in the center hole; the blank sits between the preposition \"by\" and its gerund object, \"jumping one peg over another into an empty space\". Right answer: no punctuation. Tempting: a colon after \"by\" and a comma after \"by\".",
+   "previous_version": {
+    "qid": "english-m1-18",
+    "passage": "Peg solitaire, a jumping game for one player, was recorded in France by the late seventeenth century. Play begins with a peg in every hole except the center one, and the standard goal is to leave a single peg there. The player removes pegs from the board ______ one peg over another into an empty hole.",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": {
+     "A": "by: jumping",
+     "B": "by jumping",
+     "C": "by, jumping",
+     "D": "by; jumping"
+    },
+    "answer": "B",
+    "explanation": "The phrase \"jumping one peg over another into an empty hole\" is the object of the preposition \"by.\" It tells how the player removes pegs. No punctuation should separate a preposition from its object.\n\n- A: A colon cannot come between a preposition and its object; the words before it, ending in \"by,\" are not complete.\n- C: A comma wrongly splits \"by\" from the phrase that completes it.\n- D: A semicolon would need an independent clause after it, and it also cuts \"by\" off from its object.\n\n**Answer:** B",
+    "traps": {
+     "A": "A colon cannot come between a preposition and its object; the words before it, ending in \"by,\" are not complete.",
+     "C": "A comma wrongly splits \"by\" from the phrase that completes it.",
+     "D": "A semicolon would need an independent clause after it, and it also cuts \"by\" off from its object."
+    },
+    "check": "",
+    "figures": []
+   },
+   "review_findings": [
+    "an independent reviewer rated this item easy, but the form needs it medium. Keep the subject if it serves, but make the reasoning clearly medium on the real SAT: finer distinctions between choices, each wrong choice right about part of the text (R&W), or an extra linked step or non-obvious approach (Math). Still exactly one defensible answer."
+   ]
+  }
+ ],
+ "similarity_ok": []
+}

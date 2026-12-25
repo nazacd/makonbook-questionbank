@@ -1,0 +1,68 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "18",
+  "code": "ks={Fraction(a,x) for x,a in [(3,54),(5,90),(8,144)]}\nassert len(ks)==1\nvalue=ks.pop()",
+  "note": "Each table pair gives f(x)/x = 18."
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "C",
+  "code": "correct=[l for l,v in dict(A=9,B=10,C=12,D=15).items() if 6*(v+3)==90]",
+  "note": "Only x=12 satisfies 6(x+3)=90."
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "B",
+  "code": "x=symbols('x')\ng=x**2-9+4\ncorrect=[l for l,p in dict(A=(0,-9),B=(0,-5),C=(0,4),D=(-5,0)).items() if p[0]==0 and g.subs(x,0)==p[1]]",
+  "note": "g(0)=-5, so the y-intercept is (0,-5)."
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "B",
+  "code": "x,y=symbols('x y')\no=x**2-14*x+y**2-15\nch=dict(A=(x-7)**2+y**2-15,B=(x-7)**2+y**2-64,C=(x+7)**2+y**2-64,D=(x-14)**2+y**2-211)\ncorrect=[l for l,e in ch.items() if expand(e-o)==0]",
+  "note": "Completing the square gives (x-7)^2+y^2=64."
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "D",
+  "code": "correct=[l for l,(a,b) in dict(A=(0,3),B=(1,7),C=(5,2),D=(2,5)).items() if b==-2*a+9 and b==a+3]",
+  "note": "Only (2,5) lies on both lines."
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "D",
+  "code": "x=symbols('x')\nt=-4*x+3+6\ncorrect=[l for l,e in dict(A=2*x+3,B=-4*x-3,C=-4*x+6,D=-4*x+9).items() if expand(e-t)==0]",
+  "note": "Translating up 6 gives y=-4x+9."
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "C",
+  "code": "correct=[l for l,v in dict(A=90,B=100,C=250,D=375).items() if Fraction(3,5)*v==150]",
+  "note": "Three fifths of 250 is 150."
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "A",
+  "code": null,
+  "note": "In 25x+40y=230, 40 multiplies the number of dune walks y, so it is the minutes each dune walk took."
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "D",
+  "code": "t=Fraction(80,100)*Fraction(60,100)*100\ncorrect=[l for l,v in dict(A=12,B=20,C=32,D=48).items() if v==t]",
+  "note": "0.8 times 0.6 is 48%."
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "A",
+  "code": "correct=[l for l,d in dict(A=7,B=14,C=42,D=128).items() if 30+(44-30)*d==72+(80-72)*d]",
+  "note": "30+14d=72+8d gives d=7."
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "72",
+  "code": "value=(pi*3**2*8)/pi",
+  "note": "The figure shows radius 3 cm and height 8 cm, so V=72 pi."
+ }
+]

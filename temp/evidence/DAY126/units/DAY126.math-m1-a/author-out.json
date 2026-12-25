@@ -1,0 +1,217 @@
+[
+ {
+  "qid": "math-m1-01",
+  "passage": null,
+  "stem": "The table shows the number of cans of spray paint, \\(x\\), used on each of three mural walls and the area \\(f(x)\\), in square feet, that was covered.\n\n| Wall | Cans of spray paint, \\(x\\) | Area covered, \\(f(x)\\) (square feet) |\n|---|---|---|\n| North | 3 | 54 |\n| East | 5 | 90 |\n| South | 8 | 144 |\n\nFor the function \\(f\\), \\(f(x) = kx\\), where \\(k\\) is a constant. What is the value of \\(k\\)?",
+  "choices": null,
+  "answer": "18",
+  "explanation": "Each row of the table gives a value of \\(x\\) and the matching value of \\(f(x)\\).\n\nUse the row for the north wall: \\(f(3) = 54\\), so \\(3k = 54\\).\n\nDivide both sides by 3: \\(k = 18\\).\n\nCheck with another row: \\(18(5) = 90\\), which matches the table.\n\n**Answer:** 18",
+  "traps": {
+   "1/18": "divided cans by area",
+   "36": "found the difference between the first two areas"
+  },
+  "check": "k=symbols('k')\nrows=[(3,54),(5,90),(8,144)]\nsol=solve([Eq(k*a,b) for a,b in rows],k,dict=True)\nassert len(sol)==1\nvalue=sol[0][k]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-02",
+  "passage": null,
+  "stem": "A dyer packs 6 identical sample kits. Each kit holds \\(x\\) skeins of wool and 3 skeins of cotton. The 6 kits hold a total of 90 skeins. What is the value of \\(x\\)?",
+  "choices": {
+   "A": "9",
+   "B": "10",
+   "C": "12",
+   "D": "15"
+  },
+  "answer": "C",
+  "explanation": "Each kit holds \\(x + 3\\) skeins, so 6 kits hold \\(6(x + 3)\\) skeins. This gives \\(6(x + 3) = 90\\).\n\nDivide both sides by 6: \\(x + 3 = 15\\).\n\nSubtract 3 from both sides: \\(x = 12\\).\n\nCheck: \\(6(12 + 3) = 6(15) = 90\\).\n\n**Answer:** C",
+  "traps": {
+   "A": "divided 90 by 6, then subtracted the number of kits (6) instead of the 3 cotton skeins",
+   "B": "divided 90 by 6 + 3",
+   "D": "stopped at x + 3, the total number of skeins per kit"
+  },
+  "check": "vals={'A':9,'B':10,'C':12,'D':15}\ncorrect=[k for k,v in vals.items() if sum(v+3 for _ in range(6))==90]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-03",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = x^2 - 9\\), and the function \\(g\\) is defined by \\(g(x) = f(x) + 4\\). What is the \\(y\\)-intercept of the graph of \\(y = g(x)\\) in the \\(xy\\)-plane?",
+  "choices": {
+   "A": "\\((0, -9)\\)",
+   "B": "\\((0, -5)\\)",
+   "C": "\\((0, 4)\\)",
+   "D": "\\((-5, 0)\\)"
+  },
+  "answer": "B",
+  "explanation": "The \\(y\\)-intercept is the point on the graph where \\(x = 0\\), so find \\(g(0)\\).\n\nFirst, \\(f(0) = 0^2 - 9 = -9\\).\n\nThen \\(g(0) = f(0) + 4 = -9 + 4 = -5\\).\n\nThe \\(y\\)-intercept is \\((0, -5)\\).\n\n**Answer:** B",
+  "traps": {
+   "A": "gave the y-intercept of the graph of f",
+   "C": "used only the constant added to f(x)",
+   "D": "placed the correct number as the x-coordinate"
+  },
+  "check": "f=lambda t:t**2-9\ng=lambda t:f(t)+4\nvals={'A':(0,-9),'B':(0,-5),'C':(0,4),'D':(-5,0)}\ncorrect=[k for k,(a,b) in vals.items() if a==0 and g(a)==b]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-04",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, a circle is represented by the equation \\(x^2 - 14x + y^2 = 15\\). Which of the following is an equivalent equation?",
+  "choices": {
+   "A": "\\((x - 7)^2 + y^2 = 15\\)",
+   "B": "\\((x - 7)^2 + y^2 = 64\\)",
+   "C": "\\((x + 7)^2 + y^2 = 64\\)",
+   "D": "\\((x - 14)^2 + y^2 = 211\\)"
+  },
+  "answer": "B",
+  "explanation": "Complete the square for the \\(x\\)-terms. Half of \\(-14\\) is \\(-7\\), and \\((-7)^2 = 49\\).\n\nAdd 49 to both sides: \\(x^2 - 14x + 49 + y^2 = 15 + 49\\).\n\nWrite the \\(x\\)-terms as a square: \\((x - 7)^2 + y^2 = 64\\).\n\n**Answer:** B",
+  "traps": {
+   "A": "did not add 49 to the right side",
+   "C": "used the wrong sign inside the parentheses",
+   "D": "used 14 instead of half of 14, and added 196"
+  },
+  "check": "x,y=symbols('x y')\ntrue=x**2-14*x+y**2-15\nvals={'A':(x-7)**2+y**2-15,'B':(x-7)**2+y**2-64,'C':(x+7)**2+y**2-64,'D':(x-14)**2+y**2-211}\ncorrect=[k for k,v in vals.items() if expand(v-true)==0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-05",
+  "passage": null,
+  "stem": "At which point \\((x, y)\\) do the graphs of \\(y = -2x + 9\\) and \\(y = x + 3\\) intersect in the \\(xy\\)-plane?",
+  "choices": {
+   "A": "\\((0, 3)\\)",
+   "B": "\\((1, 7)\\)",
+   "C": "\\((5, 2)\\)",
+   "D": "\\((2, 5)\\)"
+  },
+  "answer": "D",
+  "explanation": "At the point of intersection, both equations give the same value of \\(y\\), so \\(-2x + 9 = x + 3\\).\n\nAdd \\(2x\\) to both sides and subtract 3 from both sides: \\(6 = 3x\\), so \\(x = 2\\).\n\nSubstitute into the second equation: \\(y = 2 + 3 = 5\\).\n\nThe graphs intersect at \\((2, 5)\\).\n\n**Answer:** D",
+  "traps": {
+   "A": "gave the y-intercept of the second line",
+   "B": "chose a point that lies on the first line only",
+   "C": "reversed the coordinates"
+  },
+  "check": "vals={'A':(0,3),'B':(1,7),'C':(5,2),'D':(2,5)}\ncorrect=[k for k,(a,b) in vals.items() if b==-2*a+9 and b==a+3]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-06",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, the graph of \\(y = -4x + 3\\) is translated up 6 units. Which equation represents the resulting line?",
+  "choices": {
+   "A": "\\(y = 2x + 3\\)",
+   "B": "\\(y = -4x - 3\\)",
+   "C": "\\(y = -4x + 6\\)",
+   "D": "\\(y = -4x + 9\\)"
+  },
+  "answer": "D",
+  "explanation": "Translating a line up 6 units adds 6 to the \\(y\\)-coordinate of every point on the line. The slope does not change.\n\nSo the new equation is \\(y = -4x + 3 + 6\\).\n\nThis simplifies to \\(y = -4x + 9\\).\n\n**Answer:** D",
+  "traps": {
+   "A": "added 6 to the slope instead of the constant",
+   "B": "subtracted 6, which translates the line down",
+   "C": "replaced the constant 3 with 6 instead of adding"
+  },
+  "check": "x=symbols('x')\ntrue=(-4*x+3)+6\nvals={'A':2*x+3,'B':-4*x-3,'C':-4*x+6,'D':-4*x+9}\ncorrect=[k for k,v in vals.items() if simplify(v-true)==0]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-07",
+  "passage": null,
+  "stem": "By noon on the day of a free hearing screening, \\(\\frac{3}{5}\\) of the people who had registered for the screening had arrived. If 150 registered people had arrived by noon, how many people had registered?",
+  "choices": {
+   "A": "90",
+   "B": "100",
+   "C": "250",
+   "D": "375"
+  },
+  "answer": "C",
+  "explanation": "Let \\(x\\) be the number of people who had registered. Then \\(\\frac{3}{5}x = 150\\).\n\nMultiply both sides by \\(\\frac{5}{3}\\): \\(x = 150 \\cdot \\frac{5}{3}\\).\n\nSince \\(150 \\div 3 = 50\\) and \\(50 \\cdot 5 = 250\\), \\(x = 250\\).\n\nCheck: \\(\\frac{3}{5}(250) = 150\\).\n\n**Answer:** C",
+  "traps": {
+   "A": "multiplied 150 by 3/5",
+   "B": "found the number of registered people who had not yet arrived",
+   "D": "treated 150 as the 2/5 who had not arrived"
+  },
+  "check": "vals={'A':90,'B':100,'C':250,'D':375}\ncorrect=[k for k,v in vals.items() if Fraction(3,5)*v==150]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-08",
+  "passage": null,
+  "stem": "A guide on the coast led \\(x\\) tide-pool walks and \\(y\\) dune walks last week. All the tide-pool walks took the same amount of time, and all the dune walks took the same amount of time. The equation \\(25x + 40y = 230\\) represents this situation, where 230 is the total number of minutes the guide spent leading these walks. What is the best interpretation of 40 in this context?",
+  "choices": {
+   "A": "The number of minutes each dune walk took",
+   "B": "The total number of minutes all the dune walks took",
+   "C": "The number of minutes each tide-pool walk took",
+   "D": "The number of dune walks the guide led"
+  },
+  "answer": "A",
+  "explanation": "The right side, 230, is a number of minutes, so \\(25x\\) and \\(40y\\) are also numbers of minutes.\n\nSince \\(y\\) is the number of dune walks, \\(40y\\) is the total number of minutes spent on dune walks.\n\nThat total is the minutes per dune walk multiplied by the number of dune walks, so 40 is the number of minutes each dune walk took.\n\n**Answer:** A",
+  "traps": {
+   "B": "confused 40 with the whole term 40y",
+   "C": "matched 40 with the wrong type of walk; that number is 25",
+   "D": "confused the coefficient 40 with the variable y"
+  },
+  "check": "# each claim gives a value for the named quantity in every whole-number solution; the claim holds if it is always 40\nS=[(a,b) for a in range(1,20) for b in range(1,20) if 25*a+40*b==230]\nassert S\nm=lambda a,b:25*a+40*b\nvals={'A':[m(a,b+1)-m(a,b) for a,b in S],'B':[m(0,b) for a,b in S],'C':[m(a+1,b)-m(a,b) for a,b in S],'D':[b for a,b in S]}\ncorrect=[k for k,v in vals.items() if all(t==40 for t in v)]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-09",
+  "passage": null,
+  "stem": "A radio station devotes 80% of its weekly airtime to music. Of the airtime devoted to music, 60% is devoted to jazz. The station plays no jazz during the rest of its airtime. What percent of the station's weekly airtime is devoted to jazz?",
+  "choices": {
+   "A": "12%",
+   "B": "20%",
+   "C": "32%",
+   "D": "48%"
+  },
+  "answer": "D",
+  "explanation": "Jazz takes up 60% of the music airtime, and the music airtime is 80% of the total.\n\nWrite the percents as decimals and multiply: \\(0.60 \\cdot 0.80 = 0.48\\).\n\nSo 48% of the weekly airtime is devoted to jazz.\n\nCheck: if the station had 100 hours of airtime, 80 hours would be music, and 60% of 80 hours is 48 hours.\n\n**Answer:** D",
+  "traps": {
+   "A": "took 60% of the 20% of airtime that is not music",
+   "B": "subtracted the percents",
+   "C": "found the percent of airtime devoted to music other than jazz"
+  },
+  "check": "true=Fraction(60,100)*Fraction(80,100)*100\nvals={'A':12,'B':20,'C':32,'D':48}\ncorrect=[k for k,v in vals.items() if v==true]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-10",
+  "passage": null,
+  "stem": "Two trenches at an excavation site are each deepened at a constant daily rate. At the start, trench P is 30 centimeters deep and trench Q is 72 centimeters deep. After 1 day, trench P is 44 centimeters deep and trench Q is 80 centimeters deep. How many days after the start will the two trenches have the same depth?",
+  "choices": {
+   "A": "7",
+   "B": "14",
+   "C": "42",
+   "D": "128"
+  },
+  "answer": "A",
+  "explanation": "Trench P gets \\(44 - 30 = 14\\) centimeters deeper each day, and trench Q gets \\(80 - 72 = 8\\) centimeters deeper each day.\n\nAfter \\(d\\) days, the depths are \\(30 + 14d\\) and \\(72 + 8d\\) centimeters.\n\nSet them equal: \\(30 + 14d = 72 + 8d\\).\n\nSubtract \\(8d\\) and 30 from both sides: \\(6d = 42\\), so \\(d = 7\\).\n\nCheck: \\(30 + 14(7) = 128\\) and \\(72 + 8(7) = 128\\).\n\n**Answer:** A",
+  "traps": {
+   "B": "gave the daily rate of trench P",
+   "C": "gave the difference between the starting depths",
+   "D": "gave the common depth, in centimeters, instead of the number of days"
+  },
+  "check": "P=lambda d:30+(44-30)*d\nQ=lambda d:72+(80-72)*d\nvals={'A':7,'B':14,'C':42,'D':128}\ncorrect=[k for k,v in vals.items() if P(v)==Q(v)]",
+  "figures": []
+ },
+ {
+  "qid": "math-m1-11",
+  "passage": null,
+  "stem": "![Right circular cylinder with labeled radius and height](fig:stem)\n\nThe stem of a large mushroom has the shape of the right circular cylinder shown. The volume of the stem is \\(k\\pi\\) cubic centimeters, where \\(k\\) is a constant. What is the value of \\(k\\)?",
+  "choices": null,
+  "answer": "72",
+  "explanation": "The volume of a right circular cylinder is \\(V = \\pi r^2 h\\), where \\(r\\) is the radius and \\(h\\) is the height.\n\nFrom the figure, \\(r = 3\\) and \\(h = 8\\).\n\nSubstitute: \\(V = \\pi (3)^2 (8) = \\pi (9)(8) = 72\\pi\\).\n\nSince the volume is \\(k\\pi\\) cubic centimeters, \\(k = 72\\).\n\n**Answer:** 72",
+  "traps": {
+   "48": "doubled the radius instead of squaring it",
+   "24": "multiplied the radius by the height only"
+  },
+  "check": "r,h=3,8\nV=sp.pi*r**2*h\nvalue=simplify(V/sp.pi)",
+  "figures": [
+   {
+    "name": "stem",
+    "kind": "geometry",
+    "alt": "A right circular cylinder standing upright. A segment from the center of the top circular base to its edge is labeled 3 cm. The vertical distance between the two bases is labeled 8 cm.",
+    "py": "fig=Canvas(300,290)\ncx,t,b,R,e=125,45,245,75,26\nE=lambda y,a,z:[(cx+R*math.cos(u*math.pi/180),y+e*math.sin(u*math.pi/180)) for u in range(a,z+1,3)]\nfig.poly(E(t,0,360))\nfig.poly(E(b,0,180))\nfig.poly(E(b,180,360),sw=1.5,dash='6 5')\nfig.line(cx-R,t,cx-R,b,2)\nfig.line(cx+R,t,cx+R,b,2)\nfig.circle(cx,t,3,'#111',1)\nfig.line(cx,t,cx+R,t,1.8)\nfig.text(cx+33,t-5,'3 cm',14)\nx=cx+R+22\nfig.line(x,t,x,b,1.3)\nfig.line(x-6,t,x+6,t,1.3)\nfig.line(x-6,b,x+6,b,1.3)\nfig.text(x+12,(t+b)/2+5,'8 cm',15,'start')"
+   }
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "qid": "math-m1-05",
+  "passage": null,
+  "stem": "A furniture maker places an oak board and a maple board in a drying room at the same time. For \\(0 \\le x \\le 8\\), the moisture content \\(y\\), in percent, of each board \\(x\\) weeks later is modeled by one of the equations below.\n\nOak: \\(2x + y = 30\\)\n\nMaple: \\(x + y = 24\\)\n\nIn the \\(xy\\)-plane, the graphs of these equations intersect at the point \\((6, 18)\\). Which statement is the best interpretation of this point?",
+  "choices": {
+   "A": "After 18 weeks in the drying room, each board has a moisture content of 6 percent.",
+   "B": "After 6 weeks in the drying room, the moisture content of each board has decreased by 18 percentage points.",
+   "C": "After 6 weeks in the drying room, the moisture content of the oak board is 18 percentage points less than that of the maple board.",
+   "D": "After 6 weeks in the drying room, each board has a moisture content of 18 percent."
+  },
+  "answer": "D",
+  "explanation": "The first coordinate of a point is the value of \\(x\\), the number of weeks in the drying room. The second coordinate is the value of \\(y\\), the moisture content in percent.\n\nThe point \\((6, 18)\\) is on both graphs, so it satisfies both equations: \\(2(6) + 18 = 30\\) and \\(6 + 18 = 24\\).\n\nSo when \\(x = 6\\), the value of \\(y\\) is 18 for the oak board and also 18 for the maple board. After 6 weeks, each board has a moisture content of 18 percent.\n\n**Answer:** D",
+  "traps": {
+   "A": "reversed the meanings of the coordinates",
+   "B": "read y as the amount of moisture lost instead of the moisture content that remains",
+   "C": "read y as the difference between the two boards"
+  },
+  "check": "oak=lambda x:30-2*x\nmaple=lambda x:24-x\nvals={'A':oak(18)==6 and maple(18)==6,'B':oak(0)-oak(6)==18 and maple(0)-maple(6)==18,'C':maple(6)-oak(6)==18,'D':oak(6)==18 and maple(6)==18}\ncorrect=[k for k,v in vals.items() if v]",
+  "figures": []
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "unit": "DAY126.math-m2-b.r1",
+ "questions": [
+  {
+   "qid": "math-m2-15",
+   "seed": "Asadbek|DAY126|math-m2|15",
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "key_letter": "B",
+   "visual": "none",
+   "lane": "interpret slope or intercept in context",
+   "context": "plant biology",
+   "brief": "A bamboo shoot is first measured on day 6 of a study. Its height in cm on day d (d at least 6) is given in the unexpanded form h(d) = r(d - 6) + c. Ask for the best interpretation of c. Key: predicted height on day 6. Traps: height on day 0 (treating c as the y-intercept), daily growth, and total growth over the first 6 days.",
+   "previous_version": {
+    "qid": "math-m2-15",
+    "passage": null,
+    "stem": "A bamboo shoot was already above ground when a study began on day 0, but its height was not measured until day 6. For \\(d \\ge 6\\), the function \\(h(d) = 14(d - 6) + 35\\) gives the predicted height of the shoot, in centimeters, on day \\(d\\) of the study. Which of the following is the best interpretation of 35 in this context?",
+    "choices": {
+     "A": "The predicted height of the shoot on day 0 was 35 centimeters.",
+     "B": "The predicted height of the shoot on day 6 was 35 centimeters.",
+     "C": "The predicted height of the shoot increased by 35 centimeters each day after day 6.",
+     "D": "The predicted height of the shoot increased by 35 centimeters from day 0 to day 6."
+    },
+    "answer": "B",
+    "explanation": "The number 35 is the value of \\(h(d)\\) when the term \\(14(d - 6)\\) equals 0.\n\nThat happens when \\(d - 6 = 0\\), so \\(d = 6\\).\n\nCheck: \\(h(6) = 14(6 - 6) + 35 = 35\\).\n\nSo 35 is the predicted height, in centimeters, on day 6. The daily growth is 14 centimeters. The shoot was already above ground on day 0, so its height on day 6 is not the same as its growth from day 0 to day 6.\n\n**Answer:** B",
+    "traps": {
+     "A": "treated 35 as the y-intercept, although the variable part is d - 6",
+     "C": "confused the constant with the rate of change, 14",
+     "D": "took the height on day 6 as the growth over the first 6 days, although the shoot already had some height on day 0"
+    },
+    "check": "h=lambda d:14*(d-6)+35\n# D: growth over days 0-6 equals h(6)-H0 with H0>0 (already above ground), so it cannot be 35\nH0=symbols('H0',positive=True)\nclaims={'A':h(0)==35,'B':h(6)==35,'C':h(8)-h(7)==35,'D':simplify(h(6)-H0-35)==0}\ncorrect=[k for k,v in claims.items() if v]",
+    "figures": []
+   },
+   "review_findings": [
+    "an independent reviewer rated this item easy, but the form needs it medium. Keep the subject if it serves, but make the reasoning clearly medium on the real SAT: finer distinctions between choices, each wrong choice right about part of the text (R&W), or an extra linked step or non-obvious approach (Math). Still exactly one defensible answer."
+   ]
+  }
+ ],
+ "similarity_ok": []
+}

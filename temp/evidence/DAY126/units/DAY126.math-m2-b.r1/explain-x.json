@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-15",
+  "bank_status": "usable",
+  "disputed_quote": null,
+  "explanation": "In \\(h(n) = 4(n - 12) + 83\\), the term \\(4(n - 12)\\) equals 0 when \\(n = 12\\), so \\(h(12) = 83\\). This means 83 is the predicted height after 12 periods.\n\nEach period is 12 hours, so 12 periods are \\(12 \\times 12 = 144\\) hours.\n\nConvert to days: \\(144 \\div 24 = 6\\). So the predicted height 6 days after the start of the study is 83 centimeters.\n\nAs a check, the height at the start is \\(h(0) = 4(0 - 12) + 83 = 35\\) centimeters, not 83.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

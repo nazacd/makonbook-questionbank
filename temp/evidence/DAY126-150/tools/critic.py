@@ -33,7 +33,9 @@ def apply(days,difficulty=True):
             V={v['qid']:v for v in r.read_json(p)};I=r.read_json(p.with_name(p.name.replace('-out','-in')));assert set(V)=={x['qid'] for x in I},p
             for x in I:
                 if V[x['qid']]['verdict']=='fix' and (d,x['qid']) not in SETTLED and L[x['qid']]['unit']==x['unit']: req[x['qid']]='an adversarial editor found: '+V[x['qid']]['problem'];nfix+=1
-        if difficulty:
+        mark=r.ROOT/f'work/{d}.critic/difficulty-done'
+        if difficulty and not mark.exists():
+            mark.write_text('one pass per form\n')
             for m in('english-m1','english-m2','math-m1','math-m2'):
                 Q=[q for q in F.order(d) if q.startswith(m)];tag={q:L[q]['rec']['tags']['difficulty'] for q in Q};pl={q:P[f'{d}/{q}']['difficulty'] for q in Q};want=Counter(pl.values());got=Counter(tag.values())
                 over=got['easy']-want['easy']-1;hard=want['hard']-got['hard']
@@ -45,5 +47,20 @@ def apply(days,difficulty=True):
                     req[q]=f"an independent reviewer rated this item {tag[q]}, but the form needs it {lv}. Keep the subject if it serves, but make the reasoning clearly {lv} on the real SAT: finer distinctions between choices, each wrong choice right about part of the text (R&W), or an extra linked step or non-obvious approach (Math). Still exactly one defensible answer.";nd+=1
         for q,w in req.items(): u=L[q]['unit'];p=A.W(u)/'rewrite.json';e=r.read_json(p) if p.exists() else {};e[q]=(e[q]+' || ' if q in e and w not in e[q] else '')+w;r.write_json(p,e);units.add(u)
     print('critic',nfix,'difficulty',nd)
+def withdraw(days):
+    """drop open rewrite requests that are only about difficulty"""
+    keep=[]
+    for d in days:
+        for b in A.units(d):
+            R=A.rounds(b);u=R[-1]
+            if (A.W(u)/'author-out.json').exists(): continue
+            a=r.read_json(A.W(u)/'author-in.json');K=[]
+            for q in a['questions']:
+                if all(w.startswith('an independent reviewer rated') and '||' not in w for w in q['review_findings']):
+                    v=[x for x in R[:-1] if q['qid'] in {z['qid'] for z in A.authored(x)}][-1];p=A.W(v)/'rewrite.json';e=r.read_json(p);e.pop(q['qid']);r.write_json(p,e)
+                else: K.append(q)
+            if K: a['questions']=K;r.write_json(A.W(u)/'author-in.json',a);keep.append(u)
+            else: import shutil;shutil.rmtree(A.W(u))
+    print(json.dumps(keep))
 def send(days): print(json.dumps([n for d in days for u in A.units(d) if (n:=A.revise(u))]))
-if __name__=='__main__': stage(sys.argv[2:]) if sys.argv[1]=='stage' else send(sys.argv[2:]) if sys.argv[1]=='send' else apply([x for x in sys.argv[2:] if x!='--no-difficulty'],'--no-difficulty' not in sys.argv)
+if __name__=='__main__': stage(sys.argv[2:]) if sys.argv[1]=='stage' else send(sys.argv[2:]) if sys.argv[1]=='send' else withdraw(sys.argv[2:]) if sys.argv[1]=='withdraw' else apply([x for x in sys.argv[2:] if x!='--no-difficulty'],'--no-difficulty' not in sys.argv)
