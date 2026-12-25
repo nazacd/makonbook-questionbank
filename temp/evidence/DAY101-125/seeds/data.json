@@ -1,0 +1,382 @@
+{
+ "DAY101/math-m1-13": {
+  "topic": "Exposure times in a hypothetical observatory's archive of images",
+  "task": "Random sample mean 42 seconds, margin of error 3; choose the valid conclusion: archive's mean exposure is plausibly between 39 and 45 seconds.",
+  "trap": "Claiming every exposure lies in the interval; claiming the mean is exactly 42."
+ },
+ "DAY101/math-m1-16": {
+  "topic": "Seedling trays in a warm and a cool greenhouse, sorted by whether they sprouted",
+  "task": "Two-way table with totals; one tray chosen at random from all; find the probability it is both from the cool house and sprouted.",
+  "trap": "Dividing by a row or column total; using a marginal total as numerator."
+ },
+ "DAY101/math-m2-06": {
+  "topic": "pure math",
+  "task": "Scatterplot of x and y with a drawn line of best fit; read the line's predicted y at an x-value where a data point lies off the line.",
+  "trap": "Reading the data point instead of the line; swapping axes; reading the nearest gridline."
+ },
+ "DAY101/math-m2-16": {
+  "topic": "Paint tins checked for being underfilled at a warehouse",
+  "task": "In a random sample of 150 tins, 12 are underfilled; estimate the number underfilled among all 4,000: 320.",
+  "trap": "Reporting 12; treating 12 as a percent; scaling by a wrong factor."
+ },
+ "DAY102/math-m1-03": {
+  "topic": "Yeast cells in a warm sugar solution counted every hour in a school laboratory",
+  "task": "Scatterplot rises slowly, then ever faster; choose the model type: increasing exponential, decreasing exponential, increasing linear, decreasing linear.",
+  "trap": "Assuming every rise is linear; confusing increasing with decreasing."
+ },
+ "DAY102/math-m1-13": {
+  "topic": "Asking visitors at a public stargazing evening how far they travelled",
+  "task": "Visitors are randomly sampled from one evening's sign-in list; identify the largest population to which results may be generalized: everyone signed in that evening.",
+  "trap": "Extending to all stargazers, all town residents or other evenings; limiting to only those sampled."
+ },
+ "DAY102/math-m2-06": {
+  "topic": "Height reached by a kite as more line is let out from the reel",
+  "task": "Line of best fit equation given with slope 0.7 (metres of height per metre of line); choose the correct interpretation of 0.7.",
+  "trap": "Reading slope as starting height, as greatest height, or with the variables reversed."
+ },
+ "DAY103/math-m1-07": {
+  "topic": "pure math",
+  "task": "Integers 1 to 25 in a two-way table (odd/even, multiple of 3 or not); find probability of a multiple of 3 given odd: 4/13.",
+  "trap": "Denominator 25 instead of 13; reversing the condition to get 4/8."
+ },
+ "DAY103/math-m1-13": {
+  "topic": "Two crews sampling depth to groundwater in the same district's wells",
+  "task": "Same population, same random method and similar spread, samples of 40 and 160 wells; decide which mean estimate likely has smaller margin of error and why.",
+  "trap": "Thinking larger samples enlarge error; thinking sample size changes the true mean."
+ },
+ "DAY103/math-m2-16": {
+  "topic": "Share of stored test tablets that have lost strength past a set level",
+  "task": "Random sample estimate is 38 percent with margin of error 4 percentage points; choose the one listed percent plausible for all tablets.",
+  "trap": "Treating 4 as a percent of 38; picking a value just outside; doubling the margin."
+ },
+ "DAY104/math-m1-03": {
+  "topic": "Weights of twenty-five parcels handed in at a village post office",
+  "task": "Histogram with bar heights 4, 7, 5, 6, 3 for one-kilogram intervals from 0 to 5; accumulate counts to locate the median's interval: 2 to 3.",
+  "trap": "Choosing the tallest bar; using the middle bar without counting; mishandling the 13th value."
+ },
+ "DAY104/math-m2-15": {
+  "topic": "Hours given by five volunteers at a community garden",
+  "task": "Mean of five values is 14; four are 9, 12, 16, 18; enter the fifth: 15.",
+  "trap": "Averaging the four known values; dividing by four; entering total 70."
+ },
+ "DAY105/math-m1-01": {
+  "topic": "Skeins sold by a yarn shop in one day, by fibre",
+  "task": "One-way table of counts for wool, cotton, linen and silk; probability a randomly chosen skein is not wool, by complement or summing.",
+  "trap": "Giving probability of wool; comparing wool to non-wool as odds."
+ },
+ "DAY105/math-m2-12": {
+  "topic": "Money raised per pupil in two classes of different sizes",
+  "task": "Class of 20 averages $14, class of 30 averages $19; find the mean per pupil for both together: $17.",
+  "trap": "Averaging the averages to 16.50; reversing the weights to 16."
+ },
+ "DAY105/math-m2-19": {
+  "topic": "Deep snow recorded at mountain and valley weather stations",
+  "task": "Of 60 stations, 2/5 are mountain; 3/4 of mountain and 1/3 of valley stations had deep snow; find overall probability of deep snow: 1/2.",
+  "trap": "Averaging the two fractions; adding them; ignoring group sizes."
+ },
+ "DAY106/math-m1-07": {
+  "topic": "pure math",
+  "task": "An unordered list of eight numbers with two different middle values; sort it and enter the median.",
+  "trap": "Not sorting first; choosing only one middle value; entering the mean."
+ },
+ "DAY106/math-m1-21": {
+  "topic": "Pottery kiln cooling after its burners are switched off",
+  "task": "Scatterplot of temperature against hours since switch-off with line of best fit; interpret the line's y-intercept in context.",
+  "trap": "Treating the intercept as cooling rate, room temperature, or time taken to cool."
+ },
+ "DAY106/math-m2-16": {
+  "topic": "Hours volunteers spend assembling a museum display panel",
+  "task": "Random sample mean 26 hours, margin of error 1.5; enter the greatest plausible value of the mean for all panels: 27.5.",
+  "trap": "Subtracting instead of adding; doubling the margin; entering the margin."
+ },
+ "DAY107/math-m1-03": {
+  "topic": "pure math",
+  "task": "Two-way table has one blank cell; row total 45, other cell 18; fill the blank (27) and enter probability of that column given the row: 0.6.",
+  "trap": "Using the grand total; using 18 instead of 27."
+ },
+ "DAY107/math-m1-08": {
+  "topic": "pure math",
+  "task": "Scatterplot shows a negative linear trend with a positive y-intercept; choose the equation of the most appropriate linear model from four sign combinations.",
+  "trap": "Mixing up the signs of slope and y-intercept."
+ },
+ "DAY107/math-m2-06": {
+  "topic": "Slack in a boat's mooring line at a quay as the tide rises",
+  "task": "Scatterplot of slack against tide height with line of best fit; count the readings whose actual slack is greater than the line predicts.",
+  "trap": "Counting points below the line, on the line, or all points."
+ },
+ "DAY107/math-m2-11": {
+  "topic": "pure math",
+  "task": "Find the mean of a short list of five numbers that includes a zero and a negative number.",
+  "trap": "Leaving zero out of the count; dropping the negative sign; giving the median."
+ },
+ "DAY108/math-m1-04": {
+  "topic": "Batches of roasted coffee weighed on a scale reading 3 grams low",
+  "task": "Every recorded weight is corrected by adding 3 grams; decide how the mean and standard deviation of corrected data compare with the original.",
+  "trap": "Thinking spread also grows by 3; thinking the mean is unchanged."
+ },
+ "DAY108/math-m2-14": {
+  "topic": "Testing whether cushioned seats change listeners' comfort ratings at a concert hall",
+  "task": "Of 4,200 ticket holders, 1,850 are subscribers; 120 random subscribers are randomly assigned seats. Enter the size of the largest group to which results generalize: 1,850.",
+  "trap": "Entering participants 120, one treatment group 60, or all 4,200 ticket holders."
+ },
+ "DAY109/math-m1-01": {
+  "topic": "Candles on a stall by wax and by scented or unscented",
+  "task": "Table of 40 candles lacks scented beeswax count; probability of any beeswax candle is 3/8, unscented beeswax is 6; find the missing count, 9.",
+  "trap": "Stopping at 15 total beeswax; using 3 directly from the fraction."
+ },
+ "DAY109/math-m1-13": {
+  "topic": "Household rainwater barrels' weekly refill volumes in one village",
+  "task": "Given that the plausible interval for the mean runs from 61 to 69 litres, centred on the sample mean, work backward to the margin of error, 4.",
+  "trap": "Giving the full width 8; giving the midpoint 65."
+ },
+ "DAY109/math-m2-03": {
+  "topic": "pure math",
+  "task": "In a list of nine distinct integers, only the greatest is replaced by a much greater one; decide which measure stays the same: median, not mean or range.",
+  "trap": "Believing an outlier shifts every measure; confusing mean and median."
+ },
+ "DAY109/math-m2-06": {
+  "topic": "pure math",
+  "task": "Scatterplot with a clear downward straight-line pattern, no line drawn; choose the best description of the association among positive/negative and linear/nonlinear.",
+  "trap": "Calling scatter nonlinear; reading direction as positive."
+ },
+ "DAY110/math-m1-05": {
+  "topic": "A hypothetical riverside city's population at ten-year intervals",
+  "task": "From two plotted points on a scatterplot of population (thousands) against years since 1960, find the average yearly increase between them.",
+  "trap": "Giving the total change; dividing by number of points; forgetting the ten-year spacing."
+ },
+ "DAY110/math-m1-18": {
+  "topic": "Survey drone's flight log: windy flights and flights over twenty minutes",
+  "task": "Of 80 flights, 35 were windy, 28 were long, 12 were both; find the probability a random flight was neither: 29/80.",
+  "trap": "Subtracting 35 and 28 without restoring overlap; giving either-or probability 51/80."
+ },
+ "DAY110/math-m2-16": {
+  "topic": "Free-throw attempts by players in a school league",
+  "task": "Of 60 randomly sampled attempts, 45 were made; best estimate of how many of the season's 480 attempts were missed: 120.",
+  "trap": "Estimating made instead of missed; reporting sample misses 15."
+ },
+ "DAY110/math-m2-17": {
+  "topic": "Masses of museum storage crates before and after two more arrive",
+  "task": "Two crates, one far below the mean and one equally far above, join a clustered set; compare new mean and standard deviation: same mean, larger standard deviation.",
+  "trap": "Assuming balanced additions leave spread unchanged; assuming more data lowers standard deviation."
+ },
+ "DAY111/math-m1-09": {
+  "topic": "Ages in years of seven buses at a small depot",
+  "task": "Unordered list 7, 3, 12, 9, 5, 15, 8; find the range, 12.",
+  "trap": "Last minus first in listed order; giving the maximum; giving the median."
+ },
+ "DAY111/math-m2-16": {
+  "topic": "Checking battery life of one day's output of torches",
+  "task": "Factory wants to estimate the mean for a whole day's output; choose the sampling plan giving a representative sample: random from all torches produced.",
+  "trap": "Preferring a large but convenient sample; first items off the line; customer volunteers."
+ },
+ "DAY112/math-m1-13": {
+  "topic": "Parcel weights at a north and a south sorting depot",
+  "task": "Intervals: north 4.2 with margin 0.5, south 4.9 with margin 0.4, in kilograms; choose a value plausible as the mean for both depots: 4.6.",
+  "trap": "Choosing either sample mean; choosing a value inside only one interval; adding the margins."
+ },
+ "DAY112/math-m1-16": {
+  "topic": "pure math",
+  "task": "Tiles by colour and parity: red even 6, red odd 9, blue even 10, blue odd 15; find probability of red or even: 5/8.",
+  "trap": "Double counting red even for 31/40; using only the red even cell."
+ },
+ "DAY112/math-m2-06": {
+  "topic": "Journey times of trains running at different average speeds on one route",
+  "task": "Scatterplot with line of best fit; identify the one train whose point is farthest vertically from the line and enter its actual journey time.",
+  "trap": "Entering the line's predicted time or the train's speed."
+ },
+ "DAY112/math-m2-15": {
+  "topic": "pure math",
+  "task": "The set 3, 8, 14, 17, 21, x has median 13; decide where x falls in order and solve for it: 12.",
+  "trap": "Setting x equal to 13; averaging the wrong middle pair; using mean instead."
+ },
+ "DAY113/math-m1-11": {
+  "topic": "Daily energy from a rooftop solar panel against peak sun hours",
+  "task": "Given fitted line y = 0.8x + 1 and a scatterplot point (5, 6), compute residual defined as actual minus predicted: 1.",
+  "trap": "Reversing the subtraction; omitting the intercept; giving the predicted value 5."
+ },
+ "DAY113/math-m2-01": {
+  "topic": "pure math",
+  "task": "For the list 3, 5, 6, 9, 17, determine how much greater the mean is than the median: 2.",
+  "trap": "Reporting the mean or median alone; using midrange instead of mean."
+ },
+ "DAY114/math-m1-09": {
+  "topic": "Buds seen on individual yeast cells under a class microscope",
+  "task": "Frequency table: 0, 1, 2, 3 buds on 5, 8, 4, 3 cells; find the mean number of buds per cell: 1.25.",
+  "trap": "Averaging 0 to 3 for 1.5; dividing by 4 categories; averaging the frequencies."
+ },
+ "DAY114/math-m1-22": {
+  "topic": "Tail length and steadiness of kites flown by festival volunteers",
+  "task": "Volunteers, not a random sample, are randomly assigned long or short tails; long tails do better. Conclude cause for these volunteers, without generalizing to all fliers.",
+  "trap": "Denying cause because subjects volunteered; generalizing to everyone because assignment was random."
+ },
+ "DAY114/math-m2-11": {
+  "topic": "pure math",
+  "task": "Given that 15 numbers have mean 118, find their sum, 1,770, by reversing the definition of mean.",
+  "trap": "Dividing 118 by 15; multiplying by 14; adding 15."
+ },
+ "DAY114/math-m2-19": {
+  "topic": "pure math",
+  "task": "Two-way table: column X has A 12, B 18; column Y has A 10, B 40; how many times P(A given Y) is P(A given X)? Answer 2.",
+  "trap": "Comparing raw counts 12 and 10; using grand-total denominators; inverting."
+ },
+ "DAY115/math-m1-10": {
+  "topic": "Lengths of sessions booked at a recording studio in one month",
+  "task": "Box plot described in words by its five values (minimum, quartiles, median, maximum); identify the statement that must be true of half the sessions.",
+  "trap": "Treating median as mean; treating longer box sections as holding more data."
+ },
+ "DAY115/math-m1-16": {
+  "topic": "Number of coats of paint needed to cover test boards",
+  "task": "Frequency table: 1, 2, 3, 4 coats for 8, 22, 14, 6 boards; enter probability a random board needed at least 3 coats: 0.4.",
+  "trap": "Excluding 3 to get 6/50; using exactly 3; dividing by number of categories."
+ },
+ "DAY115/math-m1-17": {
+  "topic": "pure math",
+  "task": "Scatterplot falls steeply then levels toward zero, starting near y = 8; choose the best equation among forms a(b)^x with differing a and b.",
+  "trap": "Swapping initial value and base; choosing base greater than 1 for decay."
+ },
+ "DAY115/math-m2-06": {
+  "topic": "Meteors counted per hour during one night by an astronomy club",
+  "task": "Line of best fit uses x hours after midnight (read y = 6x + 20); rewrite it for t hours after 10 p.m., giving y = 6t + 8.",
+  "trap": "Shifting the wrong way to get 6t + 32; changing the slope; leaving the intercept unchanged."
+ },
+ "DAY115/math-m2-12": {
+  "topic": "pure math",
+  "task": "Four short lists share the same mean; without calculating, choose the list with the smallest standard deviation from how closely its values cluster.",
+  "trap": "Choosing by smallest values; ranking by number of distinct values alone."
+ },
+ "DAY116/math-m1-03": {
+  "topic": "Reeds counted in marsh planting squares, with one extra square surveyed",
+  "task": "Twelve squares have mean 30 plants; a thirteenth has exactly 30; decide the new mean without recomputing individual counts: still 30.",
+  "trap": "Thinking an extra value must raise the mean; dividing the old total by 13."
+ },
+ "DAY116/math-m1-16": {
+  "topic": "Water depth at a reservoir gauge through a rainless spell",
+  "task": "Line of best fit passes through (0, 48) and (8, 36); find its slope, then extrapolate beyond the graph to when predicted depth reaches zero: 32 days.",
+  "trap": "Stopping at the graph's edge; using rise 12 as slope; adding 8 incorrectly."
+ },
+ "DAY116/math-m2-02": {
+  "topic": "pure math",
+  "task": "From 4, 7, 9, 12, 16, 21, 30 the greatest value is removed; find the median of the remaining six: 10.5.",
+  "trap": "Keeping the old median 12; choosing 9; averaging the wrong pair 12 and 16."
+ },
+ "DAY117/math-m1-01": {
+  "topic": "pure math",
+  "task": "Table lists probabilities 0.18, 0.27, 0.35 and x for the four possible outcomes of a random selection; use total 1 to enter x.",
+  "trap": "Averaging the listed values; assuming equal likelihood 0.25."
+ },
+ "DAY117/math-m1-08": {
+  "topic": "pure math",
+  "task": "Two unordered five-number lists, 14, 3, 9, 20, 6 and 15, 11, 2, 18, 21; find the positive difference of their medians: 6.",
+  "trap": "Comparing the middle listed entries; comparing means instead."
+ },
+ "DAY117/math-m2-11": {
+  "topic": "Heads of lettuce harvested from each of twenty-five irrigated plots",
+  "task": "Frequency table: 3, 4, 5, 6, 7 heads on 4, 6, 3, 7, 5 plots; use cumulative counts to find the median (13th value): 5.",
+  "trap": "Choosing the most frequent value 6; taking the median of the frequencies."
+ },
+ "DAY118/math-m1-05": {
+  "topic": "pure math",
+  "task": "Scatterplot with line of best fit; given a predicted y-value, read backward to find the corresponding x-value on the line.",
+  "trap": "Using the given number as x; reading a data point at that height."
+ },
+ "DAY118/math-m1-09": {
+  "topic": "Correcting one misread thermometer among eight aquarium tanks",
+  "task": "Mean of eight temperatures is 24; one recorded as 31 should be 23; find the corrected mean, 23, by adjusting the total.",
+  "trap": "Subtracting the full error 8 from the mean; dividing by seven; ignoring the correction."
+ },
+ "DAY118/math-m2-10": {
+  "topic": "Pupils' support for a sponsored walk over a bake sale",
+  "task": "Random sample gives 56 percent support, margin of error 5 points; judge whether claim that more than half of all pupils support it is reasonable, and why.",
+  "trap": "Thinking any uncertainty invalidates the claim; comparing 5 with 50; claiming exact 56 percent."
+ },
+ "DAY119/math-m1-03": {
+  "topic": "Lengths of access ramps built for platforms of different heights",
+  "task": "Table of four rise and ramp-length pairs in constant ratio 12; choose the equation giving length L in terms of rise r.",
+  "trap": "Inverting the ratio; additive rule fitting only the first pair."
+ },
+ "DAY119/math-m1-13": {
+  "topic": "Inspecting steel strands of suspension-bridge cable for worn coating",
+  "task": "Sample shows 8 percent worn, margin 2 percentage points; convert plausible percents into a range of counts among 2,500 strands: 150 to 250.",
+  "trap": "Applying margin as 2 strands; taking 2 percent of 200; giving 200 alone."
+ },
+ "DAY119/math-m2-06": {
+  "topic": "Recording time needed by bands bringing different numbers of tracks",
+  "task": "Read fitted line through (2, 5) and (10, 17): hours = 1.5n + 2; combine with $30 per hour plus $50 set-up to get predicted cost 45n + 110.",
+  "trap": "Multiplying only the slope by 30; dropping set-up fee; charging the set-up fee hourly."
+ },
+ "DAY119/math-m2-22": {
+  "topic": "pure math",
+  "task": "Set A has mean 10 and range 8; set B is formed by 3x - 2 for each x; find B's mean 28 and range 24.",
+  "trap": "Subtracting 2 from the range as well; leaving range unscaled."
+ },
+ "DAY120/math-m1-07": {
+  "topic": "Overnight snow depths at seven gauges along a mountain path",
+  "task": "Values 4, 6, 9, 10, 12, 15, 28; compute mean 12, then count how many readings are strictly greater than it: 2.",
+  "trap": "Counting the value equal to the mean; assuming half lie above; using the median."
+ },
+ "DAY120/math-m1-09": {
+  "topic": "Weekly bicycle hires after a hypothetical lakeside scheme opens",
+  "task": "Table shows 80, 120, 180, 270 hires in successive weeks; compare differences and ratios to choose linear or exponential, with correct growth description.",
+  "trap": "Seeing first increase of 40 as constant; reading factor 1.5 as 150 percent growth."
+ },
+ "DAY120/math-m2-12": {
+  "topic": "pure math",
+  "task": "A list has least value 8, greatest value k and range 17; find k, 25, ignoring the irrelevant middle values.",
+  "trap": "Subtracting 8 from 17; reporting the range itself; using a middle value."
+ },
+ "DAY121/math-m2-10": {
+  "topic": "pure math",
+  "task": "Ten numbers have mean 30, and four of them have mean 36; use totals to find the mean of the other six: 26.",
+  "trap": "Balancing means to 24; dividing the leftover total by ten."
+ },
+ "DAY122/math-m1-03": {
+  "topic": "pure math",
+  "task": "Scatterplot with a line of best fit crossing clear lattice points on unequal axis scales; choose the value closest to the line's slope.",
+  "trap": "Counting grid squares instead of units; inverting run over rise; sign error."
+ },
+ "DAY122/math-m1-10": {
+  "topic": "pure math",
+  "task": "The mean of x, x + 4 and x + 11 is 17; write and solve the equation for x: 12.",
+  "trap": "Forgetting to multiply 17 by three; finding the greatest value; dropping a constant."
+ },
+ "DAY122/math-m2-11": {
+  "topic": "Honey yields from two groups of hives pooled into one record",
+  "task": "Group A yields run 12 to 30 kilograms; group B has least 18 and range 20; find the range of the combined data: 26.",
+  "trap": "Adding or averaging the two ranges; taking the larger range, 20."
+ },
+ "DAY122/math-m2-19": {
+  "topic": "pure math",
+  "task": "Counts pass/fail: A 14/6, B 22/8, C 10/15; enter the probability of pass given the item is not in group C: 0.72.",
+  "trap": "Keeping C in the denominator; using all 46 passes over 75."
+ },
+ "DAY123/math-m1-19": {
+  "topic": "Daily visitors needed for a small museum to meet its weekly target",
+  "task": "Mean over six days is 420; find the least seventh-day attendance giving a seven-day mean of at least 450: 630.",
+  "trap": "Choosing 480 by symmetry; choosing 450; using six days for the target total."
+ },
+ "DAY123/math-m2-11": {
+  "topic": "Burn times of candles, mostly similar with a few far longer",
+  "task": "Distribution described in words: tight cluster at low values, long tail of high ones; decide whether mean or median is greater and why.",
+  "trap": "Thinking most values determine the mean; assuming mean equals median; reversing the tail's pull."
+ },
+ "DAY124/math-m1-17": {
+  "topic": "pure math",
+  "task": "Table x: 2, 5, 9, 12 and y: 7, 13, 33, 40; find average rate of change of y from x = 5 to x = 9: 5.",
+  "trap": "Using the whole table; inverting; giving the change 20 without dividing."
+ },
+ "DAY125/math-m1-05": {
+  "topic": "pure math",
+  "task": "Scatterplot with line of best fit; enter for how many data points the line's predicted y is greater than the actual y.",
+  "trap": "Counting points above the line instead of below; including points on it."
+ },
+ "DAY125/math-m2-06": {
+  "topic": "pure math",
+  "task": "Scatterplot with line of best fit; enter how much the predicted y increases when x goes from 3 to 7, not the slope alone.",
+  "trap": "Entering the slope, or the change between actual data points."
+ },
+ "DAY125/math-m2-22": {
+  "topic": "pure math",
+  "task": "Frequency table: values 10 to 50 by tens, set A counts 1, 3, 6, 3, 1, set B 3, 3, 2, 3, 3; compare means (equal) and standard deviations (B greater).",
+  "trap": "Equating equal range with equal spread; judging spread by peak height; inferring different means."
+ }
+}

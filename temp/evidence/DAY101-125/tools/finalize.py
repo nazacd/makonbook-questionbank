@@ -6,6 +6,23 @@ import review as rv,screen
 API=Path(os.environ.get('MAKON_API','/home/user/nazacd/makonbook-api'))
 GEN='AI-generated original question; no source image, nothing was transcribed.'
 STEPS=('transcribe','solve_a','solve_b','explain','adjudicate')
+def overlap(day,A):
+    """overlap.csv: the closest older items and closest other new items of every slot"""
+    from rapidfuzz import fuzz,process
+    L=A.latest();new={k:A.view(T,k.split('/')[1]) for k,T in L.items()};cor=screen.load_corpus();out=[]
+    B={**cor,**new};tx={k:screen.body(v) for k,v in B.items()};ch={k:'|'.join(choices(v)) for k,v in B.items()}
+    for sj in('english','math'):
+        ids=[k for k in B if screen.subj(k)==sj];C=[tx[k] for k in ids];S=[k for k in new if k.startswith(day+'/') and screen.subj(k)==sj]
+        M=process.cdist([tx[k] for k in S],C,scorer=fuzz.token_sort_ratio,workers=4)
+        for i,k in enumerate(S):
+            r=[]
+            for j in M[i].argsort()[::-1][:12]:
+                o=ids[j]
+                if o==k: continue
+                c=fuzz.ratio(ch[k],ch[o]) if ch[k] and ch[o] else M[i][j];r.append((round(.68*M[i][j]+.32*c,2),round(float(M[i][j]),2),round(c,2),o))
+            for n,(m,t,c,o) in enumerate(sorted(r,reverse=True)[:5],1): out.append(dict(qid=k.split('/')[1],prior=o,scope='DAY101-125' if o in new else 'corpus',text=t,choices=c,combined=m,rank=n))
+    od=ROOT/day;od.mkdir(exist_ok=True);out.sort(key=lambda r:(r['qid'],r['rank']))
+    with open(od/'overlap.csv','w',newline='',encoding='utf-8') as f: c=csv.DictWriter(f,out[0].keys());c.writeheader();c.writerows(out)
 def finalize(day):
     import authored as A
     od=rv.out_dir(day);ev=EV/day;ev.mkdir(parents=True,exist_ok=True)
@@ -50,6 +67,7 @@ def finalize(day):
         return t
     rv.write_original(od,[dict(qid=s['qid'],passage=o(first[s['qid']],first[s['qid']].get('passage')),question=o(first[s['qid']],first[s['qid']]['stem']),choices=first[s['qid']]['choices'],answer=', '.join(first[s['qid']].get('accepted') or []) or first[s['qid']]['key'],provenance='AI-generated (initial authored version)') for s in A.slots(day)])
     with open(od/'audit.csv','w',newline='',encoding='utf-8') as f: c=csv.DictWriter(f,audit[0].keys());c.writeheader();c.writerows(audit)
+    overlap(day,A)
     for T in A.rounds(day):
         d=ev/('review-1' if T==day else 'review-'+str(int(T.split('r')[1])+1));d.mkdir(exist_ok=True)
         for st in STEPS:
@@ -83,7 +101,7 @@ def finalize(day):
     O=[f'# {day} report','',f'98 of 98 slots: original questions written by AI for this test (27 + 27 Reading and Writing, 22 + 22 Math). There is no partner source, no printed key and no scan. `original.jsonl` holds the first authored wording; `bank_key` in the records is the author\'s intended key.','',
       '| | green | yellow | red |','|---|---:|---:|---:|',f"| Final | {R['green']} | {R['yellow']} | {R['red']} |",'',f"Bulk eligible: {sum(z['bulk_eligible']=='yes' for z in audit)} of 98. Nothing here has been imported or approved.",'',
       '## Review','',f"- Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet)"+'; adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.',
-      f"- Revised after review or similarity inspection: {nr}. Adjudicated in their final version: {sum(1 for x in recs if x['adjudication'])}.",'- Difficulty is an estimate, not a psychometric calibration.','']
+      f"- Revised after review or similarity inspection: {nr}. Adjudicated in their final version: {sum(1 for x in recs if x['adjudication'])}.",'- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier\'s level only when the two are more than one level apart. The classifier, which saw no plan, agreed on '+str(sum(z['planned_difficulty']==z['classifier_difficulty'] for z in audit))+' of 98 and rated '+str(sum(['easy','medium','hard'].index(z['classifier_difficulty'])<['easy','medium','hard'].index(z['planned_difficulty']) for z in audit))+' items easier and '+str(sum(['easy','medium','hard'].index(z['classifier_difficulty'])>['easy','medium','hard'].index(z['planned_difficulty']) for z in audit))+' harder (see audit.csv).','']
     O+=['## Unresolved','']+([f'- {q}: {"; ".join(l)}' for q,l in pend] or ['None.'])
     if nr: O+=['','## Revisions','']+[f"- {z['qid']} ({z['revision_kinds']}): {z['revision_note']}" for z in audit if z['revisions']]
     yl=[x for x in recs if x['risk']=='yellow']

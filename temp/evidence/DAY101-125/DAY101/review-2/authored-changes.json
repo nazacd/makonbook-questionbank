@@ -1,0 +1,126 @@
+[
+ {
+  "day": "DAY101",
+  "qid": "english-m1-23",
+  "passage": "Barnacles that live high on a rocky shore are covered by seawater for only a short time around each high tide. While they are exposed to the air, they keep their shells tightly closed and cannot catch the tiny drifting organisms they eat. ______ they have fewer hours each day in which to feed than barnacles living lower on the same shore do.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Similarly,",
+   "B": "For example,",
+   "C": "Nevertheless,",
+   "D": "As a result,"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Barnacles high on the shore are underwater only briefly and cannot feed when exposed, so their shorter feeding time is a consequence of those facts.",
+  "distractors": {
+   "A": "Signals a parallel case, but the sentence states what follows from the facts already given about the same barnacles.",
+   "B": "Signals an illustration of a general claim, but the shorter feeding time is an outcome, not an instance, of keeping the shell closed.",
+   "C": "Signals a surprising contrast, but less feeding time is exactly what the earlier sentences lead a reader to expect."
+  },
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The kelp holdfast passage repeated an existing item, so a new cause-and-effect transition question about barnacles on a rocky shore replaces it."
+ },
+ {
+  "day": "DAY101",
+  "qid": "english-m1-26",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- In modular origami, a model is assembled from several folded pieces of paper instead of a single sheet.\n- One popular piece, the Sonobe unit, has two tabs and two pockets.\n- Tabs slide into pockets, holding a finished Sonobe model together without glue.\n- A cube can be assembled from 6 Sonobe units.\n- A star-shaped ball can be assembled from 30 Sonobe units.",
+  "stem": "The student wants to emphasize a similarity between the cube and the star-shaped ball. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "Assembling the star-shaped ball takes 30 Sonobe units, whereas assembling the cube takes only 6 of them.",
+   "B": "Instead of being folded from a single sheet, the cube is assembled from 6 pieces of paper known as Sonobe units.",
+   "C": "The Sonobe unit, which has two tabs and two pockets, is a popular piece in modular origami.",
+   "D": "Like the cube, the star-shaped ball is assembled from Sonobe units that hold together without glue."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Only this choice names both models and states features they share: each is made of Sonobe units and needs no glue.",
+  "distractors": {
+   "A": "Compares the two models but stresses a difference, the number of units.",
+   "B": "Describes the cube alone and never mentions the star-shaped ball.",
+   "C": "Describes the unit itself without mentioning either model."
+  },
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The Miura fold notes repeated an existing item, so a new notes set on modular origami with a similarity goal replaces it."
+ },
+ {
+  "day": "DAY101",
+  "qid": "math-m2-13",
+  "passage": null,
+  "stem": "![Line graph of number of residents, in thousands, from 0 to 40, against years since 2005, from 0 to 20. A line segment falls from the marked point (0, 36) through the marked point (10, 30) and ends at 15 years.](new:fig1)\n\nThe graph models the number of residents \\(y\\), in thousands, of a river town \\(x\\) years after 2005, for the years 2005 to 2020. Which equation represents the relationship between \\(x\\) and \\(y\\) shown in the graph?",
+  "choices": {
+   "A": "\\(3x + 5y = 180\\)",
+   "B": "\\(3x - 5y = -180\\)",
+   "C": "\\(5x + 3y = 108\\)",
+   "D": "\\(6x + y = 36\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Line graph of number of residents, in thousands, from 0 to 40, against years since 2005, from 0 to 20. A line segment falls from the marked point (0, 36) through the marked point (10, 30) and ends at 15 years.",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      20,
+      5
+     ],
+     "y": [
+      0,
+      40,
+      2
+     ],
+     "xnum": 5,
+     "ynum": 10,
+     "curves": [
+      {
+       "expr": "36-0.6*x",
+       "domain": [
+        0,
+        15
+       ]
+      }
+     ],
+     "points": [
+      {
+       "at": [
+        0,
+        36
+       ]
+      },
+      {
+       "at": [
+        10,
+        30
+       ]
+      }
+     ],
+     "xlabel": "Years since 2005",
+     "ylabel": "Residents (thousands)"
+    }
+   }
+  ],
+  "rationale": "The line passes through \\((0, 36)\\) and \\((10, 30)\\), so its slope is \\(\\frac{30 - 36}{10} = -\\frac{3}{5}\\) and \\(y = -\\frac{3}{5}x + 36\\). Multiplying by 5 and rearranging gives \\(3x + 5y = 180\\).",
+  "distractors": {
+   "B": "Loses the negative sign of the slope, giving a line that rises from (0, 36).",
+   "C": "Inverts the slope, using a change of 5 thousand residents for every 3 years.",
+   "D": "Uses the total change over 10 years, 6 thousand, as the change per year."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "The question asked for a slope interpretation, which tests linear functions; it now asks for the two-variable linear equation that matches the same graph."
+ }
+]

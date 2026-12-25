@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  5
+ ],
+ "y": [
+  0,
+  40,
+  2
+ ],
+ "xnum": 5,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "36-0.6*x",
+   "domain": [
+    0,
+    15
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    36
+   ]
+  },
+  {
+   "at": [
+    10,
+    30
+   ]
+  }
+ ],
+ "xlabel": "Years since 2005",
+ "ylabel": "Residents (thousands)"
+}

@@ -8,12 +8,19 @@ repository; nothing may be modeled on them.
 Each slot gives: qid, module, skill, domain, difficulty, type, key_letter (the letter the correct choice MUST have), visual, seed
 (topic, task, trap). Follow the seed's subject and reasoning; you may improve it if it is flawed, but keep it different from the others.
 
+If a slot has `change_topic_not`, its planned subject is already used elsewhere: keep the reasoning task but choose a different concrete subject in the slot's `territory`,
+distinct from every topic in that list (adapt the task's details, answer and trap to it).
+
+Temporary files: other writers run at the same time. Put any scratch file only in the folder of your output file, named after your batch, never in a shared temp folder.
+
 ## Quality bar
 - Exactly one defensible answer. Before you accept an item, argue for each wrong choice as strongly as you can; if the argument has any merit,
   rewrite. Never rely on outside knowledge.
 - Distractors are plausible, parallel in form and similar in length to the key. The key must not be the longest choice more than about a
   quarter of the time. Never a joke choice.
 - Difficulty as assigned (easy: one direct step; medium: closer reading or two steps; hard: subtle, dense or multi-step).
+- Earlier drafts planned as medium or hard were often judged one level easier by an independent teacher. For a medium item, at least two wrong choices must tempt a student who reads quickly, and the clue must be spread over the text
+  (or the math must need two real steps). For a hard item, the best wrong choice must fail for one subtle but decisive reason (scope, direction, degree, an unmet condition), or the math must need an insight; keep the wording fair and the key unquestionable.
 - Facts about the real world must be accurate, well established and general. Never invent a quotation, publication, study, award, date or
   statistic and attach it to a real person, institution or place. When you need a study, data or an invented person's work, make it openly
   hypothetical or anonymous, in varied, natural ways ("In a hypothetical experiment, ...", "Suppose that a town ...", "A student surveyed ...", "Consider a

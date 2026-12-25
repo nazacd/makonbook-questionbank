@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  120,
+  10
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "70*x*(120-x)**2/256000",
+   "domain": [
+    0,
+    120
+   ]
+  }
+ ],
+ "xlabel": "Time since departure (seconds)",
+ "ylabel": "Speed (kilometers per hour)"
+}

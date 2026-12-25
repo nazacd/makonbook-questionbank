@@ -1,0 +1,567 @@
+{
+ "DAY101/math-m1-10": {
+  "topic": "A straight hiking trail crossing two parallel fire roads on a hillside",
+  "task": "Two roads are parallel; one interior angle with the trail is 64 degrees. Find the same-side interior angle at the other road (116).",
+  "trap": "Treating same-side interior angles as equal (64); complement (26); doubling (128)."
+ },
+ "DAY101/math-m1-14": {
+  "topic": "Painting the exposed faces of a square-based display pedestal for a gallery",
+  "task": "Closed box pedestal, base 2 ft by 2 ft, height 5 ft, bottom unpainted. Add top and four sides (44 square feet).",
+  "trap": "Including the bottom (48); omitting the top (40); computing volume (20)."
+ },
+ "DAY101/math-m2-01": {
+  "topic": "pure math",
+  "task": "Triangle has base 12 and height 9. Find its area (54).",
+  "trap": "Omitting one half (108); adding dimensions (21); halving twice (27)."
+ },
+ "DAY101/math-m2-11": {
+  "topic": "pure math",
+  "task": "Figure: triangle ABC, D on AB, E on AC, DE parallel to BC; labels AD=6, DB=4, DE=9. Use whole side AB to find BC (15).",
+  "trap": "Using DB instead of AB (6 or 13.5); adding 4 to DE (13)."
+ },
+ "DAY102/math-m1-06": {
+  "topic": "pure math",
+  "task": "Figure: two intersecting lines, opposite angles labeled (3x+10) and 70 degrees. Equate vertical angles; find x (20).",
+  "trap": "Setting the angles' sum to 180, or giving 70 instead of x."
+ },
+ "DAY102/math-m1-16": {
+  "topic": "pure math",
+  "task": "Rectangle has perimeter 46 and length 15. Find the width first, then the area (120).",
+  "trap": "Subtracting the length only once from the perimeter, giving width 31 or 16."
+ },
+ "DAY102/math-m2-18": {
+  "topic": "A triangular soap bar sliced parallel to its base into a small triangle and a trapezoid",
+  "task": "Trapezoid piece is five ninths of the triangular face. Small triangle is four ninths; square root gives side ratio 2/3, so apex-side segment to remaining segment is 2 to 1.",
+  "trap": "Using area ratio as side ratio; giving small-to-whole ratio; ratio 4 to 5."
+ },
+ "DAY102/math-m2-20": {
+  "topic": "The rectangular patch of ground captured by a drone's downward camera at two heights",
+  "task": "At 50 m height the photo covers 40 m by 30 m; both dimensions are proportional to height. Find the area covered at 80 m (3072).",
+  "trap": "Scaling area by 8/5 only once (1920), or scaling one dimension."
+ },
+ "DAY103/math-m1-02": {
+  "topic": "pure math",
+  "task": "Isosceles triangle has vertex angle 40 degrees between its equal sides. Find a base angle (70).",
+  "trap": "Treating 40 as a base angle (100); not halving (140); repeating 40."
+ },
+ "DAY103/math-m2-11": {
+  "topic": "A telescope tube tilted above the horizon and the angle left to straight overhead",
+  "task": "Tube points 35 degrees above horizontal. Horizontal and vertical are perpendicular; find angle between tube and vertical (55).",
+  "trap": "Subtracting from 180 (145); repeating 35; subtracting from 45 (10)."
+ },
+ "DAY103/math-m2-19": {
+  "topic": "Seed held in a partly filled cylindrical garden bird feeder",
+  "task": "Cylinder radius 5 cm, height 24 cm, filled to three fourths of its height. Find seed volume in terms of pi (450 pi).",
+  "trap": "Ignoring the fraction (600 pi); volume of the empty part (150 pi); radius not squared (90 pi)."
+ },
+ "DAY104/math-m1-01": {
+  "topic": "A rectangular mudflat plot being replanted with cordgrass plugs",
+  "task": "Plot is 18 m by 25 m with one plug per square meter. Multiply for the number of plugs (450).",
+  "trap": "Perimeter (86); half perimeter (43); triangle formula (225)."
+ },
+ "DAY104/math-m1-02": {
+  "topic": "A triangular scone whose three corner angles are measured from above",
+  "task": "Two corners measure 48 and 66 degrees. Use the 180 degree sum for the third (66).",
+  "trap": "Giving the sum of two angles (114); using 90; subtracting only one angle (132)."
+ },
+ "DAY104/math-m2-09": {
+  "topic": "A tightly wound ball of yarn modeled as a sphere",
+  "task": "Diameter is 10 cm. Halve it, then apply the sphere volume formula (500 pi over 3).",
+  "trap": "Using diameter as radius (4000 pi over 3); surface area (100 pi); omitting the fraction."
+ },
+ "DAY104/math-m2-16": {
+  "topic": "The painted rectangular lane under a basketball hoop",
+  "task": "Lane has area 304 square feet and width 16 feet. Divide for the length in feet (19).",
+  "trap": "Treating area as perimeter, or subtracting 16 from the area."
+ },
+ "DAY104/math-m2-17": {
+  "topic": "pure math",
+  "task": "Triangle angles are in ratio 2:3:7. Find the largest angle (105), then the exterior angle adjacent to it (75).",
+  "trap": "Stopping at interior 105; exterior angle for a smaller angle (150 or 135)."
+ },
+ "DAY104/math-m2-20": {
+  "topic": "A right-triangular flower bed crossed by a path from its square corner",
+  "task": "Figure: right triangle, altitude to hypotenuse splitting it into labeled segments 9 and 16. Use similar triangles: shorter leg squared equals 9 times 25; find that leg (15).",
+  "trap": "Finding the altitude (12) or the longer leg (20) instead."
+ },
+ "DAY105/math-m1-02": {
+  "topic": "pure math",
+  "task": "Parallel lines cut by a transversal at A and B; bisectors of two same-side interior angles meet at P. Half-angles total 90, so find angle APB (90).",
+  "trap": "Assuming the measure depends on the unknown angles; assuming an equilateral triangle; not halving the sum."
+ },
+ "DAY105/math-m1-13": {
+  "topic": "A square origami sheet folded once along its diagonal",
+  "task": "Square side is 15 cm; the fold makes a triangle covering half the square. Find the triangle's area (112.5).",
+  "trap": "Keeping the full square's area (225); quartering; using perimeter."
+ },
+ "DAY105/math-m2-09": {
+  "topic": "A single honeycomb cell opening drawn as a regular hexagon",
+  "task": "Figure: regular hexagon, side labeled 4, segments from center to vertices. Six equilateral triangles of area 4 root 3 give total 24 root 3.",
+  "trap": "Area of one triangle; omitting one half (48 root 3); perimeter (24)."
+ },
+ "DAY105/math-m2-18": {
+  "topic": "pure math",
+  "task": "In triangles ABC and DEF, angle A equals angle D and AB equals DE. Decide which added equality does NOT guarantee congruence (BC equals EF, side-side-angle).",
+  "trap": "Rejecting valid SAS, ASA or AAS information."
+ },
+ "DAY106/math-m1-05": {
+  "topic": "The box-shaped cargo space of a small delivery van",
+  "task": "Cargo space is 10 ft by 6 ft by 7 ft. Multiply for cubic feet (420).",
+  "trap": "Adding dimensions, or multiplying only two of them."
+ },
+ "DAY106/math-m1-06": {
+  "topic": "pure math",
+  "task": "Angles 4x and 5x degrees form a linear pair. Set sum to 180; find x (20).",
+  "trap": "Setting the sum to 90, or reporting an angle instead of x."
+ },
+ "DAY106/math-m1-13": {
+  "topic": "pure math",
+  "task": "In triangle ABC, AB=AC and D lies on AC with AD=DB=BC. Chain isosceles and exterior angles, x+2x+2x=180, to find angle A (36).",
+  "trap": "Giving a base angle (72); assuming equilateral (60); assuming a 45 degree triangle."
+ },
+ "DAY106/math-m2-03": {
+  "topic": "pure math",
+  "task": "Figure: L-shaped region, outer 10 by 9, rectangular corner 5 by 6 missing, all right angles. Subtract to find the area (60).",
+  "trap": "Ignoring the missing corner (90); giving only the corner (30); adding it (120)."
+ },
+ "DAY106/math-m2-20": {
+  "topic": "A darkroom enlarger projecting a negative through a lens onto parallel photo paper",
+  "task": "Rays cross at the lens; a 24 mm negative projects as 120 mm. Negative-to-paper distance is 360 mm. Split it 1:5 to find lens-to-paper distance (300).",
+  "trap": "Treating 360 as lens-to-paper; dividing by five (72 or 288); giving the shorter part (60)."
+ },
+ "DAY107/math-m1-10": {
+  "topic": "pure math",
+  "task": "Figure: parallel lines j and k cut by transversal t; alternate exterior angles labeled 123 and x degrees. Recognize equality; find x (123).",
+  "trap": "Using supplementary angles (57); complement-style subtraction (33); dividing by two."
+ },
+ "DAY107/math-m1-19": {
+  "topic": "pure math",
+  "task": "Cube has total surface area 150. Find face area, then edge, then volume (125).",
+  "trap": "Stopping at face area (25); dividing by four faces; treating 150 as volume."
+ },
+ "DAY107/math-m2-03": {
+  "topic": "pure math",
+  "task": "Isosceles triangle has integer side lengths and perimeter 30. With equal sides a, combine base positive and base less than 2a to count possible triangles (7).",
+  "trap": "Ignoring triangle inequality (14); counting the degenerate boundary; excluding the equilateral case (6)."
+ },
+ "DAY107/math-m2-19": {
+  "topic": "A rectangular nature reserve drawn on a folded walking map",
+  "task": "Map scale: 1 cm represents 4 km. Reserve measures 3 cm by 2 cm on the map. Convert both lengths, find actual area in square kilometers (96).",
+  "trap": "Multiplying map area by 4 only once (24)."
+ },
+ "DAY108/math-m1-10": {
+  "topic": "pure math",
+  "task": "Remote interior angles are (2x+5) and (3x-10) degrees; the exterior angle is (4x+25). Solve x=30, then report the exterior angle (145).",
+  "trap": "Reporting x; reporting a remote angle; giving the adjacent interior angle (35)."
+ },
+ "DAY108/math-m1-21": {
+  "topic": "A wooden puzzle cube with a square tunnel cut straight through it",
+  "task": "Cube edge 6; a 2 by 2 square hole runs between centers of opposite faces. Remove two openings, add four tunnel walls; total surface area (256).",
+  "trap": "Ignoring the walls (208); forgetting to remove openings (264); unchanged area (216)."
+ },
+ "DAY108/math-m2-07": {
+  "topic": "pure math",
+  "task": "Cone has volume 96 pi and radius 6. Solve the volume formula for height (8).",
+  "trap": "Forgetting the one third factor (8/3); not squaring the radius (48); giving slant height (10)."
+ },
+ "DAY108/math-m2-22": {
+  "topic": "A V-shaped rain-catching trough whose triangular end shows the water level",
+  "task": "Trough end is an isosceles triangle, 40 cm wide at top, 30 cm deep, point down. Water is 12 cm deep; similar triangles give surface width (16).",
+  "trap": "Using the empty depth 18, giving 24."
+ },
+ "DAY109/math-m1-11": {
+  "topic": "A foam-lined shipping crate protecting a museum sculpture",
+  "task": "Figure: box labeled 60, 40 and 50 cm inside, foam 5 cm thick on all six faces. Subtract 10 from each dimension; find remaining volume (60,000).",
+  "trap": "Subtracting 5 only once per dimension; ignoring foam; subtracting a single foam slab."
+ },
+ "DAY109/math-m1-22": {
+  "topic": "A courier shortcut loop joining the midpoints of three streets around a triangular block",
+  "task": "Block sides are 14, 18 and 22 units. Each midpoint segment is half a side; find the inner loop's perimeter (27).",
+  "trap": "Giving the outer perimeter (54), or quartering as with area."
+ },
+ "DAY109/math-m2-08": {
+  "topic": "A spherical party balloon measured before and after more air is added",
+  "task": "Diameter increases from 4 to 6 inches. New volume is how many times the old? Cube the ratio 1.5 (3.375).",
+  "trap": "Using linear ratio 1.5 or squared ratio 2.25."
+ },
+ "DAY109/math-m2-11": {
+  "topic": "Vertical support posts under a straight station ramp",
+  "task": "Posts 0.4 m and 0.9 m tall stand 5 m apart under a ramp rising from ground level. Similar triangles: find horizontal distance from ramp start to taller post (9 m).",
+  "trap": "Stopping at the shorter post (4); giving post spacing (5); dividing 5 by wrong ratio."
+ },
+ "DAY110/math-m1-02": {
+  "topic": "pure math",
+  "task": "Figure: triangle with one side extended, exterior angle 130 degrees, one remote interior angle 55, other x. Use exterior angle theorem (75).",
+  "trap": "Using the adjacent interior angle (50); adding angles; subtracting 55 from 180 (125)."
+ },
+ "DAY110/math-m1-13": {
+  "topic": "A circular yeast colony widening on a flat culture dish",
+  "task": "Colony radius grows from 4 mm to 6 mm. Subtract circle areas to find area added (20 pi).",
+  "trap": "Squaring the radius difference (4 pi); circumference difference; reporting new area (36 pi)."
+ },
+ "DAY110/math-m2-04": {
+  "topic": "pure math",
+  "task": "Right triangular prism has base triangle with legs 6 and 8 and prism length 15. Find triangle area, then volume (360).",
+  "trap": "Omitting one half (720); using hypotenuse as height (450); using the pyramid factor (120)."
+ },
+ "DAY110/math-m2-06": {
+  "topic": "The circular cross section of a concrete bridge pier",
+  "task": "Pier cross section has radius 7 feet. Find its area in terms of pi (49 pi).",
+  "trap": "Circumference (14 pi); squaring the diameter (196 pi); not squaring (7 pi)."
+ },
+ "DAY110/math-m2-18": {
+  "topic": "pure math",
+  "task": "Figure: horizontal parallel lines, bent path joining them, vertex P to the right; angles labeled 35 (upper, right of contact) and 130 (lower, left of contact). Parallel through P gives 35+50=85.",
+  "trap": "Adding or subtracting raw labels (165, 95); using only the supplement (50)."
+ },
+ "DAY111/math-m1-01": {
+  "topic": "A slanted saw cut across the straight edge of a board",
+  "task": "The cut makes a 52 degree angle with one side of the straight edge. Find the adjacent angle on the other side (128).",
+  "trap": "Complement (38); assuming both angles equal (52); subtracting from 360."
+ },
+ "DAY111/math-m1-03": {
+  "topic": "pure math",
+  "task": "Triangle has area 84 and base 14. Find its height (12).",
+  "trap": "Forgetting one half and giving 6."
+ },
+ "DAY111/math-m2-07": {
+  "topic": "Square tiles laid flat in one layer on a rectangular kiln shelf",
+  "task": "Shelf is 60 cm by 45 cm; tiles have 15 cm sides with no gaps. Find how many cover it (12).",
+  "trap": "Dividing area by side length (180); adding row and column counts (7); using perimeter."
+ },
+ "DAY111/math-m2-11": {
+  "topic": "A long paper ribbon folded once along a slanted crease",
+  "task": "Figure: ribbon with parallel edges, crease making 62 degrees with top edge, folded flap reflecting that angle, x on the remaining straight edge. Find x (56).",
+  "trap": "Doubling only (124); one supplement (118); assuming x equals 62."
+ },
+ "DAY111/math-m2-17": {
+  "topic": "The solid wall material in a short length of drainpipe",
+  "task": "Figure: hollow cylinder, outer radius 5, inner radius 4, length 20. Wall volume is k pi; subtract cylinders to find k (180).",
+  "trap": "Squaring the wall thickness (20), or giving the hollow volume (320)."
+ },
+ "DAY111/math-m2-22": {
+  "topic": "pure math",
+  "task": "Regular polygon has interior angles of 156 degrees each. Use exterior angle 24 and total 360 to find number of sides (15).",
+  "trap": "Dividing 360 by 156, or giving the exterior angle."
+ },
+ "DAY112/math-m1-11": {
+  "topic": "pure math",
+  "task": "Triangles ABC and DEF are similar in that order; AB=6, DE=15, BC=8. Scale to find EF (20).",
+  "trap": "Adding the difference 9 instead of multiplying, giving 17."
+ },
+ "DAY112/math-m1-14": {
+  "topic": "pure math",
+  "task": "Figure: trapezoid with parallel sides 8 and 14 and height 5. Find its area (55).",
+  "trap": "Omitting one half (110); using only one base (40 or 70)."
+ },
+ "DAY112/math-m2-16": {
+  "topic": "Estimating residents of a rectangular city from its average population density",
+  "task": "City map region is 12 km by 8 km with 1,500 residents per square kilometer. Find area, then population (144,000).",
+  "trap": "Using perimeter 40 (60,000); using one dimension; dividing by density."
+ },
+ "DAY112/math-m2-18": {
+  "topic": "pure math",
+  "task": "Triangle ABC is congruent to triangle RST. Angle B is 47, angle R is 58, angle T is 5y degrees. Transfer angles, use triangle sum; find y (15).",
+  "trap": "Matching wrong vertices (47 or 58 over 5); reporting angle T (75)."
+ },
+ "DAY112/math-m2-22": {
+  "topic": "A trapezoidal irrigation plot divided by two channels along its diagonals",
+  "task": "Figure: trapezoid, triangles on the parallel sides labeled areas 16 and 36. Side ratio 2:3 makes each remaining triangle 24; find total area (100).",
+  "trap": "Adding only labeled areas (52), or counting just one side triangle (76)."
+ },
+ "DAY113/math-m1-02": {
+  "topic": "pure math",
+  "task": "Two sides of a triangle are 5 and 9. Choose the possible third side (7) from choices testing both inequality bounds.",
+  "trap": "Accepting boundary 4 or 14; accepting lengths outside the bounds."
+ },
+ "DAY113/math-m1-17": {
+  "topic": "Edging and soil coverage for a square herb bed",
+  "task": "A square bed has 36 feet of edging around it exactly once. Find side, then area in square feet (81).",
+  "trap": "Squaring half the perimeter, or giving the side length 9."
+ },
+ "DAY113/math-m2-11": {
+  "topic": "Shadow cast on a wall by an upright card near a candle flame",
+  "task": "Flame is level with the card's bottom. Card 8 cm tall stands 20 cm from flame; wall is 30 cm beyond card. Find shadow height (20).",
+  "trap": "Using 30 rather than total distance 50, giving 12."
+ },
+ "DAY113/math-m2-16": {
+  "topic": "pure math",
+  "task": "Sphere has volume 288 pi. Find the radius, then surface area (144 pi).",
+  "trap": "Great-circle area (36 pi); dropping the 4/3 factor; reporting volume again."
+ },
+ "DAY113/math-m2-22": {
+  "topic": "A wooden beam with a rectangular groove cut along one long edge",
+  "task": "Figure: block 12 long, 8 wide, 6 high; corner rebate 4 by 3 runs full length. Subtract to find remaining volume (432).",
+  "trap": "Subtracting the cross-section area 12 rather than the groove's volume 144."
+ },
+ "DAY114/math-m1-03": {
+  "topic": "The printable area inside the margins of a small flyer",
+  "task": "Figure: page 10 inches by 8 inches with 1 inch margins on every side. Find inner rectangle's area (48).",
+  "trap": "Removing each margin only once, giving 63."
+ },
+ "DAY114/math-m1-06": {
+  "topic": "pure math",
+  "task": "Right triangle has acute angles x and 2x degrees. Find x (30).",
+  "trap": "Using total 180 for the two acute angles (60); assuming equal acute angles (45)."
+ },
+ "DAY114/math-m2-12": {
+  "topic": "pure math",
+  "task": "Square pyramid has volume 400 and height 12. Rearrange the volume formula, then take a square root for base edge (10).",
+  "trap": "Forgetting one third, or stopping at base area 100."
+ },
+ "DAY114/math-m2-18": {
+  "topic": "pure math",
+  "task": "Figure: triangle ABC, angle B 80, angle C 40, bisector AD to BC. Halve angle A, use triangle ADC to find angle ADC (110).",
+  "trap": "Finding angle ADB (70); not halving angle A (80); assuming a right angle."
+ },
+ "DAY115/math-m1-08": {
+  "topic": "Water depth in a box-shaped storage tank with a rectangular floor",
+  "task": "Tank floor is 5 m by 4 m; 60 cubic meters of water is added. Divide by base area for depth (3 m).",
+  "trap": "Dividing by one side (12 or 15); dividing by floor's half perimeter."
+ },
+ "DAY115/math-m1-09": {
+  "topic": "pure math",
+  "task": "Triangle ABC is congruent to DEF; AB=9, BC=12, perimeter of ABC is 36. Find DF (15).",
+  "trap": "Matching DF to AB or BC instead of AC."
+ },
+ "DAY115/math-m2-11": {
+  "topic": "pure math",
+  "task": "Same-side interior angles between parallel lines are (3x+15) and (2x+25). Sum to 180, x=28; find the larger angle (99).",
+  "trap": "Equating the angles; giving the smaller angle (81); reporting x."
+ },
+ "DAY115/math-m2-16": {
+  "topic": "pure math",
+  "task": "Cylinder's radius is tripled and height halved. Determine factor multiplying its volume (4.5).",
+  "trap": "Not squaring the radius factor (1.5); ignoring height (9); squaring both factors."
+ },
+ "DAY115/math-m2-18": {
+  "topic": "pure math",
+  "task": "Two transversals meet at a point on one of two parallel lines, forming a triangle with the other; angles on the first line are 48 and 67. Find the angle between them (65).",
+  "trap": "Adding (115); subtracting (19); treating the pair as complementary."
+ },
+ "DAY116/math-m1-13": {
+  "topic": "Water collected from a flat shed roof during one storm",
+  "task": "Roof is 12 m by 8 m; 25 mm of rain falls. Convert depth to meters; find volume in cubic meters (2.4).",
+  "trap": "Converting by 100 (24); leaving millimeters (2,400); shifting an extra decimal place."
+ },
+ "DAY116/math-m1-18": {
+  "topic": "A sloping crane boom with two vertical cables hanging from it",
+  "task": "Vertical cables are parallel; one makes a 63 degree angle with the boom. Find the corresponding angle at the other cable (63).",
+  "trap": "Supplement (117); complement (27); assuming the farther cable has a doubled angle."
+ },
+ "DAY116/math-m2-11": {
+  "topic": "pure math",
+  "task": "Quadrilateral has three interior angles 85, 95 and 110 degrees. Find the fourth (70).",
+  "trap": "Using total 180 or 540; averaging the given angles."
+ },
+ "DAY116/math-m2-21": {
+  "topic": "pure math",
+  "task": "Figure: semicircle with diameter 10 and inscribed triangle with third vertex on arc, one leg 6. Right angle gives other leg 8; shaded area outside triangle is 12.5 pi minus 24.",
+  "trap": "Using a full circle; omitting triangle's one half; treating 10 as radius."
+ },
+ "DAY117/math-m1-02": {
+  "topic": "pure math",
+  "task": "Figure: two rays from one point on a straight line make adjacent angles 47, x and 71 degrees. Find x (62).",
+  "trap": "Using 360 (242); subtracting only one angle (133 or 109)."
+ },
+ "DAY117/math-m1-21": {
+  "topic": "Rock removed for a straight rail tunnel with a semicircular roof",
+  "task": "Cross section is an 8 m by 5 m rectangle topped by a semicircle on its 8 m width; tunnel length 100 m. Find volume (4000 plus 800 pi).",
+  "trap": "Full circle (1600 pi); diameter as radius; omitting the rectangle."
+ },
+ "DAY117/math-m2-04": {
+  "topic": "A felt school pennant cut as an isosceles triangle",
+  "task": "The two equal angles beside the pennant's short edge each measure 75 degrees. Find the tip angle (30).",
+  "trap": "Subtracting only one 75 (105); halving 75; giving their sum (150)."
+ },
+ "DAY117/math-m2-08": {
+  "topic": "pure math",
+  "task": "Rectangle's length increases 20 percent and width decreases 10 percent. Multiply factors to find percent increase in area (8).",
+  "trap": "Adding the percents, giving 10."
+ },
+ "DAY118/math-m1-02": {
+  "topic": "pure math",
+  "task": "Segment DE joins midpoints of two sides of triangle ABC; the third side, BC, is 26. Find DE (13).",
+  "trap": "Equal lengths (26); doubling (52); using one third."
+ },
+ "DAY118/math-m1-12": {
+  "topic": "pure math",
+  "task": "Figure: three rays from one point make consecutive angles 140, 95 and x degrees all around. Find x (125).",
+  "trap": "Using a straight-angle total of 180 instead of 360."
+ },
+ "DAY118/math-m1-21": {
+  "topic": "pure math",
+  "task": "Figure: rectangle 14 by 10; unshaded triangle has base 8 on the bottom side and its apex on the top side. Find shaded area (100).",
+  "trap": "Omitting one half (60); giving triangle area (40); using full base (70)."
+ },
+ "DAY118/math-m2-09": {
+  "topic": "A cube-shaped miniature satellite whose outer faces are all covered with foil",
+  "task": "Cube edge is 10 cm. Find total surface area of six faces (600 square cm).",
+  "trap": "Volume (1000); four faces (400); one face (100)."
+ },
+ "DAY118/math-m2-18": {
+  "topic": "pure math",
+  "task": "Figure: two similar triangles drawn side by side, corresponding sides 15 and 5, and 21 and x on the smaller. Divide by the scale factor to find x (7).",
+  "trap": "Subtracting 10 (11); multiplying (63); pairing wrong sides."
+ },
+ "DAY119/math-m1-01": {
+  "topic": "pure math",
+  "task": "Right circular cylinder has radius 3 and height 10. Find volume (90 pi).",
+  "trap": "Not squaring (30 pi); lateral area (60 pi); squaring height (300 pi)."
+ },
+ "DAY119/math-m1-06": {
+  "topic": "pure math",
+  "task": "Triangle DEF is similar to ABC with sides three times as long. Angles A and B are 50 and 60; find angle F (70).",
+  "trap": "Tripling or dividing the angle by three (210, 23.3); choosing the wrong vertex."
+ },
+ "DAY119/math-m2-16": {
+  "topic": "Weight of a stack of old glass photographic plates awaiting scanning",
+  "task": "Each plate is 10 by 12 by 0.2 cm; glass density is 2.5 grams per cubic cm. Find mass of 30 plates (1,800 g).",
+  "trap": "Dividing by density; ignoring density (720); mass of a single plate (60)."
+ },
+ "DAY119/math-m2-18": {
+  "topic": "Estimating a tree's height from its shadow and a meter stick's shadow",
+  "task": "At the same time, a 1 m stick casts a 1.5 m shadow and a tree casts a 12 m shadow. Find tree height in meters (8).",
+  "trap": "Multiplying instead of dividing, giving 18."
+ },
+ "DAY120/math-m1-10": {
+  "topic": "pure math",
+  "task": "Transversal crosses two parallel lines; one angle is 108 degrees. Of all eight angles formed, count those measuring 108 (4).",
+  "trap": "Counting only one intersection (2); counting all eight; counting just the corresponding angle (1)."
+ },
+ "DAY120/math-m1-13": {
+  "topic": "A slanted fabric patch shaped like a parallelogram",
+  "task": "Figure: parallelogram, base 9 inches, slanted side 7, perpendicular height 6. Choose height, not slant, for area (54).",
+  "trap": "Using slant side (63); halving as a triangle (27); perimeter (32)."
+ },
+ "DAY120/math-m2-07": {
+  "topic": "Concrete poured into identical round footings for a deck",
+  "task": "Four cylindrical holes each have radius 0.5 ft and depth 3 ft. Find total concrete volume (3 pi cubic feet).",
+  "trap": "One hole only (0.75 pi); not squaring (6 pi); radius as diameter."
+ },
+ "DAY120/math-m2-18": {
+  "topic": "Sunlight striking a tilted south-facing solar panel at noon",
+  "task": "Panel rises 28 degrees toward north; sun stands 40 degrees above the southern horizon. Combine angles for ray-to-panel angle 68, then degrees away from perpendicular (22).",
+  "trap": "Subtracting tilt from elevation (12), or stopping at 68."
+ },
+ "DAY120/math-m2-21": {
+  "topic": "A closed square-ended parcel carton and the cardboard forming its faces",
+  "task": "Carton has 10 inch by 10 inch ends and total outer surface 1,000 square inches. Solve 200+40h=1000 for length (20).",
+  "trap": "Ignoring the ends (25); counting one end (22.5); treating 1,000 as volume (10)."
+ },
+ "DAY121/math-m1-02": {
+  "topic": "pure math",
+  "task": "Corresponding angles formed by a transversal measure 3x and 75 degrees. Find x that makes the two lines parallel (25).",
+  "trap": "Making them supplementary (35); complementary (5); reporting the angle 75."
+ },
+ "DAY121/math-m1-13": {
+  "topic": "pure math",
+  "task": "Circle has circumference 18 pi. Find radius, then area (81 pi).",
+  "trap": "Using 18 as radius (324 pi); not squaring (9 pi); giving circumference."
+ },
+ "DAY121/math-m2-09": {
+  "topic": "Transferring dye from one box-shaped vat to a wider one",
+  "task": "Full vat measures 40 by 30 by 15 cm. All dye goes into an empty vat with a 60 by 40 cm floor. Find new depth (7.5).",
+  "trap": "Keeping depth unchanged (15); scaling by one dimension only (10 or 11.25)."
+ },
+ "DAY121/math-m2-11": {
+  "topic": "Eight identical fabric wedges meeting at the center of a quilt block",
+  "task": "Eight congruent wedge angles fill the full turn at the center with no gaps. Find each angle (45).",
+  "trap": "Using 180 (22.5); using six wedges (60); assuming right angles (90)."
+ },
+ "DAY121/math-m2-18": {
+  "topic": "Two ground stations in line sighting the same satellite",
+  "task": "Satellite is beyond both stations, in the same vertical plane; elevation angles are 35 and 58 degrees. Use the exterior angle theorem to find angle between sight lines (23).",
+  "trap": "Assuming the satellite lies between stations, giving 87."
+ },
+ "DAY122/math-m1-15": {
+  "topic": "pure math",
+  "task": "Rectangle has length 3 greater than width and area 108. Form and solve a quadratic, then report the length (12).",
+  "trap": "Giving the width (9); negative-root magnitude confusion; dividing 108 by 3 (36)."
+ },
+ "DAY122/math-m1-22": {
+  "topic": "pure math",
+  "task": "In triangle ABC, AB=AC; exterior angle at C is 115 degrees. Find base angle 65, then angle A (50).",
+  "trap": "Stopping at 65; taking 115 as sum with one base angle; halving 115."
+ },
+ "DAY122/math-m2-10": {
+  "topic": "pure math",
+  "task": "Figure: right triangle with right-angle mark; acute angles labeled x and (x+20) degrees. Find x (35).",
+  "trap": "Using 180 total (80); reporting the larger angle (55); ignoring 20 (45)."
+ },
+ "DAY122/math-m2-16": {
+  "topic": "Paper cones of popcorn filled from a cylindrical tub at a school fair",
+  "task": "Tub has radius 12, height 20; each cone has radius 4, height 12, filled level. Divide volumes for number of cones (45).",
+  "trap": "Forgetting the cone's one third factor, giving 15."
+ },
+ "DAY122/math-m2-22": {
+  "topic": "pure math",
+  "task": "Similar triangles have areas 45 and 80; the smaller has perimeter 36. Square-root the area ratio, then find the larger perimeter (48).",
+  "trap": "Scaling perimeter by the area ratio, giving 64."
+ },
+ "DAY123/math-m1-06": {
+  "topic": "A taut mooring line running from a dock's edge down to a boat",
+  "task": "Dock deck and water are parallel; line slopes 33 degrees below horizontal at the dock. Find its acute angle with the water (33).",
+  "trap": "Complement (57); supplement (147); doubling (66)."
+ },
+ "DAY123/math-m1-09": {
+  "topic": "Finding wood density from a beam sawn out of an oak trunk",
+  "task": "Beam is 3 m by 0.2 m by 0.25 m and has mass 105 kg. Divide mass by volume 0.15 for density (700).",
+  "trap": "Multiplying mass by volume, or misplacing a decimal in the volume."
+ },
+ "DAY123/math-m2-03": {
+  "topic": "pure math",
+  "task": "Figure: triangles PQR and XYZ marked congruent by three pairs of tick marks; angle P 40, angle Q 85, angle Z labeled w. Find w (55).",
+  "trap": "Matching Z with P or Q; giving the sum (125)."
+ },
+ "DAY123/math-m2-07": {
+  "topic": "Comparing light-collecting areas of two circular telescope mirrors",
+  "task": "Mirror diameters are 200 mm and 80 mm. Larger area is how many times the smaller? Square 2.5 (6.25).",
+  "trap": "Linear ratio (2.5); doubling it (5); cubing it (15.625)."
+ },
+ "DAY123/math-m2-21": {
+  "topic": "Air space inside a greenhouse with straight walls and a peaked roof",
+  "task": "Rectangular floor 10 m by 6 m, walls 3 m high, triangular roof peak 2 m above walls along the length. Find total volume (240).",
+  "trap": "Treating roof as a box (300); omitting roof (180); using pyramid roof (220)."
+ },
+ "DAY124/math-m1-10": {
+  "topic": "pure math",
+  "task": "Figure: convex pentagon with four interior angles 100, 115, 120 and 95 degrees, fifth x. Find x (110).",
+  "trap": "Using 360 or 720 as angle sum; assuming a regular pentagon (108)."
+ },
+ "DAY124/math-m1-19": {
+  "topic": "pure math",
+  "task": "Cone fits inside a cylinder with identical radius and height; cylinder volume is 84. Find volume inside the cylinder but outside the cone (56).",
+  "trap": "Giving the cone's volume (28), or taking half (42)."
+ },
+ "DAY124/math-m2-11": {
+  "topic": "A drone flying equal straight legs around a closed regular polygon course",
+  "task": "Drone turns 40 degrees at every corner; each leg is 30 m. Turns total 360, giving 9 legs; find full course distance (270 m).",
+  "trap": "Treating 40 as interior; using 180 total turn (135); counting one leg too few (240)."
+ },
+ "DAY124/math-m2-16": {
+  "topic": "pure math",
+  "task": "Two similar solids have surface areas 72 and 162; the smaller has volume 80. Get length ratio 2:3, cube it, find larger volume (270).",
+  "trap": "Using area ratio (180); using length ratio (120); adding area difference (170)."
+ },
+ "DAY125/math-m1-02": {
+  "topic": "A kite frame with two pairs of equal edges and a crossbar",
+  "task": "Kite ABCD: AB=AD, CB=CD; angles B and D are 105; angle A is twice angle C. Find A=100, then crossbar angle ABD (40).",
+  "trap": "Using the tail triangle (65); halving angle A (50); halving angle B (52.5)."
+ },
+ "DAY125/math-m1-21": {
+  "topic": "pure math",
+  "task": "Square with side 12 has the same area as a triangle with base 18. Find the triangle's height (16).",
+  "trap": "Omitting one half (8); equating perimeters; using side 12 as height."
+ },
+ "DAY125/math-m2-08": {
+  "topic": "A walkway laid around a rectangular viewing field for a stargazing night",
+  "task": "Field is 30 m by 20 m, surrounded outside by a path 2 m wide. Find path area alone (216).",
+  "trap": "Adding width once per dimension (104); omitting corners (200); total area (816)."
+ },
+ "DAY125/math-m2-10": {
+  "topic": "Using sight lines to measure the width of a ferry channel",
+  "task": "Two right triangles meet at a point on the bank, sharing vertical angles; bank legs are 60 and 20 m, and the inland leg matching the channel is 25 m. Find width (75).",
+  "trap": "Adding the leg difference (65); inverting ratio (8.3); pairing 60 with 25 wrongly (48)."
+ }
+}

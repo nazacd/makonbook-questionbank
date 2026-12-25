@@ -1,0 +1,577 @@
+{
+ "DAY101/math-m1-04": {
+  "topic": "Rainwater running from a shed roof into a barrel",
+  "task": "State that 1 mm of rain on 1 square metre yields 1 litre. Given roof area and rainfall depth, compute litres collected.",
+  "trap": "Adding area and depth; dividing instead of multiplying; misplaced decimal"
+ },
+ "DAY101/math-m1-15": {
+  "topic": "Filling a mail sack that has its own mass with identical small parcels",
+  "task": "Sack 1.2 kg, each parcel 350 g, loaded limit 15 kg. Convert units, set up inequality, give greatest whole number of parcels (39).",
+  "trap": "Rounding up, ignoring the sack's mass, or mixing grams and kilograms"
+ },
+ "DAY101/math-m2-03": {
+  "topic": "Mass lost by green coffee beans during roasting",
+  "task": "A batch of 40 kg loses 15% of its mass in roasting. Find remaining mass (34).",
+  "trap": "Reporting the loss, 6, rather than what remains"
+ },
+ "DAY101/math-m2-10": {
+  "topic": "pure math",
+  "task": "Solve a two-step inequality with positive coefficient, such as 4x + 9 < 37, and choose the equivalent statement about x.",
+  "trap": "Adding instead of subtracting the constant; reversing the sign without reason"
+ },
+ "DAY102/math-m1-05": {
+  "topic": "Load limit on a small suspension footbridge carrying walkers and a maintenance cart",
+  "task": "Cart mass fixed, walkers assumed 75 kg each, total at most a posted limit. Choose the inequality for n walkers.",
+  "trap": "Swapping fixed and per-person values; using at least for at most"
+ },
+ "DAY102/math-m1-22": {
+  "topic": "pure math",
+  "task": "Given a:b = 3:4 and b:c = 6:5, find (a + b)/(b + c) by building a common three-part ratio (21/22).",
+  "trap": "Treating the two b values as equal; using only one ratio"
+ },
+ "DAY102/math-m2-11": {
+  "topic": "pure math",
+  "task": "A quantity rises 20% and then falls 10%. Find the overall percent change by multiplying factors (8% increase).",
+  "trap": "Subtracting to get 10%; adding to get 30%; calling 108% the increase"
+ },
+ "DAY102/math-m2-17": {
+  "topic": "pure math",
+  "task": "y is directly proportional to x, and y = 18 when x = 4. Find y when x = 10 (45).",
+  "trap": "Using constant difference instead of constant ratio; inverse proportion"
+ },
+ "DAY102/math-m2-19": {
+  "topic": "pure math",
+  "task": "Graph shows a half-plane with dashed boundary of clear slope and intercept. Choose the inequality whose solutions are shaded.",
+  "trap": "Shading direction reversed; solid versus dashed sign; slope and intercept swapped"
+ },
+ "DAY103/math-m1-16": {
+  "topic": "Blending two scented wax mixtures for candles",
+  "task": "Combine 200 g containing 5% fragrance with 300 g containing 10%. Find fragrance percent of the blend (8).",
+  "trap": "Averaging percentages to 7.5; ignoring unequal masses"
+ },
+ "DAY103/math-m2-02": {
+  "topic": "pure math",
+  "task": "Find what percent 28 is of 80 (35%).",
+  "trap": "Finding 28% of 80; inverting fraction; giving the difference"
+ },
+ "DAY103/math-m2-10": {
+  "topic": "Dividing one season's track budget between tamping and rail replacement",
+  "task": "Tamping costs 3 thousand dollars per km, replacement 11; budget 200 thousand; at least 40 km treated. Combine both constraints for the greatest possible km replaced (10).",
+  "trap": "Dividing whole budget by 11; ignoring minimum length; reporting tamping kilometres instead"
+ },
+ "DAY103/math-m2-12": {
+  "topic": "Water leaving a garden pipe at a steady rate",
+  "task": "Flow is given in litres per minute. Convert to litres per hour.",
+  "trap": "Dividing by 60; multiplying by 24; treating one hour as 100 minutes"
+ },
+ "DAY104/math-m1-04": {
+  "topic": "pure math",
+  "task": "Find 30% of 250 (75).",
+  "trap": "Dividing by 30; subtracting 30; decimal placement; giving remaining 70%"
+ },
+ "DAY104/math-m1-05": {
+  "topic": "Cutting binding strip for a quilt from a measured length",
+  "task": "A strip measures 2.5 yards; 1 yard equals 36 inches. Find its length in inches.",
+  "trap": "Using 12 inches per yard; dividing; ignoring the half yard"
+ },
+ "DAY104/math-m1-15": {
+  "topic": "Total meteors seen when every hour of a watch had fewer than 15",
+  "task": "Each of 4 hours had fewer than 15 meteors. Multiply the bound to choose the inequality that must hold for total T.",
+  "trap": "Leaving hourly bound unscaled; adding 4 to 15; reversing the sign"
+ },
+ "DAY104/math-m2-05": {
+  "topic": "Reduced drone range on a cold day",
+  "task": "Usual range is r kilometres and cold cuts it by 18%. Choose expression for reduced range.",
+  "trap": "Using 0.18r, 1.18r, or r - 18"
+ },
+ "DAY104/math-m2-10": {
+  "topic": "Choosing a platform ramp's horizontal run under a maximum steepness rule",
+  "task": "Rise divided by run may be at most 1/12. For a given rise in centimetres, find all permitted runs in metres.",
+  "trap": "Treating the minimum run as a maximum; multiplying incorrectly; missing the unit change"
+ },
+ "DAY105/math-m1-05": {
+  "topic": "How long a taper lasts at a constant burning rate",
+  "task": "Rate is given in centimetres burned per hour. Use inversely to find hours needed to burn a stated length.",
+  "trap": "Multiplying length by rate; subtracting the rate"
+ },
+ "DAY105/math-m1-15": {
+  "topic": "An express train overtaking a slower goods train on a parallel track",
+  "task": "Express covers 1.5 km per minute, goods train 0.9 with an 8 km lead. Variables on both sides; find least whole minutes until express is strictly ahead (14).",
+  "trap": "Rounding 13.3 down; dividing the lead by express speed alone"
+ },
+ "DAY105/math-m2-05": {
+  "topic": "pure math",
+  "task": "Point (3, k) satisfies both y < 2x + 5 and y > -x + 4. Substitute, then find the greatest integer k (10).",
+  "trap": "Giving 11 by ignoring strict inequality; using the lower bound"
+ },
+ "DAY105/math-m2-13": {
+  "topic": "pure math",
+  "task": "12 is 15% of a number. Find the number (80).",
+  "trap": "Computing 15% of 12"
+ },
+ "DAY105/math-m2-15": {
+  "topic": "pure math",
+  "task": "Two numbers are in ratio 3:5 and sum to 200. Find the larger number (125).",
+  "trap": "Giving the smaller number; using 3/5 of the total; treating one part as the answer"
+ },
+ "DAY106/math-m1-01": {
+  "topic": "Progress in scanning a box of old letters",
+  "task": "360 of 1,200 letters are scanned. Find percent still unscanned (70%).",
+  "trap": "Giving the scanned percent; using number remaining as percent"
+ },
+ "DAY106/math-m1-15": {
+  "topic": "pure math",
+  "task": "Solve an inequality with parentheses and variables on both sides, such as 5 - 3(x - 2) >= 2x - 9, needing distribution and sign reversal.",
+  "trap": "Distributing the negative wrongly; failing to reverse sign when dividing by a negative"
+ },
+ "DAY106/math-m2-09": {
+  "topic": "Strengthening a weak indigo-coloured dye bath with a stronger stock solution",
+  "task": "To 20 L of 10% dye, add x L of 40% dye so mixture is at least 20%. Write inequality with growing total; find least x (10).",
+  "trap": "Leaving total volume at 20 L in the target amount"
+ },
+ "DAY106/math-m2-12": {
+  "topic": "pure math",
+  "task": "Find 0.6% of 500, recognizing a percentage smaller than one (3).",
+  "trap": "Treating 0.6% as 60% or 6%; decimal shift"
+ },
+ "DAY106/math-m2-13": {
+  "topic": "pure math",
+  "task": "Given (x + y)/y = 7/3 with y nonzero, split the fraction to find x/y (4/3).",
+  "trap": "Reporting 7/3; subtracting from denominator; giving reciprocal"
+ },
+ "DAY107/math-m1-05": {
+  "topic": "pure math",
+  "task": "Solve a proportion between equivalent ratios, such as 4/7 = x/35, for x.",
+  "trap": "Additive scaling; cross multiplying wrong pairs; giving only the scale factor"
+ },
+ "DAY107/math-m2-10": {
+  "topic": "Accepting machined pins whose length may differ slightly from a target",
+  "task": "Target length 12 mm, permitted difference at most 0.3 mm either way. Choose the compound inequality for acceptable length.",
+  "trap": "Allowing only one side; using 0.3 as a bound itself; doubling the tolerance"
+ },
+ "DAY107/math-m2-21": {
+  "topic": "Pressed cardboard bales leaving a sorting yard",
+  "task": "Bale is 1.2 by 1 by 0.8 metres with density 250 kg per cubic metre. Find how many such bales total 12,000 kg (50).",
+  "trap": "Dividing mass by density only; omitting a dimension"
+ },
+ "DAY108/math-m1-01": {
+  "topic": "pure math",
+  "task": "Find 140% of 45, a percentage greater than 100 (63).",
+  "trap": "Finding only 40% of 45; adding 40"
+ },
+ "DAY108/math-m1-05": {
+  "topic": "Fitting text panels and glass cases along one gallery wall",
+  "task": "Panels and cases have different widths; wall length is a maximum. Choose the two-variable inequality for x panels and y cases.",
+  "trap": "Coefficients swapped; adding widths then multiplying by total count; reversed sign"
+ },
+ "DAY108/math-m2-03": {
+  "topic": "Growth in daily rentals at a bicycle dock",
+  "task": "Rentals rise from 80 to 92 per day. Find percent increase relative to starting value (15).",
+  "trap": "Dividing by 92; reporting the raw increase of 12"
+ },
+ "DAY108/math-m2-08": {
+  "topic": "Enlarging a print while keeping its shape",
+  "task": "Similar enlargement has 2.25 times the area, and its long side is 6 cm longer. Take square root of area scale, then find original long side (12).",
+  "trap": "Using area factor as length factor; giving the enlarged side"
+ },
+ "DAY108/math-m2-16": {
+  "topic": "pure math",
+  "task": "Given a one-variable inequality with subtraction, test four numbers and identify the only one that is NOT a solution.",
+  "trap": "Choosing a valid solution; mishandling the boundary value"
+ },
+ "DAY109/math-m1-15": {
+  "topic": "A phone battery gaining charge steadily after being plugged in",
+  "task": "Starting percentage and gain per minute are given. Choose the inequality for minutes t until charge is at least a target percentage.",
+  "trap": "Swapping start and rate; subtracting gain; using at most"
+ },
+ "DAY109/math-m2-01": {
+  "topic": "Selling stalls and balcony seats for a small orchestra concert",
+  "task": "Two seat prices, seating capacity, and a minimum revenue are given. Choose the system modelling both limits.",
+  "trap": "Price and count totals interchanged; one or both inequality directions reversed"
+ },
+ "DAY109/math-m2-05": {
+  "topic": "pure math",
+  "task": "Choose the expression that represents a positive number x increased by 7%.",
+  "trap": "Using 1.7x, 0.07x, or x + 7"
+ },
+ "DAY110/math-m1-06": {
+  "topic": "pure math",
+  "task": "Given y > 3x - 4, substitute to determine which one of four ordered pairs is a solution.",
+  "trap": "Reversing coordinates; choosing a point on the boundary; sign errors with negatives"
+ },
+ "DAY110/math-m1-22": {
+  "topic": "Finding a lake's true area from a walking map",
+  "task": "On the map 1 cm represents 250 m; lake covers 12 square cm. Find actual area in square kilometres (0.75).",
+  "trap": "Applying linear scale to area; squaring only one part of conversion"
+ },
+ "DAY110/math-m2-03": {
+  "topic": "A short ferry trip at constant speed",
+  "task": "Speed in kilometres per hour and time as 45 minutes are given. Find distance by expressing time in hours.",
+  "trap": "Multiplying speed by 45; dividing speed by 0.75"
+ },
+ "DAY110/math-m2-12": {
+  "topic": "Changing mix of club members and visitors at two stargazing evenings",
+  "task": "Visitors are 60% of first evening's attendance. Next evening total rises 25% and visitors rise 40%. Find percent change in members (2.5% increase).",
+  "trap": "Subtracting 25 from 40; giving change relative to total instead of members"
+ },
+ "DAY111/math-m1-05": {
+  "topic": "Two notes a perfect fifth apart in a 3:2 frequency ratio",
+  "task": "Ratio of higher to lower frequency is 3:2, and lower note is 220 hertz. Find higher frequency (330).",
+  "trap": "Inverting the ratio; adding only the difference; doubling"
+ },
+ "DAY111/math-m1-20": {
+  "topic": "pure math",
+  "task": "After a 20% decrease, a number becomes 56. Find by how much it decreased (14).",
+  "trap": "Taking 20% of 56; giving the original 70"
+ },
+ "DAY111/math-m2-02": {
+  "topic": "Change in the share of a town's residents under eighteen",
+  "task": "Share under eighteen moves from 20% to 25% of residents. State the increase in percentage points (5).",
+  "trap": "Confusing points with relative percent increase of 25; adding shares"
+ },
+ "DAY111/math-m2-09": {
+  "topic": "Average pace over a climb and the return down the same trail",
+  "task": "Hiker climbs 6 km at 3 km/h and returns at 6 km/h. Find average speed for whole walk using total distance over total time (4).",
+  "trap": "Averaging the speeds to 4.5; using one-way distance"
+ },
+ "DAY112/math-m1-02": {
+  "topic": "Comparing tern and gull numbers in a harbour count",
+  "task": "Translate a verbal comparison: number of terns was more than three times number of gulls. Choose the inequality in t and g.",
+  "trap": "Multiplying the wrong bird's count by 3; adding 3; reversed sign"
+ },
+ "DAY112/math-m1-05": {
+  "topic": "pure math",
+  "task": "Convert an area of 14 square yards to square feet, given 1 yard equals 3 feet (126).",
+  "trap": "Multiplying by 3 instead of 9"
+ },
+ "DAY112/math-m2-10": {
+  "topic": "pure math",
+  "task": "A system of two simple linear inequalities in x and y is given. Identify the ordered pair satisfying both.",
+  "trap": "Pairs satisfying only one inequality; using boundary points of strict inequalities"
+ },
+ "DAY112/math-m2-17": {
+  "topic": "pure math",
+  "task": "A proportional relationship contains the point (6, 15). Choose its equation y = kx.",
+  "trap": "Inverting k; using the difference as a constant; adding an intercept"
+ },
+ "DAY113/math-m1-12": {
+  "topic": "Audiobooks among a branch library's daily loans",
+  "task": "Of 240 loans, 35% were audiobooks. Find how many loans were not audiobooks (156).",
+  "trap": "Giving the audiobook count; subtracting 35 directly"
+ },
+ "DAY113/math-m1-15": {
+  "topic": "A prepaid phone plan with monthly charge plus price per extra megabyte",
+  "task": "Inequality 25 + 0.10m <= 40 models one customer's monthly spending. Select the meaning of 40 in context.",
+  "trap": "Confusing maximum spending with fixed charge, per-megabyte price or data allowance"
+ },
+ "DAY113/math-m2-05": {
+  "topic": "Seedling survival through two winters followed by replanting",
+  "task": "80% survive winter one; 75% of survivors survive winter two. Added seedlings equal 20% of remaining survivors, making 1,080. Find original number planted (1,500).",
+  "trap": "Taking 20% of 1,080; adding mortality percentages; applying survival to original total twice"
+ },
+ "DAY113/math-m2-10": {
+  "topic": "pure math",
+  "task": "Each choice lists three (x, y) pairs. Identify the list in which all pairs satisfy a given inequality such as y <= 2x + 1.",
+  "trap": "Accepting a list after checking only one pair; excluding boundary points"
+ },
+ "DAY114/math-m1-05": {
+  "topic": "Predicting misprinted labels in a full run from a tested sample",
+  "task": "Sample has 3 faulty labels among 200. Assuming the same rate, estimate faulty labels among 5,000.",
+  "trap": "Leaving the sample count unscaled; using scale factor as answer; dropping a zero"
+ },
+ "DAY114/math-m1-15": {
+  "topic": "pure math",
+  "task": "Solve a one-step inequality with a negative coefficient, such as -4x <= 20, by reversing the sign when dividing.",
+  "trap": "Not reversing the sign; losing the negative"
+ },
+ "DAY114/math-m1-20": {
+  "topic": "Fading of a chemical indicator in a hypothetical classroom demonstration",
+  "task": "A 1,000 mg amount falls by 10% of its current value each hour. Find amount after 3 hours (729).",
+  "trap": "Subtracting 10% of the original each hour to get 700"
+ },
+ "DAY114/math-m2-03": {
+  "topic": "pure math",
+  "task": "System y > 2x + 3 and y < ax + b has no solutions. Decide which a and b guarantee this: parallel boundaries with nonpositive gap.",
+  "trap": "Assuming parallel lines always give no solutions; choosing overlapping strips or intersecting boundaries"
+ },
+ "DAY114/math-m2-07": {
+  "topic": "Volunteers packing seed envelopes at a constant rate",
+  "task": "A group packs p envelopes in 5 hours. Choose the expression for envelopes packed in h hours at that rate.",
+  "trap": "Forgetting to divide by 5; inverting the rate; multiplying all quantities"
+ },
+ "DAY114/math-m2-14": {
+  "topic": "pure math",
+  "task": "a is 20% greater than b, and b is 25% less than c. Find what percent greater c is than a (about 11.1%).",
+  "trap": "Using c as base to get 10%; combining 20 and 25 additively"
+ },
+ "DAY115/math-m1-01": {
+  "topic": "A town survey about extending park opening hours",
+  "task": "Of 400 residents, 62% said yes and the rest said no. Find how many more said yes than no (96).",
+  "trap": "Giving yes count or no count; reporting the percent difference"
+ },
+ "DAY115/math-m1-06": {
+  "topic": "pure math",
+  "task": "Find the least integer x satisfying a two-step strict inequality such as 7x - 3 > 40 (7).",
+  "trap": "Rounding down; choosing greatest integer that fails"
+ },
+ "DAY115/math-m2-22": {
+  "topic": "Two pricing schemes for renting a pottery workshop by the hour",
+  "task": "Scheme A: 100 dollars covers first 3 hours, then 20 hourly. Scheme B: 28 hourly. For whole hours above 3, find least hours making A strictly cheaper (6).",
+  "trap": "Charging A's hourly rate from hour zero; accepting equality at 5 hours"
+ },
+ "DAY116/math-m1-04": {
+  "topic": "Progress of a drill boring down to groundwater",
+  "task": "Drill deepens a borehole by a stated number of metres over 3 hours at constant rate. Find metres per hour.",
+  "trap": "Multiplying by 3; giving hours per metre"
+ },
+ "DAY116/math-m1-15": {
+  "topic": "A quiz game that awards points for right answers and deducts for wrong ones",
+  "task": "Gain 5 per correct answer, lose 2 per wrong; at least 60 points needed. Choose inequality in c and w.",
+  "trap": "Adding penalties; swapping coefficients; using fewer than"
+ },
+ "DAY116/math-m2-10": {
+  "topic": "pure math",
+  "task": "Given y <= -2x + 15 and x = 4, find the greatest possible value of y (7).",
+  "trap": "Dropping the negative slope; reporting the intercept; stopping before the subtraction"
+ },
+ "DAY116/math-m2-17": {
+  "topic": "Loading gravel in a wagon that reaches its mass limit before it is full",
+  "task": "Gravel is 1.6 tonnes per cubic metre; wagon holds 40 cubic metres but only 60 tonnes. Find greatest gravel volume allowed (37.5).",
+  "trap": "Choosing 40 without checking mass; multiplying limit by density; giving 64 tonnes"
+ },
+ "DAY116/math-m2-18": {
+  "topic": "pure math",
+  "task": "40% of 25% of x equals 18. Find x by multiplying percentages (180).",
+  "trap": "Adding percentages to 65%; undoing only one percentage"
+ },
+ "DAY117/math-m1-03": {
+  "topic": "Adult and child visitors at a small museum",
+  "task": "Adult to child visitor ratio is 2:3. Find what fraction of these visitors are children.",
+  "trap": "Using part-to-part 2/3; giving the adult fraction"
+ },
+ "DAY117/math-m1-15": {
+  "topic": "Covering a day's stall rent by selling jars of jam",
+  "task": "Rent and profit per jar are given. Find the fewest whole jars for which profit from jars covers rent.",
+  "trap": "Rounding down; subtracting profit from rent once; reporting leftover amount"
+ },
+ "DAY117/math-m1-16": {
+  "topic": "Area lost when a woven cloth shrinks in both directions",
+  "task": "Length shrinks 10% and width shrinks 5% in washing. Find percent decrease in area (14.5).",
+  "trap": "Adding to 15; giving remaining percent, 85.5"
+ },
+ "DAY117/math-m2-10": {
+  "topic": "pure math",
+  "task": "Solve a compound inequality such as 3 < 2x - 1 <= 9 by applying the same operations to all three parts.",
+  "trap": "Changing only one end; swapping strict and inclusive symbols"
+ },
+ "DAY117/math-m2-13": {
+  "topic": "A discounted block booking at a recording studio",
+  "task": "Six hours at 50 dollars each normally cost 300; a discount of p% makes total 255. Find p (15).",
+  "trap": "Reporting 45 dollars or 85; dividing by discounted total"
+ },
+ "DAY118/math-m1-03": {
+  "topic": "pure math",
+  "task": "Given a/b = 5/2 and b = 14, find a - b (21).",
+  "trap": "Stopping at a; reversing the ratio"
+ },
+ "DAY118/math-m1-17": {
+  "topic": "pure math",
+  "task": "A positive number increases by p%, then decreases by p%, ending at 96% of its original value. Find p (20).",
+  "trap": "Assuming changes cancel; answering 4 or 2; mishandling 1 - (p/100) squared"
+ },
+ "DAY118/math-m2-02": {
+  "topic": "Trays of sedge and rush seedlings for replanting a muddy bank",
+  "task": "Sedge trays hold 24 seedlings, rush trays 15; at least 300 required. Decide which stated combination of trays meets the requirement.",
+  "trap": "Swapping tray sizes; choosing a near miss below 300; counting trays only"
+ },
+ "DAY118/math-m2-03": {
+  "topic": "Bees evaporating water from nectar to make honey",
+  "task": "Nectar is 70% water, honey 18% water, and only water is lost. Track the unchanged non-water mass to find nectar for 30 kg honey (82 kg).",
+  "trap": "Comparing water percentages directly; treating mass loss as 52%; assuming equal water"
+ },
+ "DAY118/math-m2-07": {
+  "topic": "Paying for bench time that is not a whole number of hours",
+  "task": "Workshop charges 36 dollars per hour, prorated by the minute. Find cost of 2 hours 15 minutes (81).",
+  "trap": "Reading 2 hours 15 minutes as 2.15 hours"
+ },
+ "DAY119/math-m1-08": {
+  "topic": "pure math",
+  "task": "Find the number that is 25% less than 60 (45).",
+  "trap": "Giving 15; subtracting 25; increasing instead"
+ },
+ "DAY119/math-m1-15": {
+  "topic": "pure math",
+  "task": "Work backward: solution set is all numbers greater than -3. Choose which of four simple inequalities has exactly that set.",
+  "trap": "Sign reversal from negative coefficients; including the boundary; losing the negative"
+ },
+ "DAY119/math-m1-18": {
+  "topic": "Round-trip delay of a radio signal to a satellite high above a ground station",
+  "task": "Satellite is 36,000 km directly overhead; signal travels about 300,000 km per second. Find time up and back in milliseconds (240).",
+  "trap": "Using one-way distance; leaving answer in seconds"
+ },
+ "DAY119/math-m2-03": {
+  "topic": "pure math",
+  "task": "20% of x is 14. Use scaling to find 60% of x (42).",
+  "trap": "Stopping at x = 70; computing 60% of 14"
+ },
+ "DAY119/math-m2-17": {
+  "topic": "Checking a proposed mix of large and small roof panels",
+  "task": "Roof area maximum and power minimum give two inequalities. A specific mix is proposed; evaluate both and choose the true statement about which requirements it meets.",
+  "trap": "Swapping per-panel area and power; thinking meeting one constraint suffices"
+ },
+ "DAY119/math-m2-21": {
+  "topic": "pure math",
+  "task": "Convert a constant speed of 90 kilometres per hour to kilometres per minute (1.5).",
+  "trap": "Multiplying by 60; dividing by 100; inverting the rate"
+ },
+ "DAY120/math-m1-11": {
+  "topic": "A scale model of a lighthouse for a display",
+  "task": "Model is built at 1:20 and has height 35 cm. Find actual height in metres (7).",
+  "trap": "Leaving centimetres as metres; dividing by 20; adding 20"
+ },
+ "DAY120/math-m1-20": {
+  "topic": "Overall seat sales across a hall's balcony and main floor",
+  "task": "Balcony contains 40% of all seats; 70% of balcony and 90% of main-floor seats sold. Find overall percent sold (82%).",
+  "trap": "Simple average 80%; reversing weights to get 78%; adding only one section"
+ },
+ "DAY120/math-m2-06": {
+  "topic": "pure math",
+  "task": "Write the ratio of 45 seconds to 3 minutes in simplest form after matching units (1:4).",
+  "trap": "Comparing 45 to 3 directly; reversing order; using 100 seconds per minute"
+ },
+ "DAY120/math-m2-11": {
+  "topic": "A crane lowering a beam at constant speed from a tall frame",
+  "task": "Beam starts 84 m up and descends 3.5 m per second. Find least whole seconds after which height is strictly below 20 m (19).",
+  "trap": "Rounding down to 18; dividing 84 or 20 alone by the speed"
+ },
+ "DAY120/math-m2-22": {
+  "topic": "pure math",
+  "task": "For positive x and y, 30% of x equals 45% of y. Find what percent greater x is than y (50%).",
+  "trap": "Giving 15; answering 150; reversing the base to get 33.3%"
+ },
+ "DAY121/math-m1-05": {
+  "topic": "pure math",
+  "task": "Three numbers are in ratio 2:3:4; largest minus smallest is 10. Use parts to find middle number (15).",
+  "trap": "Treating 10 as one part or total; giving smallest or largest"
+ },
+ "DAY121/math-m1-07": {
+  "topic": "pure math",
+  "task": "Express the fraction 9/40 as a percent (22.5%).",
+  "trap": "Misplacing the decimal; inverting; reading denominator as percent"
+ },
+ "DAY121/math-m2-01": {
+  "topic": "Photocopying a hand-drawn map at an enlarged setting",
+  "task": "A copier prints every length at 125% of original. Find copied length of a 16 cm path (20 cm).",
+  "trap": "Adding 25 cm; giving only the 4 cm increase; dividing by 1.25"
+ },
+ "DAY121/math-m2-13": {
+  "topic": "Comparing price quotes for clearing plants beside railway track",
+  "task": "Four quotes give different total prices and lengths. Compute dollars per kilometre and select the lowest unit cost.",
+  "trap": "Choosing lowest total price; choosing longest length; inverting comparison"
+ },
+ "DAY122/math-m1-02": {
+  "topic": "pure math",
+  "task": "Graph shows two boundary lines and the overlapping region for a system. Identify which labelled coordinate pair lies in the shaded overlap.",
+  "trap": "Points satisfying one inequality only; reversing coordinates"
+ },
+ "DAY122/math-m1-05": {
+  "topic": "pure math",
+  "task": "y is directly proportional to x. State what happens to y when x is multiplied by 3.",
+  "trap": "Adding 3; dividing by 3; squaring the factor"
+ },
+ "DAY122/math-m1-07": {
+  "topic": "Passenger capacity of a partly filled ferry",
+  "task": "180 passengers fill 45% of the ferry's places. Find total number of places (400).",
+  "trap": "Taking 45% of 180; giving empty places"
+ },
+ "DAY122/math-m2-01": {
+  "topic": "Bags of bark needed to cover a garden path",
+  "task": "Two bags cover 3 square metres. Find bags required for 12 square metres at the same depth (8).",
+  "trap": "Inverting ratio to get 18; adding equal amounts; giving groups rather than bags"
+ },
+ "DAY122/math-m2-09": {
+  "topic": "pure math",
+  "task": "Rewrite a standard-form inequality such as 6x - 3y > 12 in slope-intercept form (y < 2x - 4).",
+  "trap": "Failing to reverse sign; wrong intercept sign; forgetting to divide every term"
+ },
+ "DAY122/math-m2-17": {
+  "topic": "pure math",
+  "task": "Water is added to 10 litres of a 30% solution to make a 20% solution. Conserve solute to find litres added (5).",
+  "trap": "Giving final volume 15; subtracting percentages; keeping total volume fixed"
+ },
+ "DAY123/math-m1-01": {
+  "topic": "Reading a statement comparing a bus fleet's size across two years",
+  "task": "This year's fleet is 140% of last year's. Choose the equivalent statement about percent increase.",
+  "trap": "Calling it 140% larger; 60% smaller; 40 buses more"
+ },
+ "DAY123/math-m1-02": {
+  "topic": "Hours two pumps may run while filling a tank without overflowing",
+  "task": "First-quadrant graph shades allowed hours x and y for two pumps. Interpret whether and why a marked point represents a permitted plan.",
+  "trap": "Reading axes in reverse; treating the shaded area as overflow; excluding interior points"
+ },
+ "DAY123/math-m1-04": {
+  "topic": "Buying yarn by mass for a pattern stated in metres",
+  "task": "A 50-gram ball contains 110 metres. Find grams needed for 990 metres (450).",
+  "trap": "Giving number of balls instead of grams; treating metres as grams"
+ },
+ "DAY123/math-m2-10": {
+  "topic": "pure math",
+  "task": "Given 2x >= 12, find the least possible value of another expression in x, such as 4x + 1 (25).",
+  "trap": "Giving least x instead of the expression; doubling 12 but forgetting plus 1"
+ },
+ "DAY123/math-m2-12": {
+  "topic": "Two partial water changes reducing dissolved salt in a tank",
+  "task": "First change replaces 25% of water with salt-free water; second replaces p%. Half the original salt remains. Find p (about 33.3).",
+  "trap": "Subtracting 25 from 50; basing second removal on original salt; giving remaining 66.7"
+ },
+ "DAY123/math-m2-17": {
+  "topic": "Scaling flour, water and salt in a bread formula",
+  "task": "By mass, flour to water is 5:3 and water to salt is 30:1. Link through water to find flour to salt (50:1).",
+  "trap": "Using 5:1 or 150:1; not scaling both parts of flour-water ratio"
+ },
+ "DAY124/math-m1-02": {
+  "topic": "Interpreting how many school buses an outing requires",
+  "task": "Inequality 48b >= 310 models b buses for 310 riders; solution is approximately b >= 6.46. Choose the correct conclusion about whole buses.",
+  "trap": "Rounding to 6; reading 6.46 as a maximum; confusing seats with buses"
+ },
+ "DAY124/math-m1-05": {
+  "topic": "Stating a solar panel's surface area in different units",
+  "task": "Given 1 square metre equals 10,000 square centimetres, convert 17,000 square centimetres to square metres (1.7).",
+  "trap": "Dividing by 100; multiplying instead; decimal shift"
+ },
+ "DAY124/math-m2-10": {
+  "topic": "Warming a kiln at a rate kept between two safe limits",
+  "task": "Kiln must rise from 20 to 620 degrees C at constant rate between 100 and 150 degrees per hour. Find the inequality for possible hours (4 to 6).",
+  "trap": "Not reversing how rate bounds determine time; using 620 instead of the 600-degree change"
+ },
+ "DAY124/math-m2-12": {
+  "topic": "pure math",
+  "task": "Combine 30% of x and 20% of x into a single expression (0.5x).",
+  "trap": "Multiplying percentages to 0.06x; decimal error; writing 50x"
+ },
+ "DAY124/math-m2-17": {
+  "topic": "Exchanging coloured tokens in a board game",
+  "task": "Three red tokens trade for 5 blue; one blue trades for 4 green. Find green tokens obtainable from 6 red (40).",
+  "trap": "Skipping one exchange; forgetting to double; inverting red-blue ratio"
+ },
+ "DAY125/math-m1-01": {
+  "topic": "pure math",
+  "task": "Find by what percent 18 is less than 24 (25).",
+  "trap": "Dividing by 18; giving 75 or raw difference 6"
+ },
+ "DAY125/math-m1-08": {
+  "topic": "pure math",
+  "task": "Translate words to symbols: 7 less than twice a number is at most 15. Choose the matching inequality.",
+  "trap": "Subtracting in the wrong order; doubling the difference; reversing at most"
+ },
+ "DAY125/math-m2-03": {
+  "topic": "Limited moulding strip for framing a photo of fixed height",
+  "task": "Outer perimeter may be at most 140 cm and height is 30 cm. Find greatest possible outer width (40).",
+  "trap": "Counting height once; forgetting to halve; giving combined widths"
+ },
+ "DAY125/math-m2-21": {
+  "topic": "Filling a reservoir while water is also being released",
+  "task": "Water enters at 12 cubic metres per minute and leaves at 9. Find hours for volume to rise 5,400 cubic metres (30).",
+  "trap": "Using inflow alone; adding rates; leaving the answer in minutes"
+ }
+}

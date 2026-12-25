@@ -1,0 +1,587 @@
+{
+ "DAY101/math-m1-12": {
+  "topic": "Balcony with 160 seats in equal rows",
+  "task": "Seats per row are 6 more than the x rows; 160 seats in all. Choose the equation for x: x(x+6)=160.",
+  "trap": "Adding rows and seats; writing 6x for 6 more; subtracting 6 instead."
+ },
+ "DAY101/math-m1-19": {
+  "topic": "Square quilt center with a 2-inch border on all sides",
+  "task": "Finished square has area 196 square inches including the border. Solve (x+4)^2=196 for the center panel's side: 10.",
+  "trap": "Counting the border on one side only gives 12; reporting the finished side 14."
+ },
+ "DAY101/math-m2-05": {
+  "topic": "pure math",
+  "task": "Find the sum of the solutions of 3x^2-15x+7=0, which does not factor; use -b/a to get 5.",
+  "trap": "Sign error -5; forgetting to divide by 3; giving product 7/3."
+ },
+ "DAY101/math-m2-15": {
+  "topic": "Sandbag released from a rising hot-air balloon",
+  "task": "Height is h=-16t^2+64t+80 feet. Set h=0, divide by -16, factor, reject the negative time; seconds until landing is 5.",
+  "trap": "Giving vertex time 2, the initial height, or the sign-flipped root 1."
+ },
+ "DAY101/math-m2-19": {
+  "topic": "pure math",
+  "task": "Solve (x-3)^2=49 by square roots and choose the negative solution, -4.",
+  "trap": "Using only the positive root; reporting -7 or -10 from mishandling the shift."
+ },
+ "DAY102/math-m1-07": {
+  "topic": "pure math",
+  "task": "Given 5x^2=180, find the positive solution, 6, by dividing and taking the square root.",
+  "trap": "Stopping at 36 or halving instead of taking the root."
+ },
+ "DAY102/math-m1-20": {
+  "topic": "pure math",
+  "task": "Determine how many distinct real solutions 2x^2-4x+9=0 has; the discriminant 16-72 is negative, so zero.",
+  "trap": "Dropping the coefficient or sign in 4ac; assuming every quadratic has two solutions."
+ },
+ "DAY102/math-m2-04": {
+  "topic": "Rolls on a square tray with four left over",
+  "task": "A tray holds n rows of n rolls; 4 more rolls remain from a batch of 40. Solve n^2+4=40 for n=6.",
+  "trap": "Stopping at n^2=36; adding 4; treating n^2 as 2n."
+ },
+ "DAY102/math-m2-12": {
+  "topic": "Gravel path of uniform width around a rectangular herb bed",
+  "task": "Bed is 8 by 12 feet; bed plus path of width x covers 192 square feet. Choose (8+2x)(12+2x)=192.",
+  "trap": "Adding x once per dimension; subtracting; treating 192 as the path area alone."
+ },
+ "DAY102/math-m2-14": {
+  "topic": "pure math",
+  "task": "Solve 9^(x+1)=27^(x-1) by rewriting both sides as powers of 3 and equating exponents; x=5.",
+  "trap": "Equating original exponents; multiplying only the variable term by the new exponent."
+ },
+ "DAY103/math-m1-11": {
+  "topic": "pure math",
+  "task": "The graphs of y=x^2+6x+c and y=2 meet at exactly one point. Use the discriminant or vertex to find c=11.",
+  "trap": "Ignoring the line gives 9; subtracting 2 instead of adding gives 7."
+ },
+ "DAY103/math-m1-22": {
+  "topic": "Length of time a greenhouse stays above a warm threshold",
+  "task": "Temperature is T=-0.5(t-6)^2+30, t hours after opening. Find both times when T=22, then their difference, 8 hours.",
+  "trap": "Reporting one time, 2 or 10, or the half-width 4."
+ },
+ "DAY103/math-m2-07": {
+  "topic": "Express and stopping trains on the same 180-mile line",
+  "task": "The express is 15 mph faster and takes 1 hour less over 180 miles. Form 180/v-180/(v+15)=1; the slower speed is 45.",
+  "trap": "Reporting the express speed 60, or reversing the subtraction."
+ },
+ "DAY103/math-m2-17": {
+  "topic": "pure math",
+  "task": "Solve sqrt(2x+15)=x, square to get 5 and -3, check both, and give the only solution, 5.",
+  "trap": "Accepting -3 or adding both roots to get 2."
+ },
+ "DAY104/math-m1-21": {
+  "topic": "A square orchard drawn at 1 cm to 50 m",
+  "task": "The real orchard has area 40,000 square meters. Solve (50x)^2=40,000 for the map side x in centimeters, 4.",
+  "trap": "Applying the length scale directly to area gives 800; reporting 16 square centimeters."
+ },
+ "DAY104/math-m2-03": {
+  "topic": "pure math",
+  "task": "Solve |2x-5|=11 as two linear equations, then find the product of the solutions 8 and -3, which is -24.",
+  "trap": "Using one case only; adding the solutions; flipping signs on both roots."
+ },
+ "DAY104/math-m2-12": {
+  "topic": "pure math",
+  "task": "The system y=x^2-4x+1 and y=x-3 has two solutions. Equate, solve x=1 or 4, and choose a possible y-coordinate, such as -2.",
+  "trap": "Choosing an x-coordinate, or solving the parabola alone for its zeros."
+ },
+ "DAY104/math-m2-19": {
+  "topic": "pure math",
+  "task": "x^2+bx+(b+8)=0 has exactly one real solution. Set b^2-4(b+8)=0 and find the sum of all possible b, 4.",
+  "trap": "Keeping only b=8; sign errors expanding; giving the product -32."
+ },
+ "DAY105/math-m1-10": {
+  "topic": "pure math",
+  "task": "Given (x-7)(x+2)=0, identify a value listed that is a solution, 7, using the zero product property.",
+  "trap": "Reading signs directly gives -7 or 2; multiplying the constants gives -14."
+ },
+ "DAY105/math-m1-14": {
+  "topic": "Automatic page feeder working through a 600-page ledger",
+  "task": "A constant rate of r pages per minute finishes 600 pages in 15 minutes. Solve 600/r=15 for r=40.",
+  "trap": "Multiplying 600 by 15; subtracting; confusing minutes with rate."
+ },
+ "DAY105/math-m2-03": {
+  "topic": "Square clay slab rolled to uniform thickness",
+  "task": "A slab 2 cm thick has a square top of side s and volume 288 cubic centimeters. Solve 2s^2=288 for s=12.",
+  "trap": "Giving s^2=144; halving again to 72; square rooting before dividing."
+ },
+ "DAY105/math-m2-16": {
+  "topic": "pure math",
+  "task": "For positive constants p and q, choose an expression that is a solution of x^2-2px-q=0: p+sqrt(p^2+q), by completing the square.",
+  "trap": "Leaving 4 under the radical; writing p^2-q; using -p."
+ },
+ "DAY105/math-m2-21": {
+  "topic": "pure math",
+  "task": "3x^2-24x+c=0 has two distinct real solutions. Find the greatest possible integer c from 576-12c>0; answer 47.",
+  "trap": "Reporting boundary 48, or omitting the leading coefficient."
+ },
+ "DAY106/math-m1-10": {
+  "topic": "Radius of a cylindrical pillar candle from its wax volume",
+  "task": "Given V=pi r^2 h with positive quantities, isolate r^2 and take the root to express r in terms of V and h.",
+  "trap": "Rooting only V; dividing after the root; stopping at r^2."
+ },
+ "DAY106/math-m1-12": {
+  "topic": "pure math",
+  "task": "A system gives x=4 and y=x^2-10. Substitute to find y=6.",
+  "trap": "Doubling 4 instead of squaring; adding 10; reporting x."
+ },
+ "DAY106/math-m2-15": {
+  "topic": "Three-sided fence for a plot bordering an irrigation canal",
+  "task": "100 meters of fence covers three sides of a 1,200-square-meter plot. The canal side is at least twice the width; find that side, 60.",
+  "trap": "Choosing width 30 gives 40; reporting width 20; fencing all four sides."
+ },
+ "DAY106/math-m2-19": {
+  "topic": "pure math",
+  "task": "Solve sqrt(x+5)=4 by squaring both sides, then subtracting; x=11.",
+  "trap": "Doubling 4 rather than squaring; adding 5 to get 21; forgetting to subtract."
+ },
+ "DAY106/math-m2-22": {
+  "topic": "pure math",
+  "task": "Solve (x^2-5)^2-3(x^2-5)-4=0 by letting u=x^2-5. Find the product of all four real x solutions, 36.",
+  "trap": "Multiplying u-values to get -4, or using only positive roots to get 6."
+ },
+ "DAY107/math-m1-11": {
+  "topic": "Cube-shaped plinth cast for a sculpture",
+  "task": "The solid cube has volume 27 cubic feet. Solve s^3=27 for edge length s=3.",
+  "trap": "Dividing 27 by 3 gives 9; using a square root."
+ },
+ "DAY107/math-m1-15": {
+  "topic": "Volunteers splitting 240 raffle books equally",
+  "task": "When 4 extra volunteers join, each takes 2 fewer books. Form 240/n-240/(n+4)=2 and report the new number of volunteers, 24.",
+  "trap": "Reporting original number 20 or each volunteer's share."
+ },
+ "DAY107/math-m2-12": {
+  "topic": "Average cost of a booklet with a one-time plate charge",
+  "task": "Total cost is 500+2n dollars for n booklets. Find n for which average cost per booklet is 4.50 dollars: 200.",
+  "trap": "Setting total cost to 4.50; dividing only the fixed charge and ignoring 2."
+ },
+ "DAY107/math-m2-14": {
+  "topic": "pure math",
+  "task": "Solve x/(x-2)+1/(x+2)=8/(x^2-4). Clearing denominators gives 2 and -5; exclude 2, leaving only -5.",
+  "trap": "Accepting excluded value 2; reporting both; rejecting -5 because it is negative."
+ },
+ "DAY107/math-m2-22": {
+  "topic": "pure math",
+  "task": "One solution of x^3+ax^2-10x-8=0 is 4. Find a=-1, divide out the factor, and give the sum of the other solutions, -3.",
+  "trap": "Including 4 to give 1; reporting a; reporting product 2."
+ },
+ "DAY108/math-m1-13": {
+  "topic": "Freight train at constant speed passed by a starting railcar",
+  "task": "Both leave a signal together: distances 20t and 0.5t^2 meters after t seconds. Find how far from the signal they next meet: 800 meters.",
+  "trap": "Reporting time 40; choosing the start t=0; dropping the 0.5."
+ },
+ "DAY108/math-m1-15": {
+  "topic": "pure math",
+  "task": "Solve x^2-9x+20=0 by factoring and choose the pair of solutions, 4 and 5.",
+  "trap": "Sign flip -4 and -5; pairs with product 20 but wrong sum."
+ },
+ "DAY108/math-m2-06": {
+  "topic": "Pipe diameter needed for a target flow at fixed water speed",
+  "task": "A given model Q=3d^2 relates flow to diameter. Find positive d when Q=75; d=5.",
+  "trap": "Stopping at d^2=25; squaring 75; rooting before dividing."
+ },
+ "DAY108/math-m2-13": {
+  "topic": "pure math",
+  "task": "The line y=mx-4 with m>0 touches y=x^2+5 at exactly one point. Find m=6, then the point's x-coordinate, 3.",
+  "trap": "Reporting slope 6; using constant 5-4; choosing negative tangent slope."
+ },
+ "DAY109/math-m1-09": {
+  "topic": "pure math",
+  "task": "Solve 5^(x+2)=5^7 by equating exponents; x=5.",
+  "trap": "Adding to get 9; dividing the exponents; giving exponent 7."
+ },
+ "DAY109/math-m1-18": {
+  "topic": "pure math",
+  "task": "Given w=3x/(y-2) with nonzero quantities, solve for y in terms of w and x: y=3x/w+2.",
+  "trap": "Dividing 3x+2 by w; inverting the fraction; subtracting 2."
+ },
+ "DAY109/math-m2-04": {
+  "topic": "Hand-dyed skein price and daily revenue",
+  "task": "At 8 dollars, 60 skeins sell; each 1-dollar increase loses 5 sales. Solve (8+x)(60-5x)=500 and give the new price, 10 dollars.",
+  "trap": "Reporting increase 2; ignoring lost sales; reporting skeins sold."
+ },
+ "DAY109/math-m2-22": {
+  "topic": "pure math",
+  "task": "The line x+y=k, with k>0, is tangent to x^2+y^2=50. Substitute, set the discriminant to zero, and find k=10.",
+  "trap": "Using radius sqrt(50) as k; giving k^2=100; dropping the cross term."
+ },
+ "DAY110/math-m1-11": {
+  "topic": "Repainting a wall around an unpainted window",
+  "task": "A wall is 3 meters longer than high; excluding a 4-square-meter window, 36 square meters are painted. Find wall length, 8 meters.",
+  "trap": "Subtracting the window from 36; reporting height 5."
+ },
+ "DAY110/math-m1-20": {
+  "topic": "pure math",
+  "task": "Solutions of x^2-10x+7=0 are written 5+sqrt(k) and 5-sqrt(k). Complete the square to find k=18.",
+  "trap": "Leaving 72 unsimplified; adding 7 to get 32; using 7."
+ },
+ "DAY110/math-m2-09": {
+  "topic": "pure math",
+  "task": "Find the positive solution of x^2-3x-28=0 by factoring; 7.",
+  "trap": "Swapping factor signs gives 4."
+ },
+ "DAY110/math-m2-15": {
+  "topic": "pure math",
+  "task": "Solve sqrt(4x+1)-2=5 by isolating the radical before squaring; x=12.",
+  "trap": "Squaring term by term; subtracting 2 to get radical 3; stopping at 48."
+ },
+ "DAY110/math-m2-22": {
+  "topic": "Two inlet valves filling a cistern together",
+  "task": "Slower valve needs 3 hours longer alone; together they take 2 hours. Solve 1/x+1/(x+3)=1/2 for faster valve's time, 3.",
+  "trap": "Adding times; giving slower time 6; averaging the times."
+ },
+ "DAY111/math-m1-12": {
+  "topic": "pure math",
+  "task": "For positive integer k, kx^2-12x+(k+5)=0 has no real solution. Solve 144-4k(k+5)<0 and find the least k, 5.",
+  "trap": "Choosing boundary 4; reversing inequality; treating the constant as k only."
+ },
+ "DAY111/math-m1-16": {
+  "topic": "Per-person discount for a guided museum group",
+  "task": "For n visitors, each pays 30-0.5n dollars. The total was 400 dollars and fewer than 30 came; find n=20.",
+  "trap": "Choosing 40; dividing 400 by 30; reporting price per person."
+ },
+ "DAY111/math-m2-04": {
+  "topic": "Signal strength from a satellite beacon at increasing distance",
+  "task": "A model S=3600/d^2 uses arbitrary units. Find positive d when S=36; d=10.",
+  "trap": "Reporting d^2=100; multiplying instead of dividing; halving."
+ },
+ "DAY111/math-m2-08": {
+  "topic": "pure math",
+  "task": "Find the number of solutions of 3|x-4|+10=4; isolating gives |x-4|=-2, so there are none.",
+  "trap": "Splitting into cases before noticing the negative; assuming absolute values always give two."
+ },
+ "DAY111/math-m2-19": {
+  "topic": "Two years of annual compounding on an untouched deposit",
+  "task": "A 2,000-dollar deposit becomes 2,420 dollars after two equal yearly percentage increases. Solve 2000(1+r)^2=2420; annual rate 10 percent.",
+  "trap": "Halving total growth to 10.5 percent; reporting 21 percent or 1.1 percent."
+ },
+ "DAY112/math-m1-07": {
+  "topic": "pure math",
+  "task": "Choose a value of x satisfying |x+3|=8: list includes -11 but not 5.",
+  "trap": "Changing sign gives -5 or 11; dismissing negative values because absolute value is positive."
+ },
+ "DAY112/math-m1-22": {
+  "topic": "Two reservoirs matching levels twice in a season",
+  "task": "Levels in month t are t^2-6t+20 and 2t+8 feet. Find the common level the second time they match: 20 feet.",
+  "trap": "Reporting month 6; using first match gives 12; adding both times."
+ },
+ "DAY112/math-m2-03": {
+  "topic": "Drone's direct distance after two perpendicular legs",
+  "task": "A drone flies 8 km north, then x km east, ending 17 km from launch in a straight line. Find x=15.",
+  "trap": "Subtracting distances gives 9; adding squares; leaving 225."
+ },
+ "DAY112/math-m2-09": {
+  "topic": "pure math",
+  "task": "Find how many real solutions x^4-5x^2-36=0 has. With u=x^2, u=9 or -4, so exactly two real solutions.",
+  "trap": "Counting four from the degree; counting u-values; accepting square root of -4."
+ },
+ "DAY112/math-m2-13": {
+  "topic": "Distance to the sea horizon from a coastal summit",
+  "task": "The approximation d=sqrt(1.5h), d in miles and h in feet, gives d=12. Find h=96 by squaring then dividing.",
+  "trap": "Forgetting to square gives 8; multiplying by 1.5 gives 216."
+ },
+ "DAY113/math-m1-04": {
+  "topic": "Bonus round that doubles a player's points",
+  "task": "A player starts with 5 points; points double each round. Solve 5(2^n)=160 for the number of rounds, 5.",
+  "trap": "Treating doubling as 10n; reporting 32; counting starting score as a round."
+ },
+ "DAY113/math-m1-10": {
+  "topic": "Side-by-side comparisons of every pair of telescopes",
+  "task": "Each telescope is compared once with every other; 66 comparisons happen. Solve n(n-1)/2=66 for n=12.",
+  "trap": "Omitting division by 2; using n^2/2; counting partners, 11."
+ },
+ "DAY113/math-m2-09": {
+  "topic": "Loading ramp beside a freight platform",
+  "task": "Ramp surface is 25 feet; horizontal run is 17 feet longer than rise. Use the Pythagorean theorem to find the run, 24.",
+  "trap": "Reporting rise 7; adding legs to 25."
+ },
+ "DAY113/math-m2-13": {
+  "topic": "Two yeast cultures reaching equal cell counts",
+  "task": "Counts after t hours are modeled by 640(2^t) and 10(8^t). Divide, use 4^t=64, and find the time, 3 hours.",
+  "trap": "Equating 640 and 10 times rates linearly; stopping at 64; treating 8^t/2^t as 6^t."
+ },
+ "DAY114/math-m1-08": {
+  "topic": "pure math",
+  "task": "The graphs of y=x^2-6x+c and y=-2x+1 meet at two points. Determine all possible c from the discriminant: c<5.",
+  "trap": "Reversing inequality; using the parabola alone gives c<9; including tangency."
+ },
+ "DAY114/math-m2-04": {
+  "topic": "pure math",
+  "task": "Solve x^2+6x+9=0 by recognizing (x+3)^2; its only solution is -3.",
+  "trap": "Sign error gives 3; claiming both 3 and -3."
+ },
+ "DAY114/math-m2-10": {
+  "topic": "pure math",
+  "task": "Solve 12/(x+1)=3 by multiplying by x+1; x=3.",
+  "trap": "Forgetting to subtract 1 gives 4; adding gives 5; multiplying 12 by 3."
+ },
+ "DAY114/math-m2-16": {
+  "topic": "Plywood needed for a closed artifact crate",
+  "task": "A closed square-based crate is 5 feet high and has total surface area 112 square feet. Solve 2x^2+20x=112 for base side, 4.",
+  "trap": "Omitting the lid; using volume; counting only two side faces."
+ },
+ "DAY115/math-m1-13": {
+  "topic": "pure math",
+  "task": "Find the positive difference between the solutions of 2x^2-11x+5=0, which are 5 and 1/2; answer 9/2.",
+  "trap": "Reporting sum 11/2; treating the leading coefficient as 1; product 5/2."
+ },
+ "DAY115/math-m1-20": {
+  "topic": "pure math",
+  "task": "Choose all solutions of x^2=6x: 0 and 6, by moving terms and factoring.",
+  "trap": "Dividing by x and losing 0; including -6; taking a square root of 6."
+ },
+ "DAY115/math-m2-03": {
+  "topic": "pure math",
+  "task": "Solve 2x^3=54 by dividing, then taking a cube root; x=3.",
+  "trap": "Stopping at 27; dividing 27 by 3."
+ },
+ "DAY115/math-m2-13": {
+  "topic": "pure math",
+  "task": "Find the positive solution of x-12/x=4 by multiplying by x to get x^2-4x-12=0; answer 6.",
+  "trap": "Not multiplying the right side by x; sign reversal gives 2."
+ },
+ "DAY115/math-m2-19": {
+  "topic": "pure math",
+  "task": "One solution of x^2+bx-21=0 is 3. Use the product of roots, or find b, to get the other solution, -7.",
+  "trap": "Reporting b=4; losing the negative sign; adding rather than multiplying roots."
+ },
+ "DAY116/math-m1-20": {
+  "topic": "pure math",
+  "task": "Decide how many real solutions x^2+25=0 has; a real square cannot equal -25, so zero.",
+  "trap": "Claiming -5 or both 5 and -5; reading as x^2=25."
+ },
+ "DAY116/math-m1-22": {
+  "topic": "Wooden frame opening with known perimeter and area",
+  "task": "A rectangular opening has perimeter 44 inches and area 117 square inches. Solve the length-width system and report the longer side, 13.",
+  "trap": "Using sum 44 instead of 22; reporting shorter side 9."
+ },
+ "DAY116/math-m2-05": {
+  "topic": "Cross-section of a trunk measured before and after growth",
+  "task": "Radius of a circular cross-section increases by 3 inches, making its area 9/4 of the original. Find the original radius, 6 inches.",
+  "trap": "Applying 9/4 to radius; reporting new radius 9; adding 3 to the area."
+ },
+ "DAY116/math-m2-07": {
+  "topic": "pure math",
+  "task": "Solve 3(x-4)^2-5=22 without expanding, then find the sum of both solutions, 8.",
+  "trap": "Keeping only 7; dividing before adding 5; reporting the product 7."
+ },
+ "DAY116/math-m2-13": {
+  "topic": "Rain barrel emptying through a hole at its base",
+  "task": "Depth h in inches after t minutes satisfies sqrt(h)=6-0.25t. Find t when depth is 4 inches; t=16.",
+  "trap": "Substituting 4 for the root gives 8; reporting root 2 or full emptying time 24."
+ },
+ "DAY117/math-m1-13": {
+  "topic": "Thrown ball passing a hoop's height on its way down",
+  "task": "Height is h=2+14t-5t^2 meters. Solve for height 10 and choose the descending time, 2 seconds, over 0.8.",
+  "trap": "Choosing the rising time; vertex time 1.4; ignoring the initial height."
+ },
+ "DAY117/math-m1-22": {
+  "topic": "Hired bicycle ridden out and back at different speeds",
+  "task": "A 30-km ride out at v km/h and return 5 km/h slower take 5 hours together. Choose 30/v+30/(v-5)=5.",
+  "trap": "Averaging speeds; multiplying distance by speed; combining distance over summed speeds."
+ },
+ "DAY117/math-m2-07": {
+  "topic": "pure math",
+  "task": "Solve (x+2)/(x-1)=(x+8)/(x+1) by cross multiplying; squared terms cancel, leaving x=5/2.",
+  "trap": "Canceling x across fractions; expansion sign errors; claiming no solution because squares vanish."
+ },
+ "DAY117/math-m2-17": {
+  "topic": "pure math",
+  "task": "Recognize 4x^2-12x+9=25 as (2x-3)^2=25 and choose the greater solution, 4.",
+  "trap": "Taking only one root; reporting 5; dividing 5 by 2 before adding 3."
+ },
+ "DAY117/math-m2-19": {
+  "topic": "Two crossing walkways through a rectangular rose garden",
+  "task": "Straight walkways of equal width cross a 30-by-20-meter plot, parallel to its sides, leaving 504 square meters planted. Find the width, 2 meters.",
+  "trap": "Subtracting the overlap twice; doubling path width; accepting impossible root 48."
+ },
+ "DAY118/math-m1-08": {
+  "topic": "pure math",
+  "task": "Choose which of four quadratic equations has -2 as a solution, such as x^2-3x-10=0, by substitution or factoring.",
+  "trap": "Squaring -2 as -4; choosing the equation with solution 2."
+ },
+ "DAY118/math-m1-22": {
+  "topic": "Equal yearly percentage loss on a used car",
+  "task": "Value drops from 18,000 to 11,520 dollars over two years by a constant percentage. Find the annual percent decrease, 20.",
+  "trap": "Reporting retained 80; total loss 36; halving 36 to 18."
+ },
+ "DAY118/math-m2-04": {
+  "topic": "pure math",
+  "task": "Squaring sqrt(k-x)=x-4 creates the extraneous solution 3. Use this to find k=4, then find the actual solution, 4.",
+  "trap": "Rejecting k because 3 fails originally; reporting 3; claiming no real solution."
+ },
+ "DAY118/math-m2-13": {
+  "topic": "Folding an open tray from a square sheet of card",
+  "task": "Equal squares are cut from each corner of a 20-cm square, and sides fold up around a 196-square-centimeter base. Find cut side, 3 cm.",
+  "trap": "Subtracting one cut gives 6; reporting base side 14."
+ },
+ "DAY118/math-m2-21": {
+  "topic": "Width of a stone arch at a given height",
+  "task": "Arch height is y=16-x^2/25 feet, with x measured from its center. Find the full opening width at height 7 feet, 30.",
+  "trap": "Reporting half-width 15; squaring incorrectly; using width at ground level."
+ },
+ "DAY119/math-m1-10": {
+  "topic": "pure math",
+  "task": "Find the ordered pair solving y=x^2+1 and y=2x: equate, factor a perfect square, and get (1,2).",
+  "trap": "Reversing coordinates; choosing vertex (0,1); checking only one equation."
+ },
+ "DAY119/math-m1-20": {
+  "topic": "pure math",
+  "task": "Find the product of the solutions of 5x^2-32x+15=0 using c/a; answer 3.",
+  "trap": "Reporting constant 15 or sum 32/5."
+ },
+ "DAY119/math-m2-11": {
+  "topic": "pure math",
+  "task": "Choose the factored equation equivalent to x^2+4x=21: (x+7)(x-3)=0.",
+  "trap": "Reversing signs; factoring the left as x(x+4)=0; leaving 21 unmoved."
+ },
+ "DAY119/math-m2-13": {
+  "topic": "Rearranging a stage's 240 chairs into more, shorter rows",
+  "task": "Adding 3 rows and removing 4 chairs from each row keeps the total 240. Solve the two-equation system for the original number of rows, 12.",
+  "trap": "Reporting new rows 15 or original chairs per row 20; reversing changes."
+ },
+ "DAY120/math-m1-01": {
+  "topic": "Beekeepers dividing a honey harvest into equal shares",
+  "task": "A 48-kg harvest is split among x keepers; with 1 kg extra from storage, each receives 7 kg. Solve 48/x+1=7 for x=8.",
+  "trap": "Adding 1 to 48; dividing by 7; reporting 6 kg share."
+ },
+ "DAY120/math-m1-15": {
+  "topic": "pure math",
+  "task": "Two consecutive positive even integers have product 168. Form n(n+2)=168, solve, and give their sum, 26.",
+  "trap": "Using n+1; reporting only 12 or 14; accepting negative integers."
+ },
+ "DAY120/math-m2-02": {
+  "topic": "pure math",
+  "task": "Given 3x^2+2=50, find the value of x^2, 16, not x.",
+  "trap": "Solving fully to 4; stopping at 48; adding 2."
+ },
+ "DAY120/math-m2-09": {
+  "topic": "Strip trimmed from one edge of a square board",
+  "task": "After a cut, area satisfies x(x-2)=48, where x is original side in inches. Interpret x-2 as the trimmed board's shorter side.",
+  "trap": "Calling it the strip's width, original side, or removed area."
+ },
+ "DAY120/math-m2-13": {
+  "topic": "Break-even prices for a lemonade stall",
+  "task": "Daily profit is P=-2x^2+36x-130 when a pitcher costs x dollars. Find the greater price giving zero profit, 13.",
+  "trap": "Reporting lesser price 5; vertex price 9; sign errors."
+ },
+ "DAY121/math-m1-04": {
+  "topic": "pure math",
+  "task": "If x=2 is a solution of x^2+kx=14, find the constant k=5.",
+  "trap": "Omitting division by 2 gives 10; adding 4 to 14 gives 9."
+ },
+ "DAY121/math-m1-20": {
+  "topic": "Moving away from a small outdoor loudspeaker",
+  "task": "Intensity varies inversely with distance squared. Moving 6 meters farther makes intensity one-fourth as great; find the new distance, 12 meters.",
+  "trap": "Reporting original distance 6; treating intensity as inverse to distance."
+ },
+ "DAY121/math-m2-04": {
+  "topic": "pure math",
+  "task": "The graphs of y=x^2 and y=5x meet at the origin and another point. Find that other point's y-coordinate, 25.",
+  "trap": "Reporting x-coordinate 5; doubling 5; claiming the origin is the only intersection."
+ },
+ "DAY121/math-m2-16": {
+  "topic": "pure math",
+  "task": "Solve 2^(x^2)=2^(5x-6) by equating exponents and factoring; choose the greater solution, 3.",
+  "trap": "Reading 2^(x^2) as (2^x)^2; reporting smaller root 2 or product 6."
+ },
+ "DAY121/math-m2-22": {
+  "topic": "pure math",
+  "task": "Find the sum of all solutions of x^3+2x^2-15x=0 by factoring out x: solutions 0, 3, -5 sum to -2.",
+  "trap": "Sign reversal gives 2; multiplying roots; omitting a nonzero root."
+ },
+ "DAY122/math-m1-09": {
+  "topic": "pure math",
+  "task": "Choose the positive solution of 4x^2=9, giving the fraction 3/2.",
+  "trap": "Leaving 9/4; rooting only the numerator to 3/4; inverting the fraction."
+ },
+ "DAY122/math-m1-13": {
+  "topic": "Think-of-a-number puzzle card",
+  "task": "Twice the square of a positive number is 28 more than the number. Translate to 2x^2=x+28 and find 4.",
+  "trap": "Squaring twice the number; subtracting 28 from the wrong side; sign-flipped root 3.5."
+ },
+ "DAY122/math-m2-07": {
+  "topic": "pure math",
+  "task": "Solve 2sqrt(x)=14 by dividing, then squaring; x=49.",
+  "trap": "Stopping at 7; squaring 14 without squaring the coefficient."
+ },
+ "DAY122/math-m2-14": {
+  "topic": "pure math",
+  "task": "Among four quadratic equations, choose the one with exactly one distinct real solution, such as 4x^2-20x+25=0, by discriminant or perfect-square form.",
+  "trap": "Choosing difference of squares; assuming perfect-square end terms guarantee one solution."
+ },
+ "DAY123/math-m1-11": {
+  "topic": "pure math",
+  "task": "3x^2+kx+12=0 has exactly one real solution and k is positive. Use k^2=4(3)(12) to find 12.",
+  "trap": "Omitting 3 or 4 from the discriminant; reporting 144."
+ },
+ "DAY123/math-m1-21": {
+  "topic": "pure math",
+  "task": "Given 1/R=1/a+1/b with positive a greater than R, solve for b: b=aR/(a-R).",
+  "trap": "Inverting termwise to b=R-a; reversing denominator signs; adding a and R."
+ },
+ "DAY123/math-m2-09": {
+  "topic": "Lab tracer whose amount halves every six hours",
+  "task": "An 800-milligram sample is modeled by 800(1/2)^(t/6). Find t when 100 milligrams remain; t=18.",
+  "trap": "Reporting 3 half-lives; assuming linear loss; dividing 6 by 3."
+ },
+ "DAY123/math-m2-16": {
+  "topic": "pure math",
+  "task": "For any solution of x^2+y^2=25 and y=x+1, find xy. Both points give 12; squaring y-x also works.",
+  "trap": "Adding coordinates; forgetting the middle term when squaring; reporting 24."
+ },
+ "DAY123/math-m2-19": {
+  "topic": "pure math",
+  "task": "The parabolas y=x^2-2x+3 and y=-x^2+4x+3 meet at two points. Find the point other than (0,3): (3,6).",
+  "trap": "Losing the squared term when combining; using a vertex; evaluating y incorrectly."
+ },
+ "DAY124/math-m1-20": {
+  "topic": "pure math",
+  "task": "The circle x^2+(y-2)^2=100 meets the line y=8 at two points. Find the distance between them, 16.",
+  "trap": "Reporting half-chord 8; diameter 20; substituting 8 without subtracting 2."
+ },
+ "DAY124/math-m1-22": {
+  "topic": "Home-and-away schedule in a handball league",
+  "task": "Each team hosts every other team once, producing 90 games. Solve n(n-1)=90 for the number of teams, 10.",
+  "trap": "Dividing by 2 as if each pair met once; reporting opponents, 9."
+ },
+ "DAY124/math-m2-03": {
+  "topic": "pure math",
+  "task": "One solution of 2x^2+6x-1=0 is (-3+sqrt(k))/2. Apply the quadratic formula and simplify the radical to find k=11.",
+  "trap": "Leaving discriminant 44; using 36-8; halving 44 to 22."
+ },
+ "DAY124/math-m2-19": {
+  "topic": "Diagonal crease across a square origami sheet",
+  "task": "Folding along a diagonal makes a triangle of area 72 square centimeters. Find sheet side 12, then crease length 12sqrt(2).",
+  "trap": "Treating 72 as sheet area; reporting side 12; doubling the side."
+ },
+ "DAY124/math-m2-22": {
+  "topic": "pure math",
+  "task": "For 2x^2-kx+(k-4)=0, the sum of solutions is three times their product. Relate k/2 and (k-4)/2 to find k=6.",
+  "trap": "Using -k/2 for the sum; tripling the wrong quantity."
+ },
+ "DAY125/math-m1-06": {
+  "topic": "pure math",
+  "task": "Given x^2-y^2=45 and x-y=5, factor the difference of squares, find x+y=9, then x=7.",
+  "trap": "Reporting 9 or y=2; writing x^2-y^2 as (x-y)^2."
+ },
+ "DAY125/math-m1-15": {
+  "topic": "pure math",
+  "task": "Solve (x-3)(x+2)=14 by expanding and moving 14 before factoring; choose the positive solution, 5.",
+  "trap": "Setting each factor equal to 14 or 0 gives 17, 12, or 3."
+ },
+ "DAY125/math-m2-04": {
+  "topic": "Diameter of a round floor map in a gallery",
+  "task": "A circular floor map has area 64pi square feet. Solve pi r^2=64pi and give its diameter, 16 feet.",
+  "trap": "Reporting radius 8; halving 64; confusing area with circumference."
+ },
+ "DAY125/math-m2-13": {
+  "topic": "Rising work platform passing a descending crane hook",
+  "task": "Heights after t seconds are 4t and 60-t^2 feet, starting together. Find the height where they are level, 24 feet.",
+  "trap": "Reporting time 6; using rejected root 10 to get 40."
+ },
+ "DAY125/math-m2-18": {
+  "topic": "pure math",
+  "task": "Find the positive solution of (x+1)/6=4/(x-4) by cross multiplying to x^2-3x-28=0; answer 7.",
+  "trap": "Setting x+1 and x-4 equal to separate factors; sign reversal gives 4."
+ }
+}

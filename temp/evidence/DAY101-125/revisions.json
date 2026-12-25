@@ -1,0 +1,158 @@
+[
+ {
+  "day": "DAY101",
+  "qid": "english-m1-23",
+  "round": "v1",
+  "action": "rewrite",
+  "note": "The kelp holdfast passage repeated an existing item, so a new cause-and-effect transition question about barnacles on a rocky shore replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY67/english-m2-01",
+    "reason": "Same passage content and argument: a kelp holdfast looks like roots but only grips the rock while the blades take in nutrients from the water."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-23",
+   "passage": "The roots of a land plant do more than anchor it; they also draw water and nutrients out of the soil. At the base of a giant kelp is a tangled structure, the holdfast, that looks much like a mass of roots. ______ the holdfast serves mainly to grip the rock, while the kelp’s blades take in nutrients straight from the surrounding water.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Therefore,",
+    "B": "In other words,",
+    "C": "For instance,",
+    "D": "By contrast,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Roots absorb water and nutrients, whereas the holdfast mainly just grips; “By contrast” marks this difference in function.",
+   "distractors": {
+    "A": "Signals a result, but the holdfast’s limited function does not follow from its rootlike look.",
+    "B": "Signals a restatement, but the sentence gives new information that differs from what was said about roots.",
+    "C": "Signals an example, but the holdfast does not illustrate how roots work."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY101",
+  "qid": "english-m1-26",
+  "round": "v1",
+  "action": "rewrite",
+  "note": "The Miura fold notes repeated an existing item, so a new notes set on modular origami with a similarity goal replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY67/english-m2-27",
+    "reason": "Same Miura fold notes (parallelogram creases, Koryo Miura, opens in one motion by opposite corners, 1995 Japanese spacecraft array) and nearly the same key idea."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The Miura fold is a way of creasing a flat sheet.\n- It is named for Koryo Miura, a Japanese astrophysicist.\n- The creases divide the sheet into repeated parallelograms.\n- A sheet folded this way can be opened in a single motion by pulling two opposite corners.\n- A Japanese satellite launched in 1995 carried a solar panel array folded in this pattern.",
+   "stem": "The student wants to explain a practical advantage of the Miura fold. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "The Miura fold, a way of creasing a flat sheet, takes its name from the Japanese astrophysicist Koryo Miura.",
+    "B": "When a flat sheet is creased with the Miura fold, the lines divide its surface into a pattern of repeated parallelograms.",
+    "C": "In 1995, a satellite launched by Japan carried a solar panel array that had been folded in the pattern named for Koryo Miura.",
+    "D": "With the Miura fold, a creased sheet can be opened in one motion simply by pulling two opposite corners."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Being able to open the whole sheet in one motion is a practical benefit of the fold.",
+   "distractors": {
+    "A": "Tells whom the fold is named for, not why it is useful.",
+    "B": "Describes how the creases look, not what benefit they give.",
+    "C": "Reports one use of the fold without saying what made it advantageous."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY101",
+  "qid": "math-m2-13",
+  "round": "v1",
+  "action": "edit",
+  "note": "The question asked for a slope interpretation, which tests linear functions; it now asks for the two-variable linear equation that matches the same graph.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear functions; the slot needs Linear equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-13",
+   "passage": null,
+   "stem": "![Line graph of number of residents, in thousands, from 0 to 40, against years since 2005, from 0 to 20. A line segment falls from the marked point (0, 36) through the marked point (10, 30) and ends at 15 years.](new:fig1)\n\nThe graph models the number of residents \\(y\\), in thousands, of a river town \\(x\\) years after 2005, for the years 2005 to 2020. Which statement is the best interpretation of the slope of the graph in this context?",
+   "choices": {
+    "A": "The number of residents decreased by 600 every year.",
+    "B": "The number of residents decreased by 6,000 every year.",
+    "C": "The number of residents decreased by 600 every 10 years.",
+    "D": "The number of residents decreased by 6 every 10 years."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "graph",
+     "alt": "Line graph of number of residents, in thousands, from 0 to 40, against years since 2005, from 0 to 20. A line segment falls from the marked point (0, 36) through the marked point (10, 30) and ends at 15 years.",
+     "spec": {
+      "type": "graph",
+      "x": [
+       0,
+       20,
+       5
+      ],
+      "y": [
+       0,
+       40,
+       2
+      ],
+      "xnum": 5,
+      "ynum": 10,
+      "curves": [
+       {
+        "expr": "36-0.6*x",
+        "domain": [
+         0,
+         15
+        ]
+       }
+      ],
+      "points": [
+       {
+        "at": [
+         0,
+         36
+        ]
+       },
+       {
+        "at": [
+         10,
+         30
+        ]
+       }
+      ],
+      "xlabel": "Years since 2005",
+      "ylabel": "Residents (thousands)"
+     }
+    }
+   ],
+   "rationale": "The line passes through \\((0, 36)\\) and \\((10, 30)\\), so its slope is \\(\\frac{30 - 36}{10} = -0.6\\) thousand residents per year, a decrease of 600 residents each year.",
+   "distractors": {
+    "B": "Reads the total change over 10 years as the change in one year.",
+    "C": "Attaches the yearly change to a 10-year period.",
+    "D": "Ignores that the vertical axis is in thousands of residents."
+   },
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "medium"
+  }
+ }
+]

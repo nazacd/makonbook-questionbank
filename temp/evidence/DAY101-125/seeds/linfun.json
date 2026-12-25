@@ -1,0 +1,597 @@
+{
+ "DAY101/math-m1-03": {
+  "topic": "How long a bicycle courier's morning loop takes as stops are added",
+  "task": "Given T(x) = 3x + 14, minutes for a loop with x stops, find the time for 12 stops (50) by direct evaluation.",
+  "trap": "Adding 3 and 14 before multiplying, or omitting the 14."
+ },
+ "DAY101/math-m1-07": {
+  "topic": "Pages still unscanned after a feed scanner's 20-minute warm-up in a records room",
+  "task": "Scanner warms up 20 minutes, then scans 18 pages per minute through 5,400 pages. Find pages remaining h hours after switch-on, h at least 1/3: 5,760 - 1,080h.",
+  "trap": "Ignoring the delay (5,400 - 1,080h), subtracting the warm-up pages (5,040), or leaving the rate per minute."
+ },
+ "DAY101/math-m1-22": {
+  "topic": "Flour left in a sack as loaves of rye are mixed",
+  "task": "Given F(n) = 25 - 0.6n, kilograms of flour left after n loaves, choose the meaning of 0.6: kilograms used per loaf.",
+  "trap": "Reading 0.6 as starting flour, flour remaining, or loaves per kilogram."
+ },
+ "DAY101/math-m2-12": {
+  "topic": "Running total of hours a trail-repair crew has logged, including hours banked beforehand",
+  "task": "Table gives weeks 3, 7, 11 and total hours 64, 108, 152. Get slope 11, extend back to week 0, and choose the hours logged before week 1: 31.",
+  "trap": "Using 64 or 53 as the start, or giving the weekly rate 11."
+ },
+ "DAY101/math-m2-22": {
+  "topic": "Leftover length of a plank when each saw cut turns some wood into sawdust",
+  "task": "A 96-inch plank yields pieces 7.25 inches long, each cut also wasting 0.125 inch. With one cut per piece, find inches left after 8 pieces (37).",
+  "trap": "Forgetting the saw waste (38), or subtracting the waste only once."
+ },
+ "DAY102/math-m1-04": {
+  "topic": "A rooftop tank emptying steadily through an open valve",
+  "task": "Tank holds 240 gallons and drains 6 gallons per minute. Choose the function for gallons left after t minutes: 240 - 6t.",
+  "trap": "Using a positive rate, swapping start and rate, or factoring the 240 with t."
+ },
+ "DAY102/math-m1-19": {
+  "topic": "pure math",
+  "task": "Table shows linear f with x = 2, 4, 6 and f(x) = 11, 19, 27. Work back one table step to find f(0) = 3.",
+  "trap": "Subtracting the per-unit slope 4 once instead of the full step 8."
+ },
+ "DAY102/math-m2-01": {
+  "topic": "pure math",
+  "task": "f(x) = ax + b with a negative, and f(f(x)) = 9x + 8. Matching coefficients gives a = -3, b = -4; find f(1) = -7.",
+  "trap": "Taking a = 3 (giving 5), taking b = 8, or a sign slip in ab + b."
+ },
+ "DAY102/math-m2-05": {
+  "topic": "A jam seller's Saturday profit after paying for a stall",
+  "task": "Given P(x) = 4.5x - 60, dollars of profit from x jars, choose what 60 represents: the fixed cost paid regardless of sales.",
+  "trap": "Reading 60 as jars sold, price per jar, or profit from zero jars being positive."
+ },
+ "DAY103/math-m1-03": {
+  "topic": "pure math",
+  "task": "Given f(x) = 7x - 3 and f(k) = 32, solve one equation for k = 5.",
+  "trap": "Evaluating f(32), subtracting 3 rather than adding, or giving 35."
+ },
+ "DAY103/math-m1-12": {
+  "topic": "A teenager's jar of saved babysitting money",
+  "task": "Savings begin at $350 and rise by $45 each month. Choose the function for the balance after m months: 45m + 350.",
+  "trap": "Swapping the start and monthly amount, multiplying the sum by m, or subtracting."
+ },
+ "DAY103/math-m1-15": {
+  "topic": "Price of hand-dyed skeins with a reduced price after the fifth",
+  "task": "For x at least 5 skeins, total cost is C(x) = 7x + 10; the first five share one higher price. Use C(5) = 45 to find that price, $9.",
+  "trap": "Answering 7, 10, or 17 by treating 10 as the first-skein price or a flat fee."
+ },
+ "DAY103/math-m2-01": {
+  "topic": "Radio signal travel distance from a relay satellite to a ground dish",
+  "task": "Given d(t) = 300,000t, approximate kilometers a radio signal travels in t seconds, interpret d(0.12) = 36,000 in context.",
+  "trap": "Swapping input and output, or treating 36,000 as a speed or a rate."
+ },
+ "DAY103/math-m2-06": {
+  "topic": "pure math",
+  "task": "A graphed line falls through (0, 4) and (2, 0). Identify its equation, y = -2x + 4.",
+  "trap": "Sign of slope, reciprocal slope -1/2, or using the x-intercept 2 as the constant."
+ },
+ "DAY104/math-m1-07": {
+  "topic": "A handheld lantern's charge running down on a camping night",
+  "task": "Given B(t) = 96 - 8t, percent charge after t hours, choose what the t-intercept 12 means: hours until the lantern is empty.",
+  "trap": "Reading 12 as starting charge, percent lost hourly, or charge at hour zero."
+ },
+ "DAY104/math-m1-10": {
+  "topic": "pure math",
+  "task": "Line y = g(x) is parallel to y = 4x - 1 and passes through (0, 6). Choose g(x) = 4x + 6.",
+  "trap": "Using the negative reciprocal slope, keeping -1, or using 6 as slope."
+ },
+ "DAY104/math-m2-02": {
+  "topic": "Distance covered by a regional train, with speed per hour and time in minutes",
+  "task": "A train moves at a constant 90 kilometers per hour. Choose the function for kilometers traveled in m minutes: 1.5m.",
+  "trap": "Using 90m, multiplying by 60, or inverting to m/1.5."
+ },
+ "DAY104/math-m2-06": {
+  "topic": "pure math",
+  "task": "Linear f has a graph with slope 5 and y-intercept (0, -2). Pick its equation, f(x) = 5x - 2.",
+  "trap": "Swapping the two numbers, or changing the sign of the constant."
+ },
+ "DAY104/math-m2-22": {
+  "topic": "pure math",
+  "task": "From a graphed line with clear lattice points, read f(3) by going from x = 3 to the line (value 1).",
+  "trap": "Finding x where f(x) = 3, reading the intercept, or dropping a sign."
+ },
+ "DAY105/math-m1-03": {
+  "topic": "pure math",
+  "task": "The graph shows y = f(x + 2) + 1, a line through (0, 10) and (4, 2). Undo both shifts to find f(x) = -2x + 13.",
+  "trap": "Shifting x the wrong way, adding rather than subtracting 1, or reporting the shown line."
+ },
+ "DAY105/math-m1-07": {
+  "topic": "A small hatchback's original price recovered from its later value",
+  "task": "A car loses $1,800 in value yearly and is worth $18,600 after 3 years. Find its value when new, $24,000.",
+  "trap": "Subtracting the loss instead of adding, or adding only one year's loss."
+ },
+ "DAY105/math-m1-18": {
+  "topic": "pure math",
+  "task": "A graphed line passes through marked points (-2, 1) and (2, 3). Find the slope of f, 1/2.",
+  "trap": "Inverted ratio 2, wrong sign, or giving the y-intercept 2."
+ },
+ "DAY105/math-m2-01": {
+  "topic": "A sunflower seedling's added height over a ten-day stretch",
+  "task": "Given h(d) = 0.4d + 12 in centimeters, find how much the height increases from day 5 to day 15: 4 centimeters.",
+  "trap": "Reporting h(15) = 18 or h(5) = 14, or including the 12."
+ },
+ "DAY105/math-m2-07": {
+  "topic": "pure math",
+  "task": "For f(x) = -2x + 19, find f(-4) = 27, handling the product of two negatives.",
+  "trap": "Computing 19 - 8 = 11 by losing a sign."
+ },
+ "DAY106/math-m1-03": {
+  "topic": "pure math",
+  "task": "For f(x) = -3x + 8, decide which listed ordered pair lies on the graph, such as (2, 2), by substitution.",
+  "trap": "Reversed coordinates, a sign error with -3x, or a point satisfying y = 3x + 8."
+ },
+ "DAY106/math-m1-08": {
+  "topic": "Turning a ruler measurement on a hiking map into trail distance",
+  "task": "On a map, 1 centimeter stands for 2.5 kilometers. Choose the function giving actual kilometers for a measured x centimeters: 2.5x.",
+  "trap": "Dividing by 2.5, adding 2.5, or writing the reverse conversion."
+ },
+ "DAY106/math-m1-18": {
+  "topic": "Water a potter adds to dry clay powder",
+  "task": "Graph shows liters of water against kilograms of dry clay, through the origin and (8, 3). Choose the correct meaning of the slope: 3/8 liter per kilogram.",
+  "trap": "Inverting to 8/3 liters per kilogram, or reading a point as the rate."
+ },
+ "DAY106/math-m2-01": {
+  "topic": "Money left in a heritage railway's track-repair fund",
+  "task": "Graph shows thousands of dollars left against weeks, falling from (0, 90) to (15, 0). Choose the meaning of the y-intercept: the fund's amount at the start.",
+  "trap": "Confusing it with weekly spending, total weeks, or money left at the end."
+ },
+ "DAY106/math-m2-06": {
+  "topic": "pure math",
+  "task": "Using a graphed increasing line with labeled grid, find the x for which f(x) = 5 by reading across, then down (x = 4).",
+  "trap": "Reading f(5) instead of solving f(x) = 5."
+ },
+ "DAY107/math-m1-01": {
+  "topic": "Energy stored in a cabin battery charged by rooftop panels",
+  "task": "Stored energy rises linearly: 10 kilowatt-hours after 2 sunny hours, 19 after 5. Choose E(h) = 3h + 4.",
+  "trap": "Using 10 as the starting value, slope 9, or assuming proportionality (5h)."
+ },
+ "DAY107/math-m1-07": {
+  "topic": "pure math",
+  "task": "Linear f satisfies f(0) = 4 and f(3) = 19. Find the slope 5, then f(5) = 29.",
+  "trap": "Using 15 as slope, or forgetting to add the 4."
+ },
+ "DAY107/math-m1-20": {
+  "topic": "pure math",
+  "task": "Choose the x-intercept of the graph of f(x) = 6x - 24: (4, 0).",
+  "trap": "Giving (0, -24), (-4, 0), or (0, 4)."
+ },
+ "DAY107/math-m2-04": {
+  "topic": "pure math",
+  "task": "Given f(x) = mx + 7 and f(2) = 15, find the constant m = 4.",
+  "trap": "Dividing 15 by 2 first, or giving 8 without dividing."
+ },
+ "DAY107/math-m2-20": {
+  "topic": "A lake ferry's remaining distance as it nears its dock",
+  "task": "Given D(t) = 18 - 0.5t, kilometers left t minutes after departure until docking, choose the sensible domain: t from 0 to 36.",
+  "trap": "Using the range 0 to 18, stopping at 9, or allowing all nonnegative t."
+ },
+ "DAY108/math-m1-03": {
+  "topic": "pure math",
+  "task": "Given f(x) = 2x - 1 and g(x) = f(x) + 6, choose g(x) = 2x + 5.",
+  "trap": "Adding 6 to the coefficient, adding inside the input (2x + 11), or replacing -1 by 6."
+ },
+ "DAY108/math-m1-07": {
+  "topic": "A building-site crane lowering a steel beam",
+  "task": "Given H(t) = 42 - 2.5t, beam height in meters after t seconds, choose the statement combining start and motion: begins at 42 meters, falls 2.5 meters each second.",
+  "trap": "Saying it rises, or swapping height and speed."
+ },
+ "DAY108/math-m1-12": {
+  "topic": "pure math",
+  "task": "Table for linear f lists x = 1, 2, 4 with values 9, 13, and a blank. Fill the blank: 21.",
+  "trap": "Ignoring the skipped x = 3 and answering 17."
+ },
+ "DAY108/math-m2-01": {
+  "topic": "Copies of a neighborhood cookbook page run for a fixed budget",
+  "task": "Printing costs $25 setup plus $0.08 per page. Find how many pages cost $57 in total: 400.",
+  "trap": "Dividing 57 by 0.08, adding setup, or misplacing the decimal point."
+ },
+ "DAY108/math-m2-11": {
+  "topic": "Two siblings' savings, one in a table and one as a formula",
+  "task": "Table: months 3, 7, 10; balances 285, 425, 530, linear. Other balance is 50m + 105. Derive 35m + 180, then find when balances match: month 5.",
+  "trap": "Using 285 as the start, or comparing at only one table row."
+ },
+ "DAY109/math-m1-03": {
+  "topic": "Diameter of a park oak measured from the year 2010",
+  "task": "Given D(t) = 0.6t + 14, centimeters t years after 2010, find the diameter in 2025: 23.",
+  "trap": "Substituting 2025 or 25, or leaving out the 14."
+ },
+ "DAY109/math-m1-07": {
+  "topic": "A walker's steady climb toward a mountain hut",
+  "task": "Elevation is 620 meters after 1 hour and 1,490 meters after 4 hours, changing linearly. Find meters gained per hour: 290.",
+  "trap": "Dividing the change by 4, or dividing 1,490 by 4."
+ },
+ "DAY109/math-m1-20": {
+  "topic": "pure math",
+  "task": "For linear f, f(5) - f(2) = 12. Find f(11) - f(4) = 28 using slope alone, without knowing f(0).",
+  "trap": "Assuming equal differences, treating 12 as slope (84), or thinking there is not enough information."
+ },
+ "DAY109/math-m2-10": {
+  "topic": "pure math",
+  "task": "Given f(x) = 5(x - 2) + 3, find the y-coordinate where the graph meets the y-axis: -7.",
+  "trap": "Taking 3 as intercept, using -2, or failing to distribute (5x + 1)."
+ },
+ "DAY109/math-m2-17": {
+  "topic": "pure math",
+  "task": "Choose the linear function with f(0) = 6 and f(2) = 0: f(x) = -3x + 6.",
+  "trap": "Positive slope, slope -1/3, or using 2 as the constant."
+ },
+ "DAY109/math-m2-21": {
+  "topic": "Paint needed for two coats on a community center wall",
+  "task": "One gallon covers 350 square feet once. Choose the function for gallons needed to give A square feet two coats: A/175.",
+  "trap": "Forgetting the second coat, halving the area instead (A/700), or multiplying by 350."
+ },
+ "DAY110/math-m1-07": {
+  "topic": "pure math",
+  "task": "Given f(x) = 3x + 2 and g(x) = f(x + 4), find g(1) = 17 by evaluating f at 5.",
+  "trap": "Computing f(1) + 4 = 9."
+ },
+ "DAY110/math-m1-10": {
+  "topic": "Water leaving a garden pipe into a measuring drum",
+  "task": "Table lists minutes 2, 5, 8 and total liters 44, 110, 176. Find the flow in liters per minute: 22.",
+  "trap": "Reporting the step of 66 without dividing by 3 minutes."
+ },
+ "DAY110/math-m2-01": {
+  "topic": "pure math",
+  "task": "Table for linear f shows x = -1, 0, 1 and values 10, 7, 4. Find the x for which f(x) = -5: 4.",
+  "trap": "Evaluating at -5 to get 22, or miscounting steps."
+ },
+ "DAY110/math-m2-19": {
+  "topic": "pure math",
+  "task": "The graph of f(x) = -4x + b passes through (3, 2). Find b = 14.",
+  "trap": "Adding -12 rather than 12, giving -10."
+ },
+ "DAY111/math-m1-04": {
+  "topic": "pure math",
+  "task": "For f(x) = 9 - 2x, choose how f(x) changes when x increases by 4: it decreases by 8.",
+  "trap": "Decreases by 2, increases by 8, or evaluates f(4) = 1."
+ },
+ "DAY111/math-m1-07": {
+  "topic": "Working backward from a prepaid phone bill",
+  "task": "A monthly plan costs $18 plus $4 per gigabyte. Choose the equation that gives g, the gigabytes used, for a $46 bill: 4g + 18 = 46.",
+  "trap": "Swapping fee and rate, combining 22g, or subtracting the fee on the wrong side."
+ },
+ "DAY111/math-m1-18": {
+  "topic": "pure math",
+  "task": "Graphed line meets the axes at (6, 0) and (0, 4). With intercepts named (a, 0) and (0, b), find a + b = 10.",
+  "trap": "Multiplying the intercepts, or using only one of them."
+ },
+ "DAY111/math-m2-03": {
+  "topic": "Two bean plants of equal starting height raised under different lamps",
+  "task": "Heights in centimeters after d days are A(d) = 0.5d + 8 and B(d) = 0.8d + 8. Choose the true comparison: same start, B grows faster.",
+  "trap": "Thinking larger rate means taller start, or that both grow equally."
+ },
+ "DAY111/math-m2-06": {
+  "topic": "pure math",
+  "task": "The visible part of a graphed line includes (1, 2) and (3, 8). Extend the pattern beyond the window to find f(5) = 14.",
+  "trap": "Adding only one unit's change (11), or assuming proportionality."
+ },
+ "DAY111/math-m2-12": {
+  "topic": "A beeswax taper that shortens a known amount every two hours",
+  "task": "A 24-centimeter candle shortens 3 centimeters every 2 hours. Choose the function for height after t hours: 24 - 1.5t.",
+  "trap": "Using 3t, multiplying to 6t, or inverting to 2/3."
+ },
+ "DAY112/math-m1-18": {
+  "topic": "Ground length needed for a gentle ramp up to a station platform",
+  "task": "Given h(x) = x/12, rise in feet over x horizontal feet, find the horizontal length for a rise of 2.5 feet: 30.",
+  "trap": "Dividing 2.5 by 12 instead of multiplying."
+ },
+ "DAY112/math-m1-20": {
+  "topic": "pure math",
+  "task": "For f(x) = 2x + 9, find f(5) + f(-5) = 18, noticing that the variable parts cancel.",
+  "trap": "Counting 9 only once, or evaluating f(0)."
+ },
+ "DAY112/math-m2-01": {
+  "topic": "pure math",
+  "task": "Table lists x = 0, 1, 2, 3 and f(x) = 5, 8, 11, 14. Choose the matching equation, f(x) = 3x + 5.",
+  "trap": "Equation that fits only the first row, or swaps 3 and 5."
+ },
+ "DAY112/math-m2-07": {
+  "topic": "pure math",
+  "task": "Linear f satisfies f(x + 3) = f(x) - 12 for every x, and f(5) = 1. Infer slope -4 and find f(0) = 21.",
+  "trap": "Using slope -12 (61), positive slope (-19), or subtracting 12 once."
+ },
+ "DAY113/math-m1-01": {
+  "topic": "Checking which value chart fits a used van's steady loss in worth",
+  "task": "Given V(t) = 21,000 - 1,500t, choose which small list of t = 0, 1, 2 values matches: 21,000; 19,500; 18,000.",
+  "trap": "Values increasing, starting at 19,500, or falling by a percentage instead."
+ },
+ "DAY113/math-m1-05": {
+  "topic": "pure math",
+  "task": "A linear function's graph passes through the origin and (4, 10). Choose f(x) = 2.5x.",
+  "trap": "Using 0.4x, x + 6, or 10x."
+ },
+ "DAY113/math-m1-07": {
+  "topic": "Honey jars a new seller must sell before covering the stall fee",
+  "task": "Earnings after a fee are E(x) = 6x - 45. Find the least whole number of jars giving a positive amount: 8.",
+  "trap": "Rounding 7.5 down to 7 or entering 7.5."
+ },
+ "DAY113/math-m2-14": {
+  "topic": "Snow melting on a village green during one mild day",
+  "task": "Depth is 22 centimeters at 9 a.m., 16 at 1 p.m., and linear. Choose depth t hours after 6 a.m.: 26.5 - 1.5t.",
+  "trap": "Using 22 as the constant, shifting three hours the wrong way (17.5), or using slope -6."
+ },
+ "DAY113/math-m2-19": {
+  "topic": "Roasting fee expressed through the weight of green beans brought in",
+  "task": "Beans lose 15% of weight in roasting. A roaster charges $15 plus $0.25 per roasted ounce. Find cost for g pounds of green beans: 3.4g + 15.",
+  "trap": "Ignoring weight loss (4g), using 0.15 as the kept part, or skipping ounces."
+ },
+ "DAY114/math-m1-01": {
+  "topic": "pure math",
+  "task": "A graphed line crosses the x-axis at -3 and the y-axis at 6. Choose the solution of f(x) = 0: -3.",
+  "trap": "Giving f(0) = 6, dropping the negative sign, or giving the slope 2."
+ },
+ "DAY114/math-m1-07": {
+  "topic": "A parcel driver's pay after a raise in the daily base",
+  "task": "Daily pay is P(n) = 3n + 80 for n parcels. The base rises by $10, per-parcel pay unchanged. Choose the new function: 3n + 90.",
+  "trap": "Adding 10 to the per-parcel rate, or multiplying by 10."
+ },
+ "DAY114/math-m1-10": {
+  "topic": "Rain running from a shed roof into a barrel that already holds water",
+  "task": "Each millimeter of rain puts 40 liters into a barrel already holding 15 liters. Choose liters after r millimeters, before it fills: 40r + 15.",
+  "trap": "Swapping 40 and 15, combining to 55r, or subtracting the 15."
+ },
+ "DAY114/math-m2-01": {
+  "topic": "pure math",
+  "task": "Given f(x) = 4x + 1 and g(x) = x - 6, find f(3) - g(3) = 16.",
+  "trap": "Subtracting -3 as positive 3, giving 10, or adding the outputs."
+ },
+ "DAY114/math-m2-20": {
+  "topic": "pure math",
+  "task": "Choose the function whose graph is perpendicular to y = 2x + 1 and has y-intercept 3: f(x) = -x/2 + 3.",
+  "trap": "Slope 2 (parallel), -2, or 1/2."
+ },
+ "DAY115/math-m1-05": {
+  "topic": "Total mass of a mixer truck carrying wet concrete",
+  "task": "Given M(v) = 2.4v + 12, tonnes for a truck carrying v cubic meters, choose what the term 2.4v represents: mass of the concrete alone.",
+  "trap": "Mass per cubic meter, empty truck mass, or whole loaded mass."
+ },
+ "DAY115/math-m1-07": {
+  "topic": "pure math",
+  "task": "Given f(x) = 3x + 9, choose the expression equal to f(a + 1): 3a + 12.",
+  "trap": "Not distributing (3a + 10), or giving f(a) or f(a) times 1."
+ },
+ "DAY115/math-m2-05": {
+  "topic": "pure math",
+  "task": "Linear f passes through (c, 5), (c + 4, 13), and (0, 2c). Find slope 2, then use 5 = 2c + 2c to get f(x) = 2x + 5/2.",
+  "trap": "Reporting c = 5/4 as the intercept, taking 5 as intercept, or a slope of 8."
+ },
+ "DAY115/math-m2-08": {
+  "topic": "Seats left for an amateur theater's opening night",
+  "task": "Seats remaining after d days of sales are S(d) = 480 - 35d. Choose what the solution of 480 - 35d = 200 represents: days until 200 seats remain.",
+  "trap": "Days until 200 are sold, seats sold daily, or seats left after 200 days."
+ },
+ "DAY115/math-m2-14": {
+  "topic": "A garden path laid from equal slabs beyond a short brick edge",
+  "task": "Table: slabs 1, 2, 3, 4; total path length 30, 55, 80, 105 centimeters. Choose L(n) = 25n + 5.",
+  "trap": "Using 30n, using 30 as the constant, or fitting only one row."
+ },
+ "DAY116/math-m1-05": {
+  "topic": "Shell length of young oysters measured on a farm rope",
+  "task": "Graph of shell length against months goes from (0, 20) to (10, 45), in millimeters. Choose the average growth per month: 2.5 millimeters.",
+  "trap": "Dividing 45 by 10, giving total growth 25, or inverting to 0.4."
+ },
+ "DAY116/math-m1-07": {
+  "topic": "Fuel left in a city bus partway through its shift",
+  "task": "A bus begins with 250 liters and uses 0.4 liter per kilometer. Find liters left after 300 kilometers: 130.",
+  "trap": "Giving fuel used, 120, rather than fuel left."
+ },
+ "DAY116/math-m2-01": {
+  "topic": "pure math",
+  "task": "A graphed decreasing line crosses the x-axis at 3. Choose where f(x) is positive: x less than 3.",
+  "trap": "Reversing the inequality, using the y-intercept, or thinking falling lines are negative."
+ },
+ "DAY116/math-m2-08": {
+  "topic": "pure math",
+  "task": "Choose the function with slope 1/2 whose graph passes through (4, 5): f(x) = x/2 + 3.",
+  "trap": "Using 5 as the constant, solving with swapped coordinates, or slope 2."
+ },
+ "DAY117/math-m1-04": {
+  "topic": "A camera drone descending to photograph a barn roof",
+  "task": "A drone at 120 meters descends 4 meters per second. Find the seconds until its altitude is 52 meters: 17.",
+  "trap": "Dividing 52 by 4, or dividing 120 by 4."
+ },
+ "DAY117/math-m1-07": {
+  "topic": "pure math",
+  "task": "Given f(x) = 8x - 5, find the y-coordinate of the y-intercept of the graph of y = f(x) + 12: 7.",
+  "trap": "Giving 12 or 17 by mishandling the -5."
+ },
+ "DAY117/math-m2-01": {
+  "topic": "Two ferries sailing between an island and the mainland",
+  "task": "Graph shows each ferry's distance from the island against minutes; the lines cross at (20, 6). Choose the meaning: at 20 minutes both are 6 kilometers from the island.",
+  "trap": "Claiming equal speeds, arrival at port, or swapping time and distance."
+ },
+ "DAY117/math-m2-05": {
+  "topic": "Early heating of a pottery kiln from room temperature",
+  "task": "Graph of kiln temperature runs from (0, 20) to (4, 620), in hours and degrees Celsius. Choose T(h) = 150h + 20.",
+  "trap": "Slope 155 from ignoring the start, slope 600, or swapped constants."
+ },
+ "DAY117/math-m2-21": {
+  "topic": "pure math",
+  "task": "Given f(x) = -x + 10, find the value of x for which f(x) = x: 5.",
+  "trap": "Solving f(x) = 0 to get 10, or giving 0 or -5."
+ },
+ "DAY118/math-m1-07": {
+  "topic": "A slow laboratory pipe timed in seconds but recorded in minutes",
+  "task": "A pipe delivers 0.25 liter each second. Volume after m minutes is V(m) = km. Find k = 15.",
+  "trap": "Dividing by 60, or leaving k as 0.25."
+ },
+ "DAY118/math-m1-10": {
+  "topic": "How many loaded wagons one locomotive may haul",
+  "task": "A locomotive has mass 120 tonnes; each loaded wagon adds 80. Total mass may not exceed 2,000 tonnes. Choose the greatest number of wagons: 23.",
+  "trap": "Rounding 23.5 up, or ignoring the locomotive to get 25."
+ },
+ "DAY118/math-m1-20": {
+  "topic": "pure math",
+  "task": "Table lists x = 0, 1, 2, 3 with outputs of three functions: equal differences, equal ratios, and squares. Choose which one is linear.",
+  "trap": "Taking any steadily increasing column as linear, or confusing constant ratio with constant difference."
+ },
+ "DAY118/math-m2-01": {
+  "topic": "pure math",
+  "task": "Linear f has f(0) = 12, and f(x) rises by 3 whenever x rises by 2. Choose f(x) = 1.5x + 12.",
+  "trap": "Slope 3, slope 2/3, or slope 6."
+ },
+ "DAY118/math-m2-06": {
+  "topic": "pure math",
+  "task": "Given f(x) = (4x - 10)/2, choose the slope of its graph: 2.",
+  "trap": "Reading 4 straight from the numerator, giving -5, or -10."
+ },
+ "DAY119/math-m1-07": {
+  "topic": "Seats in each row of a fan-shaped concert hall",
+  "task": "Row 1 has 22 seats and each later row has 3 more. Choose the function for seats in row n: 3n + 19.",
+  "trap": "Using 22 as the constant, subtracting twice, or swapping 3 and 22."
+ },
+ "DAY119/math-m1-22": {
+  "topic": "Cost of keeping a hired bicycle for extra half-hours",
+  "task": "Hire cost is linear in time: $23 for 3 hours, $43 for 7 hours. Choose the added cost of each extra 30 minutes: $2.50.",
+  "trap": "Giving the hourly $5, the fixed $8, or averaging 23 over six half-hours."
+ },
+ "DAY119/math-m2-01": {
+  "topic": "pure math",
+  "task": "Linear f satisfies f(1) = 6 and f(2) = 10. Step backward to choose f(0): 2.",
+  "trap": "Stepping forward to 14, assuming f(0) = 0, or giving the slope 4."
+ },
+ "DAY119/math-m2-05": {
+  "topic": "Longest time a borrowed book can be kept with renewals",
+  "task": "Total loan days are D(r) = 14r + 21 for r renewals, with at most 3 renewals allowed. Choose the greatest possible loan length: 63 days.",
+  "trap": "Omitting the first period (42), using r = 1, or computing 35 times 3."
+ },
+ "DAY120/math-m1-03": {
+  "topic": "Average money kept per ticket after paying hall hire",
+  "task": "Net income from n tickets is R(n) = 12n - 150 dollars. Find the average net income per ticket when 50 are sold: 9.",
+  "trap": "Giving 12, or reporting the total 450."
+ },
+ "DAY120/math-m1-08": {
+  "topic": "pure math",
+  "task": "Given f(x) = 5x + 20 and f(k) = f(2) + 30, find k = 8.",
+  "trap": "Solving f(k) = 30, or giving the change in input, 6."
+ },
+ "DAY120/math-m1-18": {
+  "topic": "A club's running tally of shooting stars on one clear night",
+  "task": "In a hypothetical linear model, the tally is 17 after 20 minutes and 38 after 50. Find the predicted tally 2 hours after counting began: 87.",
+  "trap": "Using 2 as the input, scaling proportionally, or adding 120 minutes to the last reading."
+ },
+ "DAY120/math-m2-01": {
+  "topic": "Air inside a small greenhouse compared with air outside",
+  "task": "Table pairs outside temperatures 5, 10, 15 with inside 13, 18, 23 degrees Celsius. Choose the relationship: inside is always 8 degrees warmer, g(x) = x + 8.",
+  "trap": "Subtracting 8, using slope 5 from row steps, or a doubling rule."
+ },
+ "DAY120/math-m2-03": {
+  "topic": "pure math",
+  "task": "Among four linear equations, choose the one whose graph falls from left to right and meets the y-axis above the origin, such as y = -3x + 5.",
+  "trap": "Mixing the signs of slope and intercept."
+ },
+ "DAY121/math-m1-12": {
+  "topic": "Height of stacked museum crates that nest partly into one another",
+  "task": "A stack of n nesting crates has height H(n) = 12n + 28 centimeters for n at least 1. Choose the height of a single crate: 40.",
+  "trap": "Taking 28 as one crate, giving the added height 12, or subtracting to 16."
+ },
+ "DAY121/math-m1-22": {
+  "topic": "pure math",
+  "task": "Table for linear f has inputs a, a + 3, a + 8 and outputs 10, 25, p. Find p = 50 without needing a.",
+  "trap": "Repeating the +15 step (40), or treating 15 as slope."
+ },
+ "DAY121/math-m2-07": {
+  "topic": "pure math",
+  "task": "Graph shows y = f(x) crossing the y-axis at 3, and g(x) = f(x) - 4. Choose g(0) = -1.",
+  "trap": "Giving 3, 7, or shifting the graph sideways instead."
+ },
+ "DAY121/math-m2-12": {
+  "topic": "pure math",
+  "task": "Given f(x) = 12 - 2x for x from 1 to 5, choose the greatest value of f(x): 10.",
+  "trap": "Using the largest x (2), ignoring the domain (12), or giving the input 1."
+ },
+ "DAY121/math-m2-14": {
+  "topic": "pure math",
+  "task": "Graph shows line f through (0, 2) and (4, 4). Line g is perpendicular to it and meets it at (4, 4). Choose the x-intercept of g: 6.",
+  "trap": "Giving the y-intercept 12, using slope 2 (2), or finding f's intercept (-4)."
+ },
+ "DAY122/math-m1-01": {
+  "topic": "Loudness outdoors each time distance from a small speaker doubles",
+  "task": "Level is modeled by L(n) = 90 - 6n decibels after the distance has doubled n times. Choose the level after three doublings: 72.",
+  "trap": "Using n = 8 or 2, subtracting only 6, or dividing 90."
+ },
+ "DAY122/math-m1-20": {
+  "topic": "Extra weight that explains a higher parcel charge",
+  "task": "Charge is C(w) = 1.8w + 5 dollars for w kilograms. One parcel costs $9 more than another. Choose how many kilograms heavier it is: 5.",
+  "trap": "Including the 5 dollar fee, evaluating C(9), or multiplying by 1.8."
+ },
+ "DAY122/math-m2-02": {
+  "topic": "A climbing drone's battery level written in terms of its altitude",
+  "task": "Altitude is h = 6t + 30 meters after t seconds; battery falls from 100% by 3 percentage points per minute. Choose battery as a function of h: 100 - (h - 30)/120.",
+  "trap": "Ignoring seconds versus minutes, dropping the 30-meter start, or multiplying instead of dividing by 6."
+ },
+ "DAY122/math-m2-06": {
+  "topic": "A reservoir's level sinking through a dry season",
+  "task": "Graph of water depth against weeks falls from (0, 48) to (9, 30), in meters. Choose the week when depth is 36 meters: 6.",
+  "trap": "Reading depth lost, 12, or locating depth at a different week."
+ },
+ "DAY122/math-m2-21": {
+  "topic": "Total settled snow lost beside a ski hut between two dates",
+  "task": "Graph gives depth in centimeters by day, with marked points (2, 50) and (6, 30). Choose how much depth decreased from day 2 to day 6: 20 centimeters.",
+  "trap": "Giving the daily rate 5, the final depth 30, or days elapsed."
+ },
+ "DAY123/math-m1-05": {
+  "topic": "pure math",
+  "task": "Given f(x) = 3x + 2 and g(x) = 2f(x), choose g(x) = 6x + 4.",
+  "trap": "Doubling only one term, or adding 2 instead."
+ },
+ "DAY123/math-m1-07": {
+  "topic": "A weather balloon's height above a rooftop launch point rather than the street",
+  "task": "Height above street is h(t) = 2.5t + 40 meters, released from a 40-meter roof. Choose the function for height above the roof: 2.5t.",
+  "trap": "Adding 40 again, keeping h unchanged, or changing the rate."
+ },
+ "DAY123/math-m2-06": {
+  "topic": "Group charge for a three-hour bookbinding class",
+  "task": "Each person pays $15 per hour plus $25 for materials. Choose total charge for p people attending a 3-hour class: 70p.",
+  "trap": "Charging materials once (45p + 25), or omitting the three hours (40p)."
+ },
+ "DAY123/math-m2-13": {
+  "topic": "pure math",
+  "task": "Given f(x) = 2x + 1 and g(x) = x + 8, choose the x where the two functions have equal values: 7.",
+  "trap": "Giving the common output 15, adding constants to get 9, or dividing by 3."
+ },
+ "DAY124/math-m1-07": {
+  "topic": "Finding cloth width from the number of warp threads on a loom",
+  "task": "A loom uses n = 24w + 8 threads for cloth w inches wide. Choose width as a function of n: w = (n - 8)/24.",
+  "trap": "Dividing only n, adding 8, or reversing the order of steps."
+ },
+ "DAY124/math-m1-11": {
+  "topic": "pure math",
+  "task": "Given f(x) = ax + 4 and f(-2) = 10, find a = -3, then choose f(1) = 1.",
+  "trap": "Losing the negative sign (7), stopping at a, or giving 4."
+ },
+ "DAY124/math-m2-01": {
+  "topic": "People signed in at an observatory's open evening",
+  "task": "Graph of total visitors against hours after opening rises from (0, 12) to (3, 60). Choose the meaning of the point (2, 44): two hours in, 44 people had signed in.",
+  "trap": "Reading 44 as an hourly rate, visitors remaining, or swapping coordinates."
+ },
+ "DAY124/math-m2-07": {
+  "topic": "pure math",
+  "task": "Linear f satisfies f(-2) = 5 and f(4) = 5. Recognize zero change and choose f(x) = 5.",
+  "trap": "Choosing 5x, x + 5, or an equation with slope 5/6."
+ },
+ "DAY125/math-m1-16": {
+  "topic": "Keeping an indigo pot at a fixed total volume",
+  "task": "A pot always contains 20 liters: dye concentrate and water only. Choose the function for liters of water when x liters are concentrate: 20 - x.",
+  "trap": "Writing x - 20, 20x, or x + 20."
+ },
+ "DAY125/math-m1-19": {
+  "topic": "pure math",
+  "task": "Given f(x) = -3x + 17 and f(p) = 2, find the value of 3p directly: 15.",
+  "trap": "Stopping at p = 5, or giving -15."
+ },
+ "DAY125/math-m2-01": {
+  "topic": "pure math",
+  "task": "The graph of linear f has slope 4. Choose f(7) - f(5): 8, though the intercept is unknown.",
+  "trap": "Giving the slope 4, the input difference 2, or saying it cannot be found."
+ },
+ "DAY125/math-m2-19": {
+  "topic": "pure math",
+  "task": "Graph shows lines f and g crossing at (2, 3), with f falling and g rising. Choose where f(x) is greater than g(x): x less than 2.",
+  "trap": "Reversing the inequality, or using the y-coordinate 3 as the boundary."
+ }
+}

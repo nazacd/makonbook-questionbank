@@ -1,0 +1,392 @@
+{
+ "DAY101/math-m1-02": {
+  "topic": "Resale value of a used hatchback after two yearly price drops",
+  "task": "Car worth V dollars loses 10% of its current value in each of two years. Choose the single-term expression equivalent to 0.9(0.9V).",
+  "trap": "Adds the drops to get 0.8V; gives the amount lost, 0.19V; or doubles 0.9 to get 1.8V."
+ },
+ "DAY101/math-m2-07": {
+  "topic": "Places filled in evening Portuguese classes plus online learners",
+  "task": "Given x classes with x + 4 students each and 3x online learners, write the total x(x + 4) + 3x as a two-term polynomial.",
+  "trap": "Distributes x to the first term only; adds x² and x terms together."
+ },
+ "DAY101/math-m2-20": {
+  "topic": "Average points per round in a word-tile game",
+  "task": "Total points 2n² + 11n + 20 over n + 3 rounds. Divide to get 2n + 5 + 5/(n + 3); find the positive integer n that makes the average an integer.",
+  "trap": "Drops the remainder; sets n + 3 = 1; reports the divisor n + 3 = 5 instead of n."
+ },
+ "DAY102/math-m1-02": {
+  "topic": "A savings account earning one year of interest plus a bonus",
+  "task": "Balance P earns 4% simple interest for one year, then a $15 bonus. Combine P + 0.04P + 15 into an equivalent two-term expression.",
+  "trap": "Uses 0.04P only; uses 1.4P; applies the interest factor to the bonus too."
+ },
+ "DAY102/math-m1-08": {
+  "topic": "Water volume of a long rectangular reef display tank",
+  "task": "Tank dimensions are 3x, 2x and x + 5. Multiply to write its volume as a polynomial in standard form.",
+  "trap": "Adds coefficients 3 and 2; leaves the constant 5 undistributed; uses the wrong power of x."
+ },
+ "DAY102/math-m2-10": {
+  "topic": "pure math",
+  "task": "Simplify the single fraction 18x⁵y³ / (6x²y), with x and y nonzero, using the quotient rule on coefficients and each variable.",
+  "trap": "Divides exponents instead of subtracting; subtracts the coefficients; treats y as having exponent zero."
+ },
+ "DAY102/math-m2-16": {
+  "topic": "pure math",
+  "task": "Rewrite the complex fraction 1 / [1/(x + 2) + 1/(x + 3)], x > 0, as one rational expression: add the inner fractions, then take the reciprocal.",
+  "trap": "Reciprocates each term to get 2x + 5; forgets the final reciprocal; adds denominators."
+ },
+ "DAY103/math-m1-09": {
+  "topic": "Outer size of a matted seaside photograph",
+  "task": "A photo's mat makes the framed piece w + 4 by w + 6 inches. Expand the product to give the framed area.",
+  "trap": "Multiplies only first and last terms; swaps the sum and product of 4 and 6."
+ },
+ "DAY103/math-m1-18": {
+  "topic": "A hypothetical two-neighborhood survey about a footbridge",
+  "task": "40% of x residents and 25% of x + 80 others said yes. Express the yes fraction of everyone surveyed as one rational expression with integer coefficients.",
+  "trap": "Averages the two percentages; omits 25% of 80; uses x as the total surveyed."
+ },
+ "DAY103/math-m2-04": {
+  "topic": "pure math",
+  "task": "Factor 49x² − 36 as a difference of squares, taking square roots of both the coefficient and the constant.",
+  "trap": "Writes a squared binomial; halves 49 or 36 instead of taking roots; uses a sum of squares."
+ },
+ "DAY103/math-m2-13": {
+  "topic": "Thickness of a stack of three sheets folded together",
+  "task": "After 3k + 2 doublings, stack thickness is 3 · 2^(3k + 2) sheet-thicknesses, equal to a · b^k with constants a, b. Find a + b.",
+  "trap": "Uses b = 6 or leaves a = 3; adds 2² rather than multiplying."
+ },
+ "DAY104/math-m1-09": {
+  "topic": "Tonnage of a grain train with one extra container load",
+  "task": "Total load is 18c + 30 tonnes. Choose the equivalent form with the greatest common numerical factor taken out.",
+  "trap": "Factors only the first term; subtracts the factor from the constant instead of dividing."
+ },
+ "DAY104/math-m1-18": {
+  "topic": "Panels laid out in rows on a warehouse roof",
+  "task": "x + 6 rows each hold 2x + 3 panels; the total equals 2x² + bx + 18. Expand and give b.",
+  "trap": "Uses only one cross product, or adds 6 and 3 to get 9."
+ },
+ "DAY104/math-m2-14": {
+  "topic": "pure math",
+  "task": "(ax + 3)(2x + 5) = 8x² + bx + 15 for all x, with constants a and b. Match the leading coefficient for a, then find b.",
+  "trap": "Reports a instead of b; omits one cross product; uses a = 8."
+ },
+ "DAY105/math-m1-04": {
+  "topic": "pure math",
+  "task": "Convert x^(3/4), x > 0, to radical form by reading the denominator as the root index and the numerator as the power.",
+  "trap": "Swaps index and power; treats the fraction as a multiplier; makes a reciprocal."
+ },
+ "DAY105/math-m1-06": {
+  "topic": "Net water gained by a tank with an inlet and an outlet",
+  "task": "Inflow is 2x² + 9x + 4 liters, outflow x² − 3x + 10 liters. Subtract the polynomials to express the net gain.",
+  "trap": "Fails to distribute the minus sign to the later terms; adds instead of subtracting."
+ },
+ "DAY105/math-m2-14": {
+  "topic": "A gravel path surrounding a rectangular herb bed",
+  "task": "Bed is x by x + 6 feet, surrounded by a uniform 2-foot path. Subtract areas to express the path's area as a linear expression.",
+  "trap": "Adds 2 rather than 4 to each side; gives the whole outer area; ignores corners."
+ },
+ "DAY106/math-m1-02": {
+  "topic": "Stall marking up jars of honey, then giving a coupon",
+  "task": "Each p-dollar jar is marked up 20%, then reduced $2. Express the price of 5 jars, 5(1.2p − 2), in expanded form.",
+  "trap": "Subtracts $2 only once; uses 0.2p; applies the markup after the discount."
+ },
+ "DAY106/math-m2-02": {
+  "topic": "pure math",
+  "task": "Simplify (x + 4)² − (x − 4)² to a single term by expanding both squares and subtracting.",
+  "trap": "Thinks everything cancels to 0; sign slip gives 32 or 8x from missing the doubled middle term."
+ },
+ "DAY106/math-m2-05": {
+  "topic": "Rows of equal length in a recital hall",
+  "task": "A hall with r equal rows has r² + 9r seats. Factor out r to identify the expression for seats per row.",
+  "trap": "Divides only the first term by r; gives 9r or r² + 9."
+ },
+ "DAY107/math-m1-02": {
+  "topic": "pure math",
+  "task": "Raise the monomial 2a²b to the third power, applying the exponent to the coefficient and every variable factor.",
+  "trap": "Multiplies 2 by 3 to get 6; adds exponents; leaves b unraised."
+ },
+ "DAY107/math-m2-02": {
+  "topic": "pure math",
+  "task": "Rewrite 12x⁻⁴y² with only positive exponents, x nonzero, recognizing that the negative exponent affects only x.",
+  "trap": "Moves 12 or y² into the denominator as well; makes the whole expression negative."
+ },
+ "DAY107/math-m2-05": {
+  "topic": "pure math",
+  "task": "Take the greatest common monomial, involving both variables, out of 12x³y + 18x²y² and choose the completely factored product.",
+  "trap": "Leaves an extra x or y inside; subtracts instead of dividing coefficients."
+ },
+ "DAY108/math-m1-02": {
+  "topic": "Two bands sharing a studio at the same hourly rate",
+  "task": "One booking costs 45h + 30 dollars; another, two hours longer, costs 45(h + 2) + 20. Combine into one simplified total.",
+  "trap": "Does not multiply the extra 2 hours by 45; merges constants into the h term."
+ },
+ "DAY108/math-m1-09": {
+  "topic": "pure math",
+  "task": "Add (4x³ − 7x + 2) and (x³ + 5x² − 3), whose missing powers do not line up, and give standard form.",
+  "trap": "Combines −7x with 5x²; adds exponents of like terms; mishandles the constant."
+ },
+ "DAY108/math-m2-02": {
+  "topic": "pure math",
+  "task": "Expand (x − 9)² into a trinomial, including the doubled middle term.",
+  "trap": "Writes x² − 81 or x² + 81; gives a middle term of −9x."
+ },
+ "DAY108/math-m2-19": {
+  "topic": "A survey drone launched from a rooftop",
+  "task": "Height is −5t² + 30t + 12 meters = −5(t − h)² + k. Complete the square and give k, the maximum height.",
+  "trap": "Subtracts 45 or adds 9 instead of adding 45; reports h = 3."
+ },
+ "DAY109/math-m1-05": {
+  "topic": "pure math",
+  "task": "Simplify √(16x⁶), x > 0, by taking the square root of the coefficient and halving the exponent.",
+  "trap": "Halves 16 to get 8; leaves the exponent unchanged; takes the root of 6."
+ },
+ "DAY109/math-m1-21": {
+  "topic": "Weekly play revenue modeled by ticket price",
+  "task": "Revenue is −6p² + 150p + 900. Among equivalent forms, choose the one showing as a constant the positive price giving zero revenue: −6(p − 30)(p + 5).",
+  "trap": "Picks a true form that shows another feature; sign errors in the factors."
+ },
+ "DAY109/math-m2-16": {
+  "topic": "pure math",
+  "task": "Combine 1/(x − 2) − 3/(x + 4) over a common denominator, distributing −3 across x − 2, into one fraction.",
+  "trap": "Subtracts numerators and denominators directly; gets −6 rather than +6 from distributing."
+ },
+ "DAY109/math-m2-18": {
+  "topic": "Square field with a square pump station removed from a corner",
+  "task": "Watered area is x² − 64 square meters, equal to (x + k)(x − k) with k > 0. Find k.",
+  "trap": "Halves 64 to get 32, or enters 64."
+ },
+ "DAY110/math-m1-04": {
+  "topic": "Splitting a pottery workshop's fee between two friends",
+  "task": "The fee 18h + 50 dollars is split equally between two people; each share equals 9h + c. Give the constant c.",
+  "trap": "Halves only the h term and leaves c = 50."
+ },
+ "DAY110/math-m2-05": {
+  "topic": "pure math",
+  "task": "Simplify (x² − 16)/(x − 4), x ≠ 4, by factoring the numerator and cancelling the common binomial.",
+  "trap": "Cancels individual terms to get x − 4 or x + 16; subtracts to leave x² − x."
+ },
+ "DAY110/math-m2-07": {
+  "topic": "pure math",
+  "task": "Factor x(x + 5) + 3(x + 5) by treating the repeated binomial as the common factor.",
+  "trap": "Squares the repeated binomial; multiplies x and 3 to get 3x(x + 5)."
+ },
+ "DAY111/math-m1-02": {
+  "topic": "pure math",
+  "task": "Multiply the conjugates (5x + 2)(5x − 2) and recognize that the middle terms cancel.",
+  "trap": "Keeps a 20x term; makes the constant positive; fails to square 5."
+ },
+ "DAY111/math-m2-14": {
+  "topic": "A yeast culture doubling every 40 minutes",
+  "task": "Count is 500 · 2^(m/40), m in minutes. Rewrite in hours h, then identify the equivalent form showing the growth factor over each two-hour period, 500 · 8^(h/2).",
+  "trap": "Multiplies instead of converting units; uses the hourly factor for two hours; treats 40 minutes as an hour."
+ },
+ "DAY111/math-m2-18": {
+  "topic": "pure math",
+  "task": "Factor the four-term cubic 2x³ − 6x² + 5x − 15 by grouping into a binomial times a quadratic.",
+  "trap": "Pairs the constants incorrectly; mismatched signs; squares the shared binomial."
+ },
+ "DAY112/math-m1-01": {
+  "topic": "Wool and cotton skeins with the same dye surcharge",
+  "task": "Six wool and two cotton skeins each cost w + 4 dollars. Combine 6(w + 4) + 2(w + 4) into one product.",
+  "trap": "Multiplies 6 and 2; squares or doubles the shared binomial."
+ },
+ "DAY112/math-m2-12": {
+  "topic": "pure math",
+  "task": "Simplify (x⁴)³ · x² to a single power, applying the power rule before the product rule.",
+  "trap": "Adds 4 and 3; multiplies by the last exponent; gives x⁹ or x²⁴."
+ },
+ "DAY112/math-m2-20": {
+  "topic": "pure math",
+  "task": "For x > 0, write ∛(x⁴) · √x / x^(1/6) as x^n using fractional exponents with a common denominator. Find n.",
+  "trap": "Multiplies exponents; inverts 4/3 to 3/4; adds 1/6 instead of subtracting."
+ },
+ "DAY113/math-m1-18": {
+  "topic": "pure math",
+  "task": "Divide the trinomial 15x³ − 10x² + 5x by 5x, x ≠ 0, term by term.",
+  "trap": "Drops the final 1 after cancelling; divides only the first term; leaves an exponent unreduced."
+ },
+ "DAY113/math-m2-12": {
+  "topic": "Two document scanners sharing a box of old letters",
+  "task": "Alone, one scanner finishes in x hours and another in 2x hours. Add rates 1/x + 1/(2x) into one fraction for their combined hourly share.",
+  "trap": "Adds denominators to get 2/(3x); inverts the result; ignores the common denominator."
+ },
+ "DAY113/math-m2-15": {
+  "topic": "pure math",
+  "task": "Identify which binomial is a factor of 2x² + 7x + 3, a trinomial whose leading coefficient is not 1.",
+  "trap": "Pairs 2x with the wrong constant; chooses factors of 3 with wrong signs."
+ },
+ "DAY114/math-m1-02": {
+  "topic": "pure math",
+  "task": "Combine like terms in 3x²y − 5xy² + 2x²y + xy², distinguishing x²y from xy².",
+  "trap": "Merges all terms as alike; adds exponents; miscounts xy² as having coefficient 0."
+ },
+ "DAY114/math-m2-08": {
+  "topic": "pure math",
+  "task": "Find the remainder when 2x³ − 5x² + 4x + 7 is divided by x − 2, by division or by evaluating at 2.",
+  "trap": "Evaluates at −2; makes sign slips in long division."
+ },
+ "DAY115/math-m1-02": {
+  "topic": "Paper needed to wrap a square-based bar of soap",
+  "task": "A box-shaped bar has a square base of side x cm and height 4 cm. Write its total surface area as an expanded polynomial.",
+  "trap": "Counts only one base; gives the volume 4x²; omits some side faces."
+ },
+ "DAY115/math-m2-01": {
+  "topic": "pure math",
+  "task": "Expand (x − 6)(x + 2) + 20, combine constants, and give the constant term of the resulting trinomial.",
+  "trap": "Ignores the added 20; treats −6 · 2 as positive 12."
+ },
+ "DAY115/math-m2-04": {
+  "topic": "Milligrams of a medicine remaining after equal half-lives",
+  "task": "Amount is 80(0.5)^(t + 1). Use the product rule to absorb one factor and choose the equivalent form 40(0.5)^t.",
+  "trap": "Multiplies 80 by 0.5 into the base; adds 1 to 80; doubles rather than halves."
+ },
+ "DAY116/math-m1-02": {
+  "topic": "pure math",
+  "task": "Write ∛(x²) · ∛(x⁷) without a radical by multiplying under one cube root.",
+  "trap": "Multiplies 2 and 7; stops at x⁹; gives x⁶ by subtracting 3."
+ },
+ "DAY116/math-m2-03": {
+  "topic": "pure math",
+  "task": "(x + k)² = x² + 12x + k² for all x. Compare the x-coefficients to find the constant k.",
+  "trap": "Takes k = 12, or the square 36."
+ },
+ "DAY116/math-m2-19": {
+  "topic": "pure math",
+  "task": "x³ + mx + 84 = (x − 4)(x² + ax + b) for all x, with constants m, a, b. Use the missing x² term and the constant to find a − b.",
+  "trap": "Overlooks the zero x² coefficient; takes b = 21; computes a + b."
+ },
+ "DAY117/math-m1-10": {
+  "topic": "Offcut left after sawing shelf supports from a plank",
+  "task": "A plank 5x + 12 inches long loses three pieces, each x + 2 inches. Simplify the leftover length, ignoring saw width.",
+  "trap": "Subtracts only one piece; fails to multiply 2 by 3; adds 6."
+ },
+ "DAY117/math-m2-02": {
+  "topic": "pure math",
+  "task": "Rewrite (x + 3)² − 9 as a product: expand, cancel the constants, and factor out x.",
+  "trap": "Cancels to x² only; gives (x + 3)(x − 3); keeps an extra 18."
+ },
+ "DAY117/math-m2-22": {
+  "topic": "pure math",
+  "task": "Given x⁴ − 13x² + 36, factor completely through u = x², then recombine linear factors to recognize which quadratic, such as x² + x − 6, is a factor.",
+  "trap": "Considers only x² − 4 and x² − 9; choices recombine factors with wrong signs or reused roots."
+ },
+ "DAY118/math-m1-04": {
+  "topic": "pure math",
+  "task": "Simplify 5(a − b) − 2(b − a) to a multiple of (a − b) by recognizing opposite binomials.",
+  "trap": "Treats b − a as a − b, getting 3(a − b); drops one variable's sign."
+ },
+ "DAY118/math-m1-16": {
+  "topic": "Pressing a guitar string to a third of its length",
+  "task": "A string's frequency is v/(2L). Replace L with L/3 and simplify the resulting complex fraction.",
+  "trap": "Divides frequency by 3; places 3 in the denominator; cubes or squares the factor."
+ },
+ "DAY118/math-m2-16": {
+  "topic": "pure math",
+  "task": "Given x² − y² = 84 and x + y = 14, factor the difference of squares to find 3x − 3y.",
+  "trap": "Stops at x − y = 6; subtracts 14 from 84."
+ },
+ "DAY119/math-m1-04": {
+  "topic": "pure math",
+  "task": "Add (4x + 1)/(x + 3) and (2x + 17)/(x + 3), x ≠ −3, then factor the numerator and reduce to a constant.",
+  "trap": "Adds denominators; cancels only the constants to leave a multiple of x; divides 18 by 3 wrongly."
+ },
+ "DAY119/math-m2-12": {
+  "topic": "pure math",
+  "task": "For x > 0, find an equivalent of (√(x + 9) − 3)/x by multiplying by the conjugate and cancelling x, leaving no difference in the numerator.",
+  "trap": "Splits the root as √x + 3; keeps the minus sign in the denominator; inverts."
+ },
+ "DAY119/math-m2-15": {
+  "topic": "pure math",
+  "task": "Factor x³ − 25x completely: remove the common variable, then split the remaining difference of squares.",
+  "trap": "Stops at a squared binomial; loses the x factor; uses 25 rather than 5."
+ },
+ "DAY120/math-m1-02": {
+  "topic": "pure math",
+  "task": "For x > 1, (x³)^k · x² = x²⁰ with k constant. Combine exponents and solve for k.",
+  "trap": "Adds 3 and k; divides 20 by 3 or by 6 without subtracting 2."
+ },
+ "DAY120/math-m2-16": {
+  "topic": "Actual area of a rectangular park drawn on a trail map",
+  "task": "One map centimeter represents k kilometers; the park measures x + 3 by 2x − 1 cm. Express actual area as k² times an expanded trinomial.",
+  "trap": "Scales area by k rather than k²; sign or middle-term errors in expansion."
+ },
+ "DAY121/math-m1-03": {
+  "topic": "pure math",
+  "task": "(2x² + 7x) + 3(x² − x) equals ax² + bx for all x. Simplify and give a + b.",
+  "trap": "Fails to distribute 3 to −x; adds instead of subtracting the x-term."
+ },
+ "DAY121/math-m1-18": {
+  "topic": "Sloping surface of a straight loading ramp",
+  "task": "A ramp rises 3x feet over a horizontal run of 21x feet, x > 0. Use the Pythagorean theorem and simplify its sloping length to 15x√2.",
+  "trap": "Adds rise and run to get 24x; leaves x² outside; simplifies √450 incorrectly."
+ },
+ "DAY121/math-m2-02": {
+  "topic": "Rectangular canopy that catches rain for a cistern",
+  "task": "Canopy area is 2x² + (k − 6)x − 3k, width x − 3, k a positive constant. Factor to find the length, then express the perimeter.",
+  "trap": "Gives length 2x − k; stops at half the perimeter; treats k as a numerical value."
+ },
+ "DAY121/math-m2-15": {
+  "topic": "pure math",
+  "task": "Factor (x − 3)² + 7(x − 3) + 10 by treating x − 3 as one quantity, then substitute back and simplify each factor.",
+  "trap": "Leaves factors as x + 2 and x + 5; substitutes back in only one factor."
+ },
+ "DAY122/math-m1-12": {
+  "topic": "Area of the newest growth ring in a trunk slice",
+  "task": "A circular trunk's radius grows from r to r + 1 cm. Simplify π(r + 1)² − πr² for the added ring's area.",
+  "trap": "Squares only the added 1 to get π; forgets the doubled term; uses circumference 2πr."
+ },
+ "DAY122/math-m2-03": {
+  "topic": "pure math",
+  "task": "Expand −(x − 5)(x + 1) into standard form, carrying the leading negative through every term.",
+  "trap": "Negates only the first term; negates both factors; gives the middle term the wrong sign."
+ },
+ "DAY122/math-m2-12": {
+  "topic": "Kite on a taut string above level ground",
+  "task": "A taut 26-meter string runs from ground to kite; horizontal distance exceeds height by 14 meters. Use (d − h)² = d² + h² − 2dh to find dh.",
+  "trap": "Squares 26 − 14; forgets to halve 480; reports a side or triangle area."
+ },
+ "DAY123/math-m1-12": {
+  "topic": "Converting a package's pounds-and-ounces weight to pounds",
+  "task": "A package weighs 16p + z ounces. Divide by 16 to choose the equivalent weight in pounds, p + z/16.",
+  "trap": "Divides only the first term; cancels 16 to leave p + z; multiplies by 16."
+ },
+ "DAY123/math-m2-15": {
+  "topic": "Dimensions of a rectangular bed of cordgrass seedlings",
+  "task": "The bed's area is x² + 13x + 36 square feet and its width x + 4 feet. Factor to find its length.",
+  "trap": "Subtracts 4 from 13 or 36 incorrectly; picks another factor pair of 36, such as 12."
+ },
+ "DAY123/math-m2-18": {
+  "topic": "Blending weak and strong indigo dye solutions",
+  "task": "Mix x liters at 30% dye with y liters at 50%. Rewrite the mixture's concentration to show how far it is below 50%: 0.5 − 0.2x/(x + y).",
+  "trap": "Uses y in the shortfall; subtracts 0.3 instead of 0.2; averages to 40%."
+ },
+ "DAY124/math-m1-04": {
+  "topic": "pure math",
+  "task": "Factor x³ + 6x² + 9x completely by removing x and recognizing a perfect-square trinomial.",
+  "trap": "Writes x(x + 9)(x + 1) or x(x² + 9); drops the outer factor x."
+ },
+ "DAY124/math-m1-12": {
+  "topic": "Courier making repeated out-and-back trips to two villages",
+  "task": "Five round trips go to a village d km away and three to one 6 km farther. Simplify the total distance traveled.",
+  "trap": "Counts one-way distances; does not multiply the extra 6 km by all six legs."
+ },
+ "DAY124/math-m2-08": {
+  "topic": "Average cost per meter of boring a village well",
+  "task": "Drilling d meters costs 1200 + 85d dollars. Rewrite (1200 + 85d)/d as a sum showing the fixed per-meter charge.",
+  "trap": "Cancels d to leave 1285 or 1200 + 85; divides only one term."
+ },
+ "DAY124/math-m2-14": {
+  "topic": "Hourly charge loss of an idle radio battery",
+  "task": "Remaining charge is 100(0.64)^(t/2) percent after t hours. Rewrite with exponent t; give the percent of current charge lost each hour.",
+  "trap": "Halves 36 to get 18; reports 80 remaining; halves the base to 0.32."
+ },
+ "DAY125/math-m1-12": {
+  "topic": "pure math",
+  "task": "(5x + 4)/[(x − 1)(x + 2)] = A/(x − 1) + B/(x + 2) for all allowed x. Clear denominators, match coefficients, and find AB.",
+  "trap": "Takes A and B as 5 and 4; reports A + B; swaps signs when substituting roots."
+ },
+ "DAY125/math-m2-02": {
+  "topic": "Extra helpers and longer shifts at a food pantry",
+  "task": "n + 2 volunteers each work h + 3 hours. Expand (n + 2)(h + 3) to express total hours in four terms.",
+  "trap": "Keeps only nh and 6; swaps the coefficients of n and h."
+ }
+}

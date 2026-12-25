@@ -1,0 +1,617 @@
+{
+ "DAY101/english-m1-14": {
+  "topic": "Air bubbles in ice cores sealed only when snow has compacted into solid ice",
+  "task": "Given: air circulates through loose snow until deep compaction seals bubbles. Ask what follows about ages. Move: the trapped air must be younger than the ice surrounding it.",
+  "trap": "Air older than ice; same age; bubbles useless for study; compaction changes ice's age."
+ },
+ "DAY101/english-m1-15": {
+  "topic": "Zinc white, unavailable to painters before the late 1700s, found in a much older panel",
+  "task": "Given: pigment's earliest availability, secure earlier date for panel, and pigment lying only over filled cracks. Conclude that this paint was added in a later restoration.",
+  "trap": "Redating the whole panel; claiming forgery; assuming the original artist invented the pigment early."
+ },
+ "DAY101/english-m2-12": {
+  "topic": "Salt level in sauerkraut favoring lactic acid bacteria over spoilage microbes",
+  "task": "Given: too little salt lets spoilage microbes thrive; too much slows even the helpful bacteria. Infer that success depends on an intermediate concentration, not simply on adding more.",
+  "trap": "More salt is always safer; salt itself makes acid; salt is unnecessary."
+ },
+ "DAY101/english-m2-13": {
+  "topic": "Astrolabe plates engraved for one particular latitude",
+  "task": "Given: a plate's sky lines are accurate only near its latitude, and a traveler crossed many latitudes. Infer why the traveler's instrument carried several interchangeable plates.",
+  "trap": "Plates were spares or decoration; plates tracked different years; one plate fits everywhere."
+ },
+ "DAY101/english-m2-14": {
+  "topic": "Upholstered seats that absorb about as much sound as a seated listener",
+  "task": "Given: audiences absorb sound, shortening reverberation; padded seats absorb like occupied ones. Infer that rehearsal in the empty hall closely predicts concert sound, unlike a hall with bare wooden seats.",
+  "trap": "Padding makes halls louder; audience has no effect anywhere; wooden seats absorb more than people."
+ },
+ "DAY102/english-m1-14": {
+  "topic": "Keyword searches of scanned newspapers whose faded type was misread by text recognition",
+  "task": "Given: software garbles worn type, so searches miss words actually printed. A name search returns nothing in faded 1890s issues. Infer absence of hits does not establish absence of mentions.",
+  "trap": "Person never appeared; paper avoided names; digital scans contain no information."
+ },
+ "DAY102/english-m1-15": {
+  "topic": "Low-frequency whale calls and the channel where sound speed is lowest",
+  "task": "Given: sound bends toward the depth of slowest speed, so it stays confined, avoiding losses at surface and seabed. Infer why calls made there are heard unusually far away.",
+  "trap": "Sound is fastest there; whales call louder there; seabed echoes boost calls."
+ },
+ "DAY102/english-m2-13": {
+  "topic": "Neighborhood maps children and shopkeepers drew from memory in a hypothetical town workshop",
+  "task": "Given: both groups mapped the same streets; children detailed alleys and fences, shopkeepers delivery entrances. Neither omitted by mistake. Infer maps record how each group uses the place.",
+  "trap": "One group is less accurate; town changed between maps; drawing skill explains differences."
+ },
+ "DAY102/english-m2-14": {
+  "topic": "Saguaro seedlings surviving mainly beneath shrubs despite competing with them for water",
+  "task": "Given: shrub takes some water, yet shades seedling from heat and cold. Seedlings in open ground fare worse. Infer the protection outweighs the cost of competition at that stage.",
+  "trap": "Shrubs do not use water; saguaros need no water; adults also require shrubs."
+ },
+ "DAY102/english-m2-15": {
+  "topic": "Inka khipu cords whose number knots are readable but whose other patterns are not",
+  "task": "Given: scholars can read decimal quantities on many khipus; some cords do not follow that numerical system. Infer that explaining counting alone may not account for everything khipus recorded.",
+  "trap": "All khipus are decoded; khipus were decorative; nonnumerical cords are errors."
+ },
+ "DAY103/english-m1-14": {
+  "topic": "A farmer in invented fiction who reads an approaching storm but hangs dusty canvas outside",
+  "task": "Given: she always predicts rain correctly, names tonight's storm aloud, yet pegs out only dusty canvas covers and takes in clean sheets. Infer she wants the rain to rinse the canvas.",
+  "trap": "She missed the signs; she doubts the storm; she has grown careless."
+ },
+ "DAY103/english-m2-13": {
+  "topic": "Neighbor in original story who returns a borrowed ladder one day before each promised date",
+  "task": "Given: he always returns early, lingers on the porch, and owns a newer ladder himself. Infer that borrowing serves as his pretext for company, which he cannot admit.",
+  "trap": "He distrusts his ladder; he fears being thought unreliable; he dislikes the neighbor."
+ },
+ "DAY103/english-m2-14": {
+  "topic": "Original story: violin maker who leaves one visible tool mark inside each instrument",
+  "task": "Given: marks lie where only a future repairer would look, and she removes all outward ones. Infer she addresses fellow craftspeople, not buyers, through them.",
+  "trap": "She is careless; she advertises to buyers; she cannot remove the mark."
+ },
+ "DAY103/english-m2-15": {
+  "topic": "Postcards that say \"arrived safely\" and little else, in one invented family's album",
+  "task": "Given: cards were readable by carriers and neighbors; the same writer's sealed letters are candid. Infer the cards' brevity shows the openness of the format, not a lack of feeling.",
+  "trap": "Writer disliked travel; family was distant; letters were copied from cards."
+ },
+ "DAY104/english-m1-15": {
+  "topic": "Home advantage in a hypothetical league during a season played at neutral venues",
+  "task": "Given: designated home teams kept their usual supporters but played on unfamiliar fields after equal travel; their edge vanished. Infer that supportive crowds alone are insufficient to produce home advantage.",
+  "trap": "Crowds never matter; travel alone is proven responsible; home teams were weaker."
+ },
+ "DAY104/english-m1-16": {
+  "topic": "Lithographic posters needing a separate stone for each color",
+  "task": "Given: each added color meant another stone and press run, raising cost, and advertisers wanted cheap striking sheets. Infer why designers favored few flat colors with bold shapes.",
+  "trap": "Designers lacked other inks; the public disliked color; stones printed all colors at once."
+ },
+ "DAY104/english-m2-13": {
+  "topic": "Copper glaze turning red or green depending on oxygen in the kiln",
+  "task": "Given: identical glaze gives green with ample oxygen, red when starved. Two bowls from one glaze batch differ. Infer the kiln atmosphere around them, not recipe, probably differed.",
+  "trap": "Different clay recipes; red bowl fired hotter necessarily; glaze color is random."
+ },
+ "DAY104/english-m2-14": {
+  "topic": "Lime crust inside Roman aqueduct channels thickening while water flowed",
+  "task": "Given: crust forms only under flowing hard water, in layers; one channel has thick crust covering an old repair. Infer the channel kept operating for a considerable time after repair.",
+  "trap": "Repair ended its use; crust predates the channel; repair caused leak."
+ },
+ "DAY104/english-m2-15": {
+  "topic": "Wide tabletops held in frames by sliding fittings instead of glue",
+  "task": "Given: wood swells and shrinks across its grain as humidity changes, hardly along it. A rigidly glued top splits. Infer the loose attachment is deliberate accommodation, not economizing or poor workmanship.",
+  "trap": "Loose means low quality; glue was unavailable; wood moves equally in every direction."
+ },
+ "DAY105/english-m1-15": {
+  "topic": "Wetland whose water level holds steady through rainless summer weeks",
+  "task": "Given: no rain, no inflowing stream, no pumped supply, continual evaporation, yet a constant level. By eliminating other sources, infer that groundwater is feeding the wetland.",
+  "trap": "Evaporation has stopped; rain was unrecorded; wetland loses water to the ground."
+ },
+ "DAY105/english-m1-16": {
+  "topic": "Choosing heavy iron-based batteries for stationary storage rather than vehicles",
+  "task": "Given: one battery is heavier per unit energy but cheaper and longer-lasting. Weight matters in vehicles, hardly in a fixed building. Infer where its weakness costs least.",
+  "trap": "Best battery is best everywhere; weight always disqualifies; vehicles never value lifespan."
+ },
+ "DAY105/english-m2-13": {
+  "topic": "Fossil trackways versus skeletons as evidence of where an animal lived",
+  "task": "Given: bones can be carried by rivers before burial; footprints form in place. A species' bones, not prints, occur in delta rock. Infer its presence there in life remains uncertain.",
+  "trap": "It definitely lived in the delta; it never did; prints are less trustworthy."
+ },
+ "DAY105/english-m2-14": {
+  "topic": "Small moons on either side of a narrow planetary ring",
+  "task": "Given: ring particles naturally spread apart; Saturn's narrow F ring stays narrow in places; nearby moons tug particles. Infer some continuing influence must counter spreading for it to persist.",
+  "trap": "Particles never collide; ring must be made of one piece; narrowness proves no moons."
+ },
+ "DAY105/english-m2-15": {
+  "topic": "Earth's few known craters compared with the Moon's crowded surface",
+  "task": "Given: both bodies share the same space neighborhood; erosion and plate motion erase Earth's surface; Moon lacks them. Infer that crater counts measure surface preservation as much as impact frequency.",
+  "trap": "Moon was hit more because nearer; Earth was rarely hit; atmosphere stopped everything."
+ },
+ "DAY106/english-m1-15": {
+  "topic": "Light-level tags on songbirds that must be recovered to be read",
+  "task": "Given: tags store data without transmitting; only birds recaptured at the breeding site yield records. Infer that the records may not represent birds that failed to return or settled elsewhere.",
+  "trap": "Sample covers all birds; tags transmit location; returned birds never migrated."
+ },
+ "DAY106/english-m1-16": {
+  "topic": "Original story: a student who saves the seat beside her daily for a new classmate",
+  "task": "Given: she moves her bag only when the newcomer enters and tells others the seat is taken. Infer she hopes the newcomer will sit there.",
+  "trap": "She prefers sitting alone; she forgot her bag; she dislikes the newcomer."
+ },
+ "DAY106/english-m2-13": {
+  "topic": "Mangrove roots slowing water so mud settles before reaching a nearby reef",
+  "task": "Given: roots trap sediment; cloudy water blocks light corals' algae need. Chain the two facts to predict the effect on the reef if the mangroves were cleared.",
+  "trap": "Reef gains nutrients and grows; mud helps algae; no connection between habitats."
+ },
+ "DAY106/english-m2-14": {
+  "topic": "Old handwritten recipes saying \"bake until done\" with no temperature or time",
+  "task": "Given: writers could not set exact oven temperatures and wrote for cooks already experienced. Infer that omissions reflect knowledge assumed in readers, not indifference to results.",
+  "trap": "Writers were careless; dishes needed no care; temperatures were kept secret."
+ },
+ "DAY106/english-m2-15": {
+  "topic": "Star charts drawn as if seen from outside a celestial globe",
+  "task": "Given: some old charts show constellations mirror-reversed compared with the view from Earth. A viewer compares one directly with the sky. Infer he must flip it left to right.",
+  "trap": "Stars moved since; the mapmaker erred; chart shows the southern sky."
+ },
+ "DAY107/english-m1-13": {
+  "topic": "Tubeworms at vents living without mouths by relying on internal bacteria",
+  "task": "Given: adult giant tubeworms have no mouth or gut; bacteria inside use vent chemicals to make food. Infer worms depend on those bacteria for nourishment.",
+  "trap": "Worms eat drifting plants; bacteria harm worms; worms use sunlight."
+ },
+ "DAY107/english-m1-14": {
+  "topic": "Madder-dyed cloth coming out in several shades from a single dye bath",
+  "task": "Given: patches treated with different metal salts, then dipped together in one bath, emerge differently colored. Infer that the pretreatment, rather than the dye alone, determines the final shade.",
+  "trap": "Bath contained several dyes; time in bath differed; salts removed dye."
+ },
+ "DAY107/english-m2-13": {
+  "topic": "Photographer's contact sheets beside the single frame she exhibited, in an invented example",
+  "task": "Given: exhibited frame looks spontaneous; sheets show thirty near-identical tries with small shifts of position. Infer that apparent spontaneity was an effect achieved through selection and persistence, not evidence of luck.",
+  "trap": "Subject was hired; photo was altered later; persistence reduces artistic value."
+ },
+ "DAY107/english-m2-14": {
+  "topic": "A narrator who insists he forgot an insult while recounting it exactly",
+  "task": "Given: in a described invented novel, he denies caring, yet recalls clothing, hour and wording years later. Infer that readers should weigh the detail against the denial.",
+  "trap": "Accept his claim; narrator invented everything; his memory is generally weak."
+ },
+ "DAY107/english-m2-15": {
+  "topic": "Dutch still lifes joining flowers that bloom in different seasons",
+  "task": "Given: fresh flowers wilt in days; tulips and later-summer blooms appear in one painted vase. Infer the painter combined separate studies rather than copying one real bouquet.",
+  "trap": "Flowers bloomed together then; painter was ignorant of plants; bouquets lasted months."
+ },
+ "DAY108/english-m1-14": {
+  "topic": "Qanat tunnels carrying groundwater downhill by gravity alone",
+  "task": "Given: water enters at the high end and must emerge at the surface unpumped. Infer the necessary condition: the outlet must lie lower than the water source.",
+  "trap": "Outlet must be higher; tunnel must be level; wells supply the pressure."
+ },
+ "DAY108/english-m1-15": {
+  "topic": "Sweet potato, a South American plant, grown in Polynesia before European ships",
+  "task": "Given: plant originated in the Americas, was present in Polynesia before Europeans arrived. Infer only that it crossed by some earlier route, whose means the date alone cannot establish.",
+  "trap": "Europeans brought it; proves settlers were American; it originated in Polynesia."
+ },
+ "DAY108/english-m2-14": {
+  "topic": "Large crystals wrapped in fine-grained rock within one lava sample",
+  "task": "Given: slow cooling grows large crystals, fast cooling tiny ones. One rock holds both. Infer a two-stage history: slow cooling underground, then rapid cooling after eruption.",
+  "trap": "Two different lavas mixed; cooled steadily; large crystals formed last at surface."
+ },
+ "DAY108/english-m2-15": {
+  "topic": "Two fruit vendors on a hypothetical street who both choose the middle",
+  "task": "Given: customers walk to the nearest cart; each vendor gains by moving nearer the other. Infer individually sensible moves bunch them, though spreading out would shorten customers' walks.",
+  "trap": "Vendors cooperate; middle has more shade; spreading out raises either one's sales alone."
+ },
+ "DAY108/english-m2-16": {
+  "topic": "Oral history interviews contradicting each other about a mill's opening day",
+  "task": "Given: narrators disagree on the date but all describe the same whistle and wages line. Infer interviews are stronger for shared experience than for exact chronology.",
+  "trap": "All testimony is unreliable; majority date is correct; narrators copied each other."
+ },
+ "DAY109/english-m1-14": {
+  "topic": "Mittens knitted oversized and then deliberately shrunk by felting",
+  "task": "Given: felting shrinks and densifies wool, blocking wind. A museum's unfinished pair is far too large for any hand. Infer it was awaiting shrinkage, not made for a giant wearer.",
+  "trap": "Knitter mismeasured; pair was for display; wool stretches when felted."
+ },
+ "DAY109/english-m1-15": {
+  "topic": "Library that dropped late fines and saw more overdue books come back",
+  "task": "Given: in a hypothetical library, unpaid fines had blocked accounts and kept borrowers away; after abolition old loans returned. Infer fines had discouraged some returns they were meant to encourage.",
+  "trap": "Borrowers enjoy fines; library bought more books; fines always speed returns."
+ },
+ "DAY109/english-m2-13": {
+  "topic": "Museum returning an object while keeping a community-approved replica on view",
+  "task": "Given: community wanted the original for ceremonies; museum wanted visitors to study its form. A replica serves study, not ceremony. Infer the arrangement can meet both parties' distinct needs.",
+  "trap": "Replica is worth as much ceremonially; museum lost everything; community opposes all display."
+ },
+ "DAY109/english-m2-14": {
+  "topic": "Town flooding on a day when no rain fell locally",
+  "task": "Given: heavy rain fell far upstream two days earlier; the crest travels downstream gradually. Infer that local rainfall alone is a poor basis for flood warnings there.",
+  "trap": "Gauge failed; local rain was unnoticed; upstream rain never matters."
+ },
+ "DAY109/english-m2-15": {
+  "topic": "Audiences reading different feelings into one unchanged close-up of a face",
+  "task": "Given: same expressionless shot is followed by soup in one version, a playing child in another; viewers report differing emotions. Infer viewers supply meaning from juxtaposition, not from the acting alone.",
+  "trap": "Actor performed twice; viewers are inattentive; close-ups cannot carry emotion."
+ },
+ "DAY110/english-m1-13": {
+  "topic": "Original story: traveler who packs lighter at each station of a long journey",
+  "task": "Given: she gives away her map, then umbrella, then return ticket, growing calmer. The final gift implies she no longer intends to go back.",
+  "trap": "She is being robbed; she needs money; she has lost her way."
+ },
+ "DAY110/english-m1-14": {
+  "topic": "Movable chairs versus fixed benches in a hypothetical city square",
+  "task": "Given: people shifted chairs only inches before sitting, though sun and shade were the same. Infer that the freedom to choose, not the improved position, seems to be what they valued.",
+  "trap": "Benches were broken; chairs were misplaced; people sought shade."
+ },
+ "DAY110/english-m2-14": {
+  "topic": "Rise in camera-trap photos of deer after a trail was cleared",
+  "task": "Given: cameras count passages, not individuals; animals favor cleared trails. Photos double. Infer the count could rise with no change in deer numbers, because movement has shifted.",
+  "trap": "Population doubled; cameras malfunctioned; clearing drove deer away."
+ },
+ "DAY110/english-m2-15": {
+  "topic": "Mud snails that surface to feed only at some low tides",
+  "task": "Given: hypothetical flat: surfacing gives algae but exposes snails to birds; recently fed snails stay buried when birds are present, unfed ones surface. Infer snails accept danger according to need.",
+  "trap": "Hungry snails cannot detect birds; birds eat algae; well-fed snails take most risk."
+ },
+ "DAY110/english-m2-16": {
+  "topic": "Repeated phrases such as \"rosy-fingered dawn\" in sung epic",
+  "task": "Given: stock phrases fit fixed metrical slots; singers composed while performing, without pausing. Infer the repetitions served as aids to live composition, not signs of limited vocabulary.",
+  "trap": "Poets lacked words; scribes repeated errors; audiences demanded novelty."
+ },
+ "DAY111/english-m1-14": {
+  "topic": "Slight misalignments in block-printed cloth used to tell it from roller-printed cloth",
+  "task": "Given: hand-placed blocks misalign irregularly; a worn roller repeats its flaw at identical intervals. A cloth shows one flaw evenly recurring. Infer roller printing despite the visible imperfection.",
+  "trap": "Any flaw means handmade; perfect cloth is block printed; flaw shows fading."
+ },
+ "DAY111/english-m1-15": {
+  "topic": "Guild rules capping how many apprentices each master could train",
+  "task": "Given: more apprentices today meant more rival masters later; also cheap help now. Infer the cap limited individual masters' short-term gain to protect the members' shared long-term position.",
+  "trap": "Cap aimed to increase masters; apprentices were costly only; masters disliked teaching."
+ },
+ "DAY111/english-m2-13": {
+  "topic": "Radio signal arriving identically at an observatory whichever way its dish points",
+  "task": "Given: a distant source fades when the dish turns away; this signal persists in all directions. Infer it most likely originates in local interference rather than in space.",
+  "trap": "Source is exceptionally distant; dish is broken; signal fills all galaxies."
+ },
+ "DAY111/english-m2-14": {
+  "topic": "Signal arm designed to fall to \"stop\" if its wire breaks",
+  "task": "Given: a weight pulls the arm to danger whenever wire tension is lost. Infer that a fault delays trains unnecessarily but does not falsely tell them to proceed.",
+  "trap": "Broken wires cannot occur; fault shows clear; delays prove poor design."
+ },
+ "DAY111/english-m2-15": {
+  "topic": "Lock water use when boats alternate direction rather than travel in convoys one way",
+  "task": "Given: each full emptying sends a chamber of water downhill; after a boat descends, the chamber is ready for one ascending. Predict that alternating traffic uses less water per boat.",
+  "trap": "One-way queues save water; boats' weight sets water use; direction is irrelevant."
+ },
+ "DAY112/english-m1-14": {
+  "topic": "Marbles bearing a small rough spot where the glass was cut from a rod",
+  "task": "Given: handmade marbles were snipped from a rod, leaving a mark; machine-made ones lack it. A marble has the mark. Infer how it was made.",
+  "trap": "Marble was damaged in play; machine made; mark shows its owner."
+ },
+ "DAY112/english-m1-15": {
+  "topic": "Equal temperament's slightly impure intervals",
+  "task": "Given: pure tuning suits one key but sounds sour in distant ones; equal tuning makes all keys alike, none perfect. Infer which kind of music benefits most: pieces that change keys widely.",
+  "trap": "Single-key music benefits most; equal tuning is purest; singers cannot adapt."
+ },
+ "DAY112/english-m2-13": {
+  "topic": "Barnacle's lower limit rising after a predatory snail arrives on a shore",
+  "task": "Given: hypothetical shore: barnacles once lived lower; physical conditions constant; caged plots exclude snails and barnacles thrive low. Infer predators, not intolerance of immersion, set the lower limit.",
+  "trap": "Barnacles need air; cages change tides; snails set the upper limit."
+ },
+ "DAY112/english-m2-14": {
+  "topic": "Carillon tuned by shaving metal from inside a bell, which only lowers pitch",
+  "task": "Given: tuners remove metal and cannot restore it; removal lowers the main note. Infer that founders should cast bells slightly sharp, leaving room to correct them.",
+  "trap": "Cast slightly flat; pitch is raised by shaving; tuning is unlimited."
+ },
+ "DAY112/english-m2-15": {
+  "topic": "A poem in short lines whose sentences run past nearly every line end",
+  "task": "Given: pauses fall at sentence ends, not line ends; readers who stop at each line lose the grammar. Infer sound reading must balance both units, line and sentence.",
+  "trap": "Poem has no form; line breaks are errors; always stop at line ends."
+ },
+ "DAY113/english-m1-14": {
+  "topic": "Community garden whose volunteer numbers rose once weekday evening sessions were added",
+  "task": "Given: at a hypothetical garden, work happened only on Saturdays; many who stayed away had Saturday jobs and joined when evenings opened. Infer schedule, not lack of interest, had kept them away.",
+  "trap": "They disliked gardening; Saturday crew quit; garden began paying them."
+ },
+ "DAY113/english-m1-15": {
+  "topic": "Thick adobe walls keeping rooms cool by day and warm by night",
+  "task": "Given: heat takes many hours to cross thick earth; days hot, nights cold. Predict that the same walls bring less benefit where nights stay as hot as days.",
+  "trap": "Walls create cold; benefit is greater in constant heat; thickness is irrelevant."
+ },
+ "DAY113/english-m2-13": {
+  "topic": "Diners choosing the middle-priced dish after an expensive one is added, hypothetical menu",
+  "task": "Given: few buy the new expensive dish, yet mid-priced sales rise and nothing else changed. Infer an option can alter choices without being chosen, so its own sales understate its effect.",
+  "trap": "New dish failed; diners grew richer; middle dish got cheaper."
+ },
+ "DAY113/english-m2-14": {
+  "topic": "Water-stain shapes that match across the pages of a rebound volume",
+  "task": "Given: stains shrink steadily leaf to leaf; two adjacent leaves' stains jump, but match leaves elsewhere. Infer that wetting occurred before rebinding, which put leaves in the wrong order.",
+  "trap": "Water damage happened after rebinding; pages were replaced by copies; stains are ink."
+ },
+ "DAY113/english-m2-15": {
+  "topic": "Benin brass plaques showing rows of plaques fixed to palace pillars",
+  "task": "Given: plaques themselves depict buildings with figures on pillars, and surviving plaques have nail holes at edges. Combine image and physical trace to infer they were mounted architectural decoration.",
+  "trap": "Worn as jewelry; holes are accidental; traded as money only."
+ },
+ "DAY114/english-m1-14": {
+  "topic": "Tempered glass that must be cut to size before heat treatment",
+  "task": "Given: tempering puts the surface in balanced tension with the interior; cutting breaks that balance and shatters the pane. Infer the required order for a workshop needing an odd-shaped pane.",
+  "trap": "Cut after tempering for accuracy; temper twice; tempered glass cannot break."
+ },
+ "DAY114/english-m1-15": {
+  "topic": "Sunken fence called a ha-ha at the edge of a country estate lawn",
+  "task": "Given: ditch stops livestock but cannot be seen from the house. Infer that owners wanted to keep animals off without interrupting the view.",
+  "trap": "Wanted to hide animals; for drainage only; meant to display wealth in fencing."
+ },
+ "DAY114/english-m2-13": {
+  "topic": "Dawn recordings of a park repeated over years with different microphones",
+  "task": "Given: later recordings contain more faint birds, but the newer microphone is more sensitive. Infer that no gain in birds can be concluded until equipment is made comparable.",
+  "trap": "Birds increased; old recordist was careless; recordings can never be compared."
+ },
+ "DAY114/english-m2-14": {
+  "topic": "Ledger drawings by Plains artists on paper from used account books",
+  "task": "Given: earlier artists painted hides; hides grew scarce as paper arrived; warriors' horses and compositions continued on paper. Infer change of material need not signal a break in tradition.",
+  "trap": "Artists abandoned their style; paper caused new subjects entirely; ledgers were made for artists."
+ },
+ "DAY114/english-m2-15": {
+  "topic": "Original poem: a worn plane handle shaped by three generations of palms",
+  "task": "Given: speaker's hand finds a hollow she did not make, and calls it \"a handshake left waiting.\" Infer she experiences using the tool as contact with predecessors.",
+  "trap": "Tool is defective; she resents inheriting work; she plans to replace the handle."
+ },
+ "DAY115/english-m1-16": {
+  "topic": "Displaying light-sensitive old dresses for a few months at a time",
+  "task": "Given: light damage adds up and cannot be undone; dim rooms slow but do not stop it. Infer why curators rotate garments into dark storage.",
+  "trap": "Storage repairs fading; visitors get bored; dim light is harmless."
+ },
+ "DAY115/english-m2-12": {
+  "topic": "Pinhole camera trade-off between brightness and sharpness",
+  "task": "Given: enlarging the hole brightens but blurs the image; a lens gathers light through a wide opening and refocuses it. Infer what lenses made possible: bright and sharp images together.",
+  "trap": "Lenses made images sharper only by dimming; larger holes sharpen; lenses create light."
+ },
+ "DAY115/english-m2-13": {
+  "topic": "Young oysters settling best on old oyster shell",
+  "task": "Given: larvae need hard surfaces; harvesting removes shell, leaving mud; larvae remain plentiful in the water. Infer that restoring the reef requires adding hard material, not more larvae.",
+  "trap": "Release more larvae; larvae prefer mud; reef recovers automatically."
+ },
+ "DAY115/english-m2-14": {
+  "topic": "Acoustic-era recordings that favored loud brass over soft strings",
+  "task": "Given: before microphones, sound itself moved the cutting needle; faint instruments barely registered. Infer that ensembles heard on such records may not mirror the makeup of concert ensembles.",
+  "trap": "Audiences disliked strings; strings were not yet used; records show concert practice exactly."
+ },
+ "DAY116/english-m1-14": {
+  "topic": "Children who say \"goed\" after earlier saying \"went\" correctly",
+  "task": "Given: child first uses \"went,\" later \"goed,\" a form adults never say. Infer the apparent step backward reflects learning a general past-tense rule rather than imitation or forgetting.",
+  "trap": "Child lost ability; copied adults; never knew \"went.\""
+ },
+ "DAY116/english-m1-15": {
+  "topic": "Tidal turbines compared with wind turbines for planning a grid",
+  "task": "Given: tides vary but follow calculable astronomical cycles; wind varies less predictably. Infer tidal power's advantage is that operators can schedule around its lulls, not that lulls are absent.",
+  "trap": "Tidal output is constant; wind is never forecast; tides produce more always."
+ },
+ "DAY116/english-m2-14": {
+  "topic": "Punched cards on a Jacquard loom storing a pattern",
+  "task": "Given: one laced chain of cards controls which threads lift; weaver works the same motions for any design. Infer switching designs requires changing the cards, not retraining the weaver's motions.",
+  "trap": "Weaver memorizes patterns; loom weaves one design; cards color the thread."
+ },
+ "DAY116/english-m2-15": {
+  "topic": "Freight yard where faster unloading cranes did not shorten train delays",
+  "task": "Given: trains wait for an inspection track that handles four hourly; cranes already handled six, now nine. Infer output is limited by the slowest stage, so crane upgrades could not help.",
+  "trap": "Cranes are faulty; more trains arrived; buy still faster cranes."
+ },
+ "DAY116/english-m2-16": {
+  "topic": "Rereading versus self-testing in a hypothetical class",
+  "task": "Given: rereaders rated their learning highest but scored lower a week later than self-testers. Infer that a feeling of familiarity can mislead students choosing how to study.",
+  "trap": "Confidence causes learning; rereading never helps; testing merely measures memory."
+ },
+ "DAY117/english-m1-14": {
+  "topic": "Barter between a potter and a fisher who wants no pots",
+  "task": "Given: each trade requires both sides to want what the other has; coins are accepted by all. Infer what money removes: the need for matching wants.",
+  "trap": "Money makes goods cheaper; removes need for production; fishers dislike trade."
+ },
+ "DAY117/english-m1-15": {
+  "topic": "Rain barrels already full before a storm's heaviest hour",
+  "task": "Given: barrels hold a fixed volume and fill early in long storms; owners keep them full for gardens. Infer drainage relief depends on emptying beforehand, conflicting with owners' storage goal.",
+  "trap": "More rain means more relief; full barrels reduce runoff; barrels serve both goals automatically."
+ },
+ "DAY117/english-m2-14": {
+  "topic": "Short silk fibers in an old textile and the question of wild origin",
+  "task": "Given: moths emerging break a cocoon's long filament, in wild and farmed silk alike; farmers usually prevent emergence. Infer short fibers show that moths probably emerged, not that the silk was wild.",
+  "trap": "Short fibers prove wild silk; long thread needs moth emergence; spinning lengthens filaments."
+ },
+ "DAY117/english-m2-15": {
+  "topic": "Astronomical assistants credited only in acknowledgments, not as authors",
+  "task": "Given: women computers at an observatory classified plates, but title pages named the director. A historian counts only named authors. Infer her count understates women's contribution.",
+  "trap": "Women did little classification; directors did no work; author counts capture all labor."
+ },
+ "DAY117/english-m2-16": {
+  "topic": "Lighthouses given different flash rhythms along one coast",
+  "task": "Given: at night towers cannot be told apart by shape; each has its own published rhythm. Infer rhythm tells sailors which light, hence where they are, beyond warning of danger.",
+  "trap": "Rhythm saves fuel only; shows distance directly; identical lights would serve as well."
+ },
+ "DAY118/english-m1-15": {
+  "topic": "Bike-share docks empty uphill and full downhill each evening",
+  "task": "Given: in a hypothetical hilly city, riders coast down but take buses back up. Infer bikes must be moved uphill by the operator to keep upper docks stocked.",
+  "trap": "Uphill residents dislike bikes; add docks uphill only; bikes are being lost."
+ },
+ "DAY118/english-m1-16": {
+  "topic": "Small cool burns practiced by Aboriginal Australian communities",
+  "task": "Given: patchy early burns consume fuel yet leave unburned refuges; large late fires leave neither fuel nor refuges. Infer that timing and scale, not simply presence of fire, shape effects on wildlife.",
+  "trap": "All fire harms equally; preventing fire removes fuel; late fires leave refuges."
+ },
+ "DAY118/english-m2-13": {
+  "topic": "Original poem: speaker finds her childhood hill smaller than remembered",
+  "task": "Given: hill's stone marker shows the same height; speaker notes her own longer stride. Infer the change she registers lies in herself, not in the place.",
+  "trap": "Hill eroded; marker is wrong; she visits the wrong hill."
+ },
+ "DAY118/english-m2-14": {
+  "topic": "Museum lending a famous painting only in exchange for another loan",
+  "task": "Given: lending empties a wall that visitors travel to see; a swapped masterpiece fills it. Infer reciprocity offsets the lender's loss, so small museums without famous works face a disadvantage.",
+  "trap": "Small museums borrow most easily; loans earn nothing; swaps protect the canvas."
+ },
+ "DAY118/english-m2-15": {
+  "topic": "Knot density as a guide to carpet quality",
+  "task": "Given: fine curving designs need dense knots; bold geometric designs do not, and coarse wool ones may be durable. Infer density should be judged against the design attempted.",
+  "trap": "Denser is always better; coarse means careless; geometry requires more knots."
+ },
+ "DAY119/english-m1-13": {
+  "topic": "Seeds in cold storage periodically planted to renew the collection",
+  "task": "Given: stored seeds slowly lose the ability to sprout; only living plants give fresh seed. Infer that a bank must sometimes grow its varieties rather than merely store them.",
+  "trap": "Cold stops aging fully; growing is for sale; seeds improve with age."
+ },
+ "DAY119/english-m1-14": {
+  "topic": "Diorama backgrounds painted from field sketches of a real location",
+  "task": "Given: a background records a named valley in 1920 with plants in detail; the valley has changed since. Infer display made for teaching animals now also has value as landscape evidence.",
+  "trap": "Painter invented scenery; display is outdated and useless; animals shown still live there."
+ },
+ "DAY119/english-m2-13": {
+  "topic": "Ants following a shorter branch between nest and food",
+  "task": "Given: ants lay scent; shorter route gets round trips finished sooner, so scent builds faster; ants prefer stronger scent. Infer the colony settles on it without any ant comparing routes.",
+  "trap": "A leader measures routes; ants see the food; scent marks distance."
+ },
+ "DAY119/english-m2-14": {
+  "topic": "A one-room museum with donated objects from only the town's shop-owning families",
+  "task": "Given: collection grew solely by donation; donors were those with storage space and long residence. Infer that renters' and seasonal workers' lives are probably underrepresented.",
+  "trap": "Renters had no possessions; museum refused them; town had no workers."
+ },
+ "DAY119/english-m2-15": {
+  "topic": "Marble statue with a tree stump beside its leg, copied from bronze",
+  "task": "Given: marble cracks under its own weight at thin ankles; bronze is stronger in tension; bronze original lacked the stump. Infer the stump was added for support, not for story.",
+  "trap": "Stump identifies a forest scene; copyist misread the original; bronze needed more support."
+ },
+ "DAY120/english-m1-13": {
+  "topic": "City birds singing at higher pitch near traffic, a hypothetical survey",
+  "task": "Given: traffic noise is low-pitched and masks low notes; birds in equally built-up but quiet streets sing at normal pitch. Infer noise, not city living generally, explains the shift.",
+  "trap": "Buildings raise pitch; city birds are a new species; high notes are louder."
+ },
+ "DAY120/english-m1-14": {
+  "topic": "Solar-powered buoy sensor reporting hourly instead of every minute",
+  "task": "Given: transmitting uses most of the energy, measuring little; measurements can be stored aboard. Infer that the buoy can measure each minute yet send in batches with little added energy cost.",
+  "trap": "Must measure less often; storage uses most energy; transmission is free."
+ },
+ "DAY120/english-m2-12": {
+  "topic": "Planet detection by dimming of a star's light",
+  "task": "Given: dimming occurs only when a planet passes between its star and us; many orbits are tilted. Infer a star with no dimming may still have planets.",
+  "trap": "No dimming means no planets; star is too bright; planets give off light."
+ },
+ "DAY120/english-m2-13": {
+  "topic": "Mercator map's straight lines of constant compass bearing",
+  "task": "Given: map keeps directions but enlarges areas far from the equator. Infer it suits steering but misleads someone comparing the sizes of Greenland and Africa.",
+  "trap": "Good for size comparison; useless for sailors; areas shrink near poles."
+ },
+ "DAY120/english-m2-14": {
+  "topic": "Pine seedlings failing in fertile soil brought from treeless land",
+  "task": "Given: hypothetical nursery: seedlings improve when a spoonful of forest soil is added but not when it is sterilized. Infer that something living in forest soil, not its minerals, helped.",
+  "trap": "Forest minerals helped; seedlings needed more water; sterilizing adds nutrients."
+ },
+ "DAY121/english-m1-15": {
+  "topic": "Collectors' seals stamped across Chinese scroll paintings",
+  "task": "Given: successive owners added personal seals; seal styles and names can be dated. Infer that marks a newcomer might regard as defacement form a record of ownership over time.",
+  "trap": "Seals are all the painter's; seals prove the painting is a copy; owners meant damage."
+ },
+ "DAY121/english-m1-16": {
+  "topic": "Aurora appearing a day or more after an eruption on the Sun",
+  "task": "Given: light reaches Earth in eight minutes; charged particles that trigger aurora take a day or longer. Infer that seeing an eruption gives forecasters time to warn.",
+  "trap": "Eruption and aurora are simultaneous; light causes aurora; aurora predicts eruptions."
+ },
+ "DAY121/english-m2-12": {
+  "topic": "Tree-ring width as a thermometer at one site, a rain gauge at another",
+  "task": "Given: growth follows whichever factor is scarcest: warmth at cold treeline, water in dry foothills. Infer that a narrow ring's climatic meaning cannot be read without knowing the site.",
+  "trap": "Narrow always means cold; narrow always means drought; width reflects only age."
+ },
+ "DAY121/english-m2-13": {
+  "topic": "Rail trails' gentle slopes inherited from steam locomotives' limits",
+  "task": "Given: trains needed gentle grades, hence cuts and embankments; trail users did not commission them. Infer trails' accessibility is an unplanned benefit of constraints set for another purpose.",
+  "trap": "Railways foresaw cyclists; trail builders flattened hills; trains climbed steeply."
+ },
+ "DAY121/english-m2-14": {
+  "topic": "Expansion gaps left in a long steel railway bridge",
+  "task": "Given: steel lengthens in heat; bridge built in midwinter cold. Infer that gaps set on that day should be wider than those set on a hot day.",
+  "trap": "Winter gaps should be narrower; steel lengthens in cold; gaps ease weight."
+ },
+ "DAY122/english-m1-14": {
+  "topic": "Planetarium that shows city visitors stars they cannot see outside",
+  "task": "Given: hypothetical survey: those afterward wanting to stargaze lacked dark sites, not interest; show alone led few outdoors. Infer adding trips to dark sites would address the actual barrier.",
+  "trap": "Better projector needed; visitors were bored; longer shows would suffice."
+ },
+ "DAY122/english-m1-15": {
+  "topic": "Amateur observers valuable for stars that brighten over many years",
+  "task": "Given: large telescopes are booked in short, competitive sessions; slow changes require regular looks for decades; brightness estimates need modest equipment. Infer why volunteers are especially suited to this task.",
+  "trap": "Amateurs have better telescopes; professionals ignore stars; slow changes need giant mirrors."
+ },
+ "DAY122/english-m2-12": {
+  "topic": "Visitors who stay longest at an exhibit nobody can explain afterward",
+  "task": "Given: hypothetical study: a lever exhibit holds visitors longest, but staff see most are waiting a turn or puzzling out controls. Infer duration alone does not measure engagement with content.",
+  "trap": "Longest stay means best learning; labels are unread everywhere; remove all levers."
+ },
+ "DAY122/english-m2-13": {
+  "topic": "Census ages clustering at 30, 40 and 50",
+  "task": "Given: numbers spike at multiples of ten, with dips at neighboring ages; births do not come in such waves. Infer many ages were rounded, so ten-year groupings centered on them are safer.",
+  "trap": "Birth booms every decade; census skipped people; exact ages are reliable."
+ },
+ "DAY122/english-m2-14": {
+  "topic": "Clear nights colder than cloudy ones after equally warm days",
+  "task": "Given: ground loses heat upward at night; clouds return some of it. Two towns had the same afternoon temperature. Predict which cools more: the town under clear sky.",
+  "trap": "Clouds block sunlight at night; cloudy town cools more; afternoon temperature decides alone."
+ },
+ "DAY123/english-m1-13": {
+  "topic": "Mural design changed after sketches were posted for residents' comments",
+  "task": "Given: hypothetical town: posted online drew few replies; a sketch taped to the wall itself drew dozens, many from non-internet users. Infer the channel of consultation shapes whose opinions are heard.",
+  "trap": "Residents were indifferent; online replies represent all; residents rejected the mural."
+ },
+ "DAY123/english-m1-14": {
+  "topic": "Andromeda visible to the naked eye as light from long ago",
+  "task": "Given: light from Andromeda takes about 2.5 million years to reach us. Infer that no observation tonight can reveal what the galaxy looks like at present.",
+  "trap": "Galaxy no longer exists; bigger telescopes show its present; light arrives instantly."
+ },
+ "DAY123/english-m2-13": {
+  "topic": "Pipe leaks found by listening at night, when pressure is highest",
+  "task": "Given: demand falls at night, raising pressure and leakage, while use is minimal. Meter shows steady flow at 3 a.m. Infer night flow gives an upper-end, not average, picture of leakage.",
+  "trap": "Night flow equals daytime leakage; flow shows customers' use; leaks stop at night."
+ },
+ "DAY123/english-m2-14": {
+  "topic": "Theater costumes with several performers' names inked inside one coat",
+  "task": "Given: names crossed out successively, seams let out and taken in; a photograph shows the coat in its first play. Infer present shape cannot be assumed to match the photographed production.",
+  "trap": "Coat was unused later; names are tailors; photograph is misdated."
+ },
+ "DAY123/english-m2-15": {
+  "topic": "Quilt dated by its newest fabric rather than its oldest",
+  "task": "Given: scraps may be saved for decades before use; no quilt can predate any fabric in its original piecing. Infer newest fabric gives an earliest possible date, not the exact one.",
+  "trap": "Oldest fabric dates it; newest gives latest date; average of fabrics is correct."
+ },
+ "DAY124/english-m1-14": {
+  "topic": "Girls' stitched samplers that share an identical unusual border",
+  "task": "Given: a hypothetical collection: makers lived in different villages, unrelated, but attended one teacher's school. By eliminating family and village, infer the teacher as the likely source of the border.",
+  "trap": "Makers were cousins; border was universal; coincidence in village fashion."
+ },
+ "DAY124/english-m1-15": {
+  "topic": "Cave stalagmite that stopped growing during certain periods",
+  "task": "Given: growth needs dripping water; dripping needs rain soaking in; frozen ground also halts it. Infer a growth gap alone cannot distinguish drought from deep cold.",
+  "trap": "Gap proves drought; cave flooded with minerals; growth continues without water."
+ },
+ "DAY124/english-m2-13": {
+  "topic": "Bakeries clustering on one street in a newcomers' neighborhood",
+  "task": "Given: nearby rivals share customers, yet a cluster draws shoppers from across the city; a lone bakery elsewhere has no rivals but fewer visitors. Infer how proximity to competitors can raise each shop's sales.",
+  "trap": "Rivals always reduce sales; rents force clustering; shoppers want only the nearest bakery."
+ },
+ "DAY124/english-m2-14": {
+  "topic": "Hearing a deep note from a small speaker that cannot produce it",
+  "task": "Given: speaker emits only the note's higher overtones; listeners still report the low pitch. Infer perceived pitch is partly constructed by hearing rather than copied from the sound present.",
+  "trap": "Speaker secretly emits the low note; listeners guess; overtones are inaudible."
+ },
+ "DAY124/english-m2-15": {
+  "topic": "Stations displaying both local and railway time before standard time was adopted",
+  "task": "Given: towns set noon by the sun, so clocks differed by minutes from east to west; walking travelers scarcely noticed. Infer that fast scheduled travel turned a harmless variation into a problem.",
+  "trap": "Clocks became inaccurate; railways created solar differences; walkers needed timetables."
+ },
+ "DAY125/english-m1-14": {
+  "topic": "Broad-edged pen producing thick and thin strokes without pressure",
+  "task": "Given: stroke width depends on direction when nib angle stays fixed. A manuscript's vertical strokes abruptly change thickness midway through a page. Infer the angle, or the pen or scribe, changed.",
+  "trap": "Ink was diluted; pressure alone explains it; text's meaning changed."
+ },
+ "DAY125/english-m1-15": {
+  "topic": "Fish ladder counted as successful because many salmon climbed it",
+  "task": "Given: hypothetical dam: counter records climbers; nobody counted fish arriving below. Infer the missing figure needed to judge success is the number that reached the dam but did not pass.",
+  "trap": "High count proves success; count fish upstream again; ladder height is needed."
+ },
+ "DAY125/english-m2-14": {
+  "topic": "Felt yurt coverings and carved chests in Central Asian herding households",
+  "task": "Given: museum shelves hold mostly metal and ceramic, though herders favored light, perishable felt, wood and leather. Infer collections' imbalance reflects what survives, so metal's prominence may exceed its role in daily life.",
+  "trap": "Herders mostly used metal; felt was unimportant; museums dislike textiles."
+ },
+ "DAY125/english-m2-15": {
+  "topic": "Village clocks with only an hour hand",
+  "task": "Given: early mechanical clocks drifted perhaps a quarter hour daily and were reset by sundial. Infer a minute hand would have implied precision the mechanism lacked, so its absence cost users little.",
+  "trap": "Makers could not make hands; people were indifferent to time; sundials showed minutes better."
+ },
+ "DAY125/english-m2-16": {
+  "topic": "Dictionary's first recorded date for an informal word",
+  "task": "Given: dictionaries cite the earliest written use found; slang is spoken long before being printed. Infer the word was probably in use before its listed date.",
+  "trap": "Word was coined that year; writer invented it; word was rare in speech."
+ }
+}

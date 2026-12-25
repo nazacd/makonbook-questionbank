@@ -1,0 +1,647 @@
+{
+ "DAY101/math-m1-05": {
+  "topic": "pure math",
+  "task": "Given y = 3x and x + y = 28, substitute the first into the second; asked for x only.",
+  "trap": "Reporting y; adding to get 2x; dividing 28 by 3"
+ },
+ "DAY101/math-m1-08": {
+  "topic": "Girth of a young park oak measured every spring",
+  "task": "Girth in cm is linear in years with stated starting girth and yearly gain; asked for the girth after a given number of years.",
+  "trap": "Forgetting the starting girth or adding only one year's gain"
+ },
+ "DAY101/math-m2-13": {
+  "topic": "Residents of a river town counted from 2005 to 2020",
+  "task": "Line graph with x in years since 2005 and y in thousands; choose the statement interpreting slope with correct units, using two lattice points.",
+  "trap": "Ignoring thousands on the axis; reading total change as yearly change; inverting slope"
+ },
+ "DAY101/math-m2-14": {
+  "topic": "A club printing color and black-and-white flyers with different per-page prices",
+  "task": "Total pages and total cost given; set up count and cost equations; asked how many more black-and-white pages than color pages.",
+  "trap": "Giving one count instead of the difference"
+ },
+ "DAY102/math-m1-01": {
+  "topic": "A stall selling wool skeins and cotton skeins",
+  "task": "Prices of both skein types, total skeins and total income are given in words; choose the matching system without solving.",
+  "trap": "Swapping prices, or matching totals to the wrong equation"
+ },
+ "DAY102/math-m1-15": {
+  "topic": "A trail map where 2 centimeters stands for 5 kilometers",
+  "task": "Choose the equation giving real distance d in kilometers from map length m in centimeters; unit rate of 2.5 with zero intercept.",
+  "trap": "Inverting the ratio; adding instead of multiplying; using 5 as the rate"
+ },
+ "DAY102/math-m2-03": {
+  "topic": "pure math",
+  "task": "A system in x and y has like y-coefficients of opposite sign; adding eliminates y; choose the ordered pair solution.",
+  "trap": "Reversed coordinates; sign slip when adding; pair satisfying one equation only"
+ },
+ "DAY102/math-m2-15": {
+  "topic": "pure math",
+  "task": "A line in the xy-plane is given as 4x + 5y = 60; asked for the y-coordinate of its y-intercept.",
+  "trap": "Giving the x-intercept or the constant 60"
+ },
+ "DAY103/math-m1-05": {
+  "topic": "A library fee made of a card charge plus a cost per borrowed film",
+  "task": "Cost C = 0.75f + 6 is given; choose what the 6 represents, the charge when no films are borrowed.",
+  "trap": "Confusing fixed charge with per-film cost, or with total for one film"
+ },
+ "DAY103/math-m1-06": {
+  "topic": "pure math",
+  "task": "Graph shows two lines crossing at a point; asked which system it represents, requiring slope and intercept for both lines.",
+  "trap": "Slope sign reversed; intercepts exchanged; reciprocal slope"
+ },
+ "DAY103/math-m1-08": {
+  "topic": "pure math",
+  "task": "Graph of two lines meeting at a lattice point; asked for the solution (x, y) of the system.",
+  "trap": "Reversed coordinates; using an intercept instead of the crossing"
+ },
+ "DAY103/math-m1-14": {
+  "topic": "A rooftop tank draining through a tap at a steady rate",
+  "task": "Volume V = 540 - 18t given; asked for the time when the tank is empty, meaning the t-intercept.",
+  "trap": "Entering starting volume or drain rate"
+ },
+ "DAY103/math-m2-03": {
+  "topic": "A roaster blending two beans that cost different amounts per kilogram",
+  "task": "Blend's total mass and total cost are modeled by two given equations; choose what the solution's x-value means in context.",
+  "trap": "Confusing mass with cost, or one bean with the other"
+ },
+ "DAY103/math-m2-09": {
+  "topic": "pure math",
+  "task": "Line k passes through (2, 7) and is parallel to 3x - y = 4; choose the equation of k.",
+  "trap": "Using perpendicular slope; keeping original intercept; sign error when rearranging"
+ },
+ "DAY103/math-m2-15": {
+  "topic": "A courier van paid per parcel and per kilometer in one shift",
+  "task": "Pay equation 3p + 0.5k = 120 is given; if parcels rise by 4 with total pay unchanged, find the decrease in kilometers.",
+  "trap": "Computing pay change 12 rather than kilometers; wrong direction of division"
+ },
+ "DAY104/math-m1-08": {
+  "topic": "pure math",
+  "task": "Two equations are x = 5 and y = 2x - 3; substitute the vertical line's value; choose the y-value of the solution.",
+  "trap": "Reporting x; adding 3 rather than subtracting"
+ },
+ "DAY104/math-m1-14": {
+  "topic": "pure math",
+  "task": "Two perpendicular lines: one is given in standard form, the other is y = mx + 1 with unknown m; choose m.",
+  "trap": "Parallel slope; reciprocal without sign change; sign change without reciprocal"
+ },
+ "DAY104/math-m1-22": {
+  "topic": "pure math",
+  "task": "Graph of line y = f(x) shown; asked which equation describes the line after it is shifted down 3 units and rewritten in standard form.",
+  "trap": "Shifting upward; shifting horizontally; wrong sign on x-term when rearranging"
+ },
+ "DAY104/math-m2-01": {
+  "topic": "A toy balloon rising steadily after release from a balcony",
+  "task": "Height equation h = 2.5t + 8 given with h in meters and t in seconds; choose the meaning of 2.5.",
+  "trap": "Treating rate as starting height, total rise, or time per meter"
+ },
+ "DAY104/math-m2-21": {
+  "topic": "Two bicycle hire shops with different deposit and hourly charges",
+  "task": "Each shop charges a fixed amount plus hourly rate; find the hours at which costs agree, then choose that common cost.",
+  "trap": "Giving the hours instead of cost; combining fixed fees incorrectly"
+ },
+ "DAY105/math-m1-09": {
+  "topic": "pure math",
+  "task": "The point (a, 11) lies on y = 2x - 5; substitute 11 for y and solve for a.",
+  "trap": "Substituting 11 for x; subtracting 5 rather than adding"
+ },
+ "DAY105/math-m1-12": {
+  "topic": "pure math",
+  "task": "Two points on a line are given, neither on an axis; enter the line's slope as change in y over change in x.",
+  "trap": "Dividing one y-coordinate by its x-coordinate; inverting the ratio"
+ },
+ "DAY105/math-m1-21": {
+  "topic": "pure math",
+  "task": "System 5x + 2y = 31 and 2x + 5y = 25 is given; add equations and divide by 7 to find x + y without solving individually.",
+  "trap": "Entering 56, or a single variable's value"
+ },
+ "DAY105/math-m2-08": {
+  "topic": "A ferry covering a fixed crossing at constant speed",
+  "task": "Remaining distance falls linearly from the crossing length at a stated speed; choose the equation for remaining distance D after t minutes.",
+  "trap": "Positive slope; using time and distance constants interchanged"
+ },
+ "DAY105/math-m2-10": {
+  "topic": "Focus setting of a small telescope as the night air cools",
+  "task": "Line graph passes through two clear lattice points inside a limited window; find the slope and extend the line to a temperature beyond the plotted range.",
+  "trap": "Miscounting the axis scale; adding one step too few"
+ },
+ "DAY105/math-m2-11": {
+  "topic": "pure math",
+  "task": "A system has y = 4x + 7 and y = cx + 2, with constant c; choose the value of c giving no solution.",
+  "trap": "Matching intercepts; negative reciprocal slope; zero slope"
+ },
+ "DAY106/math-m1-04": {
+  "topic": "Weekend tally of herons and egrets at a pond",
+  "task": "Combined total h + e = 34 is described in words; choose the equation expressing the number of egrets e in terms of herons h.",
+  "trap": "Reversing the subtraction; adding instead; solving for the wrong variable"
+ },
+ "DAY106/math-m1-11": {
+  "topic": "pure math",
+  "task": "Given x + y = 19 and x - y = 5, add the equations; asked for x.",
+  "trap": "Entering 2x = 24, or giving y"
+ },
+ "DAY106/math-m2-08": {
+  "topic": "A survey drone flying with and then against a steady breeze",
+  "task": "Distances and equal flight times with and against wind give sum and difference of speeds; choose the wind speed.",
+  "trap": "Giving still-air speed; doubled wind speed; ground speed against the wind"
+ },
+ "DAY106/math-m2-10": {
+  "topic": "A candle maker using wax for jars and pillars from one block",
+  "task": "Equation 0.2j + 0.5p = 30 is given; choose the meaning of the term 0.5p, kilograms used for all pillars.",
+  "trap": "Meaning of 0.5 alone, p alone, or total wax"
+ },
+ "DAY107/math-m1-04": {
+  "topic": "Money left in a branch line's yearly track repair fund",
+  "task": "Graph of decreasing line, money left against months; choose the initial amount by reading the vertical intercept.",
+  "trap": "Reading horizontal intercept or value after one month"
+ },
+ "DAY107/math-m1-12": {
+  "topic": "A school play with adult seats and student seats",
+  "task": "Equation 12a + 8s = 900 models revenue; student tickets are three times adult tickets; substitute and find the number of student tickets.",
+  "trap": "Giving adult tickets, 25; reversing the threefold relation"
+ },
+ "DAY107/math-m1-18": {
+  "topic": "Two tapers of different heights lit at the same moment",
+  "task": "Heights and constant burning rates of both candles are described; choose the system giving height h after t hours for both.",
+  "trap": "Positive rates; swapping starting heights and burning rates"
+ },
+ "DAY107/math-m2-01": {
+  "topic": "Stain remover strength fading steadily in an open lab bottle",
+  "task": "Line graph of concentration against days, over the stated steady period; read the day on which concentration equals a marked value.",
+  "trap": "Reading concentration at that day number instead"
+ },
+ "DAY107/math-m2-08": {
+  "topic": "pure math",
+  "task": "A linear function's values at x = 1, 2, 3 are stated in words, with a second line's equation; choose the common y-value where they meet.",
+  "trap": "Choosing the x-value; assuming the crossing lies among the stated values"
+ },
+ "DAY108/math-m1-06": {
+  "topic": "pure math",
+  "task": "A line has slope 6 and passes through (0, 4); find y when x = 7.",
+  "trap": "Omitting intercept; multiplying 4 by 7"
+ },
+ "DAY108/math-m1-16": {
+  "topic": "pure math",
+  "task": "Graph shows line with intercepts at lattice points; asked for the area of the triangle it forms with the axes.",
+  "trap": "Omitting one half; using an intercept's sign as negative area"
+ },
+ "DAY108/math-m1-18": {
+  "topic": "A stargazing night charging members and visitors different entry fees",
+  "task": "Totals of people and money given; then choose how much visitors alone paid, requiring solving and one multiplication.",
+  "trap": "Choosing visitor count, member count, or money from members"
+ },
+ "DAY108/math-m2-05": {
+  "topic": "pure math",
+  "task": "Four ordered pairs offered; a system of two standard-form equations given; choose the pair satisfying both, by substitution checks.",
+  "trap": "Pairs that satisfy only one equation; reversed pair"
+ },
+ "DAY108/math-m2-12": {
+  "topic": "A gallery pass with a joining fee and a reduced charge per visit",
+  "task": "Joining fee and per-visit charge described; choose equation for total T after v visits in a year.",
+  "trap": "Multiplying the joining fee by visits; subtracting the reduced charge"
+ },
+ "DAY108/math-m2-15": {
+  "topic": "Matinee and evening seats sold for a puppet show",
+  "task": "Graph shows lines for total tickets and total revenue, intersecting; choose what the intersection's coordinates mean together.",
+  "trap": "Reading one line's intercept; swapping matinee and evening; treating coordinates as money"
+ },
+ "DAY109/math-m1-06": {
+  "topic": "pure math",
+  "task": "Constants a and b: ax + 6y = 15 and 4x + by = 10 have infinitely many solutions; use proportional coefficients to choose a + b.",
+  "trap": "Matching coefficients directly; inverting the ratio; giving product or only a"
+ },
+ "DAY109/math-m1-12": {
+  "topic": "A print shop charging a setup fee plus a price per poster",
+  "task": "Cost for a given number of posters and the setup fee are stated; choose the price per poster by subtracting then dividing.",
+  "trap": "Dividing full cost by posters; adding the setup fee first"
+ },
+ "DAY109/math-m1-14": {
+  "topic": "pure math",
+  "task": "Four consecutive ordered pairs, x rising by 1 from x = 1, are listed in the sentence; choose the linear equation satisfied by all.",
+  "trap": "Using first listed y as intercept; reversing slope and intercept"
+ },
+ "DAY109/math-m2-02": {
+  "topic": "A box of identical letters placed on a postal scale",
+  "task": "Total mass is box mass plus 18 grams per letter; choose the increase in mass when 5 more letters are added.",
+  "trap": "Including box mass; giving mass per letter"
+ },
+ "DAY109/math-m2-14": {
+  "topic": "pure math",
+  "task": "Point (3, -1) is the solution of ax + 2y = 13 and 4x + by = 5; find a, b by substitution, then report a + b.",
+  "trap": "Giving only one constant; sign slip multiplying by -1"
+ },
+ "DAY110/math-m1-08": {
+  "topic": "Paper cranes and paper boats folded from one packet of sheets",
+  "task": "Sheets per crane and per boat differ; total sheets given with twice as many cranes as boats; choose the system representing this.",
+  "trap": "Reversing the 'twice as many' relation; totals swapped"
+ },
+ "DAY110/math-m1-12": {
+  "topic": "pure math",
+  "task": "A line has equation y = -7x + 12; choose which point lies on it by substitution.",
+  "trap": "Reversed coordinates; sign error in -7x; intercept placed on the x-axis"
+ },
+ "DAY110/math-m1-14": {
+  "topic": "Two rooftop solar arrays producing energy on one clear day",
+  "task": "One array makes 6 kilowatt-hours more than the other and together they make a stated total; choose the larger output.",
+  "trap": "Giving smaller output; halving the total only"
+ },
+ "DAY110/math-m2-02": {
+  "topic": "A class car wash raising money after buying supplies",
+  "task": "Profit P = 9c - 45 for c cars; choose the best meaning of 45, supply cost before any washing.",
+  "trap": "Reading it as earnings, cars needed, or price per car"
+ },
+ "DAY110/math-m2-11": {
+  "topic": "pure math",
+  "task": "Equations share the same left expression: y - 4x = k and y = 4x + 9; for infinitely many solutions find k.",
+  "trap": "Entering -9, or the slope 4"
+ },
+ "DAY111/math-m1-11": {
+  "topic": "Two reservoirs, one filling and one being lowered, during a dry week",
+  "task": "Levels given by two linear expressions in days; set equal and find the day when the levels match.",
+  "trap": "Giving the level at that time; subtracting rates rather than adding"
+ },
+ "DAY111/math-m1-13": {
+  "topic": "pure math",
+  "task": "Graph of a line through two marked lattice points, rising; choose its slope.",
+  "trap": "Run over rise; negative sign; using y-intercept"
+ },
+ "DAY111/math-m1-21": {
+  "topic": "A basketball drill scoring two-point and three-point shots",
+  "task": "Shots made and total points known; solve, then choose how many more points came from one shot type than from the other.",
+  "trap": "Difference in shots rather than points; points from one type only"
+ },
+ "DAY111/math-m2-15": {
+  "topic": "pure math",
+  "task": "Points (2, 5), (6, 13) and (10, k) lie on one line; use equal slopes to find k.",
+  "trap": "Adding the difference in x; taking slope as 8"
+ },
+ "DAY111/math-m2-20": {
+  "topic": "pure math",
+  "task": "System 7x + 3y = 40 and 5x + y = 22 given; subtract the second from the first to find 2x + 2y, then x + y.",
+  "trap": "Entering 18 instead of 9; solving with arithmetic slips"
+ },
+ "DAY112/math-m1-04": {
+  "topic": "Pages of old ledgers left to scan at an archive",
+  "task": "A linear equation for pages left after h hours is given; choose how many pages are scanned in each hour.",
+  "trap": "Selecting starting pages; negative count; pages left after one hour"
+ },
+ "DAY112/math-m1-09": {
+  "topic": "pure math",
+  "task": "Given 3x + 2y = 26 and 3x - y = 5, subtract to eliminate x; asked for y.",
+  "trap": "Subtracting to get y rather than 3y; giving x"
+ },
+ "DAY112/math-m1-19": {
+  "topic": "Small and large picture frames bought in two separate orders",
+  "task": "Two orders with different quantities and totals; find each frame price; choose the cost of a third order.",
+  "trap": "Choosing one frame price; averaging the order totals; swapping frame sizes"
+ },
+ "DAY112/math-m2-05": {
+  "topic": "pure math",
+  "task": "A solution (x, y) satisfies x + y = 14 and 2x + y = 20; choose x by subtracting the equations.",
+  "trap": "Choosing y, the sum, or 34 from adding constants"
+ },
+ "DAY112/math-m2-11": {
+  "topic": "pure math",
+  "task": "On the line 3x + 5y = 90, one point's y-coordinate is 3 less than another's; choose how their x-coordinates compare.",
+  "trap": "Inverting 5/3; difference of coefficients; choosing a decrease"
+ },
+ "DAY113/math-m1-08": {
+  "topic": "A lift descending past numbered floors at constant speed",
+  "task": "Height above ground at start and speed downward given; choose the height after a stated number of seconds.",
+  "trap": "Adding distance travelled; reporting distance travelled only"
+ },
+ "DAY113/math-m1-13": {
+  "topic": "Two saplings of different trunk widths growing at different yearly rates",
+  "task": "Initial widths and yearly gains given; choose the single equation whose solution is the year when trunk widths match.",
+  "trap": "Adding both expressions; swapping initial widths with gains"
+ },
+ "DAY113/math-m1-19": {
+  "topic": "Sample size drawn from batches of glass bottles on a factory line",
+  "task": "Graph of number of bottles checked against batch size; choose the equation, noting different axis scales and nonzero intercept.",
+  "trap": "Counting grid squares while ignoring scale; reciprocal slope; omitted intercept"
+ },
+ "DAY113/math-m2-03": {
+  "topic": "A tin of paint covering a wall at a fixed rate per liter",
+  "task": "Area is directly proportional to liters; one pair of values is given; choose the area for another number of liters.",
+  "trap": "Adding the difference; inverting the coverage rate"
+ },
+ "DAY113/math-m2-06": {
+  "topic": "pure math",
+  "task": "The system y = 6x - 1 and y = 6x + 4 is given; choose the number of solutions by comparing slope and intercept.",
+  "trap": "Assuming one crossing; identical lines; counting two for two equations"
+ },
+ "DAY113/math-m2-17": {
+  "topic": "pure math",
+  "task": "Rewrite 2x + 3y = 18 in slope-intercept form; choose the slope of the line.",
+  "trap": "Positive slope; reciprocal; coefficient of x itself"
+ },
+ "DAY114/math-m1-12": {
+  "topic": "A beeswax pillar burning down evenly on a shelf",
+  "task": "Starting height and height after some hours given; asked how many centimeters burn per hour.",
+  "trap": "Dividing the remaining height by hours; giving total burned"
+ },
+ "DAY114/math-m1-14": {
+  "topic": "pure math",
+  "task": "A line passes through the origin and (4, 10); choose its equation.",
+  "trap": "Reciprocal slope; adding 6 as an intercept; difference as slope"
+ },
+ "DAY114/math-m1-17": {
+  "topic": "Stalls seats and balcony seats in a small recital hall",
+  "task": "Total seats is given, balcony is 40 fewer than stalls; choose the number of balcony seats.",
+  "trap": "Choosing stalls; dividing total before adjusting; subtracting 40 after halving"
+ },
+ "DAY114/math-m2-06": {
+  "topic": "Wagons carrying grain at 60 tonnes and gravel at 80 tonnes",
+  "task": "Train carries 1,000 tonnes; swapping the numbers of the two wagon types would make 1,100; add the two equations to find total wagons.",
+  "trap": "Giving one wagon type; dividing one load by the average wagon mass"
+ },
+ "DAY114/math-m2-15": {
+  "topic": "pure math",
+  "task": "Line passes through (k, 2k) and (0, 9) with slope -1; form the slope equation and solve for k.",
+  "trap": "Sign error in slope; using 2k alone; giving 2k"
+ },
+ "DAY114/math-m2-21": {
+  "topic": "Glasshouse air warming while a cellar cools through a morning",
+  "task": "Temperatures at two times for each place are given; derive both linear equations and choose the time at which they are equal.",
+  "trap": "Choosing common temperature; treating both as warming; using later readings as starts"
+ },
+ "DAY115/math-m1-04": {
+  "topic": "A market trader's jar sales falling linearly as the price rises",
+  "task": "Sales s = 150 - 20p, p in dollars; choose the equivalent model in c, cents charged above $3.00, by substituting p = 3 + c/100.",
+  "trap": "Leaving 150 as the constant; rate of 20 per cent; sign reversed"
+ },
+ "DAY115/math-m1-12": {
+  "topic": "A yeast dough rising evenly during its first hour",
+  "task": "Volumes at 0, 10 and 20 minutes are stated for an even rise; choose the equation for volume after m minutes.",
+  "trap": "Using 10-minute change as per-minute rate; omitting starting volume"
+ },
+ "DAY115/math-m1-15": {
+  "topic": "pure math",
+  "task": "Graph shows one line only; the second is given as an equation; choose the solution of the system by substituting the graphed line's equation.",
+  "trap": "Choosing graphed intercept; misreading slope; reversed pair"
+ },
+ "DAY115/math-m2-02": {
+  "topic": "pure math",
+  "task": "Given y = x + 8 and 3x + y = 40, substitute to find x, and enter y.",
+  "trap": "Entering x = 8 rather than y = 16"
+ },
+ "DAY115/math-m2-10": {
+  "topic": "Rows in a fan-shaped hall gaining the same number of seats",
+  "task": "Row n has 3n + 17 seats; choose which row contains a stated number of seats by solving backward.",
+  "trap": "Substituting seat number for n; ignoring the constant; choosing seats"
+ },
+ "DAY116/math-m1-08": {
+  "topic": "Guppies and snails sharing one classroom tank",
+  "task": "Snails are three times guppies and the total number of animals is given; choose the number of guppies.",
+  "trap": "Dividing total by three; choosing snails"
+ },
+ "DAY116/math-m1-11": {
+  "topic": "Two used cars losing value evenly each year",
+  "task": "Current values and yearly drops given by equations; choose the interpretation of the t-coordinate where the two lines meet.",
+  "trap": "Interpreting it as shared value, zero value, or yearly drop"
+ },
+ "DAY116/math-m1-19": {
+  "topic": "pure math",
+  "task": "Line y = -4x + 90 is given; enter the x-coordinate of the point where y equals a stated positive number.",
+  "trap": "Finding the x-intercept instead; substituting the y-value for x"
+ },
+ "DAY116/math-m2-14": {
+  "topic": "Neighborhood volunteers counting returned short and long questionnaires",
+  "task": "Pages per form differ; total returned includes 4 blank forms set aside before counting pages; find the number of long forms completed.",
+  "trap": "Forgetting to remove blank forms; giving short forms"
+ },
+ "DAY116/math-m2-15": {
+  "topic": "A savings jar receiving the same deposit every week",
+  "task": "Balances after week 3 and week 8 given; choose equation for balance, in which the starting amount must be worked out.",
+  "trap": "Using week-3 balance as start; dividing difference by 8"
+ },
+ "DAY117/math-m1-14": {
+  "topic": "pure math",
+  "task": "Graph shows two parallel lines; choose the system in standard form that it represents, by checking equal slope and distinct intercepts.",
+  "trap": "Equivalent equations giving one line; opposite slope signs; intercept error"
+ },
+ "DAY117/math-m1-18": {
+  "topic": "A pottery studio billing a clay fee plus an hourly bench rate",
+  "task": "Clay fee, hourly rate and final bill known; find the number of hours.",
+  "trap": "Dividing the bill without removing the clay fee"
+ },
+ "DAY117/math-m2-06": {
+  "topic": "pure math",
+  "task": "A line crosses the x-axis at (p, 0) and has equation y = 5x - 35; find p.",
+  "trap": "Entering -35 or -7"
+ },
+ "DAY117/math-m2-16": {
+  "topic": "A phone at low charge and a tablet at high charge, one charging, one draining",
+  "task": "Percent levels given by two linear equations; find the percent both show at the same moment.",
+  "trap": "Entering minutes instead of percent"
+ },
+ "DAY118/math-m1-11": {
+  "topic": "Mixing a weak and a strong saline solution in a school lab",
+  "task": "Volumes x and y make a stated total at a given percentage; choose the system using decimal concentrations.",
+  "trap": "Using final percentage without multiplying by total; swapping concentrations; whole-number percents"
+ },
+ "DAY118/math-m1-13": {
+  "topic": "A band booking a recording room at one rate for early hours and another afterward",
+  "task": "Cost for first 2 hours fixed, then linear per extra hour; write equation in total hours and find hours for a stated bill.",
+  "trap": "Giving extra hours only; charging all hours at extra rate"
+ },
+ "DAY118/math-m2-11": {
+  "topic": "pure math",
+  "task": "System has fractions x/2 + y/3 = 5 and x/4 - y/3 = 1; add to eliminate y; choose the ordered pair.",
+  "trap": "Adding denominators; clearing fractions on the left only; reversed pair"
+ },
+ "DAY118/math-m2-15": {
+  "topic": "pure math",
+  "task": "Line y = 3x + b passes through (2, c) and (5, 4c); set up expressions in b and c; find c.",
+  "trap": "Giving b; setting slope as 4c/c = 4"
+ },
+ "DAY118/math-m2-19": {
+  "topic": "pure math",
+  "task": "One equation is 2x - 5y = 8; choose which second equation creates a system with infinitely many solutions.",
+  "trap": "Multiplying only the left side; changing one sign; same slope but different constant"
+ },
+ "DAY119/math-m1-02": {
+  "topic": "Two neighboring towns, one gaining residents and one losing them",
+  "task": "Present populations and yearly changes given; choose the system for population p after t years.",
+  "trap": "Same sign for both changes; mixing starting populations with changes"
+ },
+ "DAY119/math-m1-05": {
+  "topic": "Swift and swallow sightings recorded over the same spring days",
+  "task": "Graph has two labeled lines of running totals; choose the day on which totals were equal.",
+  "trap": "Reading shared total; choosing day where difference is greatest"
+ },
+ "DAY119/math-m1-19": {
+  "topic": "pure math",
+  "task": "A line's x-intercept is three times its y-intercept, both positive, and it passes through (6, 4); find the x-intercept.",
+  "trap": "Giving the y-intercept, 6; using slope -3 instead of -1/3"
+ },
+ "DAY119/math-m2-08": {
+  "topic": "pure math",
+  "task": "Equation 15a + 25b = 600 is given; choose the equivalent equation that expresses b in terms of a.",
+  "trap": "Not dividing both terms by 25; positive a-term; solving for a"
+ },
+ "DAY119/math-m2-19": {
+  "topic": "Cutting a plank into equal long shelves and equal short brackets",
+  "task": "Two shelves plus six brackets, or three shelves plus four brackets, use the plank exactly; a shelf is 15 cm longer than a bracket; find plank length.",
+  "trap": "Giving a piece length; reversing the comparison"
+ },
+ "DAY120/math-m1-14": {
+  "topic": "pure math",
+  "task": "Line y = 5x + 20 is given; choose how much y increases whenever x increases by 3.",
+  "trap": "Including the 20; giving the change for one unit of x"
+ },
+ "DAY120/math-m1-21": {
+  "topic": "Two scanners digitizing maps at different speeds on one day",
+  "task": "Hours x and y on each scanner sum to a total, maps scanned total known; choose which equation represents the total maps.",
+  "trap": "Equation of hours; swapping rates; adding rates"
+ },
+ "DAY120/math-m2-05": {
+  "topic": "Baskets of oysters and mussels harvested over several weeks",
+  "task": "Graph of two labeled lines, one starting higher; choose the statement true after the crossing point.",
+  "trap": "Comparing starting heights only; claiming equality beyond the crossing"
+ },
+ "DAY120/math-m2-14": {
+  "topic": "pure math",
+  "task": "Line q is the image of y = 2x + 1 after translating 4 units right; choose q's equation.",
+  "trap": "Shift left; adding 4 to the intercept; changing slope"
+ },
+ "DAY121/math-m1-01": {
+  "topic": "A volunteer counting shooting stars at a steady rate after midnight",
+  "task": "Count was already 12 at midnight and rises by a constant number hourly; choose equation for total m after h hours.",
+  "trap": "Multiplying 12 by h; omitting count before midnight"
+ },
+ "DAY121/math-m1-08": {
+  "topic": "pure math",
+  "task": "Graph of two lines crossing at a lattice point (a, b); choose the value of the sum a + b.",
+  "trap": "Choosing one coordinate; adding the two y-intercepts"
+ },
+ "DAY121/math-m1-14": {
+  "topic": "Two data plans, one with a higher base price and cheaper gigabytes",
+  "task": "Graph shows monthly costs for two plans; choose the cost at which the plans charge the same amount.",
+  "trap": "Choosing gigabytes; choosing one plan's base price"
+ },
+ "DAY121/math-m1-16": {
+  "topic": "Boards sawn into short pieces, each cut wasting a thin strip",
+  "task": "Given piece length and strip width, used length L = 12n + 0.5(n - 1); find n when L is stated, combining like terms.",
+  "trap": "Counting n strips; neglecting constant -0.5"
+ },
+ "DAY121/math-m2-06": {
+  "topic": "pure math",
+  "task": "If 8x - y = 10 and x = 3 at a point on the line, find y.",
+  "trap": "Sign error giving -14; substituting for y"
+ },
+ "DAY121/math-m2-20": {
+  "topic": "Two hikers walking toward each other on one ridge trail",
+  "task": "Start separation, different speeds and a head start of half an hour are known; find the hours the later hiker walks until meeting.",
+  "trap": "Ignoring head start; giving the earlier hiker's time; subtracting speeds"
+ },
+ "DAY122/math-m1-08": {
+  "topic": "Long and short photographs taken during one observing session",
+  "task": "Exposure seconds for each kind, number of photographs and total seconds given; find the number of long exposures.",
+  "trap": "Giving short exposures; dividing total time by the long exposure"
+ },
+ "DAY122/math-m1-14": {
+  "topic": "pure math",
+  "task": "Which equation has a graph perpendicular to y = (1/4)x + 3; choose by slope product of -1.",
+  "trap": "Same slope; 4 without negative; -1/4"
+ },
+ "DAY122/math-m1-16": {
+  "topic": "pure math",
+  "task": "Graph shows two crossing lines; a third line y = c is described; choose c so all three lines share one point.",
+  "trap": "Using x-coordinate of the crossing; using a y-intercept"
+ },
+ "DAY122/math-m2-08": {
+  "topic": "A photo with a uniform border whose framed width depends on border thickness",
+  "task": "Framed widths for two border thicknesses are stated; model w = p + 2b; choose the photo's own width p.",
+  "trap": "Counting border once; treating the first framed width as photo width"
+ },
+ "DAY122/math-m2-15": {
+  "topic": "Minibuses and coaches carrying a school group exactly full",
+  "task": "Vehicle count and total passengers known; after solving, one coach is replaced by two minibuses; choose the new total number of seats.",
+  "trap": "Stopping at the original total; ignoring the removed coach"
+ },
+ "DAY123/math-m1-03": {
+  "topic": "Visitors arriving evenly at a hilltop stargazing evening",
+  "task": "Attendance A = 14t + 25 is given; asked how many people were present at opening time, t = 0.",
+  "trap": "Entering 14, or 39 for t = 1"
+ },
+ "DAY123/math-m1-08": {
+  "topic": "pure math",
+  "task": "System 2x + y = 9 and 4x + 2y = 18; choose the description of its solutions by recognizing a doubled equation.",
+  "trap": "No solution; exactly one; zero as the solution"
+ },
+ "DAY123/math-m1-14": {
+  "topic": "pure math",
+  "task": "A line has negative slope and positive y-intercept; choose the equation, given in standard form, matching both signs.",
+  "trap": "Assuming positive coefficients mean positive slope; sign slip isolating y"
+ },
+ "DAY123/math-m2-05": {
+  "topic": "Snow on a roof melting evenly over an afternoon",
+  "task": "Depth d = 30 - 2.5h given; choose the interpretation of the point (4, 20) on its graph.",
+  "trap": "Swapping hours and depth; reading 20 as melted amount or rate"
+ },
+ "DAY123/math-m2-20": {
+  "topic": "pure math",
+  "task": "System x + 2y = 3k and 2x + y = 6k - 9; eliminate x and k together to find y, the same for every constant k.",
+  "trap": "Assuming k is needed; giving 9; sign slip when subtracting"
+ },
+ "DAY124/math-m1-01": {
+  "topic": "A freight train's mass as loaded wagons are attached",
+  "task": "Total masses for two different numbers of identical wagons are given; choose the engine's mass, the value for zero wagons.",
+  "trap": "Choosing wagon mass; difference between train masses; ignoring wagons"
+ },
+ "DAY124/math-m1-14": {
+  "topic": "pure math",
+  "task": "A line is described by y = 6x; choose the equation expressing x in terms of y.",
+  "trap": "Multiplying by 6; subtracting 6; simply exchanging the letters"
+ },
+ "DAY124/math-m1-15": {
+  "topic": "Sacks of paper and glass collected by a street team",
+  "task": "Two days' sack counts and total masses given; eliminate by multiplying one equation; find how much heavier a glass sack is than a paper sack.",
+  "trap": "Giving one sack's mass; subtracting daily totals"
+ },
+ "DAY124/math-m1-18": {
+  "topic": "pure math",
+  "task": "Lines y = 0.6x + 1.2 and y = kx + 3 intersect where x = 6; choose k by equating the y-values.",
+  "trap": "Giving the common y-value; dropping 3; subtracting intercepts only"
+ },
+ "DAY124/math-m2-04": {
+  "topic": "pure math",
+  "task": "Given x + y = 30 and y = x + 4, choose the equation in x alone that results from substitution.",
+  "trap": "Missing the doubled x; replacing y by 4x; subtracting 4"
+ },
+ "DAY124/math-m2-05": {
+  "topic": "A path laid beside vegetable beds at a constant cost per meter",
+  "task": "Graph of cost against path length through the origin; find the cost per meter from any clear lattice point.",
+  "trap": "Inverting the ratio; entering a plotted total cost"
+ },
+ "DAY125/math-m1-04": {
+  "topic": "A station ramp rising evenly from street to platform",
+  "task": "Rise and horizontal run stated in the same units; choose slope of the line modeling the ramp.",
+  "trap": "Run over rise; sum of lengths; forgetting to simplify correctly"
+ },
+ "DAY125/math-m1-10": {
+  "topic": "pure math",
+  "task": "System 3x - 2y = 12 and 9x - 6y = c; choose the statement true for every c other than 36.",
+  "trap": "One solution at intercept; infinitely many; claiming a sign condition on c"
+ },
+ "DAY125/math-m1-13": {
+  "topic": "Resale worth of a delivery van losing the same amount yearly",
+  "task": "Original price, yearly loss and years elapsed are given; find the value then.",
+  "trap": "Giving total loss; adding rather than subtracting"
+ },
+ "DAY125/math-m1-18": {
+  "topic": "Reed plugs and sedge plugs planted along a restored marsh edge",
+  "task": "System r + s = 100 and 2r + 3s = 240 models plug counts and total dollars; choose the meaning of the coefficient 2.",
+  "trap": "Number of reeds; total spent on reeds; plugs planted per dollar"
+ },
+ "DAY125/math-m2-11": {
+  "topic": "Two savings jars and two different transfers between them",
+  "task": "Moving $50 from A to B makes B twice A; moving $10 from B to A instead makes A twice B; choose the original difference.",
+  "trap": "Changing only one jar; reversing the doubling; giving one jar's original amount"
+ },
+ "DAY125/math-m2-15": {
+  "topic": "pure math",
+  "task": "Line passes through (-2, 5) and (4, -7); choose its x-intercept, requiring slope, then intercept, then solving.",
+  "trap": "Choosing y-intercept; sign reversed; midpoint used as crossing"
+ }
+}

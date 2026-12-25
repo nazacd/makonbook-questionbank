@@ -24,11 +24,12 @@ def quiet(f,*a):
 def batches(day):
     seeds={}
     for p in (EV/'seeds').glob('*.json'):
-        if p.stem!='wic-avoid': seeds.update(rj(p))
+        if p.stem not in('wic-avoid','retopic'): seeds.update(rj(p))
+    ret=rj(EV/'seeds'/'retopic.json')
     for mod,cut in(('english-m1',14),('english-m2',14),('math-m1',11),('math-m2',11)):
         S=[s for s in slots(day) if s['module']==mod]
         for n,c in(('a',S[:cut]),('b',S[cut:])):
-            wj(WK/day/'batches'/f'{mod}-{n}.json',[dict({k:s[k] for k in('qid','module','skill','domain','difficulty','type','key_letter','visual','territory')},seed=seeds[f"{day}/{s['qid']}"]) for s in c])
+            wj(WK/day/'batches'/f'{mod}-{n}.json',[dict({k:s[k] for k in('qid','module','skill','domain','difficulty','type','key_letter','visual','territory')},seed=seeds[f"{day}/{s['qid']}"],**({'change_topic_not':ret[f"{day}/{s['qid']}"]} if f"{day}/{s['qid']}" in ret else {})) for s in c])
 def build(T,items):
     """one review folder from authored items; figures drawn, content-addressed and placed"""
     day=day_of(T);w=WK/T;errs=[]
@@ -70,7 +71,7 @@ def prep(day):
     assert [r['qid'] for r in it]==order,(day,'slots')
     ok=build(day,it)
     if ok and not (EV/day/'authored-first.json').exists(): wj(EV/day/'authored-first.json',it)      # never overwritten: the initial authored version
-    print(day,'staged' if ok else 'NOT staged')
+    (WK/day/'out'/'mathcheck').mkdir(parents=True,exist_ok=True);print(day,'staged' if ok else 'NOT staged')
 def mathcheck(T):
     out={}
     d=WK/T/'out'/'mathcheck'
@@ -219,12 +220,41 @@ def split(name):
     for d,it in sorted(by.items()):
         n=len(rounds(d));T=f'{d}r{n}';o=[s['qid'] for s in slots(d)];it.sort(key=lambda r:o.index(r['qid']));wj(WK/T/'draft.json',it)
         if build(T,it): Ts.append(T)
-    print('changed',{d:len(v) for d,v in by.items()},'rounds',Ts)
+    for T in Ts: (WK/T/'out'/'mathcheck').mkdir(parents=True,exist_ok=True)
+    print('math',json.dumps([T for T in Ts if (WK/T/'in'/'mathcheck'/'all.json').exists()]));print('changed',{d:len(v) for d,v in by.items()},'rounds',Ts)
+def jobs(step,a):
+    """prints the workflow arguments for whatever is still missing; small revision rounds are grouped"""
+    R=lambda p:str(Path(p).relative_to(ROOT));J=[]
+    if step in('pairs','revise'):
+        d=WK/'pairs' if step=='pairs' else WK/'revise'/'in'
+        for f in sorted(d.glob(a[0]+'-*.json')):
+            if f.name.endswith('.out.json'): continue
+            o=f.with_name(f.stem+'.out.json') if step=='pairs' else WK/'revise'/'out'/f.name
+            if not o.exists(): J.append([step,[[f.stem,R(f),R(o)]]])
+    else:
+        for st in(['adjudicate'] if step=='adjudicate' else ['solve_a','solve_b','explain','mathcheck']):
+            L=[]
+            for T in a:
+                if st=='mathcheck':
+                    d=WK/T/'in'/'mathcheck';mm=[m.split()[-1] for m in missing(T) if ' mathcheck ' in m]
+                    for b in mm: L.append((T,[f'{T} {b}',R(d/f'{b}.json'),R(WK/T/'out'/'mathcheck'/f'{b}.json'),R(WK/T/'out'/'mathcheck'/f'{b}.py')],len(rj(d/f'{b}.json'))))
+                    (WK/T/'out'/'mathcheck').mkdir(parents=True,exist_ok=True)
+                else:
+                    if st=='adjudicate' and not rv.step_batches(T,st): continue
+                    for b in rv.load_step(T,st)[2]:
+                        i,o=rv.batch_paths(T,st,b);o.parent.mkdir(parents=True,exist_ok=True);L.append((T,[f'{T} {b}',R(i),R(o)],len(rj(i))))
+            cur=[];n=0
+            for T,x,k in L:
+                if cur and n+k>(12 if st=='adjudicate' else 27): J.append([st,cur]);cur=[];n=0
+                cur.append(x);n+=k
+            if cur: J.append([st,cur])
+    print(json.dumps(dict(jobs=J)))
 from finalize import finalize
 if __name__=='__main__':
     c,*a=sys.argv[1:]
     if c=='batches': [batches(d) for d in a]
     elif c=='prep': [prep(d) for d in a]
+    elif c=='jobs': jobs(a[0],a[1:])
     elif c=='adjudicate': [adjudicate(T) for T in a]
     elif c=='missing': print([m for T in a for m in missing(T)] or 'all present')
     elif c=='pairs': pairs(a[1:],a[0])

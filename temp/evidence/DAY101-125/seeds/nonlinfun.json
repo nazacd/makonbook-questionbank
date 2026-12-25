@@ -1,0 +1,902 @@
+{
+ "DAY101/math-m1-06": {
+  "topic": "pure math",
+  "task": "Given f(x) = 2x^2 - 5x, find f(-3) by one careful substitution of a negative input; answer 33.",
+  "trap": "Squaring gives -18, or the product -5(-3) is taken as -15."
+ },
+ "DAY101/math-m1-09": {
+  "topic": "One commuter train's speed between two neighboring stops, shown as a smooth arch over time",
+  "task": "Graph of speed against seconds rises then falls to zero; ask how many seconds after departure the train was fastest (read the vertex's horizontal coordinate).",
+  "trap": "Reports the top speed, the stopping time, or the starting value."
+ },
+ "DAY101/math-m1-11": {
+  "topic": "A shaded snowbank beside a barn losing a fixed percent of its depth daily",
+  "task": "Given D(t) = 45(0.88)^t, in centimeters after t days, ask what 45 represents.",
+  "trap": "Calls 45 the daily loss, the final depth, or the time to melt."
+ },
+ "DAY101/math-m1-20": {
+  "topic": "How shortening a guitar string with a finger raises its pitch at fixed tension",
+  "task": "Given frequency F(L) = k/L, find what factor multiplies frequency when the string is pressed to two-thirds of its full length; answer 3/2.",
+  "trap": "Uses direct variation (2/3), squares the factor, or subtracts one-third."
+ },
+ "DAY101/math-m2-02": {
+  "topic": "pure math",
+  "task": "Quadratic f(x) = ax^2 + bx + c has f(-1) = f(9) = 0 and maximum value 50. Find a + b + c by building vertex form and recognizing f(1); answer 32.",
+  "trap": "Stops at a = -2, uses the wrong axis, or thinks the coefficients cannot be found."
+ },
+ "DAY101/math-m2-04": {
+  "topic": "pure math",
+  "task": "Given f(x) = |3x - 14| + 2, evaluate f(4); the inside is negative before the absolute value; answer 4.",
+  "trap": "Keeps the negative sign to get 0, forgets to add 2, or adds before taking absolute value."
+ },
+ "DAY101/math-m2-09": {
+  "topic": "A square patch of orienteering map standing for real forest area",
+  "task": "A map square of side s cm represents A(s) = (0.5s)^2 square kilometers. Find the side length representing 36 square kilometers; answer 12.",
+  "trap": "Leaves 0.5 unsquared, or stops at the ground side of 6 km."
+ },
+ "DAY101/math-m2-18": {
+  "topic": "Stack thickness of a tissue sheet folded in half again and again",
+  "task": "Thickness is T(n) = 0.04(2)^n millimeters after n folds. Find the percent increase in thickness over every 3 additional folds; answer 700%.",
+  "trap": "Reports 800% from the factor 8, 300% from adding, or 100% per fold."
+ },
+ "DAY102/math-m1-09": {
+  "topic": "pure math",
+  "task": "Given f(x) = 3 times the square root of (x + 7), find f(18); answer 15.",
+  "trap": "Takes the root of 18 and 7 separately, or gives 5 without the factor 3."
+ },
+ "DAY102/math-m1-11": {
+  "topic": "A fictional river town of 32,000 growing by 3% each year",
+  "task": "Choose the function giving population t years after the first count, turning percent increase into a multiplier above 1.",
+  "trap": "Uses 0.03 or 0.97 as the base, 1.3 for 3%, or a linear model."
+ },
+ "DAY102/math-m1-14": {
+  "topic": "A crane hook raising then lowering a steel beam over a wall",
+  "task": "Height is h(t) = -2(t - 6)^2 + 80, for t seconds. Ask for the best interpretation of the constant 6 in context.",
+  "trap": "Reads 6 as starting height, greatest height, or total lift time."
+ },
+ "DAY102/math-m1-21": {
+  "topic": "Cross-section of a dish antenna drawn as a parabola above a level workbench",
+  "task": "Graph has rim points at x = -3 and x = 3, both 2 units high, with lowest point at the origin. Find a in y = ax^2; answer 2/9.",
+  "trap": "Uses the rim's full width 6, inverts the ratio, or skips squaring."
+ },
+ "DAY102/math-m2-02": {
+  "topic": "pure math",
+  "task": "From the graph of a decreasing exponential y = f(x) on a labeled grid, identify the y-intercept as an ordered pair.",
+  "trap": "Swaps coordinates, gives the horizontal asymptote, or reads the point at x = 1."
+ },
+ "DAY102/math-m2-08": {
+  "topic": "Worker bees in a spring colony counted every three weeks",
+  "task": "Table shows 4,000, 6,000 and 9,000 bees at weeks 0, 3 and 6. Choose the exponential model with t in weeks, needing exponent t/3.",
+  "trap": "Uses exponent t or 3t, or a linear gain of 2,000 per count."
+ },
+ "DAY102/math-m2-13": {
+  "topic": "pure math",
+  "task": "Graph of an upward parabola crosses the x-axis at two labeled points. Choose the factored equation, matching each intercept to its factor's sign.",
+  "trap": "Reverses the signs of the factors or takes the y-intercept as a zero."
+ },
+ "DAY102/math-m2-22": {
+  "topic": "A quilt center with an equal border sewn on all four sides",
+  "task": "Center is 30 by 40 inches with border width x. Choose the expanded quadratic for the finished quilt's total area: 4x^2 + 140x + 1200.",
+  "trap": "Adds x once per dimension, omits the x terms, or gives border area alone."
+ },
+ "DAY103/math-m1-01": {
+  "topic": "Bikes left at one docking station through a summer morning, drawn as a curve",
+  "task": "Graph of bikes available dips then recovers. Choose the interval of hours over which the number was increasing the whole time.",
+  "trap": "Picks the decreasing interval, an interval containing the minimum, or uses y-values as hours."
+ },
+ "DAY103/math-m1-04": {
+  "topic": "pure math",
+  "task": "State the minimum value of f(x) = (x - 5)^2 - 12 directly from vertex form.",
+  "trap": "Gives 5, -5 or 12 instead of the output -12."
+ },
+ "DAY103/math-m1-21": {
+  "topic": "pure math",
+  "task": "If f(x) = x^2 - 4x + 1 and g(x) = f(x + 3), find g(2) by evaluating f(5); answer 6.",
+  "trap": "Adds 3 to the output of f(2), or evaluates f(-1)."
+ },
+ "DAY103/math-m2-05": {
+  "topic": "pure math",
+  "task": "Graph shows y = f(x), one branch of a decreasing reciprocal curve in the first quadrant with labeled lattice points. Read f(4).",
+  "trap": "Finds x where f(x) = 4, or reads a neighboring grid point."
+ },
+ "DAY103/math-m2-14": {
+  "topic": "pure math",
+  "task": "Function f(x) = 5/(x^2 - 3x - 10). Identify both x-values where f is undefined by factoring the denominator.",
+  "trap": "Gives sign-reversed roots, only one root, or the zero of the numerator."
+ },
+ "DAY103/math-m2-21": {
+  "topic": "Water left in a farm reservoir through a dry spell, recorded weekly",
+  "task": "Table shows 800, 720 and 648 megaliters. Decide whether decline is linear or exponential and select the description with the correct weekly percent.",
+  "trap": "Sees the first drop of 80 as constant, or says 90% is lost weekly."
+ },
+ "DAY104/math-m1-06": {
+  "topic": "A delivery van's resale value in a yearly table",
+  "task": "Table shows $24,000, $18,000 and $13,500 at 0, 1 and 2 years. Find the constant yearly ratio and choose the value at 3 years; answer $10,125.",
+  "trap": "Subtracts $4,500 or $6,000 again, or multiplies by 0.25."
+ },
+ "DAY104/math-m1-11": {
+  "topic": "pure math",
+  "task": "Which equivalent form of f(x) = x^2 - 10x + 16 displays the minimum value as a constant? Complete the square to compare the choices.",
+  "trap": "Chooses factored form showing zeros, standard form, or a vertex form with a wrong constant."
+ },
+ "DAY104/math-m1-13": {
+  "topic": "A made-up tile game whose score depends on squares of matched tiles",
+  "task": "Score is S(n) = 3n^2 + 10 for a chain of n tiles. Find the score for a chain of 6; answer 118.",
+  "trap": "Computes (3 times 6) squared, or doubles instead of squaring."
+ },
+ "DAY104/math-m1-19": {
+  "topic": "pure math",
+  "task": "Graph of parabola y = f(x) has labeled vertex (2, -3). For g(x) = f(x - 4) + 5, choose the vertex of g; answer (6, 2).",
+  "trap": "Shifts left, applies the 5 horizontally, or moves down."
+ },
+ "DAY104/math-m2-08": {
+  "topic": "A fictional mining town whose population follows 18,500(0.96)^t",
+  "task": "Interpret the base 0.96: choose the statement giving yearly percent change; answer a 4% decrease.",
+  "trap": "Says 96% decrease, 4% increase, or a loss of 0.96 people."
+ },
+ "DAY104/math-m2-11": {
+  "topic": "pure math",
+  "task": "Table for exponential f gives f(k) = 54 and f(k + 3) = 16, with k unknown. Find f(k - 1) using the constant ratio 2/3; answer 81.",
+  "trap": "Treats change as linear, multiplies by 2/3 instead of dividing, or tries to solve for k."
+ },
+ "DAY104/math-m2-13": {
+  "topic": "A rectangular lettuce plot along a straight canal needing three fenced sides",
+  "task": "With 80 meters of fence, area is A(w) = w(80 - 2w). Find the greatest possible area from the zeros' midpoint; answer 800.",
+  "trap": "Assumes a square plot, or reports the width 20."
+ },
+ "DAY104/math-m2-18": {
+  "topic": "A school club's deposit earning 6% annual interest compounded yearly",
+  "task": "Balance is 500(1.06)^t. Choose the statement that explains 500(1.06)^4 = 631 approximately, including what both the input and output mean.",
+  "trap": "Calls 631 interest only, or says the balance rises $631 each year."
+ },
+ "DAY105/math-m1-08": {
+  "topic": "pure math",
+  "task": "How many times does the graph of y = (x + 4)^2 + 3 meet the x-axis? Reason from the vertex and opening direction.",
+  "trap": "Counts one because of one square, or two for any quadratic."
+ },
+ "DAY105/math-m1-16": {
+  "topic": "pure math",
+  "task": "Function f(x) = (x - 9)(x + 2) has one positive zero; enter it.",
+  "trap": "Enters the sign-reversed value 2, or multiplies constants to -18."
+ },
+ "DAY105/math-m1-19": {
+  "topic": "A community play's estimated profit at different ticket prices",
+  "task": "Profit P(x) = -5(x - 4)(x - 20) dollars at price x. Interpret the zeros 4 and 20 together: choose the correct statement about when the play breaks even.",
+  "trap": "Calls them best prices, least and greatest profit, or numbers of tickets."
+ },
+ "DAY105/math-m1-22": {
+  "topic": "pure math",
+  "task": "Given f(x) = x^3 - 4x, find all x-intercepts of its graph by factoring completely; answer -2, 0 and 2.",
+  "trap": "Omits zero after dividing by x, or uses 4 as an intercept."
+ },
+ "DAY105/math-m2-02": {
+  "topic": "pure math",
+  "task": "Table lists values of quadratic f at x = 1, 3, 5, 7 with f(3) = f(5). Determine the vertex's x-coordinate by symmetry; answer 4.",
+  "trap": "Picks the tabled x with the largest listed value, or averages all outputs."
+ },
+ "DAY105/math-m2-20": {
+  "topic": "Dough pieces after repeated halving on a baker's bench",
+  "task": "Pieces number D(n) = 3(2)^n after n rounds of cutting. Find how many pieces after 4 rounds; answer 48.",
+  "trap": "Computes 6 to the fourth, or 3 times 2 times 4."
+ },
+ "DAY105/math-m2-22": {
+  "topic": "An evening Italian course deciding its fee",
+  "task": "At $80, 60 students enroll; each $4 increase loses 2 students. Find the fee giving greatest revenue by modeling (80 + 4n)(60 - 2n); answer $100.",
+  "trap": "Reports n = 5, the maximum revenue, or the fee where enrollment reaches zero."
+ },
+ "DAY106/math-m1-16": {
+  "topic": "Visitors to a club's yearly comet-viewing night",
+  "task": "Attendance was 40 the first year and 90 two years later, growing exponentially. Find attendance one year after the first; answer 60.",
+  "trap": "Averages to 65, or uses 90/40 as the yearly factor."
+ },
+ "DAY106/math-m1-20": {
+  "topic": "Daily output of a roof solar panel as tilt angle changes",
+  "task": "Output is E(x) = -0.002(x - 35)^2 + 5.4 kilowatt-hours at x degrees. Find another tilt giving the same output as 20 degrees; answer 50.",
+  "trap": "Doubles 35, uses 35 minus 15 again, or reflects about 5.4."
+ },
+ "DAY106/math-m1-22": {
+  "topic": "pure math",
+  "task": "Table gives f(x) at several x. For g(x) = 2f(x) - 7, find which listed x makes g(x) = 9 by working back to f(x) = 8.",
+  "trap": "Looks up x = 9, gives f(x) instead of x, or subtracts 7 when undoing."
+ },
+ "DAY106/math-m2-07": {
+  "topic": "pure math",
+  "task": "For f(x) = 6(3)^x, rewrite f(x + 2) in the form a(3)^x and select a; answer 54.",
+  "trap": "Adds 2 to the coefficient, multiplies by 2 or 6, or uses 3 plus 2."
+ },
+ "DAY106/math-m2-14": {
+  "topic": "How far a ferry deckhand can see to the horizon from raised decks",
+  "task": "Horizon distance in kilometers is d(h) = 3.57 times root h, h in meters. Compare distances at 36 and 4 meters: answer three times as far.",
+  "trap": "Uses height ratio 9, height difference, or difference of square roots."
+ },
+ "DAY106/math-m2-18": {
+  "topic": "pure math",
+  "task": "Table gives values of f and g at several inputs, and h(x) = f(x) times g(x). Find h at the input where g(x) = 0 or another specified row, including a negative.",
+  "trap": "Adds outputs, multiplies by the input, or reads the neighboring row."
+ },
+ "DAY107/math-m1-06": {
+  "topic": "Packing foam cubes that exactly fill a square-based display crate",
+  "task": "Crate volume is V(x) = x^2(x + 10) cubic centimeters with base side x. Interpret the factor x + 10 as crate height.",
+  "trap": "Calls it base area, base perimeter, or the volume of one cube."
+ },
+ "DAY107/math-m1-09": {
+  "topic": "A tray of rolls cooling on a rack in a steady-temperature kitchen",
+  "task": "Temperature is 21 + 160(0.9)^t degrees Celsius. Find the temperature at the moment the tray leaves the oven, t = 0; answer 181.",
+  "trap": "Gives only 160, only 21, or applies 0.9 once."
+ },
+ "DAY107/math-m1-14": {
+  "topic": "pure math",
+  "task": "Find the y-intercept of y = 7(4)^x - 2, where the zero exponent equals 1; answer (0, 5).",
+  "trap": "Uses 4^0 = 0 to get -2, or ignores the subtraction."
+ },
+ "DAY107/math-m1-22": {
+  "topic": "Paint needed for the outside of model cubes",
+  "task": "Paint is directly proportional to surface area, so p(s) = 6ks^2. A cube of edge 2 needs 12 mL; find milliliters for edge 5; answer 75.",
+  "trap": "Scales linearly to 30, or by the cube of the ratio."
+ },
+ "DAY107/math-m2-07": {
+  "topic": "A drone launched from a rooftop and landing on the ground below",
+  "task": "Graph is a parabola for height against seconds. Find how far above its launch height the drone climbed, subtracting the vertical intercept from the vertex height.",
+  "trap": "Reports greatest height, launch height, or landing time."
+ },
+ "DAY107/math-m2-09": {
+  "topic": "pure math",
+  "task": "Table gives three points of a quadratic including both zeros, -2 and 6, and f(0) = -24. Choose the equation by solving for a; answer 2(x + 2)(x - 6).",
+  "trap": "Assumes a = 1, flips factor signs, or uses -24 as a."
+ },
+ "DAY107/math-m2-15": {
+  "topic": "A young oak's trunk cross-section treated as a circle",
+  "task": "Cross-section area divided by pi is r^2. Find the radius, in centimeters, when the area is 169 pi square centimeters; answer 13.",
+  "trap": "Halves 169, or enters the diameter 26."
+ },
+ "DAY108/math-m1-08": {
+  "topic": "Coins collected by a class penny drive over several days",
+  "task": "Exponential graph of total coins with labeled points. Choose the number of coins on the starting day, the vertical intercept, stated in context.",
+  "trap": "Reads the day-one point, last plotted total, or zero because the drive just began."
+ },
+ "DAY108/math-m1-11": {
+  "topic": "pure math",
+  "task": "Graph of an absolute value function is V-shaped with lattice points. Enter the x-coordinate of its lowest point.",
+  "trap": "Enters the y-coordinate or an x-intercept."
+ },
+ "DAY108/math-m1-14": {
+  "topic": "A basketball free throw modeled over horizontal distance",
+  "task": "Height is h(x) = -0.1x^2 + 1.4x + 6 feet at x feet from the shooter. Ask the meaning of the constant 6: ball's height at release.",
+  "trap": "Calls it rim height, distance to basket, or maximum height."
+ },
+ "DAY108/math-m2-09": {
+  "topic": "pure math",
+  "task": "Choose the solution set of inputs for f(x) = 25 when f(x) = x^2; recognize two opposite inputs.",
+  "trap": "Gives only 5, squares 25, or halves it."
+ },
+ "DAY108/math-m2-17": {
+  "topic": "pure math",
+  "task": "Graph shows an exponential increasing curve through (0, 3) and (2, 12). Choose its equation by using two-step growth; answer 3(2)^x.",
+  "trap": "Uses base 4 for one unit, linear slope, or swaps initial value and base."
+ },
+ "DAY108/math-m2-21": {
+  "topic": "pure math",
+  "task": "Which function increases for all real x: a rising exponential, a parabola, a V-shape, or a decaying exponential? Decide from the equations alone.",
+  "trap": "Thinks any positive leading coefficient means always increasing."
+ },
+ "DAY109/math-m1-04": {
+  "topic": "Dye remaining in a rinse bath flushed with clean water",
+  "task": "Graph shows grams of dye decaying over rinses. Read how many rinses leave 10 grams, finding input from an output.",
+  "trap": "Reads the grams after 10 rinses, or subtracts from the starting amount."
+ },
+ "DAY109/math-m1-08": {
+  "topic": "An online Portuguese course whose sign-ups double each term",
+  "task": "Enrollment after n terms is 25(2)^n. Find how many terms it takes to reach 200 students by recognizing 8 as a power of 2; answer 3.",
+  "trap": "Divides 200 by 50 for 4, or stops at the quotient 8."
+ },
+ "DAY109/math-m1-10": {
+  "topic": "A child's savings account graph compared with simple growth descriptions",
+  "task": "Graph shows balance rising slowly then faster over years. Choose the best type of model: increasing exponential, decreasing exponential, increasing linear or decreasing linear.",
+  "trap": "Calls any rising graph linear, or confuses growth with decay."
+ },
+ "DAY109/math-m1-16": {
+  "topic": "pure math",
+  "task": "Given f(x) = 48/(x + 2), find x for which f(x) = 6; answer 6.",
+  "trap": "Stops at 8, adds 2, or evaluates f(6) incorrectly."
+ },
+ "DAY109/math-m2-12": {
+  "topic": "pure math",
+  "task": "Graph shows a downward parabola with x-intercepts 1 and 7 and vertex height 18. Choose the function in factored form by finding a = -2.",
+  "trap": "Leaves a = -1, uses 18 as a, or flips signs."
+ },
+ "DAY109/math-m2-15": {
+  "topic": "pure math",
+  "task": "If f(x) = x^2 + bx + 20 and f(3) = f(9), find b using the axis of symmetry x = 6; answer -12.",
+  "trap": "Uses b = 6, -6 or 12 by mishandling -b/2."
+ },
+ "DAY109/math-m2-20": {
+  "topic": "pure math",
+  "task": "Quadratic f(x) = x^2 + bx + c and g(x) = f(x)/(x - 4). Table gives g(2) = 0, g(5) = 12, g(6) = 10. Find f(0); answer 2.",
+  "trap": "Treats g-values as f-values, or evaluates g(0) instead."
+ },
+ "DAY110/math-m1-03": {
+  "topic": "pure math",
+  "task": "For f(x) = x^2 - 2kx + 5k, the minimum value is 6. Find the sum of all possible constants k by solving 5k - k^2 = 6; answer 5.",
+  "trap": "Sets x-coordinate k equal to 6, uses sign-reversed roots, or gives the product."
+ },
+ "DAY110/math-m1-09": {
+  "topic": "Meteors seen per hour as a shower fades after its peak night",
+  "task": "Hourly count is 90(0.7)^n, n nights after the peak. Find the count one night after the peak; answer 63.",
+  "trap": "Uses 30%, subtracts 0.7, or gives the peak count."
+ },
+ "DAY110/math-m1-16": {
+  "topic": "pure math",
+  "task": "For g(x) = |(x - 2)^2 - 9|, find k such that g(x) = k has exactly three solutions; the line must touch the reflected vertex; answer 9.",
+  "trap": "Uses 0, uses -9 before reflection, or claims no equation can have three solutions."
+ },
+ "DAY110/math-m1-19": {
+  "topic": "Nesting pairs on a small island over several seasons, drawn as a falling curve",
+  "task": "Graph of pairs against years flattens toward a level. Choose the value the count approaches as years increase.",
+  "trap": "Chooses the starting count, zero, or the last year shown."
+ },
+ "DAY110/math-m2-10": {
+  "topic": "A cordgrass patch spreading in a restored salt marsh",
+  "task": "Area satisfies A(t + 2) = 2.25A(t), exponential in years, with A(1) = 90 square meters. Choose the formula; answer 60(1.5)^t.",
+  "trap": "Uses yearly factor 2.25 or 1.125, or treats 90 as the initial area."
+ },
+ "DAY110/math-m2-14": {
+  "topic": "A small museum's net income as its ticket price changes",
+  "task": "Graph of net income, revenue minus fixed cost, has vertex (8, 72) and vertical intercept -56. Find the positive price at which revenue itself is zero; answer $16.",
+  "trap": "Uses the graph's own x-intercepts, or doubles 72 instead of shifting."
+ },
+ "DAY110/math-m2-21": {
+  "topic": "A stallholder trimming a crate of peaches by the same percent each hour",
+  "task": "Price is 40(0.85)^h dollars. Find the dollar decrease during the second hour, from h = 1 to h = 2; answer $5.10.",
+  "trap": "Gives the first-hour drop of $6, the total drop, or 15 dollars."
+ },
+ "DAY111/math-m1-06": {
+  "topic": "pure math",
+  "task": "Function f is defined by f(x) = the cube root of x plus 5. Find f(64); answer 9.",
+  "trap": "Uses the square root to get 13, or roots 69."
+ },
+ "DAY111/math-m1-10": {
+  "topic": "A square herb bed enlarged by whole-foot steps",
+  "task": "Table pairs side lengths 2, 4, 6 with soil areas 4, 16, 36. Identify the correct function type and rule.",
+  "trap": "Chooses a linear rule fitting two rows, or an exponential 2^x that fits early rows."
+ },
+ "DAY111/math-m1-14": {
+  "topic": "pure math",
+  "task": "What is the greatest integer value in the range of f(x) = 30 - x^2? Enter the maximum output.",
+  "trap": "Enters 0 as the location, or -30."
+ },
+ "DAY111/math-m1-19": {
+  "topic": "pure math",
+  "task": "Graph of exponential y = f(x) has horizontal asymptote y = 2 and passes through (0, 5). Choose the asymptote and y-intercept of y = f(x) - 6.",
+  "trap": "Shifts only the intercept, moves right, or leaves the asymptote fixed."
+ },
+ "DAY111/math-m2-05": {
+  "topic": "A footbridge whose suspended cable sags in a parabolic curve",
+  "task": "Cable height above the deck is y = 0.01(x - 50)^2 + 4 meters. Find the cable's smallest height above the deck; answer 4.",
+  "trap": "Gives 50, 0, or the tower height at x = 0."
+ },
+ "DAY111/math-m2-13": {
+  "topic": "Revenue from one matinee under several trial prices",
+  "task": "Quadratic revenue table shows R(10) = 240, R(14) = 304, R(22) = 240. Find R(26) using axis x = 16 and two equations; answer 112.",
+  "trap": "Extends linearly, assumes the maximum is 304, or uses symmetry with the wrong partner."
+ },
+ "DAY111/math-m2-21": {
+  "topic": "pure math",
+  "task": "Graph of y = x^2 + bx + c has lowest point with y-coordinate -81. Find the distance between its x-intercepts without knowing b or c; answer 18.",
+  "trap": "Gives half-distance 9, or claims b is needed."
+ },
+ "DAY112/math-m1-06": {
+  "topic": "pure math",
+  "task": "Choose the domain of f(x) = the square root of (x - 8), requiring a nonnegative radicand.",
+  "trap": "Reverses the inequality, excludes 8, or gives x at least -8."
+ },
+ "DAY112/math-m1-08": {
+  "topic": "A print shop's average cost per booklet, setup included",
+  "task": "Average cost is C(n) = 60/n + 2 dollars for n booklets. Find cost per booklet for 30 copies; answer $4.",
+  "trap": "Computes the total bill, forgets 2, or divides 60 + 2 by 30."
+ },
+ "DAY112/math-m1-10": {
+  "topic": "pure math",
+  "task": "For f(x) = (x - 2)(x^2 + kx + 9), how many real k give exactly two distinct x-intercepts? Consider double roots and a shared root at 2; answer 3.",
+  "trap": "Counts only k = 6 and k = -6, or only the shared-root case."
+ },
+ "DAY112/math-m1-21": {
+  "topic": "A mountain station's snowpack during a steady thaw",
+  "task": "Depth falls 20% each week from 250 centimeters. Find the whole number of centimeters after 3 weeks; answer 128.",
+  "trap": "Subtracts 60% at once for 100, or loses 50 each week."
+ },
+ "DAY112/math-m2-02": {
+  "topic": "Light gathered by round telescope mirrors of different diameters",
+  "task": "Relative light gathered is L(d) = d^2/25, d in centimeters. Evaluate for a 20-centimeter mirror; answer 16.",
+  "trap": "Divides before squaring incorrectly, or doubles 20."
+ },
+ "DAY112/math-m2-14": {
+  "topic": "pure math",
+  "task": "Which equation represents the graph of y = x^2 shifted 3 units down?",
+  "trap": "Places the 3 inside the square, adds it, or multiplies by it."
+ },
+ "DAY112/math-m2-21": {
+  "topic": "pure math",
+  "task": "Graph shows parabola f and line g with integer intersections. Enter the sum of the x-coordinates where f(x) = g(x).",
+  "trap": "Adds y-coordinates, uses x-intercepts, or enters just one solution."
+ },
+ "DAY113/math-m1-03": {
+  "topic": "Fading of an unprotected color print displayed in a sunny window",
+  "task": "Table gives color density 100, 90, 81 at yearly intervals. Choose the correct yearly percent decrease.",
+  "trap": "Uses 9%, 90%, or the total decrease of 19%."
+ },
+ "DAY113/math-m1-09": {
+  "topic": "Two savings plans whose balances double at different speeds",
+  "task": "Balances are 500(2)^(t/18) and 2000(2)^(t/36). Find t when they are equal by comparing powers of 2; answer 72.",
+  "trap": "Averages doubling times, equates only exponents, or stops at an exponent of 2."
+ },
+ "DAY113/math-m1-14": {
+  "topic": "A courier's total route time as average riding speed changes",
+  "task": "Time is T(v) = 24/v + 1 hours, including fixed stops. Interpret 24/v as riding time and 1 as stop time in a comparison of statements.",
+  "trap": "Treats 24 as hours, or takes 1 as speed or distance."
+ },
+ "DAY113/math-m1-16": {
+  "topic": "pure math",
+  "task": "Given f(x) = (x - 3)(x - 11), find the absolute value of the minimum value by evaluating at the midpoint of the zeros; answer 16.",
+  "trap": "Enters midpoint 7, product 33, or half-distance 4."
+ },
+ "DAY113/math-m2-02": {
+  "topic": "Grams of a tracer chemical remaining in a sealed vial",
+  "task": "Graph of mass against hours begins at 80 grams. Read the half-life: the time when mass reaches 40.",
+  "trap": "Gives 40 itself, the time to reach zero, or half the axis length."
+ },
+ "DAY113/math-m2-08": {
+  "topic": "Water depth above an open drain in a rectangular tank",
+  "task": "Depth follows D(t) = (a - bt)^2; table gives D(0) = 64, D(4) = 36, in centimeters. Find when the tank empties; answer 16 minutes.",
+  "trap": "Uses a linear drain rate of 7 per minute, or confuses root depth with depth."
+ },
+ "DAY113/math-m2-18": {
+  "topic": "pure math",
+  "task": "Exponential f(x) = a(b)^x satisfies f(2) = 12 and f(5) = 96. Find a by dividing outputs to get b = 2; answer 3.",
+  "trap": "Enters b, uses 96/12 as the base, or works backward one step only."
+ },
+ "DAY113/math-m2-21": {
+  "topic": "A diver's height above the pool after leaving the platform",
+  "task": "Height is h(t) = -5t^2 + 5t + 10 meters. Find the seconds until entering the water, factoring and rejecting the negative root; answer 2.",
+  "trap": "Enters time of maximum height, starting height, or root 1."
+ },
+ "DAY114/math-m1-04": {
+  "topic": "A cube-shaped aquarium with water filling it to the brim",
+  "task": "Choose the function giving water volume in liters when edge length is x decimeters, using one cubic decimeter as one liter.",
+  "trap": "Uses surface area 6x^2, 3x, or x^2."
+ },
+ "DAY114/math-m1-16": {
+  "topic": "pure math",
+  "task": "Function f(x) = x^2 + kx has f(2) = 14. Substitute the known pair to find constant k; answer 5.",
+  "trap": "Enters 10 before dividing by 2, or evaluates f(14)."
+ },
+ "DAY114/math-m1-19": {
+  "topic": "pure math",
+  "task": "For what positive constant k does f(x) = x^2 - kx + 49 touch the x-axis exactly once? Match a perfect square; answer 14.",
+  "trap": "Enters 7 or 49, or uses k^2 = 49."
+ },
+ "DAY114/math-m1-21": {
+  "topic": "A survey drone's battery-limited hover time under added camera weight",
+  "task": "Hover time is H(w) = 60/(w + 2) minutes for w kilograms added. Find the added weight that halves the unloaded time; answer 2 kilograms.",
+  "trap": "Solves H = 1/2, gives 4 total weight, or answers half of 2."
+ },
+ "DAY114/math-m2-02": {
+  "topic": "A bean seedling whose height grows by a constant percent daily",
+  "task": "Height is 5(1.12)^d centimeters. Choose the meaning of 1.12: each day's height is 12% greater than the previous day's.",
+  "trap": "Says it grows 1.12 cm daily, grows 112%, or began at 1.12 cm."
+ },
+ "DAY114/math-m2-09": {
+  "topic": "The arc of water from a fixed sprinkler reaching across a field",
+  "task": "Graph shows a parabola leaving (0, 0) and landing at (12, 0) with top at (6, 3). Find water height 2 meters from the sprinkler; answer 5/3.",
+  "trap": "Interpolates linearly to 1, or uses distance from the vertex incorrectly."
+ },
+ "DAY114/math-m2-22": {
+  "topic": "pure math",
+  "task": "Given f(x) = x^2 + 1 and g(x) = f(x) - 9, choose the simplified equation for g.",
+  "trap": "Subtracts inside the square, or combines 1 and -9 as -10."
+ },
+ "DAY115/math-m1-03": {
+  "topic": "pure math",
+  "task": "Which function has a graph that opens downward? Compare four quadratics where negative constants or linear terms distract from the leading coefficient.",
+  "trap": "Judges by a negative constant term or negative linear coefficient."
+ },
+ "DAY115/math-m1-11": {
+  "topic": "A cloth strip folded to make a triangular pennant and its leftover area",
+  "task": "Graph shows pennant area as a parabola in base length with vertex (10, 50). Determine every base length for which area is at least a marked level.",
+  "trap": "Reports areas, one endpoint, or bases outside the marked interval."
+ },
+ "DAY115/math-m1-14": {
+  "topic": "Signal strength reaching a ground receiver as a spacecraft moves away",
+  "task": "Strength is S(d) = 900/d^2 in relative units. Evaluate at d = 15; answer 4.",
+  "trap": "Skips squaring to give 60, or squares the quotient to give 3600."
+ },
+ "DAY115/math-m2-07": {
+  "topic": "A sheet of card folded into a shallow open tray",
+  "task": "Corner squares of side x are removed from a 20 by 30 centimeter sheet. Choose the volume function and its sensible domain, 0 < x < 10.",
+  "trap": "Subtracts x once, or permits x up to 15."
+ },
+ "DAY115/math-m2-15": {
+  "topic": "pure math",
+  "task": "If f(x) = |x - 6| - 4, find the positive difference between its two zeros; answer 8.",
+  "trap": "Enters 4, one zero, or the sum 12."
+ },
+ "DAY115/math-m2-17": {
+  "topic": "Power from a rooftop array across one clear day",
+  "task": "Graph is a parabola with zero output at hours 6 and 18 and top value 9 kilowatts. Compare output at hour 9 with the peak; answer three-fourths.",
+  "trap": "Assumes halfway in time gives half output, or reads clock hours as kilowatts."
+ },
+ "DAY115/math-m2-21": {
+  "topic": "pure math",
+  "task": "Equation f(x) = 3(x + 1)^2 - 27 is given. Which equivalent form shows the x-intercepts as constants? Factor to 3(x + 4)(x - 2).",
+  "trap": "Uses standard form, drops the 3, or reverses factor signs."
+ },
+ "DAY116/math-m1-01": {
+  "topic": "pure math",
+  "task": "For f(x) = 2x^3, choose the value of f(-2), with an odd power retaining the negative; answer -16.",
+  "trap": "Gives positive 16, multiplies before cubing for -64, or uses 2 times -6."
+ },
+ "DAY116/math-m1-12": {
+  "topic": "A pottery kiln cooling after its burners are switched off",
+  "task": "Table of temperatures by hour falls by shrinking amounts. Choose the statement that correctly describes the change: decreasing, but at a slowing rate.",
+  "trap": "Claims constant rate, faster cooling, or a rising temperature."
+ },
+ "DAY116/math-m1-14": {
+  "topic": "pure math",
+  "task": "Graph shows y = f(x), a parabola. Identify which of four graphs-in-words describes y = -f(x), tracking reflected vertex and unchanged x-intercepts.",
+  "trap": "Reflects across the y-axis, or changes the intercepts' signs."
+ },
+ "DAY116/math-m1-21": {
+  "topic": "pure math",
+  "task": "If f(x) = 9^x, choose the equivalent function with base 3, applying a power of a power; answer 3^(2x).",
+  "trap": "Writes 3^(x + 2), 3 times 3^x, or 2 times 3^x."
+ },
+ "DAY116/math-m2-04": {
+  "topic": "Paint left in a drum when each coat uses half of what remains",
+  "task": "Drum starts with 64 liters. Choose the expression for liters left after c coats.",
+  "trap": "Uses 64 - 32c, base 2, or 32 as the starting amount."
+ },
+ "DAY116/math-m2-12": {
+  "topic": "A raffle that can sell more tickets by lowering its price",
+  "task": "Revenue is R(x) = x(120 - 4x), x dollars per ticket. Interpret 120 - 4x at x = 10 in context: 80 tickets sold.",
+  "trap": "Calls 80 dollars raised, price, or unsold tickets."
+ },
+ "DAY116/math-m2-16": {
+  "topic": "pure math",
+  "task": "For f(x) = 5(x^2 + 4)/(x^2 + 4) + root x, defined for x at least 0, find f(49); simplify first; answer 12.",
+  "trap": "Leaves the fraction uncancelled, drops the 5, or takes half of 49."
+ },
+ "DAY116/math-m2-20": {
+  "topic": "A sunflower's weekly height compared with a square-root rule",
+  "task": "Table pairs weeks 1, 4, 9 with heights 20, 40, 60 centimeters. Choose the rule h = 20 times root w that fits all rows.",
+  "trap": "Selects a linear rule that fits two rows, or squares instead of roots."
+ },
+ "DAY117/math-m1-05": {
+  "topic": "A museum archway entrance shaped as a parabola",
+  "task": "Graph shows arch height against floor position. Read the doorway width at floor level as the distance between the x-intercepts.",
+  "trap": "Gives the maximum height, one intercept, or half the width."
+ },
+ "DAY117/math-m1-09": {
+  "topic": "pure math",
+  "task": "What are the zeros of f(x) = 4x(x - 6)? Choose the pair 0 and 6.",
+  "trap": "Uses 4 as a zero, flips the 6, or omits zero."
+ },
+ "DAY117/math-m1-11": {
+  "topic": "pure math",
+  "task": "Given g(x) = x^2 - 3x and f(x) = g(x) + 11, find f(4); answer 15.",
+  "trap": "Adds 11 to the input, or stops at g(4) = 4."
+ },
+ "DAY117/math-m1-19": {
+  "topic": "pure math",
+  "task": "For f(x) = x^2 and g(x) = 5x, choose every input where the two functions have equal values; answer 0 and 5.",
+  "trap": "Divides by x and loses 0, or reports the shared output 25."
+ },
+ "DAY117/math-m2-14": {
+  "topic": "Honey yield per hive when an apiary becomes crowded",
+  "task": "Yield is Y(h) = 40 - 0.1h^2 kilograms for h hives. Find the yield per hive when there are 10 hives; answer 30.",
+  "trap": "Computes 0.1 times 20, squares the product to 1, or multiplies by hive number."
+ },
+ "DAY117/math-m2-18": {
+  "topic": "Roasted beans cooling on a tray toward room temperature",
+  "task": "Excess over the 20-degree room decays exponentially: beans are 220 degrees at start and 120 after 3 minutes. Find temperature after 9 minutes; answer 45.",
+  "trap": "Halves temperature itself, cools linearly, or forgets to add 20."
+ },
+ "DAY117/math-m2-20": {
+  "topic": "pure math",
+  "task": "Function f(x) = (x^2 - 25)/(x + 5) for x not -5. Find x where f(x) = 12 after simplifying; answer 17.",
+  "trap": "Uses x + 5 as the simplified form to get 7, or evaluates f(12)."
+ },
+ "DAY118/math-m1-01": {
+  "topic": "pure math",
+  "task": "Choose the vertical asymptote of f(x) = 1/(x + 9) from the denominator's zero.",
+  "trap": "Gives x = 9, y = -9, or y = 0."
+ },
+ "DAY118/math-m1-14": {
+  "topic": "A singer's sound reaching rows farther from an unamplified stage",
+  "task": "Relative intensity is I(r) = 100/r^2. Compare rows at 5 and 10 meters; choose the correct multiplicative change when distance doubles: one-fourth.",
+  "trap": "Says one-half, doubles, or subtracts intensities."
+ },
+ "DAY118/math-m1-19": {
+  "topic": "A square table top cut from a board with known area",
+  "task": "Side length for area A is s(A) = root A inches. Choose what s(576) = 24 means.",
+  "trap": "Swaps area and side, calls 24 the perimeter, or multiplies them."
+ },
+ "DAY118/math-m2-12": {
+  "topic": "A toy hot-air balloon's height recorded every ten seconds",
+  "task": "Table rises to 48 feet then falls symmetrically. Use a matching pair of heights to identify the time of greatest height.",
+  "trap": "Reports 48, the last time listed, or the first matching time."
+ },
+ "DAY118/math-m2-14": {
+  "topic": "A rain barrel's stored water evaporating by a fixed fraction every week",
+  "task": "Volume is 81(2/3)^w liters. Find the number of weeks until 16 liters remain by writing 16/81 as a fourth power; answer 4.",
+  "trap": "Divides 65 by a weekly loss of 27, or enters the ratio."
+ },
+ "DAY118/math-m2-20": {
+  "topic": "pure math",
+  "task": "Functions f(x) = 2x + 1 and g(x) = x^2. Find the positive difference between g(f(2)) and f(g(2)); answer 16.",
+  "trap": "Assumes order does not matter, or multiplies functions."
+ },
+ "DAY118/math-m2-22": {
+  "topic": "A town plan photocopied larger several times by the same factor",
+  "task": "A copy enlarges lengths by 20%. Choose the function for a park's area on paper after n successive copies, starting at 5 square centimeters: 5(1.44)^n.",
+  "trap": "Uses 1.2 or 1.4 for area, or adds 20% linearly."
+ },
+ "DAY119/math-m1-11": {
+  "topic": "pure math",
+  "task": "Given f(x) = root of (3x + 4), find the x for which f(x) = 7; answer 15.",
+  "trap": "Forgets to square, or evaluates f(7) = 5."
+ },
+ "DAY119/math-m1-14": {
+  "topic": "pure math",
+  "task": "Graph shows a parabola with vertex (3, 8) and y-intercept -1. Find f(6) from symmetry without an equation; answer -1.",
+  "trap": "Doubles 8, reads the x-intercept, or continues past the correct mirror point."
+ },
+ "DAY119/math-m1-16": {
+  "topic": "A beeswax cone candle shrinking while its shape stays the same",
+  "task": "Remaining volume is V(h) = kh^3 for remaining height h. When height is half the original, choose the fraction of wax burned; answer seven-eighths.",
+  "trap": "Gives fraction remaining, one-half, or three-fourths."
+ },
+ "DAY119/math-m1-21": {
+  "topic": "pure math",
+  "task": "Graph shows y = f(x), an exponential decay through (0, 8) and (1, 4). Choose the equation of y = f(x) + 3, including its new intercept.",
+  "trap": "Adds 3 to the exponent, multiplies by 3, or changes the base."
+ },
+ "DAY119/math-m2-04": {
+  "topic": "pure math",
+  "task": "Table lists x and f(x) = 2^x - 1 with one missing output at x = 0. Choose the missing value; answer 0.",
+  "trap": "Uses 2^0 = 0 to get -1, or 2^0 = 2 to get 1."
+ },
+ "DAY119/math-m2-07": {
+  "topic": "pure math",
+  "task": "For f(x) = -x^2 + 8x + c, the maximum value is 21. Find c by completing the square; answer 5.",
+  "trap": "Uses 21 as c, adds 16 instead of subtracting, or reports the vertex input 4."
+ },
+ "DAY119/math-m2-09": {
+  "topic": "pure math",
+  "task": "Exponential function g satisfies g(x) = 6(5)^x. Enter the ratio g(8)/g(7); answer 5.",
+  "trap": "Computes 8/7, 30, or an increase of 5 as a percent."
+ },
+ "DAY119/math-m2-14": {
+  "topic": "Bean moisture dropping through the first minutes of a roast",
+  "task": "Graph is a decaying curve with labeled points. Compare average rates of change over the first and second equal intervals, choosing how many times steeper the first is.",
+  "trap": "Compares moisture levels rather than drops, or uses total change."
+ },
+ "DAY120/math-m1-05": {
+  "topic": "pure math",
+  "task": "For f(x) = x^2 - 6x and g(x) = f(x - h), the zeros of g add to 20. Find h by shifting both zeros; answer 7.",
+  "trap": "Shifts only one zero to get 14, shifts left, or uses h = 20."
+ },
+ "DAY120/math-m1-12": {
+  "topic": "pure math",
+  "task": "Graph gives an exponential f through (0, 16) and (2, 9). Find f(1), the point midway in input, using equal ratios; answer 12.",
+  "trap": "Takes the average 12.5, or uses 9/16 for one unit."
+ },
+ "DAY120/math-m1-19": {
+  "topic": "Yeast cells doubling every 40 minutes in warm sugar water",
+  "task": "A jar has 3 million cells at noon. Find how many million it has after 4 hours by counting doublings; answer 192.",
+  "trap": "Doubles 4 times, uses 40 as a factor, or enters 6 doublings."
+ },
+ "DAY120/math-m1-22": {
+  "topic": "A square print inside a mat border of fixed width",
+  "task": "Total area is (x + 6)^2 with print side x inches. Choose what 6 represents given equal margins: combined width of the two opposite margins.",
+  "trap": "Calls 6 one margin's width, the print side, or mat area."
+ },
+ "DAY120/math-m2-08": {
+  "topic": "pure math",
+  "task": "Quadratic f(x) = (x + 2)(x - 10) is given. Between its zeros and vertex, choose the vertex's x-coordinate: midpoint 4, with no expansion required.",
+  "trap": "Uses 6, -4, or adds the zeros to get 8."
+ },
+ "DAY120/math-m2-10": {
+  "topic": "pure math",
+  "task": "Graph of a cubic f has local maximum (0, 4) and local minimum (2, 0). How many integers k make f(x) = k have exactly three real solutions? Answer 3.",
+  "trap": "Includes endpoints for 5, counts intercepts, or ignores one endpoint."
+ },
+ "DAY120/math-m2-15": {
+  "topic": "pure math",
+  "task": "Exponential f(x) = a(b)^x, with a and b positive, has f(1) times f(5) = 144. Find f(3) without finding a or b; answer 12.",
+  "trap": "Halves 144, averages exponents incorrectly, or decides information is missing."
+ },
+ "DAY120/math-m2-20": {
+  "topic": "A soccer ball kicked from the ground with known landing distance",
+  "task": "Height is h(x) = ax(x - 40), and the ball is 7.5 meters high at x = 10. Find its maximum height; answer 10.",
+  "trap": "Doubles 7.5 for the midpoint, reports a, or gives distance 20."
+ },
+ "DAY121/math-m1-06": {
+  "topic": "pure math",
+  "task": "Graph shows an exponential decay curve. Choose the statement about end behavior: as x increases, y gets closer to 0 without reaching it.",
+  "trap": "Says y becomes negative, reaches zero at the graph's edge, or increases again."
+ },
+ "DAY121/math-m1-09": {
+  "topic": "Coffee brewed by diluting a strong concentrate with water",
+  "task": "Percent strength is S(w) = 300/(w + 10) after adding w ounces of water. Find strength after 20 ounces; answer 10.",
+  "trap": "Divides 300 by 20, or adds 10 after dividing."
+ },
+ "DAY121/math-m1-11": {
+  "topic": "Growth rings adding equal width to a circular trunk",
+  "task": "Radius is 4 + 0.5t centimeters after t years. Choose the expression for cross-section area added from year t to year t + 2; answer pi(t + 9).",
+  "trap": "Squares only the radius increase, gives a constant area, or omits the cross term."
+ },
+ "DAY121/math-m1-21": {
+  "topic": "A studio's falling hourly rate for longer sessions",
+  "task": "Session charge is C(h) = h(70 - 5h) for h up to 6. Determine how much more a 6-hour session costs than a 4-hour one; answer $40.",
+  "trap": "Compares hourly rates, multiplies by the difference in hours, or treats charge as proportional."
+ },
+ "DAY121/math-m2-03": {
+  "topic": "pure math",
+  "task": "Function f(x) = -(x - 7)^2 + 30 reaches its maximum at what x? Enter the input only; answer 7.",
+  "trap": "Enters 30, or -7 from the sign."
+ },
+ "DAY121/math-m2-05": {
+  "topic": "pure math",
+  "task": "If the graph of y = f(x) contains (3, 8), which point must lie on y = f(x) + 2? Apply a vertical shift to one point.",
+  "trap": "Moves horizontally, adds to both coordinates, or subtracts."
+ },
+ "DAY121/math-m2-21": {
+  "topic": "Shell length and meat weight for cultivated mussels",
+  "task": "Table pairs lengths 2, 4, 6 centimeters with weights 0.8, 6.4, 21.6 grams. Determine whether weight fits kL, kL^2 or kL^3, then find k; answer 0.1L^3.",
+  "trap": "Checks one row only, or treats equal length steps as exponential growth."
+ },
+ "DAY122/math-m1-04": {
+  "topic": "A medicine's bloodstream level rising and then fading after a tablet",
+  "task": "Level is C(t) = 60t/(t^2 + 4) milligrams per liter after t hours. Find the level at 2 hours; answer 15.",
+  "trap": "Forgets the 4 in the denominator, cancels t across the sum, or omits t."
+ },
+ "DAY122/math-m1-06": {
+  "topic": "pure math",
+  "task": "If f(x) = (x - 1)(x + 5)(x - 8), what is the greatest zero? Enter one value.",
+  "trap": "Enters the greatest-looking constant with a wrong sign, or multiplies constants."
+ },
+ "DAY122/math-m1-11": {
+  "topic": "pure math",
+  "task": "Table gives x and a nonlinear f(x) at five inputs. Enter f(0) + f(2) by two direct table lookups.",
+  "trap": "Adds inputs, or reads the value at f(x) = 2."
+ },
+ "DAY122/math-m2-05": {
+  "topic": "Braking distance of a loaded freight train at different speeds",
+  "task": "Distance is d(v) = 0.5v^2 meters at v meters per second. Find distance at 20 meters per second; answer 200.",
+  "trap": "Squares half the speed for 100, or doubles instead of squaring."
+ },
+ "DAY122/math-m2-13": {
+  "topic": "Oyster larvae settling on ropes, with survivors counted monthly",
+  "task": "Survivors are 5000(0.94)^m after m months. Choose the equivalent function using y years, with exponent 12y.",
+  "trap": "Uses y/12, multiplies the base by 12, or divides 6% by 12."
+ },
+ "DAY122/math-m2-18": {
+  "topic": "pure math",
+  "task": "Given h(x) = f(x) times g(x), f(x) = x + 3 and g(x) = x^2 - 4, find h(3); answer 30.",
+  "trap": "Adds the outputs to 11, or composes the functions."
+ },
+ "DAY123/math-m1-10": {
+  "topic": "A beginner sign-language class compared with a steady linear class",
+  "task": "One class starts at 32 and grows 50% per term; another starts at 40 and gains 20 per term. Find the first whole term when the percent-growth class is larger; answer 3.",
+  "trap": "Compares starting values, stops at term 2, or treats 50% as fixed."
+ },
+ "DAY123/math-m1-13": {
+  "topic": "Elevation along a ridge walk that rises over one crest",
+  "task": "Graph of a parabola shows elevation against distance. Find all distances where elevation equals a marked shelter height, then the distance walked between them.",
+  "trap": "Subtracts elevations, gives only the first crossing, or uses the crest."
+ },
+ "DAY123/math-m1-16": {
+  "topic": "pure math",
+  "task": "Table shows an exponential function at x = 0, 1, 2, 3 with outputs 5, 15, 45, k. Enter k; answer 135.",
+  "trap": "Adds 30 to get 75, or multiplies by 5."
+ },
+ "DAY123/math-m1-18": {
+  "topic": "pure math",
+  "task": "A function is f(x) = 12/x + x. Enter f(4); answer 7.",
+  "trap": "Combines into 12/(2x), or omits the added input."
+ },
+ "DAY123/math-m2-04": {
+  "topic": "pure math",
+  "task": "Which equation has a graph with vertex (-3, 7)? Match vertex form with a sign reversal inside the square.",
+  "trap": "Uses (x - 3), swaps coordinates, or places -7 outside."
+ },
+ "DAY123/math-m2-08": {
+  "topic": "Clearance beneath a parabolic station roof above a platform",
+  "task": "Graph has roof edges at (0, 4) and (20, 4), with top (10, 9). Find roof height at x = 6; answer 8.2.",
+  "trap": "Interpolates linearly to 7, forgets to add base height, or squares 6."
+ },
+ "DAY123/math-m2-14": {
+  "topic": "A puzzle app awarding fewer points the longer a level takes",
+  "task": "Points are 50 + 400(0.5)^(t/3), t minutes. Choose the statement about both constants: bonus halves every 3 minutes, and score stays above 50.",
+  "trap": "Says total score halves, bonus halves 3 times each minute, or score approaches zero."
+ },
+ "DAY123/math-m2-22": {
+  "topic": "pure math",
+  "task": "Table shows quadratic f with f(0) = 7, f(1) = 4, f(2) = 7. Find f(5) using the vertex; answer 52.",
+  "trap": "Assumes repeating values 7, 4, 7, or adds 3 each step."
+ },
+ "DAY124/math-m1-06": {
+  "topic": "pure math",
+  "task": "How does the graph of y = 5x^2 compare with y = x^2? Choose the vertical stretch description with vertex unchanged.",
+  "trap": "Says it shifts up 5, widens, or shifts right."
+ },
+ "DAY124/math-m1-09": {
+  "topic": "A pottery workshop dividing one room fee among those attending",
+  "task": "Cost per person is C(n) = 180/n + 15 dollars. Choose what 15 represents: each person's own materials charge that does not depend on n.",
+  "trap": "Calls it room fee, number of people, or total cost."
+ },
+ "DAY124/math-m1-13": {
+  "topic": "Daily takings from a lemonade stall at different cup prices",
+  "task": "Graph is a downward parabola of takings against price. Choose the price that gives greatest takings, reading the horizontal axis.",
+  "trap": "Reports greatest takings, or the price where takings return to zero."
+ },
+ "DAY124/math-m2-09": {
+  "topic": "Bacteria on a dish photographed once each hour",
+  "task": "Table shows counts 200, 600, 1800 at hours 0, 1, 2. Choose the function representing the count at hour h.",
+  "trap": "Swaps 200 and 3, writes 200 + 400h, or uses base 600."
+ },
+ "DAY124/math-m2-13": {
+  "topic": "pure math",
+  "task": "For f(x) = ax^2 + bx + c with a < 0 and f(2) = f(8), order f(0), f(4) and f(9) by distance from the axis x = 5.",
+  "trap": "Assumes larger inputs give smaller outputs, reverses for upward opening, or finds order impossible."
+ },
+ "DAY124/math-m2-15": {
+  "topic": "Sorting time shared among volunteers at a book sale",
+  "task": "Sorting takes T(n) = 36/n hours for n volunteers. Compare the time saved going from 3 to 4 volunteers with 9 to 12; choose the correct pair, 3 and 1.",
+  "trap": "Assumes equal ratios save equal hours, or adds volunteers' time linearly."
+ },
+ "DAY124/math-m2-18": {
+  "topic": "Overnight storage filled by scanned map images of increasing resolution",
+  "task": "File size in megabytes is directly proportional to resolution squared; 300 dots per inch gives 18. Find size at 500; answer 50.",
+  "trap": "Scales linearly to 30, or adds 200 dots' worth."
+ },
+ "DAY125/math-m1-09": {
+  "topic": "pure math",
+  "task": "Choose the expanded equation equivalent to f(x) = (x - 4)^2 + 3 that shows the y-intercept; answer x^2 - 8x + 19.",
+  "trap": "Drops the middle term, uses -4x, or subtracts 16."
+ },
+ "DAY125/math-m1-11": {
+  "topic": "A square stepping-stone patio ringed by grass in a square yard",
+  "task": "Yard side is 20 feet and patio side is x. Choose the function for grass area.",
+  "trap": "Squares the difference, subtracts perimeters, or adds areas."
+ },
+ "DAY125/math-m1-14": {
+  "topic": "pure math",
+  "task": "Graph of a cubic-shaped curve crosses the x-axis at three visible points. Choose how many distinct real zeros it has.",
+  "trap": "Counts turning points, includes the y-intercept, or assumes a cubic has one zero."
+ },
+ "DAY125/math-m1-22": {
+  "topic": "A phone battery filling more slowly as it nears full",
+  "task": "Table shows uncharged percent 80, 40, 20 at 0, 25, 50 minutes. Choose the function for percent charged, 100 - 80(0.5)^(t/25).",
+  "trap": "Models uncharged percent only, uses 25t, or starts at 80 charged."
+ },
+ "DAY125/math-m2-05": {
+  "topic": "A square cloth sample's thread crossings under a magnifier",
+  "task": "With n threads per centimeter both ways, a square centimeter has n^2 crossings. Find n when there are 144 crossings.",
+  "trap": "Halves 144, divides by 4, or gives total threads 24."
+ },
+ "DAY125/math-m2-12": {
+  "topic": "pure math",
+  "task": "Which value of x is not in the domain of f(x) = (x + 1)/(x - 7)? Choose 7.",
+  "trap": "Chooses the numerator's zero -1, sign-reversed -7, or 0."
+ },
+ "DAY125/math-m2-14": {
+  "topic": "pure math",
+  "task": "For x not equal to 3, f(x) = (x^2 - kx + 12)/(x - 3) has no vertical asymptote. Find k by requiring a common factor; answer 7.",
+  "trap": "Uses numerator zero at -3 for -7, or discriminant zero."
+ },
+ "DAY125/math-m2-16": {
+  "topic": "pure math",
+  "task": "For f(x) = 2^x, find n such that f(x + 3) - f(x) = n times f(x) for all x; answer 7.",
+  "trap": "Uses the factor 8, the shift 3, or f(3) - 2 = 6."
+ }
+}
