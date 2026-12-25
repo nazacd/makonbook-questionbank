@@ -1,0 +1,54 @@
+[
+ {
+  "day": "DAY166",
+  "qid": "english-m1-24",
+  "action": "rewrite",
+  "note": "The hand-cranked wind machine repeated an older item; replaced with a contrast between memorizing lines for the stage and reading scripts on live radio.",
+  "passage": "In a stage play, actors must learn their lines by heart because the audience is watching them. ______ performers in a live radio play could hold their scripts and simply read aloud. They still had to be careful, though. If a page rustled close to the microphone, listeners at home might hear it.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "As a result,",
+   "B": "By contrast,",
+   "C": "Likewise,",
+   "D": "In other words,"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Stage actors must memorize their lines, while radio performers could read theirs, so the sentences present a difference.",
+  "distractors": {
+   "A": "Signals an effect, but the freedom of radio performers is not caused by what stage actors must do.",
+   "C": "Signals a similarity, but the two groups work in opposite ways.",
+   "D": "Signals a restatement, but the second sentence makes a new and different point."
+  },
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY166",
+  "qid": "math-m1-11",
+  "action": "rewrite",
+  "note": "The chord cut from a circle by a line repeated an older item; replaced with finding where the signals of two towers are equally strong.",
+  "passage": null,
+  "stem": "Two radio towers, \\(P\\) and \\(Q\\), stand 70 miles apart. In a simple model, the strength of the signal from tower \\(P\\) at a distance of \\(d\\) miles from \\(P\\) is \\(\\frac{900}{d^2}\\) units, and the strength of the signal from tower \\(Q\\) at a distance of \\(d\\) miles from \\(Q\\) is \\(\\frac{1{,}600}{d^2}\\) units. At a certain point on the line segment between the towers, the two signals are equally strong. How many miles is this point from tower \\(P\\)?",
+  "choices": {
+   "A": "25.2",
+   "B": "30",
+   "C": "35",
+   "D": "40"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If the point is \\(x\\) miles from \\(P\\), it is \\(70 - x\\) miles from \\(Q\\), so \\(\\frac{900}{x^2} = \\frac{1{,}600}{(70 - x)^2}\\). Both distances are positive, so \\(\\frac{30}{x} = \\frac{40}{70 - x}\\). Then \\(2{,}100 - 30x = 40x\\), and \\(x = 30\\).",
+  "distractors": {
+   "A": "Divides the 70 miles in the ratio 900 to 1,600 without taking square roots",
+   "C": "Assumes that the signals are equally strong halfway between the towers",
+   "D": "Gives the distance from tower \\(Q\\)"
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ }
+]

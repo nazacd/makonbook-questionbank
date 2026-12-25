@@ -1,0 +1,47 @@
+[
+ {
+  "day": "DAY152",
+  "qid": "math-m1-09",
+  "passage": null,
+  "stem": "A data set consists of the six numbers \\(p\\), \\(q\\), \\(r\\), \\(s\\), \\(t\\), and \\(u\\), where \\(p < q < r < s < t < u\\). Which expression represents the median of the data set?",
+  "choices": {
+   "A": "\\(\\frac{r + s}{2}\\)",
+   "B": "\\(\\frac{p + u}{2}\\)",
+   "C": "\\(\\frac{q + t}{2}\\)",
+   "D": "\\(\\frac{p + q + r + s + t + u}{6}\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The six values are already in order, so the median is the mean of the two middle values, the third and the fourth, which are \\(r\\) and \\(s\\).",
+  "distractors": {
+   "B": "Averages the least and greatest values, which gives the midpoint of the range.",
+   "C": "Averages the second and fifth values instead of the two middle values.",
+   "D": "Gives the mean of the data set instead of the median."
+  },
+  "action": "rewrite",
+  "note": "The item repeated a two-list comparison of equal means and unequal standard deviations; it is now a question about the median of six ordered unknown values.",
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY152",
+  "qid": "math-m2-21",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = -\\frac{3}{4}x + b\\), where \\(b\\) is a positive constant. In the \\(xy\\)-plane, the graph of \\(y = f(x)\\) and the two axes enclose a triangle with an area of 54 square units. What is the value of \\(b\\)?",
+  "choices": null,
+  "key": "9",
+  "accepted": [
+   "9"
+  ],
+  "figures": [],
+  "rationale": "The graph crosses the \\(y\\)-axis at \\((0, b)\\) and the \\(x\\)-axis at \\(\\left(\\frac{4b}{3}, 0\\right)\\). The area is \\(\\frac{1}{2}(b)\\left(\\frac{4b}{3}\\right) = \\frac{2b^2}{3}\\). Setting this equal to 54 gives \\(b^2 = 81\\), and since \\(b\\) is positive, \\(b = 9\\).",
+  "distractors": {},
+  "action": "rewrite",
+  "note": "The item repeated a rule with an unknown multiplier and one given point; it now asks for the constant of a linear function from the area its graph cuts off with the axes.",
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ }
+]

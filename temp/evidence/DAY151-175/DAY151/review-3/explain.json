@@ -1,0 +1,54 @@
+[
+ {
+  "qid": "math-m1-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "\\(M(t)\\) is the number on the mile marker, which is the driver's distance from the western border.\n\nIn \\(M(t) = 212 - 60t\\), the value starts at 212 and goes down by 60 for each hour that passes.\n\nA distance from the western border that keeps getting smaller means the driver is moving toward that border.\n\nThe negative sign does not describe a change in speed: the rate is a constant 60 miles per hour.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-02",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In \\(f(x) = -3x + c\\), the slope is \\(-3\\), so the function is decreasing.\n\nFor a decreasing function, a larger input gives a smaller output. The constant \\(c\\) shifts all three values equally, so it does not change their order.\n\nSince \\(-2 < 1 < 5\\), it follows that \\(f(5) < f(1) < f(-2)\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-04",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "After \\(n\\) pearls are added to each bowl, the blue bowl holds \\(14 + n\\) and the green bowl holds \\(38 + n\\).\n\nThe green bowl must then hold twice as many as the blue bowl, so the green amount equals 2 times the blue amount.\n\nThis gives \\(38 + n = 2(14 + n)\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-08",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Combine like terms in \\(10w + 2w = 72\\) to get \\(12w = 72\\).\n\nDivide by 12: each volume is \\(w = 6\\) centimeters thick.\n\nThe space left over fits exactly 2 more volumes, so it is \\(2w = 2(6) = 12\\) centimeters.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

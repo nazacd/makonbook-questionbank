@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "math-m1-04",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Dividing by a fraction is the same as multiplying by its reciprocal.\n\nThe reciprocal of \\(\\frac{t}{60}\\) is \\(\\frac{60}{t}\\).\n\nSo\n\\[\\frac{d}{\\frac{t}{60}} = d \\cdot \\frac{60}{t} = \\frac{60d}{t}\\]\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-08",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Two one-way tickets cost \\(2 \\times 14 = 28\\) dollars.\n\nA round-trip ticket costs 21 dollars.\n\nAs a percent of the cost of two one-way tickets, this is \\(\\frac{21}{28} \\times 100 = 75\\).\n\n**Answer:** 75",
+  "explanation_source": "drafted",
+  "answer_stated": "75",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Percentages",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The miller keeps \\(\\frac{1}{8}\\) of the \\(x\\) kilograms of grain, which is \\(\\frac{1}{8}x\\).\n\nThe part ground for the farmer is what is left:\n\\[y = x - \\frac{1}{8}x\\]\n\nCombine like terms to get \\(y = \\frac{7}{8}x\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-01",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In a linear function, the mass goes up by the same amount for each additional batch.\n\nThe increases in the table are \\(26 - 19 = 7\\), \\(34 - 26 = 8\\), \\(40 - 34 = 6\\) and \\(47 - 40 = 7\\).\n\nThe masses for 1, 2, 4 and 5 batches all fit an increase of 7 kilograms per batch: 19, 26, 40, 47.\n\nFor 3 batches the mass should be \\(26 + 7 = 33\\), not 34, so the entry for 3 batches is incorrect.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-03",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The function \\(Y(b) = 5.4 - 0.004(b - 36)^2\\) is a quadratic in vertex form.\n\nThe term \\(-0.004(b - 36)^2\\) is never positive, so it can only lower the mass from 5.4 kilograms.\n\nThe mass is greatest when that term is 0, which happens when \\(b - 36 = 0\\).\n\nSo \\(b = 36\\), which is within \\(10 \\le b \\le 60\\).\n\n**Answer:** 36",
+  "explanation_source": "drafted",
+  "answer_stated": "36",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-04",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Set \\(I\\) equal to 80:\n\\[80 = 2.5(2)^n\\]\n\nDivide both sides by 2.5 to get \\(2^n = 32\\).\n\nSince \\(32 = 2^5\\), it follows that \\(n = 5\\).\n\n**Answer:** 5",
+  "explanation_source": "drafted",
+  "answer_stated": "5",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-15",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The function is linear, with \\(g(0) = 100\\) (water boils) and \\(g(150) = 0\\) (water freezes).\n\nThe slope is\n\\[\\frac{0 - 100}{150 - 0} = -\\frac{2}{3}\\]\n\nThe value at \\(r = 0\\) is 100, so \\(g(r) = 100 - \\frac{2}{3}r\\).\n\nCheck: \\(g(150) = 100 - \\frac{2}{3}(150) = 0\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

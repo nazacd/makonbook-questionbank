@@ -1,0 +1,20 @@
+[
+ {
+  "qid": "math-m1-16",
+  "answer": "50",
+  "confidence": "high",
+  "reasoning": "Both labeled points remove the same total: 75(2) + 9b = 75(6) + 3b, so 6b = 300 and b = 50."
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "D",
+  "confidence": "high",
+  "reasoning": "(1/2)(6m) + (1/4)(8m + 4) = 3m + 2m + 1 = 5m + 1."
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "C",
+  "confidence": "high",
+  "reasoning": "Subtracting the equations gives (x - y)(x + y) = -4(x - y), so off the line y = x, x + y = -4. Substituting gives x^2 + 4x - 21 = 0, so the points are (3, -7) and (-7, 3), with product -21."
+ }
+]

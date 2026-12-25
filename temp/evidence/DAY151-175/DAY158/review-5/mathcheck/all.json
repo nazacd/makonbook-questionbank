@@ -1,0 +1,33 @@
+[
+ {
+  "qid": "math-m1-17",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "substitute into new system for 200 admissible coefficient sets"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "evaluate each at x=10"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "90",
+  "choice_results": null,
+  "all_answers": [
+   "90"
+  ],
+  "method": "exhaustive over digits with h>t"
+ }
+]

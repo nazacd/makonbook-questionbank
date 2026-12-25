@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The difference between the two depths at time \\(t\\) is\n\\[f(t) - g(t) = (12t - t^2) - 2t = 10t - t^2\\]\n\nFor \\(0 \\le t \\le 10\\), \\(10t - t^2 = t(10 - t)\\) is never negative, so it is the distance between the depths.\n\nThe graph of this quadratic opens downward and has zeros at \\(t = 0\\) and \\(t = 10\\). Its maximum is halfway between them, at \\(t = 5\\).\n\nAt \\(t = 5\\), the difference is \\(10(5) - 5^2 = 25\\) meters.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

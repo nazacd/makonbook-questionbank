@@ -1,0 +1,99 @@
+[
+ {
+  "day": "DAY160",
+  "qid": "math-m1-09",
+  "action": "rewrite",
+  "note": "The shed roof with a 5-in-12 rise repeated another item; replaced with sloped roof insulation and a question about how one variable changes with the other.",
+  "passage": null,
+  "stem": "A layer of foam insulation gives a flat roof a slight slope so that rain runs off. The equation \\(4t - d = 8\\) relates the thickness \\(t\\), in inches, of the insulation to the distance \\(d\\), in feet, from the low edge of the roof. By how many feet does \\(d\\) increase for each increase of 1 inch in \\(t\\)?",
+  "choices": {
+   "A": "\\(\\frac{1}{4}\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "2",
+   "D": "4"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Solving for \\(d\\) gives \\(d = 4t - 8\\), so \\(d\\) increases by 4 feet for each increase of 1 inch in \\(t\\).",
+  "distractors": {
+   "A": "Gives the increase in \\(t\\), in inches, for each increase of 1 foot in \\(d\\).",
+   "B": "Divides 4 by the constant term, 8.",
+   "C": "Gives the thickness, in inches, at the low edge, where \\(d = 0\\)."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY160",
+  "qid": "math-m1-13",
+  "action": "rewrite",
+  "note": "Solving a craft formula for its input repeated another item; replaced with building an equation for the width of a book's cover cloth.",
+  "passage": null,
+  "stem": "To cover a book, a bookbinder lays three pieces of board in a row on a flat sheet of cloth, with no space between them: a front board, a spine strip, and a back board. The front and back boards are each \\(b\\) millimeters wide, and the spine strip is 25 millimeters wide. The cloth extends 15 millimeters past each end of the row. Which equation gives the total width \\(w\\), in millimeters, of the cloth?",
+  "choices": {
+   "A": "\\(w = 2b + 55\\)",
+   "B": "\\(w = 2b + 40\\)",
+   "C": "\\(w = 2b + 85\\)",
+   "D": "\\(w = b + 55\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The width is the sum of two boards, the spine strip, and the cloth past the two ends: \\(w = 2b + 25 + 2(15) = 2b + 55\\).",
+  "distractors": {
+   "B": "Counts the extra 15 millimeters of cloth at only one end.",
+   "C": "Counts the extra 15 millimeters at both ends of each of the two boards.",
+   "D": "Counts only one of the two boards."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY160",
+  "qid": "math-m1-22",
+  "action": "rewrite",
+  "note": "The round-robin tournament repeated two other items; replaced with a shelter-building time model in which two group sizes share one output.",
+  "passage": null,
+  "stem": "During a wilderness activity at a summer camp, groups of campers build shelters from branches. For a group of \\(n\\) campers, where \\(3 \\le n \\le 15\\), the function \\(T(n) = \\frac{240}{n} + 5n\\) models the time, in minutes, needed to build one shelter. The model gives the same time for a group of 4 campers as it does for a larger group of \\(k\\) campers. What is the value of \\(k\\)?",
+  "choices": null,
+  "key": "12",
+  "accepted": [
+   "12"
+  ],
+  "figures": [],
+  "rationale": "\\(T(4) = 60 + 20 = 80\\). Setting \\(\\frac{240}{k} + 5k = 80\\) gives \\(k^2 - 16k + 48 = 0\\), or \\((k - 4)(k - 12) = 0\\). Because \\(k > 4\\), \\(k = 12\\).",
+  "distractors": {},
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY160",
+  "qid": "math-m2-04",
+  "action": "rewrite",
+  "note": "The printing break-even situation repeated another item; replaced with a press counter that starts above zero and equal stacks of covers.",
+  "passage": null,
+  "stem": "The counter on a printing press goes up by 1 for each sheet printed. It reads 1,800 when the press begins printing the covers of a school yearbook and 4,800 when the press finishes them. The covers, each printed on one sheet, come off the press in 6 stacks with the same number of sheets in each stack. How many sheets are in each stack?",
+  "choices": {
+   "A": "1,100",
+   "B": "800",
+   "C": "500",
+   "D": "300"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If each stack has \\(s\\) sheets, then \\(1{,}800 + 6s = 4{,}800\\), so \\(6s = 3{,}000\\) and \\(s = 500\\).",
+  "distractors": {
+   "A": "Adds the two counter readings and then divides by 6.",
+   "B": "Divides the final reading by 6 without subtracting the starting reading.",
+   "D": "Divides the starting reading by 6."
+  },
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

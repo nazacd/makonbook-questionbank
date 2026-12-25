@@ -12,7 +12,7 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 5. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 15. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 77 of 98 and rated 17 items easier and 4 harder (see audit.csv).
 
 ## Unresolved
@@ -21,11 +21,21 @@ None.
 
 ## Revisions
 
+- english-m1-13 (similarity): The item shared its drift-card scenario with an earlier item; it now uses drilled clamshells and turns on comparing shares, not counts, in two samples.
 - english-m1-19 (editor): The claim that the mark is older than the roads was doubtful; it now compares the mark with the signs.
 - english-m1-20 (editor): “Dozens of figures” overstated the contents of a typical scrap sheet, so it now says “several figures.”
+- english-m2-05 (similarity): The apprentice story repeated an older one with the same character name and setting; replaced it with an informational text on reused tapestry designs.
+- english-m2-16 (similarity): The item shared its woonerf subject with an earlier item; it now describes Bogotá’s Ciclovía and tests the comma that closes a long supplementary phrase.
 - english-m2-27 (editor): The notes wrongly tied the 1805 draft to a warship’s sail; the third note and choices C and D now place that link soon afterward.
+- math-m1-03 (similarity): The rocket descent and the interpretation of a zero were both already used; replaced them with an item that orders three outputs of a decreasing linear function. / Ordering three outputs of a decreasing linear function repeated another item; replaced it with launch times that increase by a constant amount.
+- math-m1-17 (similarity): The item repeated the intersection of two lines given by points; it now asks how the solution to a system changes when the coefficients of each variable are multiplied.
 - math-m1-19 (editor): A leg circle 24 inches across is too large for a stool seat, so the object is now a round tabletop.
+- math-m2-07 (similarity): The item repeated the y-intercept of a factored cubic; it now asks which of four functions of different types has the greatest value at a given input.
+- math-m2-08 (similarity): The two-routes-to-one-corner situation was already used; replaced it with a geometric model of a walking step that asks how far the hips drop.
 - math-m2-09 (similarity): The shifted base-2 exponential repeated older items, so a new question uses the product of two outputs at opposite inputs to find the y-intercept.
+- math-m2-15 (similarity): The triangle-area construction repeated an older item; replaced with a relation between two group means of candle burning times, found from the combined mean.
+- math-m2-16 (similarity): The rectangle-minus-rectangle template repeated an older item; replaced with a digit-switching error on a catalog label whose difference must be written in factored form.
+- math-m2-21 (similarity): The leftover-or-short planting setup was already used; replaced it with an equation based on respacing rows across an unchanged width.
 
 ## Blueprint
 
@@ -50,9 +60,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY158/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY158 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.02s)
+--- PASS: TestPartnerOffline (0.01s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.034s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.023s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 5, missing or mismatched assets [] -> ok

@@ -1,0 +1,67 @@
+[
+ {
+  "qid": "math-m1-01",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The front of the truck is on the bridge when \\(d(t)\\) is from 500 meters to 800 meters.\n\nOn the graph, the distance is 500 meters at \\(t = 3\\) and 800 meters at \\(t = 6\\).\n\nSo the front of the truck is on the bridge from \\(t = 3\\) to \\(t = 6\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The area of the tray's floor is \\(\\pi(12)^2 = 144\\pi\\) square centimeters.\n\nEach cup's base has area \\(\\pi(3)^2 = 9\\pi\\), so the seven bases cover \\(7(9\\pi) = 63\\pi\\).\n\nThe uncovered area is \\(144\\pi - 63\\pi = 81\\pi\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In \\(6x + 10y = 150\\), the term \\(6x\\) is 6 times the number of blue cards, so each blue card holds 6 of something.\n\nThe term \\(10y\\) means each white card holds 10 of the same thing.\n\nAdding the two terms gives the total, 150. So the cards hold 6 and 10 buttons, and 150 buttons are used in all.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-12",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "You need the smallest sample size whose dot is below the height 0.5.\n\nAt \\(n = 6\\), the chance is about 0.54, which is still above 0.5.\n\nAt \\(n = 7\\), the chance is about 0.47, which is below 0.5. So the least such value is \\(n = 7\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Combine the second expression over a common denominator: \\(\\frac{k}{2n + 1} - \\frac{k}{2n + 3} = \\frac{2k}{(2n + 1)(2n + 3)}\\).\n\nThis equals the first expression, so \\(2k = 180\\) and \\(k = 90\\).\n\nThe total for the first 6 hours is \\[\\left(\\frac{90}{3} - \\frac{90}{5}\\right) + \\left(\\frac{90}{5} - \\frac{90}{7}\\right) + \\cdots + \\left(\\frac{90}{13} - \\frac{90}{15}\\right)\\]\n\nAll the middle terms cancel, leaving \\(\\frac{90}{3} - \\frac{90}{15} = 30 - 6 = 24\\).\n\n**Answer:** 24",
+  "explanation_source": "drafted",
+  "answer_stated": "24",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

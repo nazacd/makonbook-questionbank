@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY164",
+  "qid": "math-m2-01",
+  "action": "rewrite",
+  "note": "Finding the one wrong entry in a linear table repeated another item; replaced it with a table of starting amounts and rates used to compare four linear totals.",
+  "passage": null,
+  "stem": "A bakery has four wood-fired ovens. Each oven burns a fixed amount of wood to heat up once and then burns an additional amount of wood for each batch of bread. For each oven, the total mass of wood burned is a linear function of the number of batches baked.\n\n| Oven | Wood burned to heat up (kilograms) | Additional wood burned per batch (kilograms) |\n|---|---|---|\n| P | 22 | 3 |\n| Q | 11 | 5 |\n| R | 7 | 6 |\n| S | 6 | 8 |\n\nThe baker will heat up one oven and bake 5 batches of bread in it. Which oven will burn the least total mass of wood?",
+  "choices": {
+   "A": "Oven P",
+   "B": "Oven Q",
+   "C": "Oven R",
+   "D": "Oven S"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "For 5 batches, the totals are \\(22 + 3(5) = 37\\) for oven P, \\(11 + 5(5) = 36\\) for oven Q, \\(7 + 6(5) = 37\\) for oven R, and \\(6 + 8(5) = 46\\) for oven S. The least total is 36 kilograms, for oven Q.",
+  "distractors": {
+   "A": "Chooses the oven that burns the least wood per batch and ignores the wood used to heat it up.",
+   "C": "Adds the two amounts in each row, which gives the totals for 1 batch.",
+   "D": "Chooses the oven that burns the least wood to heat up and ignores the wood used for each batch."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

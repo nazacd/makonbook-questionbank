@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Four tubes are removed, so \\(24 - 4 = 20\\) tubes remain in the box.\n\nAll 4 removed tubes contained blue paint, so \\(9 - 4 = 5\\) blue tubes remain.\n\nThe probability of selecting a blue tube is \\(\\frac{5}{20} = \\frac{1}{4}\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Probability and conditional probability",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Since \\(x^2 = |x|^2\\), the equation can be written as \\(|x|^2 - 4|x| - 21 = 0\\).\n\nFactor: \\((|x| - 7)(|x| + 3) = 0\\).\n\nAn absolute value cannot be negative, so \\(|x| = -3\\) is impossible. That leaves \\(|x| = 7\\), so \\(x = 7\\) or \\(x = -7\\).\n\nThe greatest solution exceeds the least by \\(7 - (-7) = 14\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

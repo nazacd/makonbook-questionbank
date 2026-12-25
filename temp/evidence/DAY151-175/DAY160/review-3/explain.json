@@ -1,0 +1,54 @@
+[
+ {
+  "qid": "math-m1-09",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Solve the equation for \\(d\\).\n\\[4t - d = 8\\]\n\\[d = 4t - 8\\]\n\nThe coefficient of \\(t\\) is \\(4\\), so \\(d\\) increases by 4 feet for each increase of 1 inch in \\(t\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The row of boards is made of two boards of width \\(b\\) and a spine strip of width 25, for a width of \\(2b + 25\\) millimeters.\n\nThe cloth extends 15 millimeters past each of the two ends, which adds \\(2(15) = 30\\) millimeters.\n\n\\[w = 2b + 25 + 30 = 2b + 55\\]\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Find the time for a group of 4 campers.\n\\[T(4) = \\frac{240}{4} + 5(4) = 80\\]\n\nSet \\(T(k)\\) equal to 80.\n\\[\\frac{240}{k} + 5k = 80\\]\n\nMultiply by \\(k\\) and divide by 5.\n\\[k^2 - 16k + 48 = 0\\]\n\\[(k - 4)(k - 12) = 0\\]\n\nThe solutions are \\(4\\) and \\(12\\). The larger group has \\(k = 12\\) campers.\n\n**Answer:** 12",
+  "explanation_source": "drafted",
+  "answer_stated": "12",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-04",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The counter goes up by 1 for each sheet, so the number of sheets printed is \\(4{,}800 - 1{,}800 = 3{,}000\\).\n\nThese sheets are split equally into 6 stacks: \\(\\frac{3{,}000}{6} = 500\\) sheets in each stack.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

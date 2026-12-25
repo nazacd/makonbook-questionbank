@@ -12,12 +12,22 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 0. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 73 of 98 and rated 18 items easier and 7 harder (see audit.csv).
+- Revised after review or similarity inspection: 7. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 74 of 98 and rated 18 items easier and 6 harder (see audit.csv).
 
 ## Unresolved
 
 None.
+
+## Revisions
+
+- english-m1-02 (similarity): The passage repeated an older item on low hedge patterns seen from above; replaced it with a new completion item on why boxwood is clipped in cloudy weather.
+- math-m1-11 (similarity): The parallel-line item matched an older item; replaced it with a comparison of how far four outputs of a linear function are from 0.
+- math-m1-16 (similarity): The item repeated a random-integer question about multiples; it now asks for a probability after some of the favorable objects are removed.
+- math-m2-01 (similarity): The item reused the frame of an older item (the line x = 4 meeting a graph); replaced it with a new exponential situation that asks for the least input whose output passes a given value.
+- math-m2-10 (similarity): The break-even pass item matched another new item; replaced it with a system built from a true sales total and a total in which the two counts were switched.
+- math-m2-13 (similarity): The item repeated a tangency question about a line through the origin and a parabola; it is now a quadratic equation in an absolute value that asks for the distance between its solutions.
+- math-m2-17 (similarity): The shifted-input item matched an older item; replaced it with a question about which total is a possible output when the input must be a whole number.
 
 ## Blueprint
 
@@ -44,7 +54,7 @@ $ REVIEW_JSONL=DAY156/questions.jsonl go test -count=1 ./internal/practice -run 
     partner_offline_test.go:24: DAY156 98 items, 0 yellow
 --- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.044s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.040s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 7, missing or mismatched assets [] -> ok

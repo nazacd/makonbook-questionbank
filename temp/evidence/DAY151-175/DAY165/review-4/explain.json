@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-07",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Collect the terms that contain \\(k\\):\n\n\\[2kx - 14k = 5y + 30\\]\n\\[k(2x - 14) = 5y + 30\\]\n\nFor the point \\((a, b)\\) to satisfy this for every value of \\(k\\), the value of \\(k\\) must not matter. So \\(2a - 14 = 0\\), which makes the left side 0, and then \\(5b + 30 = 0\\).\n\nThis gives \\(a = 7\\) and \\(b = -6\\), so \\(a + b = 1\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

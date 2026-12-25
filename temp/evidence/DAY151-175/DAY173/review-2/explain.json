@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "math-m1-10",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Each of the 4 long strips is \\(x\\) inches, and each of the other 8 strips is \\(x - 9\\) inches.\n\nThe total length of the 12 strips is\n\n\\[ 4x + 8(x - 9) = 12x - 72 \\]\n\nThe mean is the total divided by the number of strips:\n\n\\[ \\frac{12x - 72}{12} = x - 6 \\]\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "For each student, the interval runs from the sample mean minus the margin of error to the sample mean plus the margin of error.\n\n- Priya: 12.6 to 14.4\n- Omar: 14.4 to 15.8\n- Lena: 14.1 to 15.7\n- Theo: 11.3 to 14.3\n\nThe actual mean, 14.2, is inside every interval except Omar's, which starts at 14.4.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(t\\) be the length of the call, in minutes.\n\nA call 10 minutes longer would last \\(t + 10\\) minutes, and this equals 3 times the actual length:\n\n\\[ t + 10 = 3t \\]\n\nSubtracting \\(t\\) gives \\(10 = 2t\\), so \\(t = 5\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "math-m1-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "First find Dana's rate from the graph. The line passes through \\((0, 6)\\) and \\((8, 42)\\), so its slope is\n\n\\[\\frac{42 - 6}{8 - 0} = 4.5\\]\n\nThis means Dana takes 4.5 minutes to run each kilometer.\n\nOmar takes 0.5 minute longer for each kilometer, so he takes \\(4.5 + 0.5 = 5\\) minutes per kilometer. This is the slope of his function.\n\nOmar crosses the starting line at the same moment as Dana. The graph shows that the race clock reads 6 minutes at that moment (when \\(d = 0\\)), so the starting value of Omar's function is also 6. The extra 0.5 minute affects only the rate, not the starting time.\n\nTherefore \\(f(d) = 5d + 6\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-07",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The area of the front face in the original plan is length times height:\n\n\\[12 \\times 2 = 24 \\text{ square meters}\\]\n\nThe new wall has the same area but a height of 1.5 meters. If \\(L\\) is the new length in meters, then\n\n\\[1.5L = 24\\]\n\nDividing both sides by 1.5 gives \\(L = 16\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(x\\) be the number of centimeters the inlet raises the level in 1 hour, and let \\(y\\) be the number of centimeters the outlet lowers it in 1 hour.\n\nMonday and Tuesday give two equations:\n\n\\[5x - 2y = 11\\]\n\\[3x - 4y = 1\\]\n\nMultiply the first equation by 2 to get \\(10x - 4y = 22\\). Subtract the second equation from this:\n\n\\[7x = 21\\]\n\nSo \\(x = 3\\).\n\nWith the outlet closed, only the inlet changes the level. In 6 hours the level rises \\(6x = 6(3) = 18\\) centimeters.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

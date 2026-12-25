@@ -1,0 +1,99 @@
+[
+ {
+  "day": "DAY166",
+  "qid": "math-m1-09",
+  "passage": null,
+  "stem": "Which expression is equivalent to \\(4^n + 4^n + 4^n + 4^n\\) for all values of \\(n\\)?",
+  "choices": {
+   "A": "\\(4^{n+1}\\)",
+   "B": "\\(4^{4n}\\)",
+   "C": "\\(16^n\\)",
+   "D": "\\(16^{4n}\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The sum of four equal terms is \\(4(4^n)\\), and \\(4^1 \\cdot 4^n = 4^{n+1}\\).",
+  "distractors": {
+   "B": "Adds the exponents, as if the four terms were multiplied.",
+   "C": "Adds the bases and keeps the exponent.",
+   "D": "Adds the bases and also adds the exponents."
+  },
+  "note": "The old item repeated the square-of-a-binomial area template; replaced with rewriting a sum of equal powers.",
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY166",
+  "qid": "math-m1-13",
+  "passage": null,
+  "stem": "A cheese maker has 4 identical wheels of cheese. Each wheel is a right circular cylinder with a diameter of 12 centimeters and a height of 5 centimeters. The cheese maker can coat the entire surface of each wheel with wax separately, or can stack the wheels to form a single cylinder 20 centimeters high and coat only the outer surface of the stack. How much less surface area, in square centimeters, is coated if the wheels are stacked?",
+  "choices": {
+   "A": "\\(108\\pi\\)",
+   "B": "\\(144\\pi\\)",
+   "C": "\\(216\\pi\\)",
+   "D": "\\(288\\pi\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The curved surfaces are coated either way. In the stack, the wheels meet in 3 places, and 2 circular faces are hidden at each place. The 6 hidden faces have a total area of \\(6\\pi(6)^2 = 216\\pi\\) square centimeters.",
+  "distractors": {
+   "A": "Counts only one hidden face at each of the 3 places where wheels meet.",
+   "B": "Counts one hidden face for each of the 4 wheels.",
+   "D": "Counts all 8 circular faces as hidden, including the top and bottom of the stack."
+  },
+  "note": "The old item repeated the cheese-wheel wedge scenario; replaced with comparing the surface area of separate and stacked wheels.",
+  "skill": "Area and volume",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY166",
+  "qid": "math-m1-17",
+  "passage": null,
+  "stem": "The real numbers \\(x\\) and \\(y\\) satisfy the system of equations below.\n\n\\[x - y = 3\\]\n\n\\[x^3 - y^3 = 180\\]\n\nWhat is the value of \\(xy\\)?",
+  "choices": null,
+  "key": "17",
+  "accepted": [
+   "17"
+  ],
+  "figures": [],
+  "rationale": "Factoring gives \\((x - y)(x^2 + xy + y^2) = 180\\), so \\(x^2 + xy + y^2 = 60\\). Also, \\(x^2 + xy + y^2 = (x - y)^2 + 3xy = 9 + 3xy\\). Therefore \\(9 + 3xy = 60\\) and \\(xy = 17\\).",
+  "distractors": {},
+  "note": "The old item repeated an unusual system from another day; replaced with a system involving a difference of cubes.",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "hard",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY166",
+  "qid": "math-m1-21",
+  "action": "rewrite",
+  "note": "The item asked, like an earlier one, for the constant that makes an equation true for all x; replaced with a planetarium attendance problem whose equation combines a percent increase and a transfer.",
+  "passage": null,
+  "stem": "A planetarium’s Saturday show had 25% more visitors than its Friday show. If 9 of the Saturday visitors had come to the Friday show instead, the two shows would have had the same number of visitors. How many visitors did the Friday show have?",
+  "choices": {
+   "A": "36",
+   "B": "72",
+   "C": "81",
+   "D": "90"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If the Friday show had \\(x\\) visitors, the Saturday show had \\(1.25x\\). Moving 9 visitors gives \\(1.25x - 9 = x + 9\\), so \\(0.25x = 18\\) and \\(x = 72\\).",
+  "distractors": {
+   "A": "Subtracts 9 from the Saturday number but does not add 9 to the Friday number, solving 1.25x − 9 = x.",
+   "C": "Gives the equal number of visitors that each show would have had after the change.",
+   "D": "Gives the number of visitors at the Saturday show."
+  },
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ }
+]

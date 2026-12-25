@@ -12,12 +12,18 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 0. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 3. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 69 of 98 and rated 17 items easier and 12 harder (see audit.csv).
 
 ## Unresolved
 
 None.
+
+## Revisions
+
+- math-m1-06 (similarity): The interpretation of two crossing descent lines repeated an older ferry item; replaced with two lines of sight whose intersection locates a rocket and gives its height.
+- math-m1-14 (similarity): The point-and-slope item matched two older items; replaced it with a new situation about the two parts of a monochord string separated by a bridge.
+- math-m2-13 (similarity): The fixed-total equation repeated another item; replaced it with a question that finds how two scoop sizes compare from the equation relating them.
 
 ## Blueprint
 
@@ -44,7 +50,7 @@ $ REVIEW_JSONL=DAY154/questions.jsonl go test -count=1 ./internal/practice -run 
     partner_offline_test.go:24: DAY154 98 items, 0 yellow
 --- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.054s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.067s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 5, missing or mismatched assets [] -> ok

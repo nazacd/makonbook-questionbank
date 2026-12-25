@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY159",
+  "qid": "math-m1-08",
+  "action": "rewrite",
+  "note": "Checking which equations a given pair satisfies repeated an older item; replaced it with a system whose solution is described by the signs of its coordinates.",
+  "passage": null,
+  "stem": "\\[y = -2x\\]\n\n\\[y = x + 9\\]\n\nThe ordered pair \\((x, y)\\) is the solution to the given system of equations. Which statement about \\(x\\) and \\(y\\) is true?",
+  "choices": {
+   "A": "\\(x\\) is negative, and \\(y\\) is positive.",
+   "B": "\\(x\\) is positive, and \\(y\\) is negative.",
+   "C": "Both \\(x\\) and \\(y\\) are positive.",
+   "D": "Both \\(x\\) and \\(y\\) are negative."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Setting the two expressions for \\(y\\) equal gives \\(-2x = x + 9\\), so \\(-3x = 9\\) and \\(x = -3\\). Then \\(y = -2(-3) = 6\\), so \\(x\\) is negative and \\(y\\) is positive.",
+  "distractors": {
+   "B": "Solves for \\(x\\) with a sign error and gets \\(x = 3\\), then finds \\(y = -2(3) = -6\\).",
+   "C": "Gets \\(x = 3\\) from a sign error and then uses the second equation to find \\(y = 12\\).",
+   "D": "Finds \\(x = -3\\) but takes \\(-2(-3)\\) to be \\(-6\\)."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

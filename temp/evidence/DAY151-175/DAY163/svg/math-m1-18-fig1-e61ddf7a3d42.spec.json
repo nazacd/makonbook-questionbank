@@ -1,0 +1,59 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  25,
+  5
+ ],
+ "y": [
+  0,
+  45,
+  5
+ ],
+ "xnum": 5,
+ "ynum": 10,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     40
+    ],
+    [
+     10,
+     0
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     25
+    ],
+    [
+     25,
+     0
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    7,
+    32.5
+   ],
+   "text": "Syringe A"
+  },
+  {
+   "at": [
+    17.5,
+    12.3
+   ],
+   "text": "Syringe B"
+  }
+ ],
+ "xlabel": "Time since the pumps started (minutes)",
+ "ylabel": "Volume remaining (milliliters)"
+}

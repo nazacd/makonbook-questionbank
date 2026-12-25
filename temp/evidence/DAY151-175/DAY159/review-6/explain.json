@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "english-m2-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The sentence lists three groups of wheels: \"the small wheels that guide the engine into curves, the large driving wheels that the pistons turn, and ______\". The third item in the list must have the same form as the first two: \"the ... wheels that ...\".\n\n\"The small wheels that help support the rear\" is a noun followed by a \"that\" clause, so it matches the other two items.\n\n- A is wrong because \"small wheels help to support the rear\" is a complete clause, not a third item in the list.\n- C is wrong because \"helping to support the rear with small wheels\" is an \"-ing\" phrase, which doesn't name a group of wheels or match the other items.\n- D is wrong because \"the rear is supported by small wheels\" is a complete clause, which breaks the parallel structure of the list.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The parabola \\(y = 30 - \\frac{1}{2}x^2\\) is symmetric about the \\(y\\)-axis. The two upper vertices of the square are at the same height, so they are at \\(x = -a\\) and \\(x = a\\) for some positive number \\(a\\).\n\nThe width of the square is \\(2a\\), and its height is the \\(y\\)-value \\(30 - \\frac{1}{2}a^2\\).\n\nA square has equal width and height:\n\n\\[ 2a = 30 - \\frac{1}{2}a^2 \\]\n\nMultiply by 2 and rearrange to get \\(a^2 + 4a - 60 = 0\\), which factors as \\((a + 10)(a - 6) = 0\\).\n\nSince \\(a\\) is positive, \\(a = 6\\). The side length is \\(2a = 12\\), so the area is \\(12^2 = 144\\).\n\n**Answer:** 144",
+  "explanation_source": "drafted",
+  "answer_stated": "144",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

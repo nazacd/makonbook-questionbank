@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-12",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The amount of black paint in the \\(n\\)th jar is \\(b(n) = 3(2)^n\\). You need the first positive integer \\(n\\) for which \\(b(n) > 40\\).\n\nSince \\(b(n)\\) doubles from each jar to the next, find the values in order:\n\n\\[b(1) = 6,\\quad b(2) = 12,\\quad b(3) = 24,\\quad b(4) = 48\\]\n\nThe 3rd jar has only 24 milliliters, and the 4th jar has 48 milliliters, which is more than 40. So the 4th jar is the first one to contain more than 40 milliliters.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

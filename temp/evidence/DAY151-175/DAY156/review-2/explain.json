@@ -1,0 +1,67 @@
+[
+ {
+  "qid": "english-m1-02",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The passage says that trimming uncovers inner leaves that are not used to direct sunlight, and that a few bright days can scorch them. So freshly clipped plants are especially open to sun damage. The word **susceptible**, meaning easily affected or harmed, expresses this.\n\n- A is wrong: *indifferent* means not caring or unaffected, but the plants can be scorched.\n- B is wrong: *equivalent* means equal, which does not make sense with \"to sun damage.\"\n- C is wrong: *immune* means protected from harm, the opposite of what the passage says.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-11",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "\\(f(x)\\) is closest to 0 when \\(x\\) is close to the solution of \\(4x - 27 = 0\\).\n\nThat solution is \\(x = 6.75\\).\n\nAmong the choices, 7 is closest to 6.75. Checking, \\(f(7) = 1\\), while \\(f(6) = -3\\), and \\(f(0)\\) and \\(f(27)\\) are much farther from 0.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-01",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "We need the least whole number \\(n\\) for which \\(3^n > 500\\).\n\nCompute powers of 3: \\(3^4 = 81\\), \\(3^5 = 243\\), and \\(3^6 = 729\\).\n\nFive folds give only 243 layers, and 6 folds give 729 layers, which is more than 500.\n\n**Answer:** 6",
+  "explanation_source": "drafted",
+  "answer_stated": "6",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-10",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(a\\) be the number of adult passes and \\(s\\) the number of student passes. The actual sales give \\(50a + 30s = 3{,}100\\).\n\nThe report switched the numbers, so \\(50s + 30a = 3{,}300\\).\n\nAdding the equations gives \\(80a + 80s = 6{,}400\\), so \\(a + s = 80\\).\n\nSubtracting the second equation from the first gives \\(20a - 20s = -200\\), so \\(a - s = -10\\).\n\nAdding \\(a + s = 80\\) and \\(a - s = -10\\) gives \\(2a = 70\\), so \\(a = 35\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The number of crates \\(n\\) must be a whole number, and the total is \\(7n + 3\\). So the total minus 3 must be a multiple of 7.\n\nSubtract 3 from each choice: 32, 42, 53, and 57.\n\nOnly 42 is a multiple of 7: \\(42 = 7 \\times 6\\). So 45 heaters is possible, with 6 crates.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

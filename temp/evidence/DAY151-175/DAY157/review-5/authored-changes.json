@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY157",
+  "qid": "math-m2-07",
+  "passage": null,
+  "stem": "Which of the following equations has a solution that is a negative number?",
+  "choices": {
+   "A": "\\(5 - x = 2\\)",
+   "B": "\\(4x + 9 = 5\\)",
+   "C": "\\(3x - 8 = -2\\)",
+   "D": "\\(-2x = -14\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Subtracting 9 from both sides of \\(4x + 9 = 5\\) gives \\(4x = -4\\), so \\(x = -1\\), which is negative. The solutions to the other equations are 3, 2, and 7.",
+  "distractors": {
+   "A": "Assumes that subtracting x makes the solution negative, but the solution is 3.",
+   "C": "Assumes that a negative right side makes the solution negative, but the solution is 2.",
+   "D": "Overlooks that dividing a negative number by a negative number gives a positive number, 7."
+  },
+  "action": "rewrite",
+  "note": "The item repeated a question about the value of a constant for which there is no solution; it now asks which of four equations has a negative solution.",
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

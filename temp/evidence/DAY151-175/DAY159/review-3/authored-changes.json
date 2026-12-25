@@ -1,0 +1,73 @@
+[
+ {
+  "day": "DAY159",
+  "qid": "math-m1-08",
+  "passage": null,
+  "stem": "\\[3x + 2y = 16\\]\n\n\\[4x - y = 13\\]\n\nWhich statement about the ordered pair \\((2, 5)\\) and the given system of equations is true?",
+  "choices": {
+   "A": "It is not a solution to the system because it satisfies only the first equation.",
+   "B": "It is not a solution to the system because it satisfies only the second equation.",
+   "C": "It is not a solution to the system because it satisfies neither equation.",
+   "D": "It is a solution to the system because it satisfies both equations."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "\\(3(2) + 2(5) = 16\\), so the first equation is satisfied, but \\(4(2) - 5 = 3\\), not 13. A solution to the system must satisfy both equations.",
+  "distractors": {
+   "B": "Reverses which equation is satisfied.",
+   "C": "Substitutes 5 for \\(x\\) and 2 for \\(y\\).",
+   "D": "Adds 5 instead of subtracting it in the second equation."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The horizontal-and-slanted-line item repeated an older one; replaced it with a check of whether a given ordered pair solves a system."
+ },
+ {
+  "day": "DAY159",
+  "qid": "math-m1-11",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = 5x - 28\\). For exactly one input, the output of \\(f\\) is equal to the input. What is this input?",
+  "choices": null,
+  "key": "7",
+  "accepted": [
+   "7"
+  ],
+  "figures": [],
+  "rationale": "The output equals the input when \\(5x - 28 = x\\). Then \\(4x = 28\\), so \\(x = 7\\).",
+  "distractors": {},
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Combining the outputs of two linear functions at one input repeated an older item; replaced it with a question about the input that a linear function leaves unchanged."
+ },
+ {
+  "day": "DAY159",
+  "qid": "math-m1-18",
+  "passage": null,
+  "stem": "At a factory, an inspector weighs a sample of 8 bolts. The mean mass of the bolts is \\(m\\) grams, so their total mass is \\(8m\\) grams. The inspector then removes one bolt that has a mass of \\(m + 14\\) grams. Which expression represents the total mass, in grams, of the 7 bolts that remain in the sample?",
+  "choices": {
+   "A": "\\(7m - 14\\)",
+   "B": "\\(7m + 14\\)",
+   "C": "\\(8m - 14\\)",
+   "D": "\\(9m + 14\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The remaining mass is \\(8m - (m + 14) = 8m - m - 14 = 7m - 14\\) grams.",
+  "distractors": {
+   "B": "Subtracts \\(m\\) but does not distribute the subtraction to 14.",
+   "C": "Subtracts 14 but not \\(m\\).",
+   "D": "Adds the mass of the removed bolt instead of subtracting it."
+  },
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Finding the second factor of a difference of squares repeated an older item; replaced it with an expression for the mass left in a factory sample after one bolt is removed."
+ }
+]

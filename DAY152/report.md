@@ -12,8 +12,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 2. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 80 of 98 and rated 13 items easier and 5 harder (see audit.csv).
+- Revised after review or similarity inspection: 6. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 80 of 98 and rated 12 items easier and 6 harder (see audit.csv).
 
 ## Unresolved
 
@@ -23,6 +23,10 @@ None.
 
 - english-m2-06 (review): Choice A assumed a sibling relationship that the passage never states; A now uses only the characters’ names.
 - english-m2-19 (editor): The text wrongly denied that U and Daw have any kinship sense; the last sentence now says only that they are not family names.
+- math-m1-07 (similarity): The point-on-a-line item repeated an older one; replaced with a linear pattern of drawer sizes that asks when the starting value has doubled.
+- math-m1-09 (similarity): The item repeated a two-list comparison of equal means and unequal standard deviations; it is now a question about the median of six ordered unknown values.
+- math-m2-19 (similarity): The point-and-slope item repeated an older one; replaced with a hat-workshop cost function that asks which real change explains a changed coefficient.
+- math-m2-21 (similarity): The item repeated a rule with an unknown multiplier and one given point; it now asks for the constant of a linear function from the area its graph cuts off with the axes.
 
 ## Blueprint
 
@@ -47,9 +51,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY152/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY152 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.02s)
+--- PASS: TestPartnerOffline (0.04s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.031s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.065s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 7, missing or mismatched assets [] -> ok

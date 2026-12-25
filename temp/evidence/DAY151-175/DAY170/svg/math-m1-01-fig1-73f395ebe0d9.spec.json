@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  5
+ ],
+ "y": [
+  0,
+  600,
+  100
+ ],
+ "xnum": 5,
+ "ynum": 100,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     500
+    ],
+    [
+     20,
+     100
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Number of covers glued",
+ "ylabel": "Paste left in jar (grams)",
+ "title": null,
+ "equal": false
+}

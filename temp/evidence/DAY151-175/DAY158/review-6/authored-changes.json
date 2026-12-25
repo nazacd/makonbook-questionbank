@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY158",
+  "qid": "math-m2-15",
+  "action": "rewrite",
+  "note": "The triangle-area construction repeated an older item; replaced with a relation between two group means of candle burning times, found from the combined mean.",
+  "passage": null,
+  "stem": "In a trial, a candle maker burned 8 beeswax candles and 12 paraffin candles. The mean burning time was \\(x\\) hours for the beeswax candles and \\(y\\) hours for the paraffin candles. The mean burning time for all 20 candles was 6 hours less than the mean burning time for the beeswax candles. Which equation represents the relationship between \\(x\\) and \\(y\\)?",
+  "choices": {
+   "A": "\\(y = x - 6\\)",
+   "B": "\\(y = x - 10\\)",
+   "C": "\\(y = x - 12\\)",
+   "D": "\\(y = x - 15\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The total burning time is \\(8x + 12y\\) hours, so \\(\\frac{8x + 12y}{20} = x - 6\\). Multiplying by 20 gives \\(8x + 12y = 20x - 120\\), so \\(12y = 12x - 120\\) and \\(y = x - 10\\).",
+  "distractors": {
+   "A": "Treats the mean for all 20 candles as if it were the mean for the paraffin candles.",
+   "C": "Averages the two group means equally, as if the groups were the same size.",
+   "D": "Swaps the group sizes, weighting the beeswax mean by 12 and the paraffin mean by 8."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "hard"
+ }
+]

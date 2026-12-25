@@ -1,0 +1,125 @@
+[
+ {
+  "day": "DAY158",
+  "qid": "english-m1-13",
+  "passage": "**Clamshells from One Beach (Simulated Data)**\n\n| Source of shells | Shells examined | Drilled | Broken |\n|---|---|---|---|\n| Picked up by strollers | 80 | 36 | 8 |\n| Gathered from marked squares | 400 | 48 | 140 |\n\nMoon snails drill neat round holes in clamshells to reach the animals inside. Suppose that a nature club wants to know how common drilled shells are on a beach. The club examines shells that strollers happened to pick up, but it also gathers every clamshell found inside several marked squares. One member argues that the strollers’ finds, taken alone, would make drilled shells seem more common than they are, because a neat hole catches the eye. The data support this argument: ______",
+  "stem": "Which choice most effectively uses data from the table to complete the text?",
+  "choices": {
+   "A": "36 of the strollers’ 80 shells were drilled, compared with only 48 of the 400 shells from the squares.",
+   "B": "the marked squares yielded 48 drilled shells, while the strollers picked up only 36 drilled shells.",
+   "C": "36 of the strollers’ 80 shells were drilled, while only 8 of the shells that they picked up were broken.",
+   "D": "the marked squares yielded 140 broken shells but only 48 drilled shells out of a total of 400."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The argument is about how common drilled shells seem in each group. Drilled shells were 45 percent of the strollers’ finds (36 of 80) but only 12 percent of all the shells in the squares (48 of 400), so the strollers’ finds would have made drilled shells seem too common.",
+  "distractors": {
+   "B": "Compares raw counts from groups of very different sizes, which would suggest the opposite of the argument.",
+   "C": "Reports true numbers about the strollers’ shells only, so nothing shows that drilled shells are less common on the beach.",
+   "D": "Reports true numbers about the squares only, with no comparison to the strollers’ finds."
+  },
+  "action": "rewrite",
+  "note": "The item shared its drift-card scenario with an earlier item; it now uses drilled clamshells and turns on comparing shares, not counts, in two samples.",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY158",
+  "qid": "english-m2-16",
+  "passage": "On Sundays and public holidays, Bogotá, Colombia, closes many of its busiest streets to cars for several hours. The event, known as the Ciclovía, dates from the 1970s. Its route, more than 100 kilometers of main roads that on weekdays are choked with ______ instead with cyclists, runners, and skaters.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "traffic fills",
+   "B": "traffic, fills",
+   "C": "traffic; fills",
+   "D": "traffic—fills"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The phrase “more than 100 kilometers of main roads that on weekdays are choked with traffic” is a supplement that describes the route. It opens with a comma after “route,” so it must close with a comma before the verb “fills.”",
+  "distractors": {
+   "A": "Leaves out the comma needed to close the descriptive phrase that began after “route.”",
+   "C": "Uses a semicolon, although the words after it are not an independent clause.",
+   "D": "Closes with a dash a descriptive phrase that was opened with a comma."
+  },
+  "action": "rewrite",
+  "note": "The item shared its woonerf subject with an earlier item; it now describes Bogotá’s Ciclovía and tests the comma that closes a long supplementary phrase.",
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY158",
+  "qid": "math-m1-17",
+  "passage": null,
+  "stem": "\\[ax + by = 11\\]\n\\[cx + dy = 23\\]\n\nIn the given system of equations, \\(a\\), \\(b\\), \\(c\\), and \\(d\\) are constants. The only solution \\((x, y)\\) to the system is \\((6, -10)\\). Which ordered pair \\((x, y)\\) is the solution to the system below?\n\n\\[2ax + 5by = 11\\]\n\\[2cx + 5dy = 23\\]",
+  "choices": {
+   "A": "\\((3, -2)\\)",
+   "B": "\\((4, -15)\\)",
+   "C": "\\((6, -10)\\)",
+   "D": "\\((12, -50)\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The second system can be written as \\(a(2x) + b(5y) = 11\\) and \\(c(2x) + d(5y) = 23\\). It has the form of the first system with \\(2x\\) in place of \\(x\\) and \\(5y\\) in place of \\(y\\), so \\(2x = 6\\) and \\(5y = -10\\). Therefore, \\(x = 3\\) and \\(y = -2\\).",
+  "distractors": {
+   "B": "Subtracts 2 from 6 and 5 from −10 instead of dividing.",
+   "C": "Assumes that the solution is unchanged because the right sides are unchanged.",
+   "D": "Multiplies the coordinates by 2 and 5 instead of dividing by them."
+  },
+  "action": "rewrite",
+  "note": "The item repeated the intersection of two lines given by points; it now asks how the solution to a system changes when the coefficients of each variable are multiplied.",
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY158",
+  "qid": "math-m2-07",
+  "passage": null,
+  "stem": "Four functions are defined below. Which function has the greatest value when \\(x = 10\\)?",
+  "choices": {
+   "A": "\\(f(x) = 95x\\)",
+   "B": "\\(g(x) = 9x^2\\)",
+   "C": "\\(h(x) = x^3\\)",
+   "D": "\\(k(x) = 2^{x - 1}\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "When \\(x = 10\\), the values are \\(f(10) = 950\\), \\(g(10) = 900\\), \\(h(10) = 1{,}000\\), and \\(k(10) = 2^9 = 512\\). The greatest is \\(h(10)\\).",
+  "distractors": {
+   "A": "Picks the function with the greatest number in its rule, but its value is only 950.",
+   "B": "Computes (9 · 10)² = 8,100 instead of 9 · 10² = 900.",
+   "D": "Assumes that an exponential function always has the greatest value, but its value here is only 512."
+  },
+  "action": "rewrite",
+  "note": "The item repeated the y-intercept of a factored cubic; it now asks which of four functions of different types has the greatest value at a given input.",
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY158",
+  "qid": "math-m2-16",
+  "action": "rewrite",
+  "note": "The rectangle-minus-rectangle template repeated an older item; replaced with a digit-switching error on a catalog label whose difference must be written in factored form.",
+  "passage": null,
+  "stem": "The label for a museum exhibit should show the exhibit’s three-digit catalog number, which has hundreds digit \\(h\\), tens digit \\(t\\), and units digit \\(u\\), where \\(h > t\\). The printer switches the hundreds digit and the tens digit by mistake, so the label shows a different three-digit number. The value of the correct number minus the value of the number on the label can be written as \\(k(h - t)\\), where \\(k\\) is a constant. What is the value of \\(k\\)?",
+  "choices": null,
+  "key": "90",
+  "accepted": [
+   "90"
+  ],
+  "figures": [],
+  "rationale": "The correct number has a value of \\(100h + 10t + u\\), and the number on the label has a value of \\(100t + 10h + u\\). The difference is \\(90h - 90t = 90(h - t)\\), so \\(k = 90\\).",
+  "distractors": {},
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ }
+]

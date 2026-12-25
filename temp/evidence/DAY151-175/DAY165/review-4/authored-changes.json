@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY165",
+  "qid": "math-m2-07",
+  "action": "rewrite",
+  "note": "The two-points, unknown-coefficients construction repeated an older item; replaced with a family of lines that all pass through one point.",
+  "passage": null,
+  "stem": "\\[2kx - 5y = 14k + 30\\]\n\nIn the given equation, \\(k\\) is a constant. In the \\(xy\\)-plane, the graph of the equation passes through the point \\((a, b)\\) for every value of \\(k\\). What is the value of \\(a + b\\)?",
+  "choices": {
+   "A": "\\(-13\\)",
+   "B": "1",
+   "C": "8",
+   "D": "13"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Rewriting the equation as \\(2k(x - 7) = 5(y + 6)\\) shows that it holds for every value of \\(k\\) only when \\(x = 7\\) and \\(y = -6\\). Therefore \\(a + b = 7 + (-6) = 1\\).",
+  "distractors": {
+   "A": "Uses \\(-7\\) instead of 7 for \\(a\\)",
+   "C": "Uses 14 for \\(a\\) without dividing by the 2 in \\(2kx\\)",
+   "D": "Uses 6 instead of \\(-6\\) for \\(b\\)"
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "hard"
+ }
+]

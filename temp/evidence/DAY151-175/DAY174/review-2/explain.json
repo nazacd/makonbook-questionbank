@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "english-m2-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The words before the blank, *Schools in Winnetka, Illinois, received early models*, form a complete sentence. The words after it, *children mostly used them for climbing*, also form a complete sentence.\n\nTwo complete sentences can be separated with a period, so *models. Children* is correct.\n\nB is wrong because a comma alone cannot join two complete sentences (a comma splice).\n\nC is wrong because it runs the two sentences together with no punctuation.\n\nD is wrong because it still joins the sentences with only a comma, and the second comma wrongly separates the subject *children* from its verb.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-03",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In \\(V(d) = 12d + 30\\), the slope is 12. So each 1-centimeter change in the dipstick reading matches a 12-liter change in volume.\n\nRemoving 84 liters lowers the reading by \\(\\frac{84}{12} = 7\\) centimeters.\n\nCheck: \\(V(60) = 750\\) and \\(V(53) = 666\\), and \\(750 - 666 = 84\\).\n\n**Answer:** 7",
+  "explanation_source": "drafted",
+  "answer_stated": "7",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(L\\) be the length of the longer tube, in centimeters.\n\nThe tubes overlap by 2.5 centimeters, so that length is counted only once:\n\n\\[ L + 16 - 2.5 = 43.5 \\]\n\nThis simplifies to \\(L + 13.5 = 43.5\\), so \\(L = 30\\).\n\n**Answer:** 30",
+  "explanation_source": "drafted",
+  "answer_stated": "30",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-07",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "On the graph, a bench for 6 singers must be at least 13 feet long, and a bench for 7 singers must be at least 15 feet long.\n\nA 14-foot bench is long enough for 6 singers, since \\(13 \\le 14\\).\n\nIt is not long enough for 7 singers, since \\(15 > 14\\). So the greatest number of singers is 6.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(a\\) be the number of dowels in one nightstand and \\(b\\) the number in one dresser. Both combinations use one full box:\n\n\\[ 10a + 9b = 16a + 5b \\]\n\nThis gives \\(4b = 6a\\), so \\(2b = 3a\\). We can write \\(a = 2k\\) and \\(b = 3k\\) for some positive number \\(k\\).\n\nA full box then holds \\(10(2k) + 9(3k) = 47k\\) dowels.\n\nFor \\(x\\) nightstands and \\(y\\) dressers to use one full box, \\(2kx + 3ky = 47k\\).\n\nDividing by \\(k\\) gives \\(2x + 3y = 47\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(p\\) and \\(q\\) be the original ranges of towers P and Q, in kilometers. Then\n\n\\[ p + q = 75 \\]\n\n\\[ 2p + q = 105 \\]\n\nSubtracting the first equation from the second gives \\(p = 30\\).\n\nThen \\(q = 75 - 30 = 45\\).\n\n**Answer:** 45",
+  "explanation_source": "drafted",
+  "answer_stated": "45",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The \\(x\\) cans hold \\(12x\\) fluid ounces of juice, and the \\(y\\) full cups hold \\(9y\\) fluid ounces.\n\nAll the juice exactly fills the cups, so\n\n\\[ 9y = 12x \\]\n\nDividing both sides by 9 gives \\(y = \\frac{4}{3}x\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

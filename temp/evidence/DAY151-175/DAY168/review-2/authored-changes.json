@@ -1,0 +1,80 @@
+[
+ {
+  "day": "DAY168",
+  "qid": "english-m2-10",
+  "passage": "“Landing Rules” is an original short story about Dario, fourteen, who plays marbles with his six-year-old brother, Nino, on the landing of their apartment stairwell. A student claims that Dario protects Nino’s pride and does not want credit for doing so.",
+  "stem": "Which quotation from “Landing Rules” most effectively illustrates the student’s claim?",
+  "choices": {
+   "A": "“Dario took the last round, as he had taken the others, and scooped up the marbles. Then he counted five of them back into Nino’s palm. ‘You nearly had me,’ he said. ‘Same time tomorrow?’”",
+   "B": "“Dario’s wrist turned at the last instant, and his marble rolled wide. ‘That crooked tile again,’ he groaned. When their cousin opened her mouth to object, he shook his head at her, hard.”",
+   "C": "“‘Thumb behind it, not on top,’ said Dario, folding Nino’s fingers into place. The marble shot across the landing and struck the far wall. ‘See? I told you I could teach you that.’”",
+   "D": "“Nino ran upstairs shouting that he had won. Dario waited until the door banged shut. ‘I missed on purpose, you know,’ he told their cousin. ‘Four times. I ought to get a medal for it.’”"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Dario misses on purpose (his wrist turns at the last instant), blames a tile so that Nino’s win seems real, and silences the cousin who might reveal it, so he both protects Nino’s pride and avoids credit.",
+  "distractors": {
+   "A": "Dario is kind, but he wins openly and returns marbles; he does nothing that he keeps from being credited for.",
+   "C": "Dario helps Nino improve, but he claims credit for the lesson, which contradicts the second half of the claim.",
+   "D": "Dario protects Nino’s pride but then boasts to their cousin, which contradicts the second half of the claim."
+  },
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "Choice C had Dario turn away credit and so could be defended; he now claims credit for the lesson."
+ },
+ {
+  "day": "DAY168",
+  "qid": "english-m2-16",
+  "passage": "At night, a large ship under way shows a red light on its left side and a green light on its right ______ each light is shielded so that it shines only forward and toward its own side, a sailor who sees both colors at once knows that the ship is heading almost directly toward the sailor’s own vessel.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "side, because",
+   "B": "side because",
+   "C": "side; because",
+   "D": "side; because,"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The “because” clause explains what the sailor can conclude, so it belongs to the second independent clause. A semicolon after “side” separates the two independent clauses, and no comma may follow “because.”",
+  "distractors": {
+   "A": "Attaches the “because” clause to the first statement, leaving only a comma between two independent clauses after “own side.”",
+   "B": "Also runs the “because” clause into the first statement and creates a comma splice after “own side.”",
+   "D": "Places the semicolon correctly but wrongly separates “because” from the clause it introduces."
+  },
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The harbor leading lights repeated an older item; replaced with the red and green sidelights of a ship and a different boundary, a semicolon before a clause that opens with “because.”"
+ },
+ {
+  "day": "DAY168",
+  "qid": "math-m2-18",
+  "passage": null,
+  "stem": "A sculptor’s block of ice is a cube, and it remains a cube as it melts. The function \\(A(s) = 6s^2\\) gives the total area, in square centimeters, of all the faces of the block when each edge is \\(s\\) centimeters long. By how many square centimeters does \\(A(s)\\) decrease when \\(s\\) decreases from 30 to 20?",
+  "choices": {
+   "A": "600",
+   "B": "3,000",
+   "C": "5,400",
+   "D": "7,800"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "\\(A(30) = 6(30)^2 = 5{,}400\\) and \\(A(20) = 6(20)^2 = 2{,}400\\), so the decrease is \\(5{,}400 - 2{,}400 = 3{,}000\\).",
+  "distractors": {
+   "A": "Evaluates the function at the change in edge length, \\(A(10)\\).",
+   "C": "Gives the starting value \\(A(30)\\) instead of the decrease.",
+   "D": "Adds the two outputs instead of subtracting them."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "edit",
+  "note": "The item asked for a surface-area formula; the function is now given and the student evaluates it at two inputs and compares the outputs, which tests nonlinear functions."
+ }
+]

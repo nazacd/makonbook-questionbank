@@ -12,6 +12,11 @@ for d in range(1,126):
 for r in rows(ROOT/'temp/baseline.jsonl'):
     k=r['day']+'/'+r['qid']
     if k not in live and r['day'] in('DAY61','DAY62'): live[k]=r;src['baseline.jsonl '+r['day']]+=1
+peer={}                      # unfinished checkpoint of a parallel session, read from its branch (see corpus-coverage.json)
+for p in sorted((WK/'peer').glob('DAY*.questions.jsonl')) if (WK/'peer').exists() else []:
+    d=p.name.split('.')[0]
+    for r in rows(p): peer[f"{d}/{r['qid']}"]=r
+main=dict(live);live.update(peer)
 per=Counter(k.split('/')[0] for k in live)
 hist={}
 def add(k,r):
@@ -40,6 +45,6 @@ for b in git('branch','-r','--format=%(refname:short)').split():
     if '/' not in b: continue
     ds=sorted({int(x) for x in re.findall(r'^(?:temp/)?DAY(\d+)$',git('ls-tree','--name-only',b)+'\n'+git('ls-tree','--name-only',b,'temp/'),re.M)})
     br[b]=dict(commit=git('rev-parse',b),days_present=len(ds),days_above_125=[d for d in ds if d>125])
-out=dict(base_commit=git('rev-parse','origin/main'),distinct_slots=len(live),slots_day1_100=sum(int(k.split('/')[0][3:])<=100 for k in live),sources=dict(src),days_not_98={k:v for k,v in per.items() if v!=98},missing_days=[d for d in range(1,126) if f'DAY{d}' not in per],
- original_or_replaced_items=len(hist),pending_fix_versions=fx,branches=br,not_accessible=['DAY126-DAY150, DAY176 and higher, and any other range being generated in other sessions: no branch or file of it was present when this was written'])
+out=dict(base_commit=git('rev-parse','origin/main'),distinct_slots=len(main),peer_slots=len(peer),peer_days=sorted({k.split('/')[0] for k in peer}),peer_source='origin/claude/practical-ptolemy-o14sw2 '+subprocess.run(['git','rev-parse','origin/claude/practical-ptolemy-o14sw2'],cwd=ROOT,capture_output=True,text=True).stdout.strip()+' (unfinished checkpoint)',slots_day1_100=sum(int(k.split('/')[0][3:])<=100 for k in main),sources=dict(src),days_not_98={k:v for k,v in per.items() if v!=98},missing_days=[d for d in range(1,126) if f'DAY{d}' not in per],
+ original_or_replaced_items=len(hist),pending_fix_versions=fx,branches=br,not_accessible=['DAY132-DAY150 (the parallel session had published only an unfinished checkpoint with DAY126-DAY131), DAY176 and higher, and any other range being generated in other sessions'])
 wj(EV/'corpus-coverage.json',out);print({k:v for k,v in out.items() if k!='branches'})

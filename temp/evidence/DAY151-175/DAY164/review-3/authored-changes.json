@@ -1,0 +1,163 @@
+[
+ {
+  "day": "DAY164",
+  "qid": "math-m1-04",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "A caver descends \\(d\\) meters in \\(t\\) minutes, where \\(d > 0\\) and \\(t > 0\\). The caver’s average rate of descent, in meters per hour, is given by the expression below.\n\n\\[\\frac{d}{\\frac{t}{60}}\\]\n\nWhich expression is equivalent to the given expression?",
+  "choices": {
+   "A": "\\(\\frac{60d}{t}\\)",
+   "B": "\\(\\frac{d}{60t}\\)",
+   "C": "\\(\\frac{t}{60d}\\)",
+   "D": "\\(\\frac{60t}{d}\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Dividing by \\(\\frac{t}{60}\\) is the same as multiplying by \\(\\frac{60}{t}\\), so the expression is equal to \\(d \\cdot \\frac{60}{t} = \\frac{60d}{t}\\).",
+  "distractors": {
+   "B": "Leaves 60 in the denominator, treating the expression as \\(\\frac{d}{t}\\) divided by 60.",
+   "C": "Inverts the whole expression instead of only the divisor.",
+   "D": "Multiplies by 60 correctly but divides the time by the distance."
+  },
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "note": "The “expression added to a product” item matched an older one; replaced it with a complex fraction for a caver’s rate of descent."
+ },
+ {
+  "day": "DAY164",
+  "qid": "math-m1-08",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "A cable car company sells one-way tickets for $14 each and round-trip tickets for $21 each. The cost of a round-trip ticket is what percent of the total cost of two one-way tickets? (Disregard the percent sign when entering your answer. For example, if your answer is 39%, enter 39.)",
+  "choices": null,
+  "key": "75",
+  "accepted": [
+   "75"
+  ],
+  "figures": [],
+  "rationale": "Two one-way tickets cost \\(2(14) = 28\\) dollars, and \\(\\frac{21}{28} = 0.75\\), so a round-trip ticket costs 75% of that amount.",
+  "distractors": {},
+  "skill": "Percentages",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "note": "The bare percent-change item matched an older one with new constants; replaced it with a cable car ticket comparison."
+ },
+ {
+  "day": "DAY164",
+  "qid": "math-m1-14",
+  "passage": null,
+  "stem": "As payment for grinding grain at a water mill, a miller keeps \\(\\frac{1}{8}\\) of the mass of the grain that each farmer brings. The rest of the grain is ground into meal for the farmer. If a farmer brings \\(x\\) kilograms of grain, of which \\(y\\) kilograms are ground for the farmer, which equation relates \\(x\\) and \\(y\\)?",
+  "choices": {
+   "A": "\\(y = x - 8\\)",
+   "B": "\\(y = x - \\frac{1}{8}\\)",
+   "C": "\\(y = \\frac{1}{8}x\\)",
+   "D": "\\(y = \\frac{7}{8}x\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The miller keeps \\(\\frac{1}{8}x\\) kilograms, so \\(y = x - \\frac{1}{8}x = \\frac{7}{8}x\\) kilograms are ground for the farmer.",
+  "distractors": {
+   "A": "Subtracts the denominator of the fraction as a fixed number of kilograms.",
+   "B": "Subtracts one-eighth of a kilogram instead of one-eighth of the grain.",
+   "C": "Gives the mass the miller keeps instead of the mass ground for the farmer."
+  },
+  "note": "The old item repeated the line-through-the-origin template; replaced with a new relationship about a miller’s share of grain.",
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY164",
+  "qid": "math-m2-01",
+  "passage": null,
+  "stem": "A baker heats a brick oven with firewood and then bakes several batches of bread. The total mass of firewood burned is a linear function of the number of batches baked. The baker’s notes are shown in the table, but exactly one of the five masses was written down incorrectly.\n\n| Batches baked | Firewood burned (kilograms) |\n|---|---|\n| 1 | 19 |\n| 2 | 26 |\n| 3 | 34 |\n| 4 | 40 |\n| 5 | 47 |\n\nFor which number of batches is the mass in the table incorrect?",
+  "choices": {
+   "A": "2",
+   "B": "3",
+   "C": "4",
+   "D": "5"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The mass should rise by the same amount for each batch. From 1 to 2 batches and from 4 to 5 batches it rises by 7 kilograms, and 26 + 7 = 33 and 33 + 7 = 40, so the entry for 3 batches should be 33, not 34.",
+  "distractors": {
+   "A": "Blames the row just before the first unequal increase; the other four masses are not linear.",
+   "C": "Blames the row just after the smaller increase; the other four masses are not linear.",
+   "D": "Assumes the last entry must be the wrong one."
+  },
+  "note": "The old item repeated the oven-warming scenario of another day; replaced with a table of firewood use in which the student finds the one entry that breaks the linear pattern.",
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY164",
+  "qid": "math-m2-03",
+  "passage": null,
+  "stem": "Each winter, a grower prunes a row of grapevines and chooses how many buds to leave on every vine. The function \\(Y(b) = 5.4 - 0.004(b - 36)^2\\) models the mass of grapes, in kilograms, that a vine will produce when \\(b\\) buds are left on it, where \\(10 \\le b \\le 60\\). According to the model, how many buds should be left on a vine for it to produce the greatest possible mass of grapes?",
+  "choices": null,
+  "key": "36",
+  "accepted": [
+   "36"
+  ],
+  "figures": [],
+  "rationale": "The term \\(-0.004(b - 36)^2\\) is never positive, and it equals 0 only when \\(b = 36\\). The modeled mass is therefore greatest, 5.4 kilograms, when 36 buds are left.",
+  "distractors": {},
+  "note": "The old item repeated the vines-per-row scenario; replaced with a vertex-form model of grape yield and pruning.",
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY164",
+  "qid": "math-m2-04",
+  "passage": null,
+  "stem": "Model rocket motors are sorted into classes labeled with letters. The equation \\(I = 2.5(2)^n\\) gives the greatest total impulse \\(I\\), in newton-seconds, allowed for the class that is \\(n\\) letters after class A in the alphabet. For what value of \\(n\\) is \\(I\\) equal to 80?",
+  "choices": null,
+  "key": "5",
+  "accepted": [
+   "5"
+  ],
+  "figures": [],
+  "rationale": "Setting \\(2.5(2)^n = 80\\) gives \\(2^n = 32\\). Because \\(2^5 = 32\\), \\(n = 5\\).",
+  "distractors": {},
+  "note": "The old item shared the kt(a − t) return-to-zero template with an older question; replaced with an exponential equation about model rocket motor classes.",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY164",
+  "qid": "math-m2-15",
+  "passage": null,
+  "stem": "On a thermometer scale used in the eighteenth century, water boils at 0 degrees and freezes at 150 degrees. On the Celsius scale, water boils at 100 degrees and freezes at 0 degrees. The Celsius temperature is a linear function of the reading on the older scale. Which function \\(g\\) gives the Celsius temperature \\(g(r)\\) that corresponds to a reading of \\(r\\) degrees on the older scale?",
+  "choices": {
+   "A": "\\(g(r) = 150 - \\frac{3}{2}r\\)",
+   "B": "\\(g(r) = 100 - \\frac{3}{2}r\\)",
+   "C": "\\(g(r) = 100 - \\frac{2}{3}r\\)",
+   "D": "\\(g(r) = \\frac{2}{3}r\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "A reading of 0 corresponds to 100 degrees Celsius, so \\(g(0) = 100\\). As the reading rises by 150, the Celsius temperature falls by 100, so the slope is \\(-\\frac{100}{150} = -\\frac{2}{3}\\).",
+  "distractors": {
+   "A": "Gives the older reading as a function of the Celsius temperature.",
+   "B": "Has the correct starting value but uses the reciprocal of the slope.",
+   "D": "Ignores that the older scale runs in the opposite direction, so boiling water would be 0 degrees Celsius."
+  },
+  "note": "The old item repeated the greenhouse Fahrenheit-Celsius scenario; replaced with building a conversion function for an old scale that runs backward.",
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "action": "rewrite"
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "day": "DAY158",
+  "qid": "english-m2-05",
+  "passage": "The full-size design that guided tapestry weavers, known as a cartoon, was costly to produce, and European workshops often used one more than once. The same hunting scene might be woven for one buyer and then, years later, for another, with a different coat of arms in the border. <u>A visitor who finds nearly identical hangings in two museums might suppose that one of them is an imitation.</u> Yet both may have been woven from a single cartoon, and in that case neither has a better claim than the other to be called the original.",
+  "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+  "choices": {
+   "A": "It presents evidence that rival workshops sometimes imitated one another’s most popular designs.",
+   "B": "It illustrates the kinds of changes that a workshop might make to a scene for a new buyer.",
+   "C": "It introduces a possible assumption that the following sentence gives a reason to question.",
+   "D": "It states the overall conclusion about workshops that the rest of the text aims to establish."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The underlined sentence says what a visitor might suppose about two matching tapestries, and the next sentence, beginning with “Yet,” explains why that idea may be mistaken.",
+  "distractors": {
+   "A": "The imitation is only something a visitor might suppose, and the text never mentions rival workshops.",
+   "B": "The changed coat of arms belongs to the preceding sentence, not the underlined one.",
+   "D": "The text casts doubt on the visitor’s idea instead of supporting it."
+  },
+  "skill": "Text Structure and Purpose",
+  "domain": "Craft and Structure",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The apprentice story repeated an older one with the same character name and setting; replaced it with an informational text on reused tapestry designs."
+ },
+ {
+  "day": "DAY158",
+  "qid": "math-m1-03",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = 5 - 3x\\). Which choice lists \\(f(-1)\\), \\(f(0)\\), and \\(f(4)\\) in order from least to greatest?",
+  "choices": {
+   "A": "\\(f(-1)\\), \\(f(0)\\), \\(f(4)\\)",
+   "B": "\\(f(4)\\), \\(f(0)\\), \\(f(-1)\\)",
+   "C": "\\(f(0)\\), \\(f(-1)\\), \\(f(4)\\)",
+   "D": "\\(f(0)\\), \\(f(4)\\), \\(f(-1)\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "\\(f(-1) = 8\\), \\(f(0) = 5\\), and \\(f(4) = -7\\), so the order from least to greatest is \\(f(4)\\), \\(f(0)\\), \\(f(-1)\\).",
+  "distractors": {
+   "A": "Orders the inputs, as if the function were increasing.",
+   "C": "Orders the inputs by their distance from 0.",
+   "D": "Ignores the negative sign of \\(f(4) = -7\\) and orders 5, 7, 8."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The rocket descent and the interpretation of a zero were both already used; replaced them with an item that orders three outputs of a decreasing linear function."
+ },
+ {
+  "day": "DAY158",
+  "qid": "math-m2-08",
+  "passage": null,
+  "stem": "In a simple model of walking, a person’s legs are two straight segments, each 90 centimeters long, that meet at the hips. When the person stands still, both legs are vertical. In the middle of a step, both feet touch the level floor 108 centimeters apart, with one foot directly in front of the other. According to the model, how many centimeters lower are the hips in the middle of the step than when the person stands still?",
+  "choices": {
+   "A": "18",
+   "B": "36",
+   "C": "54",
+   "D": "72"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The two legs and the floor form an isosceles triangle, and its height splits the base into two 54-centimeter halves. The hips are \\(\\sqrt{90^2 - 54^2} = 72\\) centimeters above the floor, which is \\(90 - 72 = 18\\) centimeters lower than when standing still.",
+  "distractors": {
+   "B": "Subtracts half the distance between the feet from the leg length.",
+   "C": "Gives half the distance between the feet.",
+   "D": "Gives the height of the hips in the middle of the step."
+  },
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The two-routes-to-one-corner situation was already used; replaced it with a geometric model of a walking step that asks how far the hips drop."
+ },
+ {
+  "day": "DAY158",
+  "qid": "math-m2-21",
+  "passage": null,
+  "stem": "In a flat vineyard, neighboring parallel rows of vines are 2 meters apart. The grower plans to replant the vineyard so that neighboring rows are 2.5 meters apart. The first and last rows will stay in the same positions, and there will be 6 fewer rows in all. How many rows does the vineyard have now?",
+  "choices": {
+   "A": "24",
+   "B": "25",
+   "C": "30",
+   "D": "31"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "With \\(r\\) rows now, there are \\(r - 1\\) gaps now and \\(r - 7\\) gaps after replanting. The distance from the first row to the last does not change, so \\(2(r - 1) = 2.5(r - 7)\\), which gives \\(r = 31\\).",
+  "distractors": {
+   "A": "Gives the number of gaps between rows after the replanting.",
+   "B": "Gives the number of rows after the replanting.",
+   "C": "Counts one gap for every row, which gives the number of gaps now."
+  },
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The leftover-or-short planting setup was already used; replaced it with an equation based on respacing rows across an unchanged width."
+ }
+]

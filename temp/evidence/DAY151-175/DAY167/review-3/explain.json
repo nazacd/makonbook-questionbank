@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Set the total number of cells equal to 169:\n\\[3n^2 + 3n + 1 = 169\\]\n\nThis simplifies to \\(n^2 + n - 56 = 0\\), or \\((n - 7)(n + 8) = 0\\). The number of rings is positive, so \\(n = 7\\).\n\nThe outermost ring is ring 7. Its cells are the total with 7 rings minus the total with 6 rings.\n\n\\(C(6) = 3(36) + 3(6) + 1 = 127\\), so ring 7 has \\(169 - 127 = 42\\) cells.\n\n**Answer:** 42",
+  "explanation_source": "drafted",
+  "answer_stated": "42",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

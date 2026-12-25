@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-09",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The median is the middle value of a data set listed in order. The numbers are already in order: \\(p < q < r < s < t < u\\).\n\nThere are six numbers, an even count, so the median is the average of the two middle numbers, the third and the fourth.\n\nThose are \\(r\\) and \\(s\\), so the median is \\(\\frac{r + s}{2}\\). Choice D is the mean, not the median.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "One-variable data: distributions and measures of center and spread",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The \\(y\\)-intercept of the graph is \\((0, b)\\), so one leg of the triangle has length \\(b\\).\n\nTo find the \\(x\\)-intercept, set \\(f(x) = 0\\): \\(-\\frac{3}{4}x + b = 0\\), so \\(x = \\frac{4b}{3}\\). This is the length of the other leg.\n\nThe area of the right triangle is\n\n\\[\\frac{1}{2} \\cdot \\frac{4b}{3} \\cdot b = \\frac{2b^2}{3}\\]\n\nSet the area equal to 54: \\(\\frac{2b^2}{3} = 54\\), so \\(b^2 = 81\\). Since \\(b\\) is positive, \\(b = 9\\).\n\n**Answer:** 9",
+  "explanation_source": "drafted",
+  "answer_stated": "9",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

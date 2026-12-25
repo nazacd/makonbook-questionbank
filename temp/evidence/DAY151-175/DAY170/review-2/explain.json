@@ -1,0 +1,67 @@
+[
+ {
+  "qid": "english-m2-25",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The goal is to describe what a patua does during a performance.\n\nThe notes say that during a performance the painter unrolls the scroll one frame at a time and points to each scene while singing the story. C combines exactly these actions.\n\n- A is wrong because it says who patuas are and where some work, not what they do in a performance.\n- B is wrong because it describes how the scrolls are painted, not how they are performed.\n- D is wrong because it describes the layout of the scrolls, not the painter's actions.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Daily sales in dollars are the price times the number of jars sold: \\(p(40 - 2p) = 150\\).\n\nRearrange: \\(-2p^2 + 40p - 150 = 0\\), or \\(p^2 - 20p + 75 = 0\\).\n\nFactor: \\((p - 5)(p - 15) = 0\\), so the price is $5 or $15.\n\nAt the higher price, $15, the stand sells \\(40 - 2(15) = 10\\) jars each day.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-20",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Start with \\(70\\sqrt{m} = 56\\sqrt{m + 9}\\) and divide both sides by 14: \\(5\\sqrt{m} = 4\\sqrt{m + 9}\\).\n\nSquare both sides: \\(25m = 16(m + 9)\\).\n\nSimplify: \\(25m = 16m + 144\\), so \\(9m = 144\\) and \\(m = 16\\).\n\nCheck: \\(70\\sqrt{16} = 280\\) and \\(56\\sqrt{25} = 280\\), so the original mass is 16 grams.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-06",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Increasing \\(s\\) by 1 adds one shower, which uses 15 more gallons.\n\nThe total must stay at 90 gallons, so the dishwasher loads must use 15 fewer gallons.\n\nEach load uses 5 gallons, so \\(d\\) must decrease by \\(\\frac{15}{5} = 3\\).\n\n**Answer:** 3",
+  "explanation_source": "drafted",
+  "answer_stated": "3",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-10",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(w\\) be the number of teeth on a wheel and \\(p\\) the number on a pinion. Then \\(4w + 3p = 270\\) and \\(2w + 3p = 150\\).\n\nSubtract the second equation from the first: \\(2w = 120\\), so \\(w = 60\\).\n\nSubstitute into the second equation: \\(120 + 3p = 150\\), so \\(p = 10\\).\n\nOne wheel and one pinion have \\(60 + 10 = 70\\) teeth.\n\n**Answer:** 70",
+  "explanation_source": "drafted",
+  "answer_stated": "70",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

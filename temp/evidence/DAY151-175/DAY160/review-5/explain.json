@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The skit with 9 campers has a mean age of 13.5 years, so \\(M(9) = 13.5\\). Substitute to find \\(k\\):\n\n\\[ \\frac{11(9) + 3k}{9 + 3} = 13.5 \\]\n\nMultiply both sides by 12 to get \\(99 + 3k = 162\\). Then \\(3k = 63\\), so \\(k = 21\\).\n\nThe function is therefore \\(M(c) = \\frac{11c + 63}{c + 3}\\). Set it equal to 12:\n\n\\[ \\frac{11c + 63}{c + 3} = 12 \\]\n\nMultiply both sides by \\(c + 3\\) to get \\(11c + 63 = 12c + 36\\). So \\(c = 27\\).\n\n**Answer:** 27",
+  "explanation_source": "drafted",
+  "answer_stated": "27",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

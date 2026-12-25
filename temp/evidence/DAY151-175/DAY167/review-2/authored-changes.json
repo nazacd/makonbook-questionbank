@@ -1,0 +1,140 @@
+[
+ {
+  "day": "DAY167",
+  "qid": "english-m1-02",
+  "passage": "At some European palaces, visitors must pull large felt slippers over their shoes before walking on the historic wooden floors. The main reason is protection: felt keeps gritty soles from scratching the wood and spreads the pressure of narrow heels. The slippers also bring one ______. As crowds glide from room to room, the soft felt gently polishes the boards, keeping them glossy.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "hidden danger",
+   "B": "common error",
+   "C": "heavy expense",
+   "D": "added benefit"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Besides protecting the floor, the slippers polish it, which is a second advantage.",
+  "distractors": {
+   "A": "Polishing the boards gently is helpful, not dangerous.",
+   "B": "The polishing is a good result of wearing the slippers, not a mistake.",
+   "C": "The text mentions no cost; it goes on to describe a gain."
+  },
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "easy",
+  "action": "edit",
+  "note": "“But” signaled a drawback and lent support to “hidden danger”; removed it and stated the good result of the polishing."
+ },
+ {
+  "day": "DAY167",
+  "qid": "english-m1-21",
+  "passage": "Moss sperm must swim through a film of water to reach an egg, so a dry gap between two patches is a serious barrier. In laboratory tests, however, springtails and mites carried sperm across such gaps. ______ these tiny animals are comparable to the bees that visit flowers. The likeness goes only so far, of course: mosses have no petals and make no pollen.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Nevertheless,",
+   "B": "In this respect,",
+   "C": "Instead,",
+   "D": "Afterward,"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The sentence compares the animals to bees on one point only, the carrying of sperm just described, and the last sentence confirms that the likeness is limited. “In this respect” signals such a limited comparison.",
+  "distractors": {
+   "A": "Signals a contrast, but the comparison to bees follows from what the tests showed.",
+   "C": "Signals that one thing replaces another, but the comparison to bees builds on the test results and replaces nothing.",
+   "D": "Signals a later event, but the sentence makes a comparison and reports no new event."
+  },
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "“As a result” could be defended as a cause-and-effect link; replaced it with “Instead,” which cannot fit."
+ },
+ {
+  "day": "DAY167",
+  "qid": "english-m2-11",
+  "passage": "![Line graph titled Simulated Pitch of an Organ Pipe. Horizontal axis: air temperature in degrees Celsius, with points at 10, 15, 20, and 25. Vertical axis: pitch in hertz, from 424 to 448 in steps of 4. Plotted values: 432 at 10 degrees, 436 at 15, 440 at 20, and 444 at 25.](new:fig1)\n\nSound travels faster in warm air than in cool air, so the pitch of an organ pipe depends on the temperature of the room. For a class project, students used a computer model to estimate the pitch of a single pipe at four temperatures. After looking over their results, a piano tuner remarked that, within the range tested, equal increases in temperature change the pipe’s pitch by equal amounts.",
+  "stem": "Which choice best describes data from the graph that support the tuner’s remark?",
+  "choices": {
+   "A": "The pitch rises by 4 hertz from 10 to 15 degrees, from 15 to 20 degrees, and from 20 to 25 degrees.",
+   "B": "The pitch is 432 hertz at 10 degrees, the lowest value shown, and 444 hertz at 25 degrees, the highest value shown.",
+   "C": "The pitch is 440 hertz at 20 degrees, which is 8 hertz higher than the pitch at 10 degrees.",
+   "D": "The pitch falls by 4 hertz each time the temperature rises by 5 degrees, from 444 hertz to 432 hertz."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Line graph titled Simulated Pitch of an Organ Pipe. Horizontal axis: air temperature in degrees Celsius, with points at 10, 15, 20, and 25. Vertical axis: pitch in hertz, from 424 to 448 in steps of 4. Plotted values: 432 at 10 degrees, 436 at 15, 440 at 20, and 444 at 25.",
+    "spec": {
+     "type": "line",
+     "title": "Simulated Pitch of an Organ Pipe",
+     "categories": [
+      "10",
+      "15",
+      "20",
+      "25"
+     ],
+     "y": [
+      424,
+      448,
+      4
+     ],
+     "ylabel": "Pitch (hertz)",
+     "xlabel": "Air temperature (degrees Celsius)",
+     "series": [
+      {
+       "name": "Pitch",
+       "values": [
+        432,
+        436,
+        440,
+        444
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "rationale": "The remark is about equal changes for equal increases. Only the comparison of all three 5-degree steps, each with a 4-hertz rise, shows this.",
+  "distractors": {
+   "B": "True, but the lowest and highest values show only an overall rise, not that the steps are equal.",
+   "C": "True, but a single comparison cannot show that equal increases produce equal changes.",
+   "D": "Reverses the direction: the pitch rises as the air warms."
+  },
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "The bars started at 424 hertz and exaggerated the differences; the same data now appear in a line graph."
+ },
+ {
+  "day": "DAY167",
+  "qid": "english-m2-18",
+  "passage": "Jean Webster’s 1912 novel *Daddy-Long-Legs* is told mostly through the letters of Judy Abbott, a student whose college fees are paid by a man who does not reveal his name. ______ only his long-legged shadow on a wall, Judy invents a playful nickname for him and uses it throughout her letters.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "She glimpses",
+   "B": "She has glimpsed",
+   "C": "She had glimpsed",
+   "D": "Having glimpsed"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The participial phrase “Having glimpsed only his long-legged shadow on a wall” correctly modifies “Judy” and shows that the glimpse came before the nickname.",
+  "distractors": {
+   "A": "Creates a second independent clause, joined to the next by only a comma.",
+   "B": "Creates a comma splice with a present perfect verb.",
+   "C": "Shows the earlier time but still creates a comma splice."
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "easy",
+  "action": "edit",
+  "note": "Judy does meet her benefactor in the novel without knowing who he is; the passage now says only that he does not reveal his name."
+ }
+]

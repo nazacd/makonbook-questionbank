@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY167",
+  "qid": "english-m1-10",
+  "action": "rewrite",
+  "note": "The tram-stop boarding-time table repeated an older item; replaced with a comparison of noise, heat, and upkeep for four imaginary track beds.",
+  "passage": "**Hypothetical Comparison of Four Tram Track Beds**\n\n| Track bed | Noise from a passing tram (decibels) | Surface temperature on a hot day (°C) | Yearly upkeep per 100 meters (dollars) |\n|---|---|---|---|\n| Concrete | 78 | 49 | 200 |\n| Gravel | 75 | 46 | 300 |\n| Sedum | 72 | 35 | 500 |\n| Grass | 71 | 31 | 900 |\n\nTram tracks can be laid in beds of living plants, such as grass or sedum, a low plant that needs little water. For a planning exercise, a student compared four imaginary track beds. The student argues that sedum would provide nearly all of the noise reduction and cooling that grass would, but at a much lower cost.",
+  "stem": "Which choice best describes data from the table that support the student’s argument?",
+  "choices": {
+   "A": "Sedum is within 1 decibel and 4°C of grass but costs $400 less per year for every 100 meters.",
+   "B": "Sedum is 6 decibels quieter and 14°C cooler than concrete but costs $300 more per year for every 100 meters.",
+   "C": "Grass has the lowest noise level and temperature of the four beds, but it costs the most, at $900 per year for every 100 meters.",
+   "D": "Gravel costs $200 less than sedum per year for every 100 meters, but it is 3 decibels louder and 11°C hotter."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The argument compares sedum with grass on noise, temperature, and cost; only this choice gives all three differences between those two beds (72 and 71 decibels, 35°C and 31°C, $500 and $900).",
+  "distractors": {
+   "B": "True, but it compares sedum with concrete, not with grass.",
+   "C": "True, but it says nothing about how close sedum comes to grass or how much less it costs.",
+   "D": "True, but it compares sedum with gravel, not with grass."
+  },
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium"
+ }
+]

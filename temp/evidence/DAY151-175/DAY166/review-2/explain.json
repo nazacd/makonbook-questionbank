@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Add the two rates to find how fast the machines cut together: \\(24 + 42 = 66\\) windowpanes per hour.\n\nThe question asks about 20 minutes, which is \\(\\frac{20}{60} = \\frac{1}{3}\\) of an hour.\n\nMultiply the combined rate by the time: \\(66 \\times \\frac{1}{3} = 22\\) windowpanes.\n\n**Answer:** 22",
+  "explanation_source": "drafted",
+  "answer_stated": "22",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Find the angle of the triangle at \\(A\\). The north lines at \\(S\\) and \\(A\\) are parallel, so segment \\(AS\\) makes a 30° angle with the south part of the line through \\(A\\).\n\nThat 30° angle is on the west side of the south line, and the 60° angle to \\(AB\\) is on the east side. So \\(\\angle SAB = 30^\\circ + 60^\\circ = 90^\\circ\\).\n\nTriangle \\(SAB\\) is therefore a right triangle with legs 500 and 1,200, and \\(SB\\) is its hypotenuse.\n\nBy the Pythagorean theorem, \\(SB = \\sqrt{500^2 + 1{,}200^2} = \\sqrt{1{,}690{,}000} = 1{,}300\\) meters.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

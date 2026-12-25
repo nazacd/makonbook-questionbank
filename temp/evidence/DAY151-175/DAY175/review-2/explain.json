@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "english-m1-24",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The goal is to explain why a gardener might *wrongly think* that a peony seed has not begun to grow. The answer needs to show that growth is happening where it cannot be seen.\n\nChoice D does this: the root grows out of sight, and the soil above can look bare for months before a shoot appears. A gardener looking at bare soil could easily conclude that nothing is happening.\n\n- A is wrong because it describes the flowers and how peonies are planted, not why growth could go unnoticed.\n- B is wrong because it tells what the seed needs in order to grow, but never says the growth is hidden or the soil looks bare.\n- C is wrong because it only defines the shoot and the root by position and does not mention the long delay before anything shows.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "english-m2-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "On the first day, the whistles were identical, and players often stopped for the whistle from the other game.\n\nOn the second day, only one thing changed: the two whistles now had different pitches. They were equally loud. After that, players hardly ever stopped for the wrong whistle.\n\nSince a difference in sound fixed the problem, the problem on the first day must have been that many players could not tell which game's whistle they were hearing.\n\n- A is wrong because the players did react to whistles, and loudness did not change, so hearing their own whistle was not the problem.\n- C is wrong because the players stopped when a whistle blew, so they knew what the signal meant.\n- D is wrong because running speed has nothing to do with stopping for the wrong whistle.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-04",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(s\\) be the number of stubs. The stubs supply \\(20s\\) grams of wax, and there are also 260 grams of fresh wax.\n\nThe 5 new candles use \\(5(100) = 500\\) grams. No wax is lost, so\n\n\\[20s + 260 = 500\\]\n\nSubtract 260 from both sides to get \\(20s = 240\\). Divide by 20 to get \\(s = 12\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-09",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The equation \\(|m - 130| = 45\\) means that \\(m\\) is 45 units from 130. So \\(m - 130 = 45\\) or \\(m - 130 = -45\\).\n\nThis gives \\(m = 175\\) or \\(m = 85\\).\n\nThe marker numbers increase in the rover's direction of travel. So the rover reaches 85 before it gets to the sample at 130, and reaches 175 after it passes the sample.\n\n**Answer:** 175",
+  "explanation_source": "drafted",
+  "answer_stated": "175",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-12",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let the cut have length \\(a\\) inches, and let the other side of the sheet have length \\(b\\) inches.\n\nThe cut creates one new edge on each of the two panes. So the panes' total perimeter is greater than the original perimeter by \\(2a\\). That gives \\(2a = 24\\), so \\(a = 12\\).\n\nThe original perimeter is 84, so \\(2(12 + b) = 84\\). Then \\(12 + b = 42\\), and \\(b = 30\\).\n\nThe area of the original sheet is \\(12 \\times 30 = 360\\) square inches.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-14",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The distance from \\(P\\) to \\(A\\) is \\(|x - 4|\\), and the distance from \\(P\\) to \\(B\\) is \\(|x - 16|\\). So\n\n\\[S(x) = (x - 4)^2 + (x - 16)^2\\]\n\nExpand and combine like terms:\n\n\\[S(x) = 2x^2 - 40x + 272\\]\n\nThe graph is a parabola that opens upward, so the least value is at the vertex, where \\(x = -\\frac{-40}{2(2)} = 10\\). This is the midpoint of 4 and 16.\n\n\\(S(10) = 6^2 + (-6)^2 = 72\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The solutions of \\(x^2 + bx - c = 0\\) are \\(-12\\) and \\(2\\). So\n\n\\[x^2 + bx - c = (x + 12)(x - 2) = x^2 + 10x - 24\\]\n\nMatching terms gives \\(b = 10\\) and \\(c = 24\\).\n\nThe original equation is therefore \\(x^2 + 10x + 24 = 0\\).\n\nFactor to get \\((x + 6)(x + 4) = 0\\), so \\(x = -6\\) or \\(x = -4\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

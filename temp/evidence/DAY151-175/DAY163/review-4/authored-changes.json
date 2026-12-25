@@ -1,0 +1,21 @@
+[
+ {
+  "day": "DAY163",
+  "qid": "math-m1-03",
+  "action": "edit",
+  "note": "A solver left out the can of concentrate; the wording now states that 3 cans of water are added to the concentrate and that the total includes all three liquids.",
+  "passage": null,
+  "stem": "Dana makes punch in an empty pitcher. First, she pours in a full can of juice concentrate. Next, she fills the empty can with water and pours all of the water into the pitcher, and she repeats this until she has added 3 full cans of water to the concentrate. Finally, she adds 150 milliliters of lemon juice. The pitcher now contains a total of 1,590 milliliters of concentrate, water, and lemon juice. What is the volume, in milliliters, of one full can?",
+  "choices": null,
+  "key": "360",
+  "accepted": [
+   "360"
+  ],
+  "figures": [],
+  "rationale": "If a full can holds \\(c\\) milliliters, the pitcher contains 1 can of concentrate, 3 cans of water, and 150 milliliters of lemon juice, so \\(c + 3c + 150 = 1{,}590\\). Then \\(4c = 1{,}440\\) and \\(c = 360\\).",
+  "distractors": {},
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

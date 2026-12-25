@@ -1,0 +1,86 @@
+[
+ {
+  "day": "DAY170",
+  "qid": "math-m1-01",
+  "passage": null,
+  "stem": "A bookbinder uses the same amount of wheat paste for each book cover she glues. The graph shows the mass of paste left in her jar, in grams, as a function of the number of covers she has glued.\n\n![Graph of a line. The horizontal axis shows the number of covers glued from 0 to 20, labeled every 5 covers. The vertical axis shows the paste left in the jar, in grams, from 0 to 600, labeled every 100 grams. The line falls from (0, 500) to (20, 100).](new:fig1)\n\nAccording to the graph, how many more grams of paste are left in the jar after 5 covers have been glued than after 15 covers have been glued?",
+  "choices": null,
+  "key": "200",
+  "accepted": [
+   "200"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of a line. The horizontal axis shows the number of covers glued from 0 to 20, labeled every 5 covers. The vertical axis shows the paste left in the jar, in grams, from 0 to 600, labeled every 100 grams. The line falls from (0, 500) to (20, 100).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      20,
+      5
+     ],
+     "y": [
+      0,
+      600,
+      100
+     ],
+     "xnum": 5,
+     "ynum": 100,
+     "segments": [
+      {
+       "points": [
+        [
+         0,
+         500
+        ],
+        [
+         20,
+         100
+        ]
+       ]
+      }
+     ],
+     "xlabel": "Number of covers glued",
+     "ylabel": "Paste left in jar (grams)",
+     "title": null,
+     "equal": false
+    }
+   }
+  ],
+  "rationale": "The line passes through (5, 400) and (15, 200), so the difference is 400 − 200 = 200 grams.",
+  "distractors": {},
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item shared its book-thickness scenario with an older item; replaced with a decreasing graph of paste left in a jar and a question about the difference between two readings."
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m2-15",
+  "passage": null,
+  "stem": "A baker arranges identical round loaves directly on the floor of a brick bread oven. Each loaf covers 4% of the area of the oven floor, and no loaves overlap. When the baker has finished, exactly 28% of the area of the oven floor is not covered. How many loaves are on the oven floor?",
+  "choices": {
+   "A": "72",
+   "B": "68",
+   "C": "25",
+   "D": "18"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The loaves cover 100% − 28% = 72% of the floor. Since each loaf covers 4% of the floor, there are 72 ÷ 4 = 18 loaves.",
+  "distractors": {
+   "A": "Gives the percent of the floor that is covered, not the number of loaves.",
+   "B": "Subtracts both 28 and 4 from 100.",
+   "C": "Divides 100 by 4, ignoring the part of the floor that is not covered."
+  },
+  "skill": "Percentages",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item had the same data, ask and choices as an older percent-decrease item; replaced with a question about how many equal percent shares make up the covered part of an oven floor."
+ }
+]

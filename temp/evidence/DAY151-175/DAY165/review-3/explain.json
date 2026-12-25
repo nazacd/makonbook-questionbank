@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-11",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(v\\) be the number of liters of water left after evaporation. Before that, there were \\(v + 5\\) liters.\n\nThe concentration rose by 5 grams per liter:\n\\[\\frac{1400}{v} - \\frac{1400}{v + 5} = 5\\]\n\nMultiply both sides by \\(v(v + 5)\\): \\(1400(v + 5) - 1400v = 5v(v + 5)\\), so \\(7000 = 5v(v + 5)\\).\n\nDivide by 5: \\(v^2 + 5v - 1400 = 0\\), which factors as \\((v - 35)(v + 40) = 0\\).\n\nA volume is positive, so \\(v = 35\\). (The value 40 is the volume before evaporation.)\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-15",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In the equation \\(40x + 8y = 280\\), \\(x\\) is the number of cargo nets and \\(y\\) is the number of string bags.\n\nAt the point \\((7, 0)\\), \\(x = 7\\) and \\(y = 0\\).\n\nSo the point means that if no string bags are made, 7 cargo nets can be made with the 280 meters of twine.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

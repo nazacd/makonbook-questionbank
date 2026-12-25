@@ -1,0 +1,54 @@
+[
+ {
+  "qid": "math-m1-09",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Adding four copies of \\(4^n\\) is the same as multiplying \\(4^n\\) by 4:\n\\[4^n + 4^n + 4^n + 4^n = 4 \\cdot 4^n\\]\n\nSince \\(4 = 4^1\\), add the exponents: \\(4^1 \\cdot 4^n = 4^{n+1}\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Each wheel has radius 6 centimeters. Each circular face has area \\(\\pi(6)^2 = 36\\pi\\) square centimeters.\n\nCoated separately, the 4 wheels have 8 circular faces. Stacked, the single cylinder has only 2 circular faces.\n\nThe curved surfaces cover the same total area either way, since 4 sides of height 5 equal 1 side of height 20.\n\nSo the savings is the 6 hidden faces: \\(6 \\times 36\\pi = 216\\pi\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Factor the difference of cubes:\n\\[x^3 - y^3 = (x - y)(x^2 + xy + y^2)\\]\n\nSince \\(x - y = 3\\), this gives \\(3(x^2 + xy + y^2) = 180\\), so \\(x^2 + xy + y^2 = 60\\).\n\nNote that \\(x^2 + xy + y^2 = (x - y)^2 + 3xy = 9 + 3xy\\).\n\nSo \\(9 + 3xy = 60\\), which gives \\(3xy = 51\\) and \\(xy = 17\\).\n\n**Answer:** 17",
+  "explanation_source": "drafted",
+  "answer_stated": "17",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(f\\) be the number of Friday visitors. Saturday had 25% more, or \\(1.25f\\).\n\nMoving 9 visitors from Saturday to Friday makes the numbers equal:\n\\[1.25f - 9 = f + 9\\]\n\nSubtract \\(f\\) and add 9 on both sides: \\(0.25f = 18\\).\n\nSo \\(f = 72\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

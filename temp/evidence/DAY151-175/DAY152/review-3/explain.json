@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-07",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Drawer 1 has a maximum width of 15 millimeters, so twice that width is 30 millimeters.\n\nEach later drawer adds 3 millimeters, so the maximum width of drawer \\(n\\) is \\(15 + 3(n - 1)\\).\n\nSolve \\(15 + 3(n - 1) = 30\\). Then \\(3(n - 1) = 15\\), so \\(n - 1 = 5\\) and \\(n = 6\\).\n\n**Answer:** 6",
+  "explanation_source": "drafted",
+  "answer_stated": "6",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In \\(C(h) = 12h + 90\\), the coefficient 12 is the cost of materials for each hat, and 90 is the weekly rent.\n\nThe new function \\(C(h) = 10h + 90\\) has the same constant, 90, so the rent is unchanged.\n\nOnly the cost per hat changes, from $12 to $10, which is a decrease of $2 in materials for each hat.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

@@ -1,0 +1,165 @@
+[
+ {
+  "day": "DAY169",
+  "qid": "english-m2-16",
+  "passage": "In 1962, Yukio Horie of the Japan Stationery Company, later known as Pentel, developed a writing tool with a point made of bundled acrylic fibers. Like a traditional writing brush, ______ Because ink reached the point from a supply inside the barrel, however, there was no need to stop and dip it.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "Horie gave his pen a soft tip.",
+   "B": "Horie’s pen had a soft tip.",
+   "C": "writing with Horie’s pen involved a soft tip.",
+   "D": "there was a soft tip on Horie’s pen."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The opening phrase “Like a traditional writing brush” must be followed by the thing compared with a brush, which is the pen.",
+  "distractors": {
+   "A": "Illogically compares Horie himself with a brush.",
+   "C": "Illogically compares the act of writing with a brush.",
+   "D": "Leaves the opening phrase with no logical noun to modify, since “there” follows it."
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "The company name was wrong; corrected it to the Japan Stationery Company."
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m1-17",
+  "action": "rewrite",
+  "note": "The radian conversion belongs to Circles; replaced it with a question that finds an angle of elevation from a sine ratio in a right triangle.",
+  "passage": null,
+  "stem": "A choir director looks up at a singer on the top riser. The singer’s eyes are 5 feet higher than the director’s eyes, and the straight-line distance between the director’s eyes and the singer’s eyes is 10 feet. What is the measure of the acute angle between the director’s line of sight and the horizontal?",
+  "choices": {
+   "A": "60°",
+   "B": "45°",
+   "C": "30°",
+   "D": "15°"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The line of sight is the hypotenuse of a right triangle, and the 5-foot height difference is the side opposite the angle. The sine of the angle is \\(\\frac{5}{10} = \\frac{1}{2}\\), so the angle measures 30°.",
+  "distractors": {
+   "A": "Uses 1/2 as the cosine of the angle, which gives the angle with the vertical.",
+   "B": "Assumes the right triangle is isosceles.",
+   "D": "Finds 30° and then takes half of it because 5 is half of 10."
+  },
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m1-18",
+  "action": "rewrite",
+  "note": "The frame, figure and ask matched an older item; replaced it with a factory graph of tested and untested valves that asks for the common count.",
+  "passage": null,
+  "stem": "A factory technician is testing a sample of valves. Some of the valves in the sample were tested before the technician’s shift began. The two lines in the graph represent the number of valves in the sample that have been tested and the number that have not yet been tested, \\(x\\) minutes after the shift began.\n\n![Graph of two lines on a coordinate plane. The horizontal axis is Time (minutes), from 0 to 12, with a gridline at every minute. The vertical axis is Number of valves, from 0 to 70, with a gridline at every 5 valves. The line labeled Not yet tested falls from (0, 60) to (12, 0). The line labeled Tested rises from (0, 10) to (12, 70).](new:fig1)\n\nAccording to the graph, how many valves have been tested at the moment when the number of tested valves equals the number of valves not yet tested?",
+  "choices": null,
+  "key": "35",
+  "accepted": [
+   "35"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of two lines on a coordinate plane. The horizontal axis is Time (minutes), from 0 to 12, with a gridline at every minute. The vertical axis is Number of valves, from 0 to 70, with a gridline at every 5 valves. The line labeled Not yet tested falls from (0, 60) to (12, 0). The line labeled Tested rises from (0, 10) to (12, 70).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      12,
+      1
+     ],
+     "y": [
+      0,
+      70,
+      5
+     ],
+     "xnum": 2,
+     "ynum": 10,
+     "curves": [
+      {
+       "expr": "60-5*x"
+      },
+      {
+       "expr": "10+5*x"
+      }
+     ],
+     "labels": [
+      {
+       "at": [
+        9.5,
+        62.5
+       ],
+       "text": "Tested"
+      },
+      {
+       "at": [
+        7.6,
+        7.5
+       ],
+       "text": "Not yet tested"
+      }
+     ],
+     "xlabel": "Time (minutes)",
+     "ylabel": "Number of valves"
+    }
+   }
+  ],
+  "rationale": "The two counts are equal where the lines \\(y = 10 + 5x\\) and \\(y = 60 - 5x\\) intersect. That point is \\((5, 35)\\), so 35 valves have been tested.",
+  "distractors": {},
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m2-10",
+  "action": "rewrite",
+  "note": "The question turned on percent changes; replaced it with a census age problem solved with linear equations in one variable.",
+  "passage": null,
+  "stem": "In a town’s census, a baker’s age was recorded as 7 times her son’s age. In the next census, exactly 10 years later, her age was recorded as 3 times her son’s age. Each recorded age was a correct whole number of years, and the baker and her son have the same birthday. How old, in years, was the baker when she was exactly twice as old as her son?",
+  "choices": {
+   "A": "70",
+   "B": "60",
+   "C": "45",
+   "D": "30"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If the son was \\(s\\) years old in the first census, then \\(7s + 10 = 3(s + 10)\\), so \\(s = 5\\) and the baker was 35. She is always 30 years older than her son, so she was twice his age when \\(30 + a = 2a\\), where \\(a\\) is his age. This gives \\(a = 30\\), and she was 60.",
+  "distractors": {
+   "A": "Doubles the baker’s age in the first census.",
+   "C": "Gives the baker’s age in the second census.",
+   "D": "Gives the son’s age at that time, or the difference between the two ages."
+  },
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "hard"
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m2-13",
+  "action": "rewrite",
+  "note": "The question turned on the Pythagorean theorem; replaced it with an uneven roof whose two slopes lead to a rational equation with one rejected root.",
+  "passage": null,
+  "stem": "The front and back sides of a house’s roof meet at a level ridge. The lower edges of the two sides are at the same height, and each side rises 6 feet from its lower edge to the ridge. The horizontal distances covered by the front side and the back side add up to 24 feet. The slope of each side is defined as its rise divided by the horizontal distance it covers, and the slope of the front side is \\(\\frac{3}{8}\\) greater than the slope of the back side. What horizontal distance, in feet, does the back side cover?",
+  "choices": null,
+  "key": "16",
+  "accepted": [
+   "16"
+  ],
+  "figures": [],
+  "rationale": "If the front side covers \\(x\\) feet, then \\(\\frac{6}{x} - \\frac{6}{24 - x} = \\frac{3}{8}\\). Clearing denominators gives \\(x^2 - 56x + 384 = 0\\), so \\(x = 8\\) or \\(x = 48\\). Only 8 is less than 24, so the back side covers \\(24 - 8 = 16\\) feet.",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "hard"
+ }
+]

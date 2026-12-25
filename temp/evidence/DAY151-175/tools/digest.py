@@ -13,5 +13,12 @@ if 'with-earlier' in sys.argv:
             q=r['qid'];key=(r['choices'] or {}).get(r['key'],r['key'])
             if 'english' in q: E.append(f"{d}/{q.replace('english','e')} [{r['tags']['skill']}] {' '.join(re.sub(r'[*|_-]{2,}',' ',re.sub(r'^\|.*$','',screen.IMG.sub('',r['passage']),flags=re.M).replace('While researching a topic, a student has taken the following notes:','NOTES')).split()[:16])}")
             else: M.append(f"{d}/{q.replace('math','m')} [{r['tags']['skill'][:28]}] {re.sub(chr(92)+'s+',' ',screen.IMG.sub('(FIG)',r['stem']))[:170]} => {key}")
+if 'with-peer' in sys.argv:
+    for p in sorted((WK/'peer').glob('DAY*.questions.jsonl')):
+        d=p.name[3:6]
+        for r in rows(p):
+            q=r['qid'];c=(r.get('fix') or {}).get('changes') or {};key=(r['choices'] or {}).get(r['key'],r['key'])
+            if 'english' in q: E.append(f"* {d}/{q.replace('english','e')} [{r['tags']['skill']}] {' '.join(re.sub(r'[*|_-]{2,}',' ',re.sub(r'^\|.*$','',screen.IMG.sub('',r['passage'] or ''),flags=re.M).replace('While researching a topic, a student has taken the following notes:','NOTES')).split()[:26])} => {' '.join(str(key).split()[:8])}")
+            else: M.append(f"* {d}/{q.replace('math','m')} [{r['tags']['skill'][:28]}] {screen.IMG.sub('(FIG)',r['stem'])[:240]} => {key}")
 E=[re.sub(r'\s+',' ',l) for l in E];M=[re.sub(r'\s+',' ',l) for l in M]
 (WK/'plan/digest-e.txt').write_text('\n'.join(E));(WK/'plan/digest-m.txt').write_text('\n'.join(M));print(len(E),len(M))

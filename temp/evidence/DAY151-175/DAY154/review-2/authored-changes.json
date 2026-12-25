@@ -1,0 +1,133 @@
+[
+ {
+  "day": "DAY154",
+  "qid": "math-m1-06",
+  "passage": null,
+  "stem": "Two devices, A and B, stand on level ground 120 meters apart, on opposite sides of a launch pad. At one moment, both devices point straight at the same model rocket in flight. The graph shows the two lines of sight.\n\n![Graph with horizontal distance from device A, in meters, from 0 to 120 on the horizontal axis and height above the ground, in meters, from 0 to 100 on the vertical axis. A line labeled A rises from (0, 0) to (50, 100). A line labeled B starts at (120, 0) and rises to the left to (20, 100). The two lines cross at a marked point labeled Rocket.](new:fig1)\n\nAt this moment, what is the rocket’s height above the ground, in meters?",
+  "choices": {
+   "A": "40",
+   "B": "60",
+   "C": "80",
+   "D": "120"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph with horizontal distance from device A, in meters, from 0 to 120 on the horizontal axis and height above the ground, in meters, from 0 to 100 on the vertical axis. A line labeled A rises from (0, 0) to (50, 100). A line labeled B starts at (120, 0) and rises to the left to (20, 100). The two lines cross at a marked point labeled Rocket.",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      120,
+      10
+     ],
+     "y": [
+      0,
+      100,
+      10
+     ],
+     "xnum": 20,
+     "ynum": 20,
+     "curves": [],
+     "segments": [
+      {
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         50,
+         100
+        ]
+       ]
+      },
+      {
+       "points": [
+        [
+         120,
+         0
+        ],
+        [
+         20,
+         100
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "at": [
+        40,
+        80
+       ],
+       "label": "Rocket",
+       "offset": [
+        26,
+        -13
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "at": [
+        15,
+        45
+       ],
+       "text": "A"
+      },
+      {
+       "at": [
+        85,
+        45
+       ],
+       "text": "B"
+      }
+     ],
+     "xlabel": "Horizontal distance from device A (meters)",
+     "ylabel": "Height (meters)"
+    }
+   }
+  ],
+  "rationale": "The rocket lies on both lines of sight, so it is at their intersection, \\((40, 80)\\). The second coordinate is the height, 80 meters.",
+  "distractors": {
+   "A": "Reads the horizontal distance of the intersection from device A instead of its height.",
+   "B": "Takes half of the distance between the devices.",
+   "D": "Uses the distance between the devices."
+  },
+  "note": "The interpretation of two crossing descent lines repeated an older ferry item; replaced with two lines of sight whose intersection locates a rocket and gives its height.",
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY154",
+  "qid": "math-m1-14",
+  "passage": null,
+  "stem": "A monochord is an instrument with a single string stretched above a long wooden box. The string of one monochord is 90 centimeters long. A movable wooden bridge touches 2 centimeters of the string and separates the rest of it into a left part that is \\(x\\) centimeters long and a right part that is \\(y\\) centimeters long. Which equation gives the relationship between \\(x\\) and \\(y\\)?",
+  "choices": {
+   "A": "\\(x + y = 88\\)",
+   "B": "\\(x + y = 90\\)",
+   "C": "\\(x + y = 92\\)",
+   "D": "\\(x - y = 88\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The two parts and the 2 centimeters touched by the bridge make up the whole string, so \\(x + y + 2 = 90\\), or \\(x + y = 88\\).",
+  "distractors": {
+   "B": "Ignores the 2 centimeters of string touched by the bridge.",
+   "C": "Adds the 2 centimeters to the length of the string instead of subtracting it.",
+   "D": "Uses the difference of the two parts instead of their sum."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The point-and-slope item matched two older items; replaced it with a new situation about the two parts of a monochord string separated by a bridge."
+ }
+]

@@ -1,0 +1,73 @@
+[
+ {
+  "day": "DAY162",
+  "qid": "math-m1-01",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "One morning, 35% of the 20 boats waiting at a canal’s upper lock were rowboats. The lower lock had the same number of rowboats waiting. Which of the following could describe the boats waiting at the lower lock?",
+  "choices": {
+   "A": "70% of 40 boats were rowboats.",
+   "B": "65% of 20 boats were rowboats.",
+   "C": "15% of 40 boats were rowboats.",
+   "D": "20% of 35 boats were rowboats."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "At the upper lock, \\(0.35(20) = 7\\) of the boats were rowboats. Of the choices, only 20% of 35 boats is also 7 rowboats, because \\(0.20(35) = 7\\).",
+  "distractors": {
+   "A": "Doubles both the percentage and the number of boats, which gives 28 rowboats.",
+   "B": "Uses the percentage of boats that were not rowboats, which gives 13 boats.",
+   "C": "Adds 20 to the number of boats and subtracts 20 from the percentage, which gives 6 rowboats."
+  },
+  "skill": "Percentages",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "note": "The bare “percent of a number” item matched an older one; replaced it with a canal-lock item that asks for a different percent and total giving the same count."
+ },
+ {
+  "day": "DAY162",
+  "qid": "math-m1-04",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "A workshop makes hats with a target inner circumference of 57 centimeters. The function \\(E(c) = |c - 57|\\) gives the size error \\(E(c)\\), in centimeters, of a hat with an inner circumference of \\(c\\) centimeters. One hat has an inner circumference of 55.5 centimeters. A second hat has a different inner circumference but the same size error. What is the inner circumference, in centimeters, of the second hat?",
+  "choices": {
+   "A": "54",
+   "B": "58.5",
+   "C": "60",
+   "D": "72"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The first hat’s size error is \\(|55.5 - 57| = 1.5\\) centimeters. The only other input with an output of 1.5 is \\(57 + 1.5 = 58.5\\).",
+  "distractors": {
+   "A": "Subtracts 1.5 from 55.5 instead of adding it to the target of 57.",
+   "C": "Adds twice the size error to the target.",
+   "D": "Misplaces the decimal point and adds 15 to the target."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "note": "The brim-area function item matched an older “area left after a center is removed” item; replaced it with an absolute value function for hat size error."
+ },
+ {
+  "day": "DAY162",
+  "qid": "math-m1-07",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "A factory bases the value of its stamping press on how long the press has run rather than on its age. The function \\(V(h) = 48{,}000 - 3.5h\\) gives the value of the press, in dollars, after it has run for a total of \\(h\\) hours. If the press runs for 60 hours each week, by how many dollars does its value decrease each week?",
+  "choices": null,
+  "key": "210",
+  "accepted": [
+   "210"
+  ],
+  "figures": [],
+  "rationale": "The coefficient of \\(h\\) shows that the value decreases by $3.50 for each hour the press runs. In 60 hours, the value decreases by \\(3.5(60) = 210\\) dollars.",
+  "distractors": {},
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "note": "The item repeated an older “same yearly drop, find the value at another age” item; replaced it with a function of running hours that asks for the weekly decrease."
+ }
+]

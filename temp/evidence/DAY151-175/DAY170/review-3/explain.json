@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "math-m1-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Each point on the line is a way to empty the whole cistern. The line passes through \\((2, 9)\\) and \\((6, 3)\\), so both remove the same amount of water.\n\nLet \\(r\\) be pump B's rate in gallons per hour. Then \\(75(2) + 9r = 75(6) + 3r\\).\n\nThis gives \\(150 + 9r = 450 + 3r\\), so \\(6r = 300\\) and \\(r = 50\\).\n\n**Answer:** 50",
+  "explanation_source": "drafted",
+  "answer_stated": "50",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-08",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The amount of tracer X that remains is \\(\\frac{1}{2}(6m) = 3m\\).\n\nThe amount of tracer Y that remains is \\(\\frac{1}{4}(8m + 4) = 2m + 1\\).\n\nThe total is \\(3m + (2m + 1) = 5m + 1\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Subtract the second equation from the first: \\(x^2 - y^2 = 4y - 4x\\).\n\nFactor: \\((x - y)(x + y) = -4(x - y)\\), so \\((x - y)(x + y + 4) = 0\\).\n\nThe points not on \\(y = x\\) have \\(x - y \\ne 0\\), so \\(x + y + 4 = 0\\), or \\(y = -x - 4\\).\n\nSubstitute into \\(x^2 = 4y + 37\\): \\(x^2 = -4x + 21\\), so \\((x + 7)(x - 3) = 0\\).\n\nThe two points are \\((3, -7)\\) and \\((-7, 3)\\). For each, the product of the coordinates is \\(-21\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

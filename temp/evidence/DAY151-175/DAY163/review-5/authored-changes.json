@@ -1,0 +1,119 @@
+[
+ {
+  "day": "DAY163",
+  "qid": "math-m1-06",
+  "action": "rewrite",
+  "note": "The “when are two linear expressions equal” ask repeated an older item; replaced with a one-step equation about the volume of ice that melts into a given volume of water.",
+  "passage": null,
+  "stem": "When ice melts, the volume of the water that forms is about \\(\\frac{11}{12}\\) of the volume of the ice. Using this fraction, what is the volume, in liters, of a block of ice that melts to form 33 liters of water?",
+  "choices": {
+   "A": "30.25",
+   "B": "35.75",
+   "C": "36",
+   "D": "45"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If the volume of the block is \\(x\\) liters, then \\(\\frac{11}{12}x = 33\\). Multiplying both sides by \\(\\frac{12}{11}\\) gives \\(x = 36\\).",
+  "distractors": {
+   "A": "Multiplies 33 by \\(\\frac{11}{12}\\) instead of dividing by it",
+   "B": "Adds \\(\\frac{1}{12}\\) of the water’s volume to 33, instead of \\(\\frac{1}{12}\\) of the ice’s volume",
+   "D": "Adds the denominator, 12, to 33"
+  },
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY163",
+  "qid": "math-m1-18",
+  "action": "rewrite",
+  "note": "The graphed-line, no-solution construction repeated an older item; replaced with two graphed emptying rates and a question about when they would match if one rate were halved.",
+  "passage": null,
+  "stem": "Two pumps start at the same time, and each empties a syringe of medicine at a constant rate. The graph shows the volume of medicine remaining in each syringe.\n\n![Graph of the volume of medicine remaining, in milliliters, from 0 to 45, against time since the pumps started, in minutes, from 0 to 25. The line for syringe A falls from (0, 40) through (5, 20) to (10, 0). The line for syringe B falls from (0, 25) through (5, 20) to (25, 0).](new:fig1)\n\nSuppose instead that the pump for syringe A had worked at half the rate shown and that everything else had stayed the same. How many minutes after the start would the two syringes have held equal volumes of medicine?",
+  "choices": {
+   "A": "2.5",
+   "B": "5",
+   "C": "10",
+   "D": "15"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of the volume of medicine remaining, in milliliters, from 0 to 45, against time since the pumps started, in minutes, from 0 to 25. The line for syringe A falls from (0, 40) through (5, 20) to (10, 0). The line for syringe B falls from (0, 25) through (5, 20) to (25, 0).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      25,
+      5
+     ],
+     "y": [
+      0,
+      45,
+      5
+     ],
+     "xnum": 5,
+     "ynum": 10,
+     "segments": [
+      {
+       "points": [
+        [
+         0,
+         40
+        ],
+        [
+         10,
+         0
+        ]
+       ]
+      },
+      {
+       "points": [
+        [
+         0,
+         25
+        ],
+        [
+         25,
+         0
+        ]
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "at": [
+        7,
+        32.5
+       ],
+       "text": "Syringe A"
+      },
+      {
+       "at": [
+        17.5,
+        12.3
+       ],
+       "text": "Syringe B"
+      }
+     ],
+     "xlabel": "Time since the pumps started (minutes)",
+     "ylabel": "Volume remaining (milliliters)"
+    }
+   }
+  ],
+  "rationale": "From the graph, syringe A starts with 40 milliliters and loses 4 milliliters per minute, and syringe B starts with 25 milliliters and loses 1 milliliter per minute. At half the rate, syringe A follows \\(y = 40 - 2x\\), while syringe B still follows \\(y = 25 - x\\). Setting these equal gives \\(x = 15\\), when each syringe holds 10 milliliters.",
+  "distractors": {
+   "A": "Halves the time at which the lines in the graph meet",
+   "B": "Gives the time at which the lines in the graph meet, without the change in rate",
+   "C": "Assumes that halving the rate doubles the time at which the volumes are equal"
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ }
+]

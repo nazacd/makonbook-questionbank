@@ -1,0 +1,177 @@
+[
+ {
+  "day": "DAY161",
+  "qid": "math-m1-18",
+  "action": "rewrite",
+  "note": "Finding the change per 1-unit increase from the intercept and a point repeated another item; replaced with matching a tuner reading to the signs of a linear function's constants.",
+  "passage": null,
+  "stem": "An electronic tuner shows how far a guitar string’s pitch is from its target pitch, in units called cents. A negative reading means that the pitch is below the target, and a positive reading means that it is above the target. A string is below its target pitch when a player begins to tighten it, and its pitch then rises at a constant rate. Which function could give the tuner’s reading \\(r(t)\\), in cents, \\(t\\) seconds after the player begins?",
+  "choices": {
+   "A": "\\(r(t) = 6t - 42\\)",
+   "B": "\\(r(t) = 6t + 42\\)",
+   "C": "\\(r(t) = -6t + 42\\)",
+   "D": "\\(r(t) = -6t - 42\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The reading is negative at the start, so \\(r(0) < 0\\), and it increases over time, so the coefficient of \\(t\\) is positive. Only \\(r(t) = 6t - 42\\) meets both conditions.",
+  "distractors": {
+   "B": "Has a rising pitch but starts above the target.",
+   "C": "Starts above the target and has a falling pitch.",
+   "D": "Starts below the target but has a falling pitch."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY161",
+  "qid": "math-m1-21",
+  "action": "rewrite",
+  "note": "The length that is a constant more than twice the other repeated another item; replaced with a brick-and-mortar system that asks for the sum of the variables.",
+  "passage": null,
+  "stem": "In a brick wall, every brick has the same height and every layer of mortar has the same thickness. In the system below, \\(b\\) is the height, in millimeters, of one brick, and \\(m\\) is the thickness, in millimeters, of one layer of mortar. The equations give the heights of two sections of the wall.\n\n\\[3b + 2m = 215\\]\n\\[7b + 6m = 515\\]\n\nWhat is the combined height, in millimeters, of one brick and one layer of mortar?",
+  "choices": {
+   "A": "10",
+   "B": "65",
+   "C": "75",
+   "D": "85"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Subtracting the first equation from the second gives \\(4b + 4m = 300\\), so \\(b + m = 75\\).",
+  "distractors": {
+   "A": "Gives the thickness of one layer of mortar only.",
+   "B": "Gives the height of one brick only.",
+   "D": "Adds two layers of mortar to one brick."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY161",
+  "qid": "math-m1-22",
+  "action": "rewrite",
+  "note": "The cubic was equivalent to another item's equation; replaced with a rational equation from the turns made by two rover wheels over one distance.",
+  "passage": null,
+  "stem": "Engineers are testing wheels of two sizes for a lunar rover. The circumference of the larger wheel is 0.5 meter greater than the circumference of the smaller wheel. When each wheel rolls 120 meters without slipping, the smaller wheel makes 12 more full turns than the larger wheel does. What is the circumference, in meters, of the smaller wheel?",
+  "choices": {
+   "A": "2",
+   "B": "2.5",
+   "C": "5",
+   "D": "10"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If the smaller wheel has circumference \\(c\\) meters, then \\(\\frac{120}{c} - \\frac{120}{c + 0.5} = 12\\). Multiplying by \\(c(c + 0.5)\\) gives \\(60 = 12c(c + 0.5)\\), so \\(c^2 + 0.5c - 5 = 0\\), or \\((c - 2)(c + 2.5) = 0\\). The circumference is positive, so \\(c = 2\\).",
+  "distractors": {
+   "B": "Gives the circumference of the larger wheel.",
+   "C": "Stops at the value of \\(c(c + 0.5)\\).",
+   "D": "Divides the 120 meters by the difference of 12 turns."
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY161",
+  "qid": "math-m2-01",
+  "action": "rewrite",
+  "note": "The bare percent-greater-than question repeated another item's frame; replaced with the share of club members above a rating after a change.",
+  "passage": null,
+  "stem": "A chess club has 60 members, and each member has a rating. In January, 25% of the members had ratings above 1,600. By June, the ratings of 6 more members had risen above 1,600, and no member’s rating had dropped to 1,600 or below. If no one joined or left the club, what percent of the members had ratings above 1,600 in June? (Disregard the percent sign when entering your answer. For example, if your answer is 39%, enter 39.)",
+  "choices": null,
+  "key": "35",
+  "accepted": [
+   "35"
+  ],
+  "figures": [],
+  "rationale": "In January, \\(0.25(60) = 15\\) members had ratings above 1,600. In June, \\(15 + 6 = 21\\) members did, and \\(\\frac{21}{60} = 0.35\\), or 35%.",
+  "distractors": {},
+  "skill": "Percentages",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY161",
+  "qid": "math-m2-10",
+  "action": "rewrite",
+  "note": "Matching two hourly rental prices repeated other items; replaced with fitting boats on a storage rack and the space left after a swap.",
+  "passage": null,
+  "stem": "A rental shop stores its canoes and kayaks side by side on a rack that is 330 inches long. Each canoe takes up 36 inches of the rack’s length, and each kayak takes up 24 inches. The rack holds 3 more kayaks than canoes, and 18 inches of its length are empty. If the shop replaced every canoe on the rack with a kayak, how many inches of the rack’s length would be empty?",
+  "choices": {
+   "A": "18",
+   "B": "30",
+   "C": "48",
+   "D": "66"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If there are \\(c\\) canoes, then \\(36c + 24(c + 3) + 18 = 330\\), so \\(60c = 240\\) and \\(c = 4\\). Replacing each canoe frees \\(36 - 24 = 12\\) inches, so \\(18 + 4(12) = 66\\) inches would be empty.",
+  "distractors": {
+   "A": "Gives the length that is empty before the change.",
+   "B": "Adds the 12 inches freed by replacing only one canoe.",
+   "C": "Gives only the newly freed length, leaving out the 18 inches already empty."
+  },
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY161",
+  "qid": "math-m2-17",
+  "action": "rewrite",
+  "note": "The similar right triangles repeated another item; replaced with finding a cosine from a parallelogram's area and side lengths.",
+  "passage": null,
+  "stem": "A parallelogram has an area of 720 square units. Two adjacent sides of the parallelogram have lengths of 26 units and 30 units. If \\(\\theta\\) is the measure of an acute interior angle of the parallelogram, what is the value of \\(\\cos \\theta\\)?",
+  "choices": {
+   "A": "\\(\\frac{5}{13}\\)",
+   "B": "\\(\\frac{5}{12}\\)",
+   "C": "\\(\\frac{13}{15}\\)",
+   "D": "\\(\\frac{12}{13}\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The height to the 30-unit side is \\(\\frac{720}{30} = 24\\) units. In the right triangle with hypotenuse 26 and leg 24, the other leg is \\(\\sqrt{26^2 - 24^2} = 10\\), so \\(\\cos \\theta = \\frac{10}{26} = \\frac{5}{13}\\).",
+  "distractors": {
+   "B": "Divides the adjacent leg, 10, by the height, 24, instead of by the hypotenuse.",
+   "C": "Divides one side length of the parallelogram by the other.",
+   "D": "Gives \\(\\sin \\theta\\)."
+  },
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY161",
+  "qid": "math-m2-19",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "\\[3x + y = 17\\]\n\\[x - 2y = 1\\]\n\nWhich ordered pair \\((x, y)\\) satisfies the first equation in the given system but is NOT a solution to the system?",
+  "choices": {
+   "A": "\\((3, 1)\\)",
+   "B": "\\((5, 2)\\)",
+   "C": "\\((4, 5)\\)",
+   "D": "\\((5, 4)\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "For \\((4, 5)\\), \\(3(4) + 5 = 17\\), so the first equation is true, but \\(4 - 2(5) = -6\\), not 1, so the second equation is false. A pair must make both equations true to be a solution to the system.",
+  "distractors": {
+   "A": "Satisfies the second equation but not the first.",
+   "B": "Satisfies both equations, so it is the solution to the system.",
+   "D": "Satisfies neither equation; \\(3(5) + 4 = 19\\)."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "note": "The item repeated an older elimination item with near-identical coefficients; replaced it with a system item that asks which pair satisfies only the first equation."
+ }
+]

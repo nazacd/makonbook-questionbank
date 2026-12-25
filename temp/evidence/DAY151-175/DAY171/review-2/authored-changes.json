@@ -1,0 +1,248 @@
+[
+ {
+  "day": "DAY171",
+  "qid": "math-m1-01",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "A truck carrying a wind turbine blade moves slowly along a straight road that leads away from the gate of a port. The graph of the linear function \\(d\\) shows the distance \\(d(t)\\), in meters, of the front of the truck past the gate \\(t\\) minutes after a police escort joins it.\n\n![Graph with Time (minutes) on the horizontal axis from 0 to 8 and Distance past the gate (meters) on the vertical axis from 0 to 1,000. Grid lines are at every 1 minute and every 100 meters. A line segment rises from left to right from (0, 200) to (8, 1,000).](new:fig1)\n\nThe road crosses a bridge that begins 500 meters past the gate and ends 800 meters past the gate. During which time interval is the front of the truck on the bridge?",
+  "choices": {
+   "A": "From \\(t = 0\\) to \\(t = 3\\)",
+   "B": "From \\(t = 3\\) to \\(t = 6\\)",
+   "C": "From \\(t = 5\\) to \\(t = 8\\)",
+   "D": "From \\(t = 6\\) to \\(t = 8\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph with Time (minutes) on the horizontal axis from 0 to 8 and Distance past the gate (meters) on the vertical axis from 0 to 1,000. Grid lines are at every 1 minute and every 100 meters. A line segment rises from left to right from (0, 200) to (8, 1,000).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      8,
+      1
+     ],
+     "y": [
+      0,
+      1000,
+      100
+     ],
+     "xnum": 1,
+     "ynum": 200,
+     "curves": [],
+     "segments": [
+      {
+       "points": [
+        [
+         0,
+         200
+        ],
+        [
+         8,
+         1000
+        ]
+       ]
+      }
+     ],
+     "xlabel": "Time (minutes)",
+     "ylabel": "Distance past the gate (meters)"
+    }
+   }
+  ],
+  "rationale": "The graph passes through \\((3, 500)\\) and \\((6, 800)\\), so the front of the truck reaches the bridge at \\(t = 3\\) and leaves it at \\(t = 6\\).",
+  "distractors": {
+   "A": "Gives the time before the front of the truck reaches the bridge.",
+   "C": "Divides 500 and 800 by the speed of 100 meters per minute and ignores the 200-meter starting distance.",
+   "D": "Gives the time after the front of the truck leaves the bridge."
+  },
+  "note": "Reading a slope from two marked points repeated an older question, so it was replaced with a blade-transport graph that asks for the interval of inputs matching a range of outputs.",
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY171",
+  "qid": "math-m1-13",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "A spice tray has a flat, circular floor with a radius of 12 centimeters. Seven identical spice cups stand on the floor of the tray without overlapping. The base of each cup is a circle with a radius of 3 centimeters. What is the area, in square centimeters, of the part of the tray’s floor that is not covered by the bases of the cups?",
+  "choices": {
+   "A": "\\(63\\pi\\)",
+   "B": "\\(81\\pi\\)",
+   "C": "\\(123\\pi\\)",
+   "D": "\\(135\\pi\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The floor has an area of \\(\\pi(12)^2 = 144\\pi\\), and the seven bases cover \\(7\\pi(3)^2 = 63\\pi\\). The uncovered area is \\(144\\pi - 63\\pi = 81\\pi\\) square centimeters.",
+  "distractors": {
+   "A": "Gives the area that the cups cover.",
+   "C": "Does not square the radius of the cups, using 7(3) = 21 for the covered area.",
+   "D": "Subtracts the base of only one cup."
+  },
+  "note": "The sphere had the same size and answer as an older item, so it was replaced with the uncovered area of a round spice tray holding seven cups.",
+  "skill": "Area and volume",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY171",
+  "qid": "math-m1-14",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "A shop packs buttons on blue cards and white cards. In the equation \\(6x + 10y = 150\\), \\(x\\) is the number of blue cards and \\(y\\) is the number of white cards that the shop fills. Which situation could the equation represent?",
+  "choices": {
+   "A": "Each blue card holds 10 buttons, each white card holds 6 buttons, and the shop uses a total of 150 buttons.",
+   "B": "Each blue card holds 6 buttons, each white card holds 10 buttons, and the shop uses a total of 150 cards.",
+   "C": "Each blue card holds 6 buttons, each white card holds 10 buttons, and the shop uses a total of 150 buttons.",
+   "D": "Each blue card holds 6 buttons, each white card holds 10 more buttons than each blue card, and the shop uses a total of 150 buttons."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "In \\(6x + 10y = 150\\), \\(6x\\) is the number of buttons on \\(x\\) blue cards that hold 6 each, \\(10y\\) is the number on \\(y\\) white cards that hold 10 each, and their sum, 150, is a number of buttons.",
+  "distractors": {
+   "A": "Switches the coefficients, which gives 10x + 6y = 150.",
+   "B": "Treats 150 as the number of cards, which is x + y, rather than the number of buttons.",
+   "D": "Reads 10 as a difference, which would make the coefficient of y equal to 16."
+  },
+  "note": "Matching a line through the origin to its equation repeated another new item, so it was replaced with a button-packing item that asks which situation an equation represents.",
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY171",
+  "qid": "math-m2-12",
+  "passage": null,
+  "stem": "An inspector at a lightbulb factory will test a random sample of \\(n\\) bulbs from a box that contains a few faulty bulbs. The value of the nonlinear function \\(p\\) at \\(n\\) is the chance that the sample contains no faulty bulb. The graph shows \\(y = p(n)\\) for each whole number \\(n\\) from 1 to 10.\n\n![Dot plot in the coordinate plane. The horizontal axis is labeled Sample size, n (bulbs) and runs from 0 to 11. The vertical axis is labeled Chance of no faulty bulb, p(n) and runs from 0 to 1 in steps of 0.1. Ten dots, at sample sizes 1 through 10, fall from about 0.91 to about 0.31. The dots at 5, 6, 7, and 8 are at about 0.60, 0.54, 0.47, and 0.42.](new:fig1)\n\nWhat is the least value of \\(n\\) shown for which \\(p(n) < 0.5\\)?",
+  "choices": {
+   "A": "3",
+   "B": "5",
+   "C": "6",
+   "D": "7"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Dot plot in the coordinate plane. The horizontal axis is labeled Sample size, n (bulbs) and runs from 0 to 11. The vertical axis is labeled Chance of no faulty bulb, p(n) and runs from 0 to 1 in steps of 0.1. Ten dots, at sample sizes 1 through 10, fall from about 0.91 to about 0.31. The dots at 5, 6, 7, and 8 are at about 0.60, 0.54, 0.47, and 0.42.",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      11,
+      1
+     ],
+     "y": [
+      0,
+      1,
+      0.1
+     ],
+     "xnum": 1,
+     "ynum": 0.1,
+     "points": [
+      {
+       "at": [
+        1,
+        0.913
+       ]
+      },
+      {
+       "at": [
+        2,
+        0.83
+       ]
+      },
+      {
+       "at": [
+        3,
+        0.751
+       ]
+      },
+      {
+       "at": [
+        4,
+        0.676
+       ]
+      },
+      {
+       "at": [
+        5,
+        0.605
+       ]
+      },
+      {
+       "at": [
+        6,
+        0.538
+       ]
+      },
+      {
+       "at": [
+        7,
+        0.474
+       ]
+      },
+      {
+       "at": [
+        8,
+        0.415
+       ]
+      },
+      {
+       "at": [
+        9,
+        0.36
+       ]
+      },
+      {
+       "at": [
+        10,
+        0.308
+       ]
+      }
+     ],
+     "xlabel": "Sample size, n (bulbs)",
+     "ylabel": "Chance of no faulty bulb, p(n)"
+    }
+   }
+  ],
+  "rationale": "The point at \\(n = 6\\) is above the line \\(y = 0.5\\), and the point at \\(n = 7\\) is below it. Because the values of \\(p\\) decrease as \\(n\\) increases, 7 is the least value of \\(n\\) with \\(p(n) < 0.5\\).",
+  "distractors": {
+   "A": "Finds where the chance is about halfway between 0.5 and 1.",
+   "B": "Confuses the output 0.5 with an input of 5.",
+   "C": "Gives the greatest input whose output is still greater than 0.5."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "edit",
+  "note": "The item read like a data display, so it now defines a nonlinear function p and asks for an input from a condition on p(n)."
+ },
+ {
+  "day": "DAY171",
+  "qid": "math-m2-22",
+  "passage": null,
+  "stem": "A block of ice is left outdoors as the evening air gets colder, so less ice melts in each hour than in the hour before. For each positive integer \\(n\\), the mass of ice, in kilograms, that melts during the \\(n\\)th hour is modeled by the first expression below, which is equivalent to the second expression, where \\(k\\) is a constant.\n\n\\[\\frac{180}{(2n + 1)(2n + 3)}\\]\n\n\\[\\frac{k}{2n + 1} - \\frac{k}{2n + 3}\\]\n\nAccording to the model, what is the total mass of ice, in kilograms, that melts during the first 6 hours?",
+  "choices": null,
+  "key": "24",
+  "accepted": [
+   "24"
+  ],
+  "figures": [],
+  "rationale": "Combining the second expression gives \\(\\frac{2k}{(2n + 1)(2n + 3)}\\), so \\(2k = 180\\) and \\(k = 90\\). When the six differences are added, every middle term cancels, which leaves \\(\\frac{90}{3} - \\frac{90}{15} = 30 - 6 = 24\\).",
+  "distractors": {},
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "hard",
+  "action": "rewrite",
+  "note": "The melting-cube scenario repeated an existing item; replaced with an hourly melting model whose rational expression splits into a difference, so that the sum of six terms collapses."
+ }
+]

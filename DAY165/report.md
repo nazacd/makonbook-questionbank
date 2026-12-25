@@ -12,8 +12,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 1. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 70 of 98 and rated 18 items easier and 10 harder (see audit.csv).
+- Revised after review or similarity inspection: 4. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 69 of 98 and rated 18 items easier and 11 harder (see audit.csv).
 
 ## Unresolved
 
@@ -22,6 +22,9 @@ None.
 ## Revisions
 
 - math-m1-06 (classification): Evaluating a height at one time read as a linear-function item; the relationship is now an equation in two variables and the question asks which ordered pair satisfies it.
+- math-m1-11 (similarity): The old item repeated the shallow-water wave speed scenario; replaced with a rational equation about salt concentration in an evaporating tide pool.
+- math-m1-15 (similarity): The old item repeated the knots-shorten-a-rope model; replaced with interpreting an x-intercept in a twine-use equation.
+- math-m2-07 (similarity): The two-points, unknown-coefficients construction repeated an older item; replaced with a family of lines that all pass through one point.
 
 ## Blueprint
 
@@ -48,7 +51,7 @@ $ REVIEW_JSONL=DAY165/questions.jsonl go test -count=1 ./internal/practice -run 
     partner_offline_test.go:24: DAY165 98 items, 0 yellow
 --- PASS: TestPartnerOffline (0.01s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.028s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.031s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 5, missing or mismatched assets [] -> ok

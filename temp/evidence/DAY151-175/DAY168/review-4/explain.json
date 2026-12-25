@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The designs have the same width where \\(C(x) = S(x)\\):\n\n\\[0.001x^2 - 0.12x + 5.5 = 5 - 0.06x\\]\n\nMove all terms to one side: \\(0.001x^2 - 0.06x + 0.5 = 0\\).\n\nMultiply by 1,000: \\(x^2 - 60x + 500 = 0\\), which factors as \\((x - 10)(x - 50) = 0\\).\n\nThe widths match at \\(x = 10\\) and \\(x = 50\\), so the two places are \\(50 - 10 = 40\\) meters apart.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

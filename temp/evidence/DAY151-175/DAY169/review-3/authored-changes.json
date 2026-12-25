@@ -1,0 +1,123 @@
+[
+ {
+  "day": "DAY169",
+  "qid": "math-m1-08",
+  "action": "rewrite",
+  "note": "The item was a one-step product equation like an earlier one; replaced with an equation in which one quantity divided by two different numbers gives equal results.",
+  "passage": null,
+  "stem": "Dividing the number \\(x - 17\\) by 4 gives the same result as dividing \\(x - 17\\) by 9, so \\(\\frac{x - 17}{4} = \\frac{x - 17}{9}\\). What is the value of \\(x\\)?",
+  "choices": null,
+  "key": "17",
+  "accepted": [
+   "17"
+  ],
+  "figures": [],
+  "rationale": "Multiplying both sides by 36 gives \\(9(x - 17) = 4(x - 17)\\), so \\(5(x - 17) = 0\\) and \\(x = 17\\).",
+  "distractors": {},
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m2-01",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "A pond owner spends exactly $48 on \\(x\\) koi that cost $8 each and \\(y\\) goldfish that cost $4 each. The graph shows the relationship between \\(x\\) and \\(y\\).\n\n![Graph with Number of koi, x, on the horizontal axis from 0 to 8 and Number of goldfish, y, on the vertical axis from 0 to 14. Each axis has a grid line at every unit. A line segment falls from left to right from (0, 12) to (6, 0).](new:fig1)\n\nIf the pond owner buys the same number of koi as goldfish, how many koi does the pond owner buy?",
+  "choices": {
+   "A": "12",
+   "B": "8",
+   "C": "6",
+   "D": "4"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph with Number of koi, x, on the horizontal axis from 0 to 8 and Number of goldfish, y, on the vertical axis from 0 to 14. Each axis has a grid line at every unit. A line segment falls from left to right from (0, 12) to (6, 0).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      8,
+      1
+     ],
+     "y": [
+      0,
+      14,
+      1
+     ],
+     "xnum": 1,
+     "ynum": 2,
+     "curves": [],
+     "segments": [
+      {
+       "points": [
+        [
+         0,
+         12
+        ],
+        [
+         6,
+         0
+        ]
+       ]
+      }
+     ],
+     "xlabel": "Number of koi, x",
+     "ylabel": "Number of goldfish, y"
+    }
+   }
+  ],
+  "rationale": "Buying equal numbers means \\(x = y\\). The point on the line whose coordinates are equal is \\((4, 4)\\), and \\(8(4) + 4(4) = 48\\), so the owner buys 4 koi.",
+  "distractors": {
+   "A": "Reads the y-intercept, the number of goldfish bought when no koi are bought.",
+   "B": "Gives the total number of fish, 4 + 4, instead of the number of koi.",
+   "C": "Reads the x-intercept, the number of koi bought when no goldfish are bought."
+  },
+  "note": "The sign-variant matching item repeated an older question, so it was replaced with a pond-stocking graph that asks for the point with equal coordinates.",
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m2-02",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "The function \\(B(t) = ct\\), where \\(c\\) is a constant, gives the number of beats that a metronome sounds in \\(t\\) minutes. A pianist plays along with the metronome, and each measure of the music lasts for 4 beats. If the pianist plays 36 measures in 2 minutes, what is the value of \\(c\\)?",
+  "choices": null,
+  "key": "72",
+  "accepted": [
+   "72"
+  ],
+  "figures": [],
+  "rationale": "The 36 measures contain \\(36(4) = 144\\) beats, so \\(B(2) = 2c = 144\\) and \\(c = 72\\).",
+  "distractors": {},
+  "note": "The bare slope question reversed an older item with the same numbers, so it was replaced with a metronome model whose constant must be found from measures played.",
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m2-07",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "A collection of 72 items contains only coins and medals. The number of coins in the collection is equal to the square of the number of medals. How many coins are in the collection?",
+  "choices": null,
+  "key": "64",
+  "accepted": [
+   "64"
+  ],
+  "figures": [],
+  "rationale": "If there are \\(m\\) medals, then \\(m^2 + m = 72\\), or \\((m + 9)(m - 8) = 0\\). Since \\(m\\) is positive, \\(m = 8\\), and the number of coins is \\(8^2 = 64\\).",
+  "distractors": {},
+  "note": "The tray with n rows of n items matched an older question, so it was replaced with a coin-and-medal collection described by a linear and a quadratic relationship.",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "easy"
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "day": "DAY160",
+  "qid": "math-m1-22",
+  "action": "rewrite",
+  "note": "The a/n + bn model with a second equal input repeated an older item; replaced it with an absolute value scoring function and the distance between two guesses.",
+  "passage": null,
+  "stem": "At a summer camp, groups of campers guess the number of beans in a jar. The function \\(S(g) = 100 - 1.5|g - k|\\) gives the score of a group that guesses \\(g\\) beans, where the constant \\(k\\) is the actual number of beans in the jar. Two groups made different guesses, but each group received a score of 64. What is the positive difference between the two groups’ guesses?",
+  "choices": null,
+  "key": "48",
+  "accepted": [
+   "48"
+  ],
+  "figures": [],
+  "rationale": "Setting \\(100 - 1.5|g - k| = 64\\) gives \\(1.5|g - k| = 36\\), so \\(|g - k| = 24\\). One group guessed 24 more than \\(k\\) and the other guessed 24 less than \\(k\\), so the guesses differ by \\(24 + 24 = 48\\).",
+  "distractors": {},
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ }
+]

@@ -1,0 +1,143 @@
+[
+ {
+  "day": "DAY163",
+  "qid": "math-m1-03",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "To make punch, Dana empties a full can of juice concentrate into an empty pitcher. She then fills the same can with water and empties it into the pitcher, and she does this 3 times in all. Finally, she adds 150 milliliters of lemon juice. The pitcher now contains 1,590 milliliters of punch. What is the volume, in milliliters, of one full can?",
+  "choices": null,
+  "key": "360",
+  "accepted": [
+   "360"
+  ],
+  "figures": [],
+  "rationale": "If a full can holds \\(c\\) milliliters, the pitcher contains 1 can of concentrate, 3 cans of water, and 150 milliliters of lemon juice, so \\(4c + 150 = 1{,}590\\). Then \\(4c = 1{,}440\\) and \\(c = 360\\).",
+  "distractors": {},
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "note": "The nested-cup stack matched an older nested-chair stack; replaced it with a punch recipe measured with one can."
+ },
+ {
+  "day": "DAY163",
+  "qid": "math-m1-13",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "\\[N = \\frac{10{,}000}{ab}\\]\n\nThe given formula estimates the number of grapevines per hectare, \\(N\\), in a vineyard where neighboring rows are \\(a\\) meters apart and neighboring vines in the same row are \\(b\\) meters apart. In a certain vineyard, the distance between neighboring rows is 1.6 times the distance between neighboring vines in the same row. According to the formula, there are 4,000 grapevines per hectare in this vineyard. What is the distance, in meters, between neighboring rows?",
+  "choices": null,
+  "key": "2",
+  "accepted": [
+   "2"
+  ],
+  "figures": [],
+  "rationale": "Since \\(a = 1.6b\\), \\(4{,}000 = \\frac{10{,}000}{1.6b^2}\\), so \\(1.6b^2 = 2.5\\) and \\(b^2 = 1.5625\\). The distance \\(b\\) is positive, so \\(b = 1.25\\) and \\(a = 1.6(1.25) = 2\\).",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "note": "The “rows times vines per row” quadratic matched an older equal-groups item; replaced it with a planting-density formula combined with a ratio of spacings."
+ },
+ {
+  "day": "DAY163",
+  "qid": "math-m2-05",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "As a wave moves toward a shore with tide pools, it breaks when the water becomes shallow enough. In a simplified model, a wave that is \\(x\\) feet high breaks where the water is \\(y\\) feet deep. The graph shows this model for wave heights up to 8 feet.\n\n![Graph of a line segment in the coordinate plane. The horizontal axis is wave height in feet, from 0 to 10, and the vertical axis is water depth in feet, from 0 to 14. The segment rises from (0, 0) to (8, 10), with points marked at (4, 5) and (8, 10).](new:fig1)\n\nWhich equation represents the relationship between \\(x\\) and \\(y\\)?",
+  "choices": {
+   "A": "\\(4x - 5y = 0\\)",
+   "B": "\\(5x - 4y = 0\\)",
+   "C": "\\(4x + 5y = 0\\)",
+   "D": "\\(5x + 4y = 0\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of a line segment in the coordinate plane. The horizontal axis is wave height in feet, from 0 to 10, and the vertical axis is water depth in feet, from 0 to 14. The segment rises from (0, 0) to (8, 10), with points marked at (4, 5) and (8, 10).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      10,
+      1
+     ],
+     "y": [
+      0,
+      14,
+      1
+     ],
+     "xnum": 2,
+     "ynum": 2,
+     "segments": [
+      {
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         8,
+         10
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "at": [
+        4,
+        5
+       ]
+      },
+      {
+       "at": [
+        8,
+        10
+       ]
+      }
+     ],
+     "xlabel": "Wave height (feet)",
+     "ylabel": "Water depth (feet)"
+    }
+   }
+  ],
+  "rationale": "The point \\((4, 5)\\) is on the graph, and \\(5(4) - 4(5) = 0\\). The point \\((8, 10)\\) also satisfies this equation, since \\(5(8) - 4(10) = 0\\).",
+  "distractors": {
+   "A": "Reverses the roles of \\(x\\) and \\(y\\); \\((4, 5)\\) gives \\(16 - 25 = -9\\).",
+   "C": "Matches the coordinates of a point with the coefficients of the same variables, and describes a falling line.",
+   "D": "Has the correct coefficients but the wrong sign, so its line falls from left to right."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "note": "The “interpret the y-intercept of a falling segment” item matched an older one; replaced it with a rising wave-height graph that asks for the equation in standard form."
+ },
+ {
+  "day": "DAY163",
+  "qid": "math-m2-13",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "A museum lent audio guides 1,000 times last month. An employee selected 50 of these loans at random and found that 27 were for guides in English, 14 were for guides in Spanish, and 9 were for guides in French. Based on this sample, which of the following is the best estimate of how many more of last month’s loans were for guides in English than for guides in French?",
+  "choices": {
+   "A": "18",
+   "B": "180",
+   "C": "260",
+   "D": "360"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "In the sample, 27 − 9 = 18 more loans were for guides in English than in French. That is \\(\\frac{18}{50}\\) of the sample, and \\(\\frac{18}{50}(1{,}000) = 360\\).",
+  "distractors": {
+   "A": "Gives the difference in the sample instead of an estimate for all the loans.",
+   "B": "Estimates the number of loans for guides in French.",
+   "C": "Compares English with Spanish instead of French."
+  },
+  "skill": "Inference from sample statistics and margin of error",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "note": "The “greatest plausible mean” item matched an older museum margin-of-error item; replaced it with an estimate, from a random sample of loans, of a difference between two categories."
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "day": "DAY160",
+  "qid": "math-m1-22",
+  "action": "rewrite",
+  "note": "The jar-guessing scenario with absolute-distance scoring repeated an older item; replaced it with a rational function for the mean age of a skit group, where a parameter must be found before solving for the input.",
+  "passage": null,
+  "stem": "At a summer camp, the same 3 counselors join each group of campers to perform a skit. The function \\(M(c) = \\frac{11c + 3k}{c + 3}\\) gives the mean age, in years, of all the people in a skit with \\(c\\) campers and the 3 counselors, where the constant \\(k\\) is the mean age, in years, of the counselors. For a skit with 9 campers, the mean age of all the people is 13.5 years. According to the function, how many campers are in a skit for which the mean age of all the people is 12 years?",
+  "choices": null,
+  "key": "27",
+  "accepted": [
+   "27"
+  ],
+  "figures": [],
+  "rationale": "Since \\(M(9) = 13.5\\), \\(\\frac{99 + 3k}{12} = 13.5\\), so \\(99 + 3k = 162\\) and \\(3k = 63\\). Setting \\(\\frac{11c + 63}{c + 3} = 12\\) gives \\(11c + 63 = 12c + 36\\), so \\(c = 27\\).",
+  "distractors": {},
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ }
+]

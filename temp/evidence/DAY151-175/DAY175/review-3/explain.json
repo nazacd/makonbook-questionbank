@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-09",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The mission lasts \\(n\\) days and the rover is parked on 3 of them, so \\(n - 3\\) is the number of driving days. The equation is\n\n\\[\\frac{72}{n - 3} = 9\\]\n\nMultiply both sides by \\(n - 3\\):\n\n\\[72 = 9(n - 3)\\]\n\nDivide both sides by 9 to get \\(8 = n - 3\\), so \\(n = 11\\).\n\nCheck: there are \\(11 - 3 = 8\\) driving days, and \\(72 \\div 8 = 9\\) kilometers per driving day.\n\n**Answer:** 11",
+  "explanation_source": "drafted",
+  "answer_stated": "11",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

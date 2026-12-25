@@ -1,0 +1,67 @@
+[
+ {
+  "qid": "english-m2-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The sentence opens with the modifying phrase \"Like a traditional writing brush.\" The noun right after the comma must be the thing being compared to a brush.\n\nOnly a pen can sensibly be compared to a writing brush, so the main clause should begin with \"Horie's pen.\" The next sentence, about ink inside the barrel, also describes the pen.\n\n- A is wrong because it compares Horie, a person, to a brush.\n- C is wrong because it compares the act of writing to a brush.\n- D is wrong because \"there\" follows the phrase, so nothing is properly compared to the brush.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The line of sight, the horizontal, and the 5-foot height difference form a right triangle.\n\nThe 10-foot line of sight is the hypotenuse, and the 5-foot height is the side opposite the angle \\(\\theta\\) with the horizontal.\n\nSo \\(\\sin \\theta = \\frac{5}{10} = \\frac{1}{2}\\).\n\nThe acute angle whose sine is \\(\\frac{1}{2}\\) is 30°.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The number tested equals the number not yet tested where the two lines intersect.\n\nThe lines cross at the point \\((5, 35)\\): 5 minutes after the shift began, each quantity is 35.\n\nSo 35 valves have been tested at that moment. (The question asks for the number of valves, not the time.)\n\n**Answer:** 35",
+  "explanation_source": "drafted",
+  "answer_stated": "35",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-10",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(s\\) be the son's age at the first census. The baker's age then was \\(7s\\).\n\nTen years later, \\(7s + 10 = 3(s + 10)\\). This gives \\(4s = 20\\), so \\(s = 5\\). The baker was 35, so she is \\(35 - 5 = 30\\) years older than her son.\n\nWhen she was exactly twice as old as her son, with \\(c\\) as the son's age, \\(2c = c + 30\\), so \\(c = 30\\).\n\nThe baker's age was then \\(2(30) = 60\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(b\\) be the horizontal distance covered by the back side. The front side then covers \\(24 - b\\).\n\nEach side rises 6 feet, and the front slope is \\(\\frac{3}{8}\\) greater than the back slope:\n\n\\[ \\frac{6}{24 - b} - \\frac{6}{b} = \\frac{3}{8} \\]\n\nMultiply both sides by \\(\\frac{8b(24 - b)}{3}\\) to get \\(16b - 16(24 - b) = b(24 - b)\\).\n\nSimplify: \\(b^2 + 8b - 384 = 0\\), which factors as \\((b - 16)(b + 24) = 0\\).\n\nA distance must be positive, so \\(b = 16\\) feet.\n\n**Answer:** 16",
+  "explanation_source": "drafted",
+  "answer_stated": "16",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

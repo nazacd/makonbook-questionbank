@@ -1,0 +1,53 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  48,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 6,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     6
+    ],
+    [
+     8,
+     42
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    6
+   ]
+  },
+  {
+   "at": [
+    4,
+    24
+   ]
+  },
+  {
+   "at": [
+    8,
+    42
+   ]
+  }
+ ],
+ "xlabel": "Distance from starting line (kilometers)",
+ "ylabel": "Time on race clock (minutes)",
+ "title": null,
+ "equal": false
+}

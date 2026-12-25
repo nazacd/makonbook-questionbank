@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY154",
+  "qid": "math-m2-13",
+  "action": "rewrite",
+  "note": "The fixed-total equation repeated another item; replaced it with a question that finds how two scoop sizes compare from the equation relating them.",
+  "passage": null,
+  "stem": "A potter measures dry glaze powder with two scoops. The small scoop holds \\(x\\) grams of powder when full, and the large scoop holds \\(y\\) grams when full. The equation \\(5x = 2y\\) shows that 5 full small scoops hold the same mass of powder as 2 full large scoops. The mass of powder in 1 full large scoop is how many times the mass in 1 full small scoop?",
+  "choices": {
+   "A": "0.4",
+   "B": "1.5",
+   "C": "2.5",
+   "D": "3"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Dividing both sides of \\(5x = 2y\\) by 2 gives \\(y = 2.5x\\), so a full large scoop holds 2.5 times the mass that a full small scoop holds.",
+  "distractors": {
+   "A": "Gives the mass of a small scoop as a fraction of the mass of a large scoop.",
+   "B": "Finds how many times the small-scoop mass must be added to reach the large-scoop mass, not the ratio of the masses.",
+   "D": "Subtracts 2 from 5 instead of dividing."
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ }
+]

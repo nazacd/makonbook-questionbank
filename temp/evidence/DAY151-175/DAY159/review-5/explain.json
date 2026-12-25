@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "english-m2-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The sentence begins with the modifying phrase \"Locked by its brake and dragged along the rail.\" The noun right after the comma must be the thing that is locked and dragged.\n\nOnly a wheel can be locked by its brake and dragged along the rail, so the main clause must begin with \"a wheel,\" as in choice B.\n\n- A is wrong because it makes \"a flat spot\" the thing that is locked and dragged.\n- C is wrong because it makes \"friction\" the thing that is locked and dragged.\n- D is wrong because it makes \"the metal\" the thing that is locked by its brake.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Form, Structure, and Sense",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "One solution is \\(x = 3\\). The other solutions come from \\(x^2 - 12x + c = 0\\). There are exactly two distinct real solutions in two cases.\n\nCase 1: The quadratic has one repeated solution that is not 3. Its discriminant is zero: \\(144 - 4c = 0\\), so \\(c = 36\\). The repeated solution is 6, so the solutions are 3 and 6.\n\nCase 2: The quadratic has two different solutions, one of which is 3. Substituting gives \\(9 - 36 + c = 0\\), so \\(c = 27\\). The quadratic's solutions are 3 and 9, so the equation's solutions are 3 and 9.\n\nThe sum of the possible values of \\(c\\) is \\(36 + 27 = 63\\).\n\n**Answer:** 63",
+  "explanation_source": "drafted",
+  "answer_stated": "63",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ }
+]

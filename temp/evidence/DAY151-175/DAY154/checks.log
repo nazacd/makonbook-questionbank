@@ -9,7 +9,7 @@ $ REVIEW_JSONL=DAY154/questions.jsonl go test -count=1 ./internal/practice -run 
     partner_offline_test.go:24: DAY154 98 items, 0 yellow
 --- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.054s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.067s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 5, missing or mismatched assets [] -> ok

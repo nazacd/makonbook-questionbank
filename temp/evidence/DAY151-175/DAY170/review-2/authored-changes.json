@@ -1,0 +1,118 @@
+[
+ {
+  "day": "DAY170",
+  "qid": "english-m2-25",
+  "action": "edit",
+  "note": "The notes wrongly called the frames of a patua scroll vertical; the second note and choice D now say that the frames are often stacked one above another.",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- Patuas are scroll painters of West Bengal, India.\n- Their picture scrolls are divided into frames, often stacked one above another.\n- During a performance, the painter unrolls the scroll one frame at a time.\n- The painter points to each scene while singing the story.\n- The paints were traditionally made from plants and minerals.\n- The village of Naya is a known center of the art.",
+  "stem": "The student wants to describe what a patua does during a performance. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "Patuas, some of whom work in the village of Naya, are scroll painters of West Bengal, India.",
+   "B": "Patuas paint scrolls divided into frames, traditionally using colors made from plants and minerals.",
+   "C": "Unrolling a scroll frame by frame, a patua points to each scene while singing the story.",
+   "D": "The scrolls made by the patuas of West Bengal are divided into frames, often stacked one above another."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "This choice reports the performer’s actions: unrolling, pointing, and singing.",
+  "distractors": {
+   "A": "Tells who and where patuas are, not what they do in performance.",
+   "B": "Describes how scrolls are made, not performed.",
+   "D": "Describes the layout of the scrolls, not a performance."
+  },
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m1-18",
+  "action": "rewrite",
+  "note": "The question turned on cylinder volume; replaced it with a pickle stand whose daily sales lead to a quadratic equation.",
+  "passage": null,
+  "stem": "When a farm stand charges \\(p\\) dollars for a jar of pickles, where \\(0 < p < 20\\), it sells \\(40 - 2p\\) jars each day. There are two prices at which the stand’s daily sales of pickles total $150. At the higher of these two prices, how many jars does the stand sell each day?",
+  "choices": {
+   "A": "5",
+   "B": "10",
+   "C": "15",
+   "D": "30"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Daily sales are \\(p(40 - 2p) = 150\\), or \\(p^2 - 20p + 75 = 0\\), so \\(p = 5\\) or \\(p = 15\\). At $15 per jar, the stand sells \\(40 - 2(15) = 10\\) jars.",
+  "distractors": {
+   "A": "Gives the lower price, in dollars.",
+   "C": "Gives the higher price, in dollars, instead of the number of jars.",
+   "D": "Gives the number of jars sold at the lower price."
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m1-20",
+  "action": "rewrite",
+  "note": "The question turned on circle areas; replaced it with a radical equation about an arrow’s mass before and after a heavier tip is fitted.",
+  "passage": null,
+  "stem": "An archer replaces the tip of an arrow with one that is 9 grams heavier. Shot from the same bow, the arrow now leaves at 56 meters per second instead of 70 meters per second. The equation \\(70\\sqrt{m} = 56\\sqrt{m + 9}\\) models this situation, where \\(m\\) is the original mass, in grams, of the arrow. According to the model, what was the original mass, in grams, of the arrow?",
+  "choices": {
+   "A": "45",
+   "B": "36",
+   "C": "25",
+   "D": "16"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Dividing each side by 14 gives \\(5\\sqrt{m} = 4\\sqrt{m + 9}\\). Squaring gives \\(25m = 16(m + 9)\\), so \\(9m = 144\\) and \\(m = 16\\).",
+  "distractors": {
+   "A": "Drops the radicals without squaring 70 and 56, and then adds 9 grams.",
+   "B": "Drops the radicals without squaring 70 and 56, solving \\(70m = 56(m + 9)\\).",
+   "C": "Gives the mass of the arrow with the heavier tip."
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m2-06",
+  "action": "rewrite",
+  "note": "The question tested the rate of change of a linear function; replaced it with a two-variable equation about hot water use and the trade-off between the variables.",
+  "passage": null,
+  "stem": "In one household, each shower uses 15 gallons of hot water from the water heater, and each dishwasher load uses 5 gallons. The equation \\(15s + 5d = 90\\) represents a day on which \\(s\\) showers and \\(d\\) dishwasher loads use a total of 90 gallons of hot water. If the value of \\(s\\) increases by 1 and the equation remains true, by how much must the value of \\(d\\) decrease?",
+  "choices": null,
+  "key": "3",
+  "accepted": [
+   "3"
+  ],
+  "figures": [],
+  "rationale": "Increasing \\(s\\) by 1 adds 15 to the left side, so \\(5d\\) must decrease by 15. That means \\(d\\) decreases by \\(\\frac{15}{5} = 3\\).",
+  "distractors": {},
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m2-10",
+  "action": "rewrite",
+  "note": "The question could be solved as a simple ratio; replaced it with two equations in two unknown tooth counts and an ask for their sum.",
+  "passage": null,
+  "stem": "A clockmaker builds clocks from identical large gears, called wheels, and identical small gears, called pinions. The 4 wheels and 3 pinions in one clock have a total of 270 teeth. The 2 wheels and 3 pinions in another clock have a total of 150 teeth. What is the total number of teeth on 1 wheel and 1 pinion?",
+  "choices": null,
+  "key": "70",
+  "accepted": [
+   "70"
+  ],
+  "figures": [],
+  "rationale": "If a wheel has \\(w\\) teeth and a pinion has \\(p\\) teeth, then \\(4w + 3p = 270\\) and \\(2w + 3p = 150\\). Subtracting gives \\(2w = 120\\), so \\(w = 60\\) and \\(p = 10\\). The total is \\(60 + 10 = 70\\).",
+  "distractors": {},
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ }
+]

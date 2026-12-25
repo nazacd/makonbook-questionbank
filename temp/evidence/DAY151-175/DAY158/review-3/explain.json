@@ -1,0 +1,54 @@
+[
+ {
+  "qid": "english-m2-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The underlined sentence describes what a visitor \"might suppose\" on seeing nearly identical hangings: that one of them is an imitation.\n\nThe next sentence begins with \"Yet\" and explains why that may be wrong: both may have been woven from a single cartoon, so neither is more original than the other. The underlined sentence therefore raises a possible assumption that the following sentence gives a reason to question. **C** is correct.\n\n- **A** is wrong: the text never mentions rival workshops copying one another, and the sentence reports only what a visitor might suppose.\n- **B** is wrong: the change for a new buyer (a different coat of arms) appears in the previous sentence, not the underlined one.\n- **D** is wrong: the sentence is not the text's conclusion; the text goes on to question the idea it raises.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Craft and Structure",
+  "skill": "Text Structure and Purpose",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-03",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Substitute each input into \\(f(x) = 5 - 3x\\).\n\n\\[f(-1) = 5 - 3(-1) = 8\\]\n\\[f(0) = 5 - 3(0) = 5\\]\n\\[f(4) = 5 - 3(4) = -7\\]\n\nFrom least to greatest, the values are \\(-7\\), \\(5\\), \\(8\\), which is \\(f(4)\\), \\(f(0)\\), \\(f(-1)\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-08",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "When the person stands still, both legs are vertical, so the hips are 90 centimeters above the floor.\n\nIn the middle of a step, the two legs and the floor form an isosceles triangle. A vertical line from the hips splits the 108-centimeter base into two parts of 54 centimeters, making two right triangles with hypotenuse 90.\n\nBy the Pythagorean theorem, the height of the hips is\n\\[h = \\sqrt{90^2 - 54^2} = \\sqrt{5184} = 72\\]\n\nThe hips are \\(90 - 72 = 18\\) centimeters lower.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(n\\) be the number of rows now. There are \\(n - 1\\) gaps between the first and last rows, so the distance between those rows is \\(2(n - 1)\\) meters.\n\nAfter replanting there are \\(n - 6\\) rows and \\(n - 7\\) gaps, so the same distance is \\(2.5(n - 7)\\) meters.\n\nSet the two expressions equal.\n\\[2(n - 1) = 2.5(n - 7)\\]\n\\[2n - 2 = 2.5n - 17.5\\]\n\\[15.5 = 0.5n\\]\n\\[n = 31\\]\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

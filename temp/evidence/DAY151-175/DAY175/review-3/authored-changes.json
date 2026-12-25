@@ -1,0 +1,21 @@
+[
+ {
+  "day": "DAY175",
+  "qid": "math-m2-09",
+  "passage": null,
+  "stem": "A lunar rover’s mission lasts \\(n\\) days. The rover stays parked on 3 of these days and drives the same distance on each of the other days. The equation \\(\\frac{72}{n - 3} = 9\\) states that the rover drives a total of 72 kilometers at 9 kilometers per driving day. How many days does the mission last?",
+  "choices": null,
+  "key": "11",
+  "accepted": [
+   "11"
+  ],
+  "figures": [],
+  "rationale": "Multiplying both sides of the equation by \\(n - 3\\) gives \\(72 = 9(n - 3)\\), so \\(n - 3 = 8\\) and \\(n = 11\\).",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item repeated an older template (an absolute value equation for two positions, find the greater); replaced with a rational equation for the length of a rover mission that includes parked days."
+ }
+]

@@ -1,0 +1,177 @@
+[
+ {
+  "day": "DAY157",
+  "qid": "english-m2-02",
+  "passage": "Nick Bantock’s illustrated novel *Griffin and Sabine* unfolds through postcards and letters exchanged by two artists. Some of its pages have real envelopes attached, with folded letters tucked inside. To follow the story, readers must open each envelope, pull out the letter, and unfold it. Reading the novel is therefore an unusually ______ experience.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "hands-on",
+   "B": "predictable",
+   "C": "competitive",
+   "D": "passive"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Readers open envelopes, pull out letters, and unfold them, so they physically handle parts of the story, which makes the experience “hands-on.”",
+  "distractors": {
+   "B": "Nothing suggests that readers can tell what will happen next.",
+   "C": "Readers are not described as trying to outdo anyone.",
+   "D": "Contradicts the active steps that readers must take."
+  },
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The passage repeated the argument of an older item (a narrator whose exact details betray his feelings); replaced it with a new subject, a novel with letters that readers remove from envelopes."
+ },
+ {
+  "day": "DAY157",
+  "qid": "math-m1-02",
+  "passage": null,
+  "stem": "A museum wants to lend at least 1 audio guide for every 5 visitors each day. The inequality \\(5g \\ge v\\) represents this goal, where \\(g\\) is the number of audio guides lent and \\(v\\) is the number of visitors that day. The table shows data for four days.\n\n| Day | Audio guides lent | Visitors |\n|---|---|---|\n| Tuesday | 45 | 240 |\n| Wednesday | 60 | 310 |\n| Thursday | 52 | 255 |\n| Friday | 70 | 365 |\n\nOn which day did the museum meet its goal?",
+  "choices": {
+   "A": "Tuesday",
+   "B": "Wednesday",
+   "C": "Thursday",
+   "D": "Friday"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "On Thursday, \\(5(52) = 260\\), and \\(260 \\ge 255\\), so the goal was met. On the other days, \\(5g\\) is 225, 300, and 350, which is less than 240, 310, and 365, respectively.",
+  "distractors": {
+   "A": "Picks the day with the fewest visitors, but \\(5(45) = 225\\) is less than 240.",
+   "B": "Picks a day that comes close, but \\(5(60) = 300\\) is less than 310.",
+   "D": "Picks the day with the most guides lent, but \\(5(70) = 350\\) is less than 365."
+  },
+  "skill": "Linear inequalities in one or two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The integer-inequality item reused an older item’s expression, ask, and answer; replaced it with a check of table data against a two-variable inequality."
+ },
+ {
+  "day": "DAY157",
+  "qid": "math-m1-04",
+  "passage": null,
+  "stem": "Ana and Raj carry two-way radios that work only when the radios are at most 6.5 miles apart. From the point where two straight, level roads cross at a right angle, Ana walks 2.5 miles along one road and stops. Raj walks along the other road. How far, in miles, will Raj be from the crossing when he reaches the greatest distance at which the radios still work?",
+  "choices": {
+   "A": "4.0",
+   "B": "6.0",
+   "C": "6.5",
+   "D": "9.0"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The crossing, Ana, and Raj form a right triangle with a hypotenuse of 6.5 miles and one leg of 2.5 miles. Raj’s distance from the crossing is \\(\\sqrt{6.5^2 - 2.5^2} = \\sqrt{36} = 6\\) miles.",
+  "distractors": {
+   "A": "Subtracts 2.5 from 6.5 instead of using the Pythagorean theorem.",
+   "C": "Uses the greatest distance between the radios as Raj’s distance from the crossing.",
+   "D": "Adds 2.5 and 6.5."
+  },
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The wire item used the same triangle and the same four choices as an older item; replaced it with a missing-leg problem about the range of two-way radios."
+ },
+ {
+  "day": "DAY157",
+  "qid": "math-m2-02",
+  "passage": null,
+  "stem": "When a builder uses standard bricks, the function \\(B(a) = 7a\\) gives the approximate number of bricks needed for a wall with a face area of \\(a\\) square feet. A rectangular wall that is 12 feet long and 3 feet high will be made 2 feet higher along its entire length. According to the function, approximately how many additional bricks are needed?",
+  "choices": {
+   "A": "98",
+   "B": "168",
+   "C": "252",
+   "D": "420"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The added part of the wall has a face area of \\(12 \\cdot 2 = 24\\) square feet, and \\(B(24) = 7(24) = 168\\).",
+  "distractors": {
+   "A": "Adds 12 and 2 instead of multiplying them, which gives \\(7(14) = 98\\).",
+   "C": "Gives the number of bricks in the original wall, \\(7(36) = 252\\).",
+   "D": "Gives the number of bricks in the entire taller wall, \\(7(60) = 420\\)."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The interpretation item shared its scenario and model with another new item; replaced it with a brick-count function applied to the added area of a wall."
+ },
+ {
+  "day": "DAY157",
+  "qid": "math-m2-03",
+  "passage": null,
+  "stem": "A teacher converts every raw score on a 40-point quiz to a score on a 100-point scale by multiplying the raw score by the same constant, so a raw score of 40 becomes a converted score of 100. The raw scores of two students differ by 6 points. By how many points do their converted scores differ?",
+  "choices": null,
+  "key": "15",
+  "accepted": [
+   "15"
+  ],
+  "figures": [],
+  "rationale": "Each raw point is worth \\(\\frac{100}{40} = 2.5\\) converted points, so a difference of 6 raw points becomes a difference of \\(6(2.5) = 15\\) converted points.",
+  "distractors": {},
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The abstract p-to-q ratio item repeated an older one; replaced it with a proportional score conversion that asks for a difference between converted scores."
+ },
+ {
+  "day": "DAY157",
+  "qid": "math-m2-12",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = 3x^2 - 5\\). For what value of \\(n\\) is \\(f(n + 1)\\) exactly 45 greater than \\(f(n)\\)?",
+  "choices": {
+   "A": "15",
+   "B": "14",
+   "C": "8",
+   "D": "7"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "\\(f(n + 1) - f(n) = 3(n + 1)^2 - 3n^2 = 3(2n + 1)\\). Setting \\(3(2n + 1) = 45\\) gives \\(2n + 1 = 15\\), so \\(n = 7\\).",
+  "distractors": {
+   "A": "Stops at the value of \\(2n + 1\\).",
+   "B": "Gives the value of \\(2n\\).",
+   "C": "Gives the larger input, \\(n + 1\\)."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The quadratic matched an older item; replaced it with a new function and a question about consecutive inputs whose outputs differ by a given amount."
+ },
+ {
+  "day": "DAY157",
+  "qid": "math-m2-14",
+  "passage": null,
+  "stem": "As an air bubble released by a cave diver rises through still water, the function \\(V(d) = \\frac{120}{d + 10}\\) models the volume of the bubble, in milliliters, when it is \\(d\\) meters below the surface, for \\(0 \\le d \\le 50\\). According to the model, at what depth, in meters, is the volume of the bubble one third of its volume at the surface?",
+  "choices": {
+   "A": "5",
+   "B": "20",
+   "C": "30",
+   "D": "40"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "At the surface, \\(V(0) = 12\\), and one third of 12 is 4. Solving \\(\\frac{120}{d + 10} = 4\\) gives \\(d + 10 = 30\\), so \\(d = 20\\).",
+  "distractors": {
+   "A": "Finds where the volume has decreased by one third, to 8 milliliters.",
+   "C": "Stops at the value of \\(d + 10\\).",
+   "D": "Adds 10 to 30 instead of subtracting it."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The pebble-in-a-shaft scenario and model were already used; replaced them with a rational model of a cave diver's rising bubble."
+ }
+]

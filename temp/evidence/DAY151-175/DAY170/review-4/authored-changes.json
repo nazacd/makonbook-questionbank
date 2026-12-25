@@ -1,0 +1,21 @@
+[
+ {
+  "day": "DAY170",
+  "qid": "math-m2-10",
+  "action": "rewrite",
+  "note": "Two bundles of the same two items repeated another item; replaced it with a system about the ages of two clocks in two different years.",
+  "passage": null,
+  "stem": "A museum owns two antique tower clocks that run on iron gears. In this question, the age of a clock in a given year is the number of years since the year in which it was made. In 1990, the age of the older clock was 4 times the age of the newer clock. In 2020, the age of the older clock was 3 times the age of the newer clock. In what year was the older clock made?",
+  "choices": null,
+  "key": "1750",
+  "accepted": [
+   "1750"
+  ],
+  "figures": [],
+  "rationale": "Let \\(a\\) and \\(b\\) be the ages of the older and newer clocks in 1990. Then \\(a = 4b\\) and \\(a + 30 = 3(b + 30)\\). Substituting gives \\(4b + 30 = 3b + 90\\), so \\(b = 60\\) and \\(a = 240\\). The older clock was made in \\(1990 - 240 = 1750\\).",
+  "distractors": {},
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ }
+]

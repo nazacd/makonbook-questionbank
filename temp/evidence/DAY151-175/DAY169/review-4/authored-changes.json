@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY169",
+  "qid": "math-m1-17",
+  "action": "rewrite",
+  "note": "The 30° angle of elevation from a half-length ratio repeated an older item; replaced it with the length of a row found from two 45°-45°-90° triangles.",
+  "passage": null,
+  "stem": "The chairs in the front row of a choir are arranged in a straight line on a level floor. The director stands 8 feet from the midpoint of the row, on the line that passes through the midpoint and is perpendicular to the row. From where the director stands, the direction to each end of the row makes a 45° angle with the direction to the midpoint. What is the length, in feet, of the row?",
+  "choices": {
+   "A": "8",
+   "B": "\\(8\\sqrt{2}\\)",
+   "C": "16",
+   "D": "\\(16\\sqrt{2}\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The director, the midpoint, and one end of the row form a right triangle with a 45° angle, so its legs are equal and half of the row is 8 feet long. The whole row is \\(2(8) = 16\\) feet long.",
+  "distractors": {
+   "A": "Gives the length of only half of the row.",
+   "B": "Gives the distance from the director to one end of the row.",
+   "D": "Doubles the hypotenuse instead of the leg."
+  },
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ }
+]

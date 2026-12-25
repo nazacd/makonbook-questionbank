@@ -1,0 +1,139 @@
+[
+ {
+  "day": "DAY174",
+  "qid": "math-m1-22",
+  "passage": null,
+  "stem": "![Graph of a line. The horizontal axis shows distance from the starting line from 0 to 8 kilometers, labeled every kilometer. The vertical axis shows time on the race clock from 0 to 48 minutes, labeled every 6 minutes. The line rises from (0, 6) through (4, 24) to (8, 42).](new:fig1)\n\nIn a crowded race, the race clock starts before Dana reaches the starting line. After crossing the starting line, Dana and another runner, Omar, each run at a constant speed. The graph shows the time on the race clock, in minutes, when Dana is \\(d\\) kilometers past the starting line. Omar crosses the starting line at the same moment as Dana, but he takes 0.5 minute longer than Dana to run each kilometer. Which function gives the time on the race clock, in minutes, when Omar is \\(d\\) kilometers past the starting line?",
+  "choices": {
+   "A": "\\(f(d) = 4d + 6\\)",
+   "B": "\\(f(d) = 4.5d + 6.5\\)",
+   "C": "\\(f(d) = 5d + 6\\)",
+   "D": "\\(f(d) = 5d + 6.5\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of a line. The horizontal axis shows distance from the starting line from 0 to 8 kilometers, labeled every kilometer. The vertical axis shows time on the race clock from 0 to 48 minutes, labeled every 6 minutes. The line rises from (0, 6) through (4, 24) to (8, 42).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      8,
+      1
+     ],
+     "y": [
+      0,
+      48,
+      6
+     ],
+     "xnum": 1,
+     "ynum": 6,
+     "segments": [
+      {
+       "points": [
+        [
+         0,
+         6
+        ],
+        [
+         8,
+         42
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "at": [
+        0,
+        6
+       ]
+      },
+      {
+       "at": [
+        4,
+        24
+       ]
+      },
+      {
+       "at": [
+        8,
+        42
+       ]
+      }
+     ],
+     "xlabel": "Distance from starting line (kilometers)",
+     "ylabel": "Time on race clock (minutes)",
+     "title": null,
+     "equal": false
+    }
+   }
+  ],
+  "rationale": "The line has slope \\(\\frac{42 - 6}{8 - 0} = 4.5\\), so Dana runs each kilometer in 4.5 minutes, and she crosses the starting line when the clock shows 6 minutes. Omar also starts at 6 minutes but takes \\(4.5 + 0.5 = 5\\) minutes per kilometer, so \\(f(d) = 5d + 6\\).",
+  "distractors": {
+   "A": "Subtracts 0.5 from the time per kilometer, making Omar faster than Dana.",
+   "B": "Adds the extra 0.5 minute once, to the starting value, instead of for each kilometer.",
+   "D": "Adds 0.5 to both the time per kilometer and the starting value."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The item repeated an older template (difference of the slopes of two graphed lines); replaced with a race-clock graph whose slope must be adjusted, with the starting value kept, to write a second runner’s function."
+ },
+ {
+  "day": "DAY174",
+  "qid": "math-m2-07",
+  "passage": null,
+  "stem": "A mason planned a straight brick wall with a rectangular front face 12 meters long and 2 meters high. The plan was changed so that the wall will be only 1.5 meters high, but the area of its rectangular front face will stay the same. How long, in meters, will the wall be under the new plan?",
+  "choices": {
+   "A": "12.5",
+   "B": "16",
+   "C": "18",
+   "D": "36"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The planned face has an area of \\(12(2) = 24\\) square meters. A face that is 1.5 meters high with the same area has a length of \\(\\frac{24}{1.5} = 16\\) meters.",
+  "distractors": {
+   "A": "Keeps the perimeter of the face the same instead of the area.",
+   "C": "Multiplies the original length by the new height.",
+   "D": "Multiplies the original area by the new height instead of dividing."
+  },
+  "skill": "Area and volume",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item repeated an older template (a rectangle minus one opening); replaced with a question about the new length of a wall when its height changes and its face area stays the same."
+ },
+ {
+  "day": "DAY174",
+  "qid": "math-m2-16",
+  "passage": null,
+  "stem": "Water enters a fish pond through an inlet and leaves it through an outlet, and each can be opened or closed. Whenever the inlet is open, it raises the water level at one constant rate. Whenever the outlet is open, it lowers the water level at another constant rate. Nothing else changes the level. On Monday, the inlet was open for 5 hours and the outlet for 2 hours, and the level rose by a total of 11 centimeters. On Tuesday, the inlet was open for 3 hours and the outlet for 4 hours, and the level rose by a total of 1 centimeter. By how many centimeters will the level rise if the inlet is open for 6 hours and the outlet stays closed?",
+  "choices": {
+   "A": "6",
+   "B": "12",
+   "C": "15",
+   "D": "18"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Let \\(x\\) be the rate for the inlet and \\(y\\) the rate for the outlet, in centimeters per hour. Then \\(5x - 2y = 11\\) and \\(3x - 4y = 1\\). Doubling the first equation and subtracting the second gives \\(7x = 21\\), so \\(x = 3\\) and \\(y = 2\\). In 6 hours, the inlet alone raises the level by \\(6(3) = 18\\) centimeters.",
+  "distractors": {
+   "A": "Finds the change with both the inlet and the outlet open for 6 hours.",
+   "B": "Uses the outlet’s rate of 2 centimeters per hour instead of the inlet’s rate.",
+   "C": "Gives the rise that the inlet alone produced on Monday, in 5 hours."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The item repeated an older template (one stock shrinks, one grows, find when they are equal); replaced with two days of inlet and outlet use that must be modeled as a system to find the inlet’s effect alone."
+ }
+]

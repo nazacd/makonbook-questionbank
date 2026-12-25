@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY155",
+  "qid": "math-m2-09",
+  "passage": null,
+  "stem": "The width of a rectangle is 8 inches. If the length of the rectangle is increased by 5 inches and the width is not changed, by how many square inches will the area of the rectangle increase?",
+  "choices": {
+   "A": "5",
+   "B": "10",
+   "C": "13",
+   "D": "40"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If the original length is \\(L\\) inches, the area changes from \\(8L\\) to \\(8(L + 5) = 8L + 40\\) square inches, an increase of 40 square inches.",
+  "distractors": {
+   "A": "Assumes that the area increases by the same number as the length.",
+   "B": "Gives the increase in the perimeter, 2(5).",
+   "C": "Adds 8 and 5 instead of multiplying them."
+  },
+  "action": "rewrite",
+  "note": "The item repeated a comparison of the areas of two squares; it now asks for the increase in the area of a rectangle when only its length changes.",
+  "skill": "Area and volume",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy"
+ }
+]

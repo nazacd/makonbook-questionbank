@@ -12,8 +12,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 3. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 76 of 98 and rated 20 items easier and 2 harder (see audit.csv).
+- Revised after review or similarity inspection: 7. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 77 of 98 and rated 19 items easier and 2 harder (see audit.csv).
 
 ## Unresolved
 
@@ -23,7 +23,11 @@ None.
 
 - english-m1-08 (editor): The key called Benno a singer, which the text did not state, so the text now identifies him as one of the choir’s basses.
 - english-m2-27 (editor): The period in the stem stood outside the closing quotation mark and has been moved inside.
+- math-m1-09 (similarity): The shed roof with a 5-in-12 rise repeated another item; replaced with sloped roof insulation and a question about how one variable changes with the other.
+- math-m1-13 (similarity): Solving a craft formula for its input repeated another item; replaced with building an equation for the width of a book's cover cloth.
+- math-m1-22 (similarity): The round-robin tournament repeated two other items; replaced with a shelter-building time model in which two group sizes share one output. / The a/n + bn model with a second equal input repeated an older item; replaced it with an absolute value scoring function and the distance between two guesses. / The jar-guessing scenario with absolute-distance scoring repeated an older item; replaced it with a rational function for the mean age of a skit group, where a parameter must be found before solving for the input.
 - math-m2-02 (editor): Choice B, y > y - 45, was true for every y and so could be defended as a necessary condition; it is now y > 45 + y, which is never true.
+- math-m2-04 (similarity): The printing break-even situation repeated another item; replaced with a press counter that starts above zero and equal stacks of covers.
 
 ## Blueprint
 
@@ -48,9 +52,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY160/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY160 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.01s)
+--- PASS: TestPartnerOffline (0.04s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.026s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.060s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 7, missing or mismatched assets [] -> ok

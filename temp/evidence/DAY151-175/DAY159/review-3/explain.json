@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "math-m1-08",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Substitute \\(x = 2\\) and \\(y = 5\\) into the first equation: \\(3(2) + 2(5) = 16\\). This is true.\n\nSubstitute into the second equation: \\(4(2) - 5 = 3\\), which is not \\(13\\). This is false.\n\nA solution to a system must satisfy both equations, so \\((2, 5)\\) is not a solution because it satisfies only the first equation.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-11",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The output equals the input when \\(f(x) = x\\).\n\n\\[5x - 28 = x\\]\n\\[4x = 28\\]\n\\[x = 7\\]\n\n**Answer:** 7",
+  "explanation_source": "drafted",
+  "answer_stated": "7",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The total mass of the 8 bolts is \\(8m\\) grams, and the removed bolt has a mass of \\(m + 14\\) grams.\n\nSubtract the removed mass from the total.\n\\[8m - (m + 14) = 8m - m - 14 = 7m - 14\\]\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Equivalent expressions",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

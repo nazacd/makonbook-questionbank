@@ -1,0 +1,47 @@
+[
+ {
+  "day": "DAY159",
+  "qid": "english-m2-18",
+  "action": "rewrite",
+  "note": "The flat-spot scenario repeated another item; replaced with a parallel-structure question about naming steam locomotives by their wheel counts.",
+  "passage": "A steam locomotive can be described by its wheels alone. A system devised by Frederick Methvan Whyte counts the wheels in three groups, from front to back: the small wheels that guide the engine into curves, the large driving wheels that the pistons turn, and ______ An engine with four, six, and two wheels in these groups is called a 4-6-2.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "small wheels help to support the rear.",
+   "B": "the small wheels that help support the rear.",
+   "C": "helping to support the rear with small wheels.",
+   "D": "the rear is supported by small wheels."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The list after the colon names three groups of wheels, so its last item must be a noun phrase like the first two: “the small wheels that help support the rear.”",
+  "distractors": {
+   "A": "Ends the list with a full clause (“small wheels help”) instead of a noun phrase naming the third group.",
+   "C": "Ends the list with an “-ing” phrase that names an action rather than a group of wheels.",
+   "D": "Ends the list with a full clause about the rear instead of a noun phrase naming the third group."
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY159",
+  "qid": "math-m2-19",
+  "action": "rewrite",
+  "note": "The factored cubic with exactly two solutions repeated an older item; replaced with a square fitted between the x-axis and a parabola, which leads to a quadratic equation in the side length.",
+  "passage": null,
+  "stem": "In the \\(xy\\)-plane, a square has one side on the \\(x\\)-axis. The other two vertices of the square lie above the \\(x\\)-axis on the graph of \\(y = 30 - \\frac{1}{2}x^2\\). What is the area, in square units, of the square?",
+  "choices": null,
+  "key": "144",
+  "accepted": [
+   "144"
+  ],
+  "figures": [],
+  "rationale": "The graph is symmetric about the y-axis, so if the square has side length \\(s\\), its upper right vertex is \\(\\left(\\frac{s}{2}, s\\right)\\). Then \\(s = 30 - \\frac{1}{2}\\left(\\frac{s}{2}\\right)^2\\), which gives \\(s^2 + 8s - 240 = 0\\), or \\((s - 12)(s + 20) = 0\\). Since \\(s > 0\\), \\(s = 12\\) and the area is \\(12^2 = 144\\).",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "hard"
+ }
+]

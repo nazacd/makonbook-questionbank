@@ -1,0 +1,21 @@
+[
+ {
+  "day": "DAY171",
+  "qid": "math-m1-16",
+  "passage": null,
+  "stem": "A city fountain runs a different number of water jets at different times of day. The number of jets running at noon is 75% of the number running in the morning and 30% of the number running in the evening. If 36 more jets run in the evening than in the morning, how many jets run at noon?",
+  "choices": null,
+  "key": "18",
+  "accepted": [
+   "18"
+  ],
+  "figures": [],
+  "rationale": "Let \\(n\\) be the number of jets running at noon. Then \\(\\frac{n}{0.75}\\) jets run in the morning and \\(\\frac{n}{0.3}\\) run in the evening, so \\(\\frac{10n}{3} - \\frac{4n}{3} = 36\\). This gives \\(2n = 36\\), so \\(n = 18\\). (There are 24 jets in the morning and 60 in the evening.)",
+  "distractors": {},
+  "skill": "Percentages",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The item repeated an older template (a 60% increase, a known net change, find the later decrease); replaced with one quantity given as a percent of two different bases whose difference is known."
+ }
+]

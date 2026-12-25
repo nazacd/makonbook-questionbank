@@ -227,8 +227,8 @@ def problems(Ts,name):
                 bad=[i for i in a['issues'] if i['severity']!='cosmetic']
                 if a['verdict']!='key_correct' or bad or a.get('proposed_fix') or a.get('transcription_fix'):
                     P.append(dict(kind='review',verdict=a['verdict'],reason=a['reason'],proof=a.get('proof'),issues=a['issues'],proposed_fix=a.get('proposed_fix'),proposed_key=a.get('proposed_key'),solvers=[g[s][q] for s in('solve_a','solve_b')],flags=aq.get(q)))
-                elif any(g[s][q]['answer']!=rv.source(T,q)['bank_key'] for s in('solve_a','solve_b')) and x['type']=='mcq' and x['subject']=='english':
-                    P.append(dict(kind='solver split',reason='A blind solver chose another answer; sharpen the question so that only the key can be defended. '+a['reason'],solvers=[g[s][q] for s in('solve_a','solve_b')]))
+                elif any(not rv.matches(g[s][q]['answer'],rv.source(T,q)['bank_key'],rv.source(T,q)['bank_accepted'],x['type']) for s in('solve_a','solve_b')):
+                    P.append(dict(kind='solver split',reason='A blind solver reached another answer; sharpen the question so that only the key can be defended. '+a['reason'],solvers=[g[s][q] for s in('solve_a','solve_b')]))
             for e in edits(day):
                 if e['qid']==q and e['_text']==etext(view(T,q)): P.append(dict(kind='editor',detail=f"{e['kind']}: {e['detail']}",suggested=e.get('fix')))
             m=math_problem(T,q)

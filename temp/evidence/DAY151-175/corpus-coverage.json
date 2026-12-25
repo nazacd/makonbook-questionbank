@@ -1,6 +1,16 @@
 {
  "base_commit": "d66bc8531b8979188f0f7058d71010df1c679d59",
  "distinct_slots": 12250,
+ "peer_slots": 588,
+ "peer_days": [
+  "DAY126",
+  "DAY127",
+  "DAY128",
+  "DAY129",
+  "DAY130",
+  "DAY131"
+ ],
+ "peer_source": "origin/claude/practical-ptolemy-o14sw2 a133bb2d21ab86f333dc5dd2a1e76aa05dceec3f (unfinished checkpoint)",
  "slots_day1_100": 9800,
  "sources": {
   "root": 9604,
@@ -78,6 +88,18 @@
    "days_present": 19,
    "days_above_125": []
   },
+  "origin/claude/practical-ptolemy-o14sw2": {
+   "commit": "a133bb2d21ab86f333dc5dd2a1e76aa05dceec3f",
+   "days_present": 104,
+   "days_above_125": [
+    126,
+    127,
+    128,
+    129,
+    130,
+    131
+   ]
+  },
   "origin/claude/sleepy-ramanujan-yc2m44": {
    "commit": "e5239af7b58368b0804989e3c3c56eeda0742368",
    "days_present": 19,
@@ -110,6 +132,6 @@
   }
  },
  "not_accessible": [
-  "DAY126-DAY150, DAY176 and higher, and any other range being generated in other sessions: no branch or file of it was present when this was written"
+  "DAY132-DAY150 (the parallel session had published only an unfinished checkpoint with DAY126-DAY131), DAY176 and higher, and any other range being generated in other sessions"
  ]
 }

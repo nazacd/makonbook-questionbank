@@ -1,0 +1,47 @@
+[
+ {
+  "day": "DAY159",
+  "qid": "english-m2-18",
+  "action": "rewrite",
+  "note": "The tapered-wheel explanation repeated an older item; replaced with a modifier-placement question about flat spots worn on locked wheels.",
+  "passage": "On some trains, a steady thumping from below is the sign of a damaged wheel. Hard braking on slippery rails can stop a wheel from turning while the train is still moving. Locked by its brake and dragged along the rail, ______ From then on, the damaged area strikes the rail once in every turn.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "a flat spot can form where the metal is worn away.",
+   "B": "a wheel can develop a flat spot where the metal is worn away.",
+   "C": "friction can wear away the metal and leave a flat spot on a wheel.",
+   "D": "the metal can be worn away, leaving a flat spot on a wheel."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The opening modifier “Locked by its brake and dragged along the rail” must describe the subject that follows it, and only a wheel is locked and dragged.",
+  "distractors": {
+   "A": "Makes the modifier describe the flat spot, which is the result of the dragging, not the thing that is locked by a brake.",
+   "C": "Makes the modifier describe friction, which cannot be locked by a brake.",
+   "D": "Makes the modifier describe the worn-away metal rather than the wheel that the brake locks."
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY159",
+  "qid": "math-m2-19",
+  "action": "rewrite",
+  "note": "The given-difference-of-solutions construction repeated an older item; replaced with a factored cubic in which two separate conditions each leave exactly two distinct solutions.",
+  "passage": null,
+  "stem": "\\[(x - 3)(x^2 - 12x + c) = 0\\]\n\nIn the given equation, \\(c\\) is a constant. The equation has exactly two distinct real solutions. What is the sum of all possible values of \\(c\\)?",
+  "choices": null,
+  "key": "63",
+  "accepted": [
+   "63"
+  ],
+  "figures": [],
+  "rationale": "One solution is always 3, so \\(x^2 - 12x + c = 0\\) must add exactly one new solution. Either it has a single solution, which requires \\(144 - 4c = 0\\) and \\(c = 36\\) (solutions 3 and 6), or one of its two solutions is 3, which requires \\(9 - 36 + c = 0\\) and \\(c = 27\\) (solutions 3 and 9). The sum is \\(36 + 27 = 63\\).",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "hard"
+ }
+]

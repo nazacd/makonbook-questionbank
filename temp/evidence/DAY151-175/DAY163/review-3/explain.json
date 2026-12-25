@@ -1,0 +1,54 @@
+[
+ {
+  "qid": "math-m1-03",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(v\\) be the volume, in milliliters, of one full can. The pitcher gets 1 can of concentrate and 3 cans of water, so 4 cans in all.\n\nAdding the 150 milliliters of lemon juice gives 1,590 milliliters:\n\\[4v + 150 = 1590\\]\n\nSubtract 150 from both sides to get \\(4v = 1440\\).\n\nDivide by 4 to get \\(v = 360\\).\n\n**Answer:** 360",
+  "explanation_source": "drafted",
+  "answer_stated": "360",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The distance between rows is 1.6 times the distance between vines in a row, so \\(a = 1.6b\\).\n\nSubstitute \\(N = 4000\\) into the formula:\n\\[4000 = \\frac{10{,}000}{ab}\\]\nThis gives \\(ab = 2.5\\).\n\nReplace \\(a\\) with \\(1.6b\\): \\(1.6b^2 = 2.5\\), so \\(b^2 = 1.5625\\) and \\(b = 1.25\\) (a distance is positive).\n\nThe question asks for the distance between rows: \\(a = 1.6(1.25) = 2\\).\n\n**Answer:** 2",
+  "explanation_source": "drafted",
+  "answer_stated": "2",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The graph is a line through \\((0, 0)\\), \\((4, 5)\\) and \\((8, 10)\\).\n\nIts slope is \\(\\frac{5 - 0}{4 - 0} = \\frac{5}{4}\\), and it passes through the origin, so \\(y = \\frac{5}{4}x\\).\n\nMultiply both sides by 4 to get \\(4y = 5x\\), or \\(5x - 4y = 0\\).\n\nCheck with the point \\((4, 5)\\): \\(5(4) - 4(5) = 0\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In the sample of 50 loans, there were \\(27 - 9 = 18\\) more English guides than French guides.\n\nAs a fraction of the sample, this is \\(\\frac{18}{50} = 0.36\\).\n\nApply the same fraction to all 1,000 loans: \\(0.36 \\times 1000 = 360\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Inference from sample statistics and margin of error",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

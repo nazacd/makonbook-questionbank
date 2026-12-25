@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-15",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The total burning time for a group is its mean times the number of candles. The beeswax candles burned \\(8x\\) hours in total, and the paraffin candles burned \\(12y\\) hours in total.\n\nSo the mean for all 20 candles is \\(\\frac{8x + 12y}{20}\\).\n\nThis mean is 6 hours less than the beeswax mean:\n\n\\[ \\frac{8x + 12y}{20} = x - 6 \\]\n\nMultiply both sides by 20 to get \\(8x + 12y = 20x - 120\\).\n\nSubtract \\(8x\\) from both sides to get \\(12y = 12x - 120\\), then divide by 12 to get \\(y = x - 10\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

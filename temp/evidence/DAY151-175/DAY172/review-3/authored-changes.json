@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY172",
+  "qid": "math-m1-12",
+  "passage": null,
+  "stem": "A painter fills a row of jars with gray paint, using the same amount of white paint in each jar but a different amount of black paint. The function \\(b(n) = 3(2)^n\\) gives the amount of black paint, in milliliters, in the \\(n\\)th jar, where \\(n\\) is a positive integer. Which jar is the first in the row to contain more than 40 milliliters of black paint?",
+  "choices": {
+   "A": "The 4th jar",
+   "B": "The 5th jar",
+   "C": "The 7th jar",
+   "D": "The 14th jar"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "\\(b(3) = 3(2)^3 = 24\\) and \\(b(4) = 3(2)^4 = 48\\). Since the amounts increase from jar to jar, the 4th jar is the first with more than 40 milliliters.",
+  "distractors": {
+   "B": "Assumes that the first jar holds 3 milliliters, as if the exponent were \\(n - 1\\).",
+   "C": "Treats the function as \\(3(2)(n) = 6n\\).",
+   "D": "Treats the function as \\(3n\\), ignoring the repeated doubling."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item asked for the expression for \\(f(kx)\\) of a quadratic, like an older item; replaced with an exponential function for black paint in a row of jars and a question about the first jar to pass a given amount."
+ }
+]

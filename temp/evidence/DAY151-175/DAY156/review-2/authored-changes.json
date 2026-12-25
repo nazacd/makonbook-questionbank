@@ -1,0 +1,125 @@
+[
+ {
+  "day": "DAY156",
+  "qid": "english-m1-02",
+  "passage": "Gardeners who clip boxwood into spheres and cones often wait for a stretch of cloudy weather before they begin. Each trim removes the outer layer of leaves and uncovers inner leaves that have grown in deep shade. Because these inner leaves are not used to direct sunlight, a few bright days can scorch them. Freshly clipped plants are thus especially ______ to sun damage.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "indifferent",
+   "B": "equivalent",
+   "C": "immune",
+   "D": "susceptible"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The newly uncovered leaves are not used to direct sunlight and can be scorched by it, so freshly clipped plants are likely to be harmed by, or “susceptible” to, sun damage.",
+  "distractors": {
+   "A": "Contradicts the statement that bright days can scorch the newly uncovered leaves.",
+   "B": "Nothing suggests that the plants are the same as sun damage.",
+   "C": "Reverses the logic: the leaves are easily scorched, not protected."
+  },
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The passage repeated an older item on low hedge patterns seen from above; replaced it with a new completion item on why boxwood is clipped in cloudy weather."
+ },
+ {
+  "day": "DAY156",
+  "qid": "math-m1-11",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = 4x - 27\\). For which of the following values of \\(x\\) is the value of \\(f(x)\\) closest to 0?",
+  "choices": {
+   "A": "0",
+   "B": "6",
+   "C": "7",
+   "D": "27"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The outputs are \\(f(0) = -27\\), \\(f(6) = -3\\), \\(f(7) = 1\\), and \\(f(27) = 81\\). Of these, 1 is closest to 0.",
+  "distractors": {
+   "A": "Chooses the input that is closest to 0 instead of the output that is closest to 0.",
+   "B": "Stops at an input with an output near 0, but \\(f(6) = -3\\) is 3 units from 0.",
+   "D": "Uses the constant 27 as the input that makes \\(4x - 27\\) equal to 0, overlooking the coefficient 4."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The parallel-line item matched an older item; replaced it with a comparison of how far four outputs of a linear function are from 0."
+ },
+ {
+  "day": "DAY156",
+  "qid": "math-m2-01",
+  "passage": null,
+  "stem": "Before shaping croissants for the oven, a baker wraps dough around a single slab of butter, rolls it flat, and folds it in thirds. Each time the baker rolls and folds the dough in thirds again, the number of butter layers triples. The function \\(L(n) = 3^n\\) gives the number of butter layers after \\(n\\) folds in thirds. What is the least number of folds in thirds that will give the dough more than 500 butter layers?",
+  "choices": null,
+  "key": "6",
+  "accepted": [
+   "6"
+  ],
+  "figures": [],
+  "rationale": "Since \\(3^5 = 243\\) and \\(3^6 = 729\\), 5 folds give too few layers and 6 folds are the fewest that give more than 500.",
+  "distractors": {},
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item reused the frame of an older item (the line x = 4 meeting a graph); replaced it with a new exponential situation that asks for the least input whose output passes a given value."
+ },
+ {
+  "day": "DAY156",
+  "qid": "math-m2-10",
+  "passage": null,
+  "stem": "One day, a bus station sold adult passes for $50 each and student passes for $30 each. The sales of these passes came to $3,100. In the daily report, however, a clerk accidentally switched the number of adult passes and the number of student passes, so the report showed sales of $3,300. How many adult passes did the station actually sell that day?",
+  "choices": {
+   "A": "35",
+   "B": "40",
+   "C": "45",
+   "D": "80"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If \\(a\\) adult and \\(s\\) student passes were sold, then \\(50a + 30s = 3{,}100\\) and \\(30a + 50s = 3{,}300\\). Adding gives \\(80(a + s) = 6{,}400\\), so \\(a + s = 80\\). Subtracting gives \\(20(s - a) = 200\\), so \\(s - a = 10\\). Therefore \\(a = 35\\) and \\(s = 45\\).",
+  "distractors": {
+   "B": "Finds the total of 80 passes and assumes that the two kinds sold equally.",
+   "C": "Gives the number of student passes, which is the number of adult passes shown in the mistaken report.",
+   "D": "Gives the total number of passes sold."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The break-even pass item matched another new item; replaced it with a system built from a true sales total and a total in which the two counts were switched."
+ },
+ {
+  "day": "DAY156",
+  "qid": "math-m2-17",
+  "passage": null,
+  "stem": "A store keeps 3 water heaters on display. The rest of its water heaters are in the stockroom, packed in unopened crates of 7 heaters each. The function \\(H(n) = 7n + 3\\) gives the total number of water heaters in the store when there are \\(n\\) crates in the stockroom. Which of the following could be the total number of water heaters in the store?",
+  "choices": {
+   "A": "35",
+   "B": "45",
+   "C": "56",
+   "D": "60"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The total must be 3 more than a multiple of 7 because \\(n\\) is a whole number. Only 45 works: \\(7n + 3 = 45\\) gives \\(n = 6\\). The other totals do not give a whole number of crates.",
+  "distractors": {
+   "A": "Is a multiple of 7, which leaves out the 3 heaters on display.",
+   "C": "Is a multiple of 7, which leaves out the 3 heaters on display.",
+   "D": "Assumes that any total greater than 3 is possible, but 60 - 3 = 57 is not a multiple of 7."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The shifted-input item matched an older item; replaced it with a question about which total is a possible output when the input must be a whole number."
+ }
+]

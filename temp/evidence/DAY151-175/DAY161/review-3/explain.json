@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "math-m1-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The string starts below its target pitch, so the reading at \\(t = 0\\) is negative. That means \\(r(0) < 0\\).\n\nThe pitch rises at a constant rate, so \\(r\\) is linear with a positive slope.\n\nOnly \\(r(t) = 6t - 42\\) has both a positive slope, \\(6\\), and a negative starting value, \\(-42\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Multiply the first equation by 3.\n\\[9b + 6m = 645\\]\n\nSubtract the second equation, \\(7b + 6m = 515\\).\n\\[2b = 130\\]\n\\[b = 65\\]\n\nSubstitute into the first equation: \\(3(65) + 2m = 215\\), so \\(2m = 20\\) and \\(m = 10\\).\n\nThe combined height is \\(b + m = 65 + 10 = 75\\) millimeters.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(c\\) be the circumference of the smaller wheel, in meters. The larger wheel's circumference is \\(c + 0.5\\).\n\nThe number of turns is distance divided by circumference, and the smaller wheel makes 12 more turns.\n\\[\\frac{120}{c} - \\frac{120}{c + 0.5} = 12\\]\n\nMultiply both sides by \\(c(c + 0.5)\\).\n\\[60 = 12c(c + 0.5)\\]\n\\[c^2 + 0.5c - 5 = 0\\]\n\\[(c - 2)(c + 2.5) = 0\\]\n\nA circumference must be positive, so \\(c = 2\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-01",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "In January, \\(25\\%\\) of 60 members, or \\(0.25(60) = 15\\) members, had ratings above 1,600.\n\nBy June, 6 more members had risen above 1,600 and none had dropped, so \\(15 + 6 = 21\\) members were above 1,600.\n\nAs a percent of the club, \\(\\frac{21}{60} = 0.35 = 35\\%\\).\n\n**Answer:** 35",
+  "explanation_source": "drafted",
+  "answer_stated": "35",
+  "key_concern": null,
+  "domain": "Problem-Solving and Data Analysis",
+  "skill": "Percentages",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-10",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(c\\) be the number of canoes. There are \\(c + 3\\) kayaks, and the boats plus the 18 empty inches fill the rack.\n\\[36c + 24(c + 3) + 18 = 330\\]\n\\[60c + 90 = 330\\]\n\\[c = 4\\]\n\nReplacing a canoe with a kayak frees \\(36 - 24 = 12\\) inches, so replacing 4 canoes frees \\(48\\) inches.\n\nThe empty length would be \\(18 + 48 = 66\\) inches.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The area of a parallelogram with adjacent sides \\(a\\) and \\(b\\) and included angle \\(\\theta\\) is \\(ab\\sin\\theta\\).\n\n\\[720 = (26)(30)\\sin\\theta\\]\n\\[\\sin\\theta = \\frac{720}{780} = \\frac{12}{13}\\]\n\nSince \\(\\theta\\) is acute, \\(\\cos\\theta\\) is positive.\n\\[\\cos\\theta = \\sqrt{1 - \\left(\\frac{12}{13}\\right)^2} = \\sqrt{\\frac{25}{169}} = \\frac{5}{13}\\]\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "We need a pair that makes \\(3x + y = 17\\) true but makes \\(x - 2y = 1\\) false.\n\nCheck the first equation: \\((3, 1)\\) gives \\(10\\) and \\((5, 4)\\) gives \\(19\\), so neither satisfies it. \\((5, 2)\\) and \\((4, 5)\\) both give \\(17\\).\n\nCheck the second equation: \\((5, 2)\\) gives \\(5 - 4 = 1\\), so it is a solution to the system. \\((4, 5)\\) gives \\(4 - 10 = -6\\), so it is not.\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ }
+]

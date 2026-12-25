@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY168",
+  "qid": "math-m2-21",
+  "passage": null,
+  "stem": "An engineer compares two designs for a wind turbine blade that is 60 meters long. At a distance of \\(x\\) meters from the hub end of the blade, where \\(0 \\le x \\le 60\\), the width of the blade, in meters, is given by \\(S(x) = 5 - 0.06x\\) for the straight-edged design and by \\(C(x) = 0.001x^2 - 0.12x + 5.5\\) for the curved design. There are two places along the blade where the two designs have the same width. How many meters apart are these two places?",
+  "choices": {
+   "A": "10",
+   "B": "40",
+   "C": "50",
+   "D": "60"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Setting \\(0.001x^2 - 0.12x + 5.5 = 5 - 0.06x\\) gives \\(0.001x^2 - 0.06x + 0.5 = 0\\), or \\(x^2 - 60x + 500 = 0\\). This factors as \\((x - 10)(x - 50) = 0\\), so the places are 10 meters and 50 meters from the hub end, which are 40 meters apart.",
+  "distractors": {
+   "A": "Gives the distance from the hub end to the nearer place.",
+   "C": "Gives the distance from the hub end to the farther place.",
+   "D": "Adds the two solutions instead of subtracting them."
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The item repeated an older template (a radius grows, the area is multiplied, find the original length); replaced with a linear-quadratic comparison of blade widths that asks for the distance between the two solutions."
+ }
+]

@@ -12,7 +12,7 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 4. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 9. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 76 of 98 and rated 16 items easier and 6 harder (see audit.csv).
 
 ## Unresolved
@@ -24,7 +24,12 @@ None.
 - english-m1-01 (similarity): The fake-burial scenario and its key phrase repeated an older item, so a new item covers the winter diet of Abert’s squirrel, which stores little food.
 - english-m1-15 (editor): The completed sentence had no end punctuation, so each choice now ends with a period.
 - english-m1-16 (editor): The completed sentence had no end punctuation, so each choice now ends with a period.
+- english-m2-18 (similarity): The tapered-wheel explanation repeated an older item; replaced with a modifier-placement question about flat spots worn on locked wheels. / The flat-spot scenario repeated another item; replaced with a parallel-structure question about naming steam locomotives by their wheel counts.
+- math-m1-08 (similarity): The horizontal-and-slanted-line item repeated an older one; replaced it with a check of whether a given ordered pair solves a system. / Checking which equations a given pair satisfies repeated an older item; replaced it with a system whose solution is described by the signs of its coordinates.
+- math-m1-11 (similarity): Combining the outputs of two linear functions at one input repeated an older item; replaced it with a question about the input that a linear function leaves unchanged.
+- math-m1-18 (similarity): Finding the second factor of a difference of squares repeated an older item; replaced it with an expression for the mass left in a factory sample after one bolt is removed.
 - math-m2-15 (classification): The question asked only for a rate of change, so it now asks for the equation relating the two variables.
+- math-m2-19 (similarity): The given-difference-of-solutions construction repeated an older item; replaced with a factored cubic in which two separate conditions each leave exactly two distinct solutions. / The factored cubic with exactly two solutions repeated an older item; replaced with a square fitted between the x-axis and a parabola, which leads to a quadratic equation in the side length.
 
 ## Blueprint
 

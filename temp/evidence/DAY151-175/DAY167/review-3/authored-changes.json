@@ -1,0 +1,21 @@
+[
+ {
+  "day": "DAY167",
+  "qid": "math-m1-19",
+  "action": "rewrite",
+  "note": "The item repeated an earlier exponential ant-colony model; replaced with a quadratic honeycomb-ring function that asks for the size of the last ring.",
+  "passage": null,
+  "stem": "A drawing of a honeycomb starts with one central cell. Ring 1 is the ring of cells that surrounds the central cell, ring 2 surrounds ring 1, and so on. The function \\(C(n) = 3n^2 + 3n + 1\\) gives the total number of cells in the drawing, including the central cell, when it has \\(n\\) complete rings. If the drawing has a total of 169 cells and all of its rings are complete, how many cells are in its outermost ring?",
+  "choices": null,
+  "key": "42",
+  "accepted": [
+   "42"
+  ],
+  "figures": [],
+  "rationale": "Setting \\(3n^2 + 3n + 1 = 169\\) gives \\(n^2 + n - 56 = 0\\), so \\(n = 7\\). The outermost ring has \\(C(7) - C(6) = 169 - 127 = 42\\) cells.",
+  "distractors": {},
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ }
+]

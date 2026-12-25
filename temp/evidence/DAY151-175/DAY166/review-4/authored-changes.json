@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY166",
+  "qid": "math-m2-11",
+  "action": "rewrite",
+  "note": "The switched-counts construction repeated another item; replaced it with a system built from the layout and perimeter of a pack of rectangular cells.",
+  "passage": null,
+  "stem": "A flat battery pack is made of 7 identical rectangular cells, each \\(x\\) millimeters wide and \\(y\\) millimeters long, where \\(x < y\\). The cells are arranged in two rows with no gaps, and together they form one large rectangle. The top row has 5 cells placed side by side, so its length is \\(5x\\) millimeters and its height is \\(y\\) millimeters. The bottom row has 2 cells placed end to end, so its length is \\(2y\\) millimeters and its height is \\(x\\) millimeters. If the perimeter of the large rectangle is 340 millimeters, what is the value of \\(x\\)?",
+  "choices": {
+   "A": "20",
+   "B": "50",
+   "C": "70",
+   "D": "100"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The rows have the same length, so \\(5x = 2y\\). The large rectangle is \\(5x\\) millimeters long and \\(x + y\\) millimeters high, so \\(2(5x + x + y) = 340\\), or \\(6x + y = 170\\). Substituting \\(y = 2.5x\\) gives \\(8.5x = 170\\), so \\(x = 20\\).",
+  "distractors": {
+   "B": "Gives the length \\(y\\) of each cell.",
+   "C": "Gives the height \\(x + y\\) of the large rectangle.",
+   "D": "Gives the length \\(5x\\) of the large rectangle."
+  },
+  "skill": "Systems of two linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ }
+]

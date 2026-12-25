@@ -12,8 +12,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 2. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 79 of 98 and rated 15 items easier and 4 harder (see audit.csv).
+- Revised after review or similarity inspection: 5. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 77 of 98 and rated 15 items easier and 6 harder (see audit.csv).
 
 ## Unresolved
 
@@ -23,6 +23,9 @@ None.
 
 - english-m1-22 (similarity): The clavichord facts repeated an older item; replaced with a new passage on the violin’s unglued sound post that tests a shared cause instead of a qualification.
 - english-m2-24 (editor): “A small edition” suggested a small print run, which is false; it now says “a pocket-size edition.”
+- math-m1-05 (similarity): The interpretation item repeated a DAY152 template; replaced with a loan whose total includes late fees and that asks for the number of late payments.
+- math-m2-05 (similarity): The one-stamp-or-two item repeated a DAY151 template; replaced with two purchases whose sum gives the cost of one item of each kind.
+- math-m2-19 (similarity): The input-output table repeated an older one; replaced with a pond-depth table in which one entry breaks the linear pattern.
 
 ## Blueprint
 
@@ -47,9 +50,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY153/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY153 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.04s)
+--- PASS: TestPartnerOffline (0.01s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.064s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.025s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 5, missing or mismatched assets [] -> ok

@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY157",
+  "qid": "math-m2-14",
+  "action": "rewrite",
+  "note": "The k/(x + c) model with a fraction-of-initial-value ask repeated an older item; replaced it with the maximum difference between a quadratic and a linear depth model.",
+  "passage": null,
+  "stem": "Two cave divers leave the surface of an underground lake at the same moment. For \\(0 \\le t \\le 10\\), the depth of the first diver, in meters below the surface, \\(t\\) minutes later is modeled by \\(f(t) = 12t - t^2\\), and the depth of the second diver is modeled by \\(g(t) = 2t\\). According to the models, what is the greatest difference, in meters, between the depths of the two divers during these 10 minutes?",
+  "choices": {
+   "A": "24",
+   "B": "25",
+   "C": "35",
+   "D": "36"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The difference between the depths is \\(f(t) - g(t) = 10t - t^2\\), which equals \\(25 - (t - 5)^2\\). Its greatest value, 25, occurs when \\(t = 5\\).",
+  "distractors": {
+   "A": "Finds the difference at 6 minutes, when the first diver is deepest.",
+   "C": "Gives the depth of the first diver at the time of the greatest difference.",
+   "D": "Gives the greatest depth of the first diver."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium"
+ }
+]

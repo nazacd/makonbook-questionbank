@@ -1,0 +1,106 @@
+[
+ {
+  "day": "DAY151",
+  "qid": "math-m1-13",
+  "passage": null,
+  "stem": "Along a certain highway, each mile marker shows the distance, in miles, from the state’s western border. The function \\(M(t) = 212 - 60t\\) gives the number on the mile marker that a driver is passing \\(t\\) hours after entering the highway, where \\(0 \\le t \\le 3\\). What does the negative sign before \\(60t\\) indicate in this context?",
+  "choices": {
+   "A": "The driver is slowing down as time passes.",
+   "B": "The driver is moving toward the western border.",
+   "C": "The driver entered the highway at the western border.",
+   "D": "The driver is moving away from the western border."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Because the coefficient of \\(t\\) is negative, \\(M(t)\\) decreases as time passes. The mile markers show distance from the western border, so that distance is shrinking and the driver is moving toward the border.",
+  "distractors": {
+   "A": "Reads a decreasing distance as a decreasing speed, although the speed is a constant 60 miles per hour.",
+   "C": "Confuses the direction of travel with the starting point, which is 212 miles from the border.",
+   "D": "Reverses the meaning of a decreasing distance."
+  },
+  "note": "The map-scale item repeated an older one; replaced with a highway mile-marker function that asks what the sign of the rate means.",
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY151",
+  "qid": "math-m2-02",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = -3x + c\\), where \\(c\\) is a constant. Which choice lists \\(f(-2)\\), \\(f(1)\\), and \\(f(5)\\) in order from least to greatest?",
+  "choices": {
+   "A": "\\(f(-2),\\ f(1),\\ f(5)\\)",
+   "B": "\\(f(5),\\ f(1),\\ f(-2)\\)",
+   "C": "\\(f(1),\\ f(-2),\\ f(5)\\)",
+   "D": "\\(f(5),\\ f(-2),\\ f(1)\\)"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The slope is negative, so \\(f(x)\\) decreases as \\(x\\) increases, whatever the value of \\(c\\). The greatest input, 5, therefore gives the least output, and the least input, \\(-2\\), gives the greatest output.",
+  "distractors": {
+   "A": "Orders the inputs from least to greatest, as if the function were increasing.",
+   "C": "Orders the inputs by absolute value.",
+   "D": "Orders the inputs from greatest to least absolute value."
+  },
+  "note": "The x-intercept item repeated an older one; replaced with an item that orders three outputs of a decreasing linear function with an unknown constant.",
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY151",
+  "qid": "math-m2-04",
+  "passage": null,
+  "stem": "A jeweler is sorting pearls into two bowls. The blue bowl now holds 14 pearls, and the green bowl now holds 38 pearls. The jeweler will add \\(n\\) pearls to each bowl so that the green bowl then holds twice as many pearls as the blue bowl. Which equation represents this situation?",
+  "choices": {
+   "A": "\\(38 + n = 2(14 + n)\\)",
+   "B": "\\(38 + n = 28 + n\\)",
+   "C": "\\(38 = 2(14 + n)\\)",
+   "D": "\\(2(38 + n) = 14 + n\\)"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "After the additions, the green bowl holds \\(38 + n\\) pearls and the blue bowl holds \\(14 + n\\). The green bowl’s number is twice the blue bowl’s, so \\(38 + n = 2(14 + n)\\).",
+  "distractors": {
+   "B": "Doubles only the original 14 pearls in the blue bowl, not the added pearls.",
+   "C": "Leaves out the pearls added to the green bowl.",
+   "D": "Doubles the number in the wrong bowl."
+  },
+  "note": "The number puzzle repeated an older verbal frame; replaced with a pearl-sorting situation that asks for the equation comparing two equally increased amounts.",
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite"
+ },
+ {
+  "day": "DAY151",
+  "qid": "math-m2-08",
+  "passage": null,
+  "stem": "A shelf is 72 centimeters long. A librarian stands 10 volumes of an encyclopedia side by side on it, each \\(w\\) centimeters thick, and the space left over is exactly wide enough for 2 more volumes of the same thickness. The equation \\(10w + 2w = 72\\) represents this situation. How many centimeters of the shelf’s length are left over?",
+  "choices": {
+   "A": "2",
+   "B": "6",
+   "C": "12",
+   "D": "60"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Combining like terms gives \\(12w = 72\\), so \\(w = 6\\). The space left over is \\(2w = 12\\) centimeters.",
+  "distractors": {
+   "A": "Gives the number of volumes that would fit in the space, not its width.",
+   "B": "Gives the thickness of one volume.",
+   "D": "Gives the length of the shelf that the 10 volumes take up."
+  },
+  "note": "The scanning item repeated an older archive item; replaced with a shelf-space equation whose solution is used to find the leftover length.",
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite"
+ }
+]

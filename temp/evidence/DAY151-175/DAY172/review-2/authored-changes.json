@@ -1,0 +1,314 @@
+[
+ {
+  "day": "DAY172",
+  "qid": "english-m1-11",
+  "passage": "Herding families in Mongolia have often kept clothing and valuables in wooden chests, set side by side against the wall of a round tent. On many of these chests, the front is covered with bright painted designs, while the sides and back are left plain. Suppose that a student examines a large group of old chests. One might guess that the painters were simply saving paint, but the student offers a different explanation: the painters decorated only those surfaces that people in the tent would be able to see.",
+  "stem": "Which finding, if true, would most directly support the student’s explanation?",
+  "choices": {
+   "A": "The few chests that were built to stand in the open, away from walls and other furniture, are painted brightly on all four sides.",
+   "B": "The unpainted sides and backs of the chests have more scratches than the fronts do, probably from being loaded onto carts.",
+   "C": "The brightest colors on the painted fronts came from expensive pigments, which the painters applied in very thin layers.",
+   "D": "Visitors who described the tents often praised the painted fronts of the chests more highly than any other furnishings."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "If painters were guided by what could be seen, a chest visible from every direction should be decorated on every side. The painted sides of these chests fit that prediction and do not fit the idea that painters were simply saving paint.",
+  "distractors": {
+   "B": "Concerns wear during travel, not the painters’ reason for leaving the sides plain.",
+   "C": "Points toward saving paint, the explanation that the student does not favor.",
+   "D": "Shows that the fronts were noticed and admired, but not why the other surfaces were left plain."
+  },
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "The warm-air and two-openings argument repeated an existing item; replaced with a claim about why herders' wooden chests are painted only on the front."
+ },
+ {
+  "day": "DAY172",
+  "qid": "english-m2-20",
+  "passage": "Freshwater mussels do more for a river than filter its water. In a crowded bed, hundreds of the animals sit partly buried, each one anchored by a muscular foot. During a flood, the hold of so many feet on the loose sand and stones around them ______ the amount of riverbed that washes away.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "reduce",
+   "B": "are reducing",
+   "C": "reduces",
+   "D": "have reduced"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The subject is the singular noun “hold,” not the plural nouns “feet,” “sand and stones,” or “them” that come between it and the verb, so the singular verb “reduces” is needed.",
+  "distractors": {
+   "A": "Plural verb that agrees with “feet” or “stones” instead of “hold.”",
+   "B": "Plural verb form with the singular subject “hold.”",
+   "D": "Plural verb form with the singular subject “hold.”"
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "Choice A (“it”) was defensible because the pronoun could be read from context; replaced with a subject-verb agreement item in which every wrong choice is plural after a singular subject."
+ },
+ {
+  "day": "DAY172",
+  "qid": "math-m1-01",
+  "passage": null,
+  "stem": "A homeowner measures the depth of the water in a rainwater cistern with a long stick. The graph shows the volume of water in the cistern, in liters, as a linear function of the depth, in centimeters.\n\n![Graph of a line on a coordinate grid. The horizontal axis is Depth of water (centimeters), from 0 to 100, and the vertical axis is Volume of water (liters), from 0 to 600. The line rises from the origin and passes through the marked points (20, 120) and (80, 480).](new:fig1)\n\nDuring a storm, the depth of the water increases by 35 centimeters, and the cistern does not overflow. By how many liters does the volume of water in the cistern increase?",
+  "choices": null,
+  "key": "210",
+  "accepted": [
+   "210"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of a line on a coordinate grid. The horizontal axis is Depth of water (centimeters), from 0 to 100, and the vertical axis is Volume of water (liters), from 0 to 600. The line rises from the origin and passes through the marked points (20, 120) and (80, 480).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      100,
+      10
+     ],
+     "y": [
+      0,
+      600,
+      60
+     ],
+     "xnum": 20,
+     "ynum": 120,
+     "curves": [
+      {
+       "expr": "6*x",
+       "domain": [
+        0,
+        100
+       ]
+      }
+     ],
+     "points": [
+      {
+       "at": [
+        20,
+        120
+       ]
+      },
+      {
+       "at": [
+        80,
+        480
+       ]
+      }
+     ],
+     "xlabel": "Depth of water (centimeters)",
+     "ylabel": "Volume of water (liters)"
+    }
+   }
+  ],
+  "rationale": "The slope of the line is \\(\\frac{480 - 120}{80 - 20} = 6\\), so each additional centimeter of depth means 6 more liters of water. An increase of 35 centimeters therefore adds \\(35 \\cdot 6 = 210\\) liters.",
+  "distractors": {},
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Extending a constant-rate time graph to a limit repeated two existing items; replaced with a depth-to-volume graph for a cistern that asks for the change in volume for a given change in depth."
+ },
+ {
+  "day": "DAY172",
+  "qid": "math-m1-02",
+  "passage": null,
+  "stem": "When a tire is mounted on a certain bicycle rim, the equation \\(D = 622 + 2t\\) gives the overall diameter \\(D\\) of the wheel, in millimeters, where \\(t\\) is the thickness of the tire, in millimeters. A mechanic mounts tires of different thicknesses on two of these rims. The overall diameter of one wheel is 20 millimeters greater than that of the other. How much greater, in millimeters, is the thickness of the thicker tire than the thickness of the thinner tire?",
+  "choices": {
+   "A": "40",
+   "B": "20",
+   "C": "10",
+   "D": "5"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "In the equation, each increase of 1 in \\(t\\) increases \\(D\\) by 2. A difference of 20 in \\(D\\) therefore comes from a difference of \\(20 \\div 2 = 10\\) in \\(t\\).",
+  "distractors": {
+   "A": "doubles the difference in diameter instead of halving it",
+   "B": "assumes that the thickness and the diameter differ by the same amount",
+   "D": "divides the difference in diameter by 2 twice"
+  },
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Pedal turns, wheel turns, and distance repeated an existing item; replaced with tire thickness and wheel diameter, asking for the difference in one variable from a difference in the other."
+ },
+ {
+  "day": "DAY172",
+  "qid": "math-m1-06",
+  "passage": null,
+  "stem": "A tea blender divides a new blend between two bowls. The first bowl contains 90 grams of the blend, and the second bowl contains 20 grams. The blender then moves \\(x\\) grams from the first bowl to the second, after which the two bowls contain equal amounts. What is the value of \\(x\\)?",
+  "choices": {
+   "A": "70",
+   "B": "55",
+   "C": "35",
+   "D": "20"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "After the move, the bowls contain \\(90 - x\\) and \\(20 + x\\) grams. Solving \\(90 - x = 20 + x\\) gives \\(2x = 70\\), so \\(x = 35\\).",
+  "distractors": {
+   "A": "gives the original difference, forgetting that the first bowl also loses what the second gains",
+   "B": "gives the amount in each bowl after the move",
+   "D": "gives the original amount in the second bowl"
+  },
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The tea-shop cost setup repeated an existing item; replaced with moving tea between two bowls until their masses are equal."
+ },
+ {
+  "day": "DAY172",
+  "qid": "math-m1-07",
+  "passage": null,
+  "stem": "The graph shows the time, in seconds, that a nonstop ride on a tower’s elevator takes as a linear function of the number of floors traveled. The time for each ride includes the opening and closing of the doors.\n\n![Graph of a line on a coordinate grid. The horizontal axis is Number of floors, from 0 to 25, and the vertical axis is Time (seconds), from 0 to 70. The line rises from (0, 10) and passes through the marked points (10, 30) and (20, 50).](new:fig1)\n\nAsha takes one nonstop ride of 20 floors. Ben takes two separate nonstop rides of 10 floors each. According to the graph, the total time of Ben’s two rides is how many seconds greater than the time of Asha’s ride?",
+  "choices": {
+   "A": "10",
+   "B": "20",
+   "C": "30",
+   "D": "60"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph of a line on a coordinate grid. The horizontal axis is Number of floors, from 0 to 25, and the vertical axis is Time (seconds), from 0 to 70. The line rises from (0, 10) and passes through the marked points (10, 30) and (20, 50).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      25,
+      5
+     ],
+     "y": [
+      0,
+      70,
+      10
+     ],
+     "xnum": 5,
+     "ynum": 10,
+     "curves": [
+      {
+       "expr": "2*x+10",
+       "domain": [
+        0,
+        25
+       ]
+      }
+     ],
+     "points": [
+      {
+       "at": [
+        10,
+        30
+       ]
+      },
+      {
+       "at": [
+        20,
+        50
+       ]
+      }
+     ],
+     "xlabel": "Number of floors",
+     "ylabel": "Time (seconds)"
+    }
+   }
+  ],
+  "rationale": "The graph shows that a ride of 20 floors takes 50 seconds and a ride of 10 floors takes 30 seconds. Ben’s two rides take \\(2 \\cdot 30 = 60\\) seconds, which is \\(60 - 50 = 10\\) seconds more.",
+  "distractors": {
+   "B": "subtracts the time of only one of Ben’s rides from the time of Asha’s ride",
+   "C": "gives the time of one ride of 10 floors",
+   "D": "gives the total time of Ben’s rides instead of the difference"
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "A perpendicular line with the same y-intercept repeated an existing item; replaced with an elevator-time graph that compares one long ride with two shorter rides."
+ },
+ {
+  "day": "DAY172",
+  "qid": "math-m1-21",
+  "passage": null,
+  "stem": "A potter glazes \\(n\\) mugs. Each mug needs 30 grams of glaze for the inside and 45 grams of glaze for the outside, so the potter uses a total of \\(30n + 45n\\) grams of glaze. Which expression is NOT equivalent to \\(30n + 45n\\)?",
+  "choices": {
+   "A": "\\(3(10n + 15n)\\)",
+   "B": "\\(5(6n + 9n)\\)",
+   "C": "\\(30(n + 15n)\\)",
+   "D": "\\(15(2n + 3n)\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The total is \\(75n\\). Distributing in choice C gives \\(30n + 450n = 480n\\), which is not \\(75n\\). Each of the other choices divides both terms by a common factor and equals \\(75n\\).",
+  "distractors": {
+   "A": "is equivalent: 3 is a common factor of both terms",
+   "B": "is equivalent: 5 is a common factor of both terms",
+   "D": "is equivalent: 15 is the greatest common factor of 30 and 45"
+  },
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Dividing a trinomial by a monomial repeated an existing item; replaced with a glaze total and a question asking which factored form is not equivalent."
+ },
+ {
+  "day": "DAY172",
+  "qid": "math-m2-05",
+  "passage": null,
+  "stem": "The towers of a cable car line stand in a straight row and are numbered 1 through 12, starting with the tower nearest the lower station. The function \\(d(n) = 80n - 30\\) gives the horizontal distance, in meters, from the lower station to tower \\(n\\). What is the horizontal distance, in meters, between tower 3 and tower 8?",
+  "choices": {
+   "A": "210",
+   "B": "320",
+   "C": "370",
+   "D": "400"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The difference is \\(d(8) - d(3) = 610 - 210 = 400\\). Equivalently, there are 5 spaces of 80 meters between tower 3 and tower 8.",
+  "distractors": {
+   "A": "gives the distance from the lower station to tower 3",
+   "B": "counts only the 4 towers that stand between tower 3 and tower 8",
+   "C": "subtracts 30 from the product of 80 and 5"
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Two funicular cars with a fixed sum of heights repeated an existing item; replaced with the positions of numbered cable car towers and the distance between two of them."
+ },
+ {
+  "day": "DAY172",
+  "qid": "math-m2-22",
+  "passage": null,
+  "stem": "The total surface area \\(S\\) of a closed cylinder with radius \\(r\\) and height \\(h\\) is given by \\(S = 2\\pi r^2 + 2\\pi rh\\). A closed cylindrical cookie tin is 5 inches tall and has a total surface area of \\(48\\pi\\) square inches. What is the radius, in inches, of the tin?",
+  "choices": null,
+  "key": "3",
+  "accepted": [
+   "3"
+  ],
+  "figures": [],
+  "rationale": "Substituting gives \\(2\\pi r^2 + 10\\pi r = 48\\pi\\), so \\(r^2 + 5r - 24 = 0\\), or \\((r + 8)(r - 3) = 0\\). A radius must be positive, so \\(r = 3\\).",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "A drink can 5 inches tall with a 3-inch radius is not realistic; the object is now a cookie tin, with the numbers and key unchanged."
+ }
+]

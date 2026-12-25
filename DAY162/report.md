@@ -12,8 +12,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 1. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 70 of 98 and rated 20 items easier and 8 harder (see audit.csv).
+- Revised after review or similarity inspection: 5. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 71 of 98 and rated 19 items easier and 8 harder (see audit.csv).
 
 ## Unresolved
 
@@ -21,7 +21,11 @@ None.
 
 ## Revisions
 
+- english-m1-03 (similarity): The cello wolf-note scenario repeated an older item; replaced with a blank-completion question about the movable bridges of the koto.
 - english-m2-26 (similarity): The old item repeated the mechanism and wording of a DAY75 item on a water-weight funicular; it is replaced by notes on Hong Kong’s trams and the origin of their nickname.
+- math-m1-01 (similarity): The bare “percent of a number” item matched an older one; replaced it with a canal-lock item that asks for a different percent and total giving the same count.
+- math-m1-04 (similarity): The brim-area function item matched an older “area left after a center is removed” item; replaced it with an absolute value function for hat size error.
+- math-m1-07 (similarity): The item repeated an older “same yearly drop, find the value at another age” item; replaced it with a function of running hours that asks for the weekly decrease.
 
 ## Blueprint
 
@@ -46,9 +50,9 @@ makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as inte
 $ REVIEW_JSONL=DAY162/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY162 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.03s)
+--- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.044s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.042s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

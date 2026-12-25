@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "english-m2-19",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice C gives “Schools … received early models children mostly wanted to climb,” a grammatical sentence with an omitted “that” (“models [that] children mostly wanted to climb”), so it competes with keyed choice A."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "Sebastian Hinton, who patented the jungle gym in the early 1920s, remembered a bamboo framework from his childhood. His father, a mathematician, had built it to teach his children about three-dimensional space. Schools in Winnetka, Illinois, received early ______ mostly wanted to climb them."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A is correct and is the intended answer, but C is also grammatical as a relative clause with an omitted “that,” and no convention rules it out; ending the sentence with “climb them” would make A the only correct choice."
+ }
+]

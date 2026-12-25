@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "math-m1-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The 8 payments of $25 add up to \\(8 \\times 25 = 200\\) dollars.\n\nIf \\(n\\) payments were late, the fees add \\(5n\\) dollars, so \\(200 + 5n = 215\\).\n\nThen \\(5n = 15\\), so \\(n = 3\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(s\\) be the price of one stamp and \\(e\\) the price of one padded envelope. Then \\(5s + 2e = 11\\) and \\(2s + 5e = 17\\).\n\nAdd the two equations: \\(7s + 7e = 28\\).\n\nDivide both sides by 7: \\(s + e = 4\\).\n\n**Answer:** 4",
+  "explanation_source": "drafted",
+  "answer_stated": "4",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "A linear function changes by the same amount each day.\n\nThe day-to-day changes in the table are -4, -8, -6, and -6 centimeters.\n\nThe last two changes agree on -6. The two changes that differ, -4 and -8, both involve day 1.\n\nWith a change of -6 each day, the depth on day 1 should be \\(90 - 6 = 84\\), not 86. Then day 2 is \\(84 - 6 = 78\\), which matches the table.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

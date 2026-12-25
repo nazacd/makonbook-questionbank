@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-06",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(V\\) be the volume of the ice, in liters. The water formed is \\(\\frac{11}{12}\\) of that volume, so \\(\\frac{11}{12}V = 33\\).\n\nMultiply both sides by \\(\\frac{12}{11}\\): \\(V = 33 \\cdot \\frac{12}{11} = 36\\).\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-18",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "From the graph, syringe A starts at 40 milliliters and is empty at 10 minutes, so it empties at 4 milliliters per minute. Syringe B starts at 25 milliliters and is empty at 25 minutes, so it empties at 1 milliliter per minute.\n\nAt half the rate, pump A would remove 2 milliliters per minute, so after \\(t\\) minutes syringe A would hold \\(40 - 2t\\) milliliters.\n\nSyringe B would still hold \\(25 - t\\) milliliters.\n\nSet the volumes equal: \\(40 - 2t = 25 - t\\), so \\(t = 15\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

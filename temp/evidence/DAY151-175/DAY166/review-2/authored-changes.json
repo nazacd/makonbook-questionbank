@@ -1,0 +1,175 @@
+[
+ {
+  "day": "DAY166",
+  "qid": "math-m1-18",
+  "passage": null,
+  "stem": "In a glass workshop, an older machine cuts 24 windowpanes per hour, and a newer machine cuts 42 windowpanes per hour. Both machines run at these constant rates. In total, how many windowpanes do the two machines cut in 20 minutes?",
+  "choices": null,
+  "key": "22",
+  "accepted": [
+   "22"
+  ],
+  "figures": [],
+  "rationale": "Because 20 minutes is \\(\\frac{1}{3}\\) of an hour, the older machine cuts \\(\\frac{1}{3}(24) = 8\\) windowpanes and the newer machine cuts \\(\\frac{1}{3}(42) = 14\\), for a total of \\(8 + 14 = 22\\).",
+  "distractors": {},
+  "skill": "Ratios, rates, proportional relationships, and units",
+  "domain": "Problem-Solving and Data Analysis",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The item matched an older direct-proportion item; replaced with a glass-cutting situation in which the outputs of two machines with different hourly rates are combined over part of an hour."
+ },
+ {
+  "day": "DAY166",
+  "qid": "math-m2-22",
+  "passage": null,
+  "stem": "In an orienteering event, a runner leaves the start, \\(S\\), and goes 500 meters in the direction 30° east of north to checkpoint \\(A\\). The runner then goes 1,200 meters in the direction 60° east of south to checkpoint \\(B\\), as shown in the figure. The dashed lines through \\(S\\) and \\(A\\) with arrows point north.\n\n![Path from S up and to the right to A, then down and to the right to B. Segment SA is labeled 500 m and segment AB is labeled 1,200 m. A dashed north line extends up from S, and the angle between it and SA is labeled 30 degrees. A dashed north-south line passes through A, and the angle between its southern part and AB is labeled 60 degrees. A dashed segment joins S and B.](new:fig2)\n\nWhat is the straight-line distance, in meters, from \\(S\\) to \\(B\\)?",
+  "choices": {
+   "A": "700",
+   "B": "\\(100\\sqrt{109}\\)",
+   "C": "1,300",
+   "D": "1,700"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig2",
+    "kind": "geometry",
+    "alt": "Path from S up and to the right to A, then down and to the right to B. Segment SA is labeled 500 m and segment AB is labeled 1,200 m. A dashed north line extends up from S, and the angle between it and SA is labeled 30 degrees. A dashed north-south line passes through A, and the angle between its southern part and AB is labeled 60 degrees. A dashed segment joins S and B.",
+    "spec": {
+     "type": "geometry",
+     "points": {
+      "S": [
+       0,
+       0
+      ],
+      "A": [
+       250,
+       433
+      ],
+      "B": [
+       1289.2,
+       -167
+      ],
+      "N": [
+       0,
+       520
+      ],
+      "M": [
+       250,
+       700
+      ],
+      "K": [
+       250,
+       285
+      ]
+     },
+     "segments": [
+      [
+       "S",
+       "A"
+      ],
+      [
+       "A",
+       "B"
+      ],
+      [
+       "S",
+       "B",
+       {
+        "dashed": true
+       }
+      ],
+      [
+       "S",
+       "N",
+       {
+        "dashed": true,
+        "arrow": "end"
+       }
+      ],
+      [
+       "K",
+       "M",
+       {
+        "dashed": true,
+        "arrow": "end"
+       }
+      ]
+     ],
+     "angles": [
+      {
+       "at": "S",
+       "from": "A",
+       "to": "N",
+       "label": "30°",
+       "r": 50,
+       "gap": 22
+      },
+      {
+       "at": "A",
+       "from": "K",
+       "to": "B",
+       "label": "60°"
+      }
+     ],
+     "names": {
+      "S": true,
+      "A": [
+       -14,
+       -6
+      ],
+      "B": true
+     },
+     "labels": [
+      {
+       "at": [
+        180,
+        150
+       ],
+       "text": "500 m"
+      },
+      {
+       "at": [
+        870,
+        200
+       ],
+       "text": "1,200 m"
+      },
+      {
+       "at": [
+        0,
+        570
+       ],
+       "text": "N"
+      },
+      {
+       "at": [
+        250,
+        750
+       ],
+       "text": "N"
+      }
+     ],
+     "dots": [
+      "S",
+      "A",
+      "B"
+     ],
+     "note": true
+    }
+   }
+  ],
+  "rationale": "The north lines are parallel, so the angle at A between due south and AS is 30°. Angle SAB is therefore 30° + 60° = 90°, and SB is the square root of 500^2 + 1,200^2, which is 1,300.",
+  "distractors": {
+   "A": "Subtracts the lengths of the legs",
+   "B": "Uses 60° as the angle between AS and AB",
+   "D": "Adds the lengths of the legs"
+  },
+  "skill": "Right triangles and trigonometry",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "hard",
+  "action": "edit",
+  "note": "The 500 m and 30° labels collided with the dashed north line; shortened the north lines and moved both labels, leaving the mathematics unchanged."
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "english-m1-24",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The first sentence says stage actors must memorize their lines because the audience watches them. The second says radio performers could hold their scripts and read aloud. These are opposite situations, so a contrast transition is needed: \"By contrast.\"\n\n- A is wrong because \"As a result\" would mean radio performers could read scripts because stage actors memorize lines, which is not true.\n- C is wrong because \"Likewise\" signals a similarity, but the two situations differ.\n- D is wrong because \"In other words\" signals a restatement, but the second sentence presents a different case.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-11",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(d\\) be the distance of the point from tower \\(P\\). Then its distance from tower \\(Q\\) is \\(70 - d\\).\n\nThe signals are equally strong, so\n\n\\[\\frac{900}{d^2} = \\frac{1{,}600}{(70 - d)^2}\\]\n\nThe point is between the towers, so \\(d\\) and \\(70 - d\\) are positive. Take the positive square root of both sides: \\(\\frac{30}{d} = \\frac{40}{70 - d}\\).\n\nCross-multiply: \\(30(70 - d) = 40d\\), so \\(2{,}100 = 70d\\) and \\(d = 30\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

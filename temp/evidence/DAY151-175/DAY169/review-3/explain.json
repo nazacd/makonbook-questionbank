@@ -1,0 +1,54 @@
+[
+ {
+  "qid": "math-m1-08",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Multiply both sides of \\(\\frac{x - 17}{4} = \\frac{x - 17}{9}\\) by 36: \\(9(x - 17) = 4(x - 17)\\).\n\nSubtract \\(4(x - 17)\\) from both sides: \\(5(x - 17) = 0\\).\n\nSo \\(x - 17 = 0\\), which gives \\(x = 17\\).\n\n**Answer:** 17",
+  "explanation_source": "drafted",
+  "answer_stated": "17",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-01",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The koi and goldfish cost $48 in all, so \\(8x + 4y = 48\\). This matches the graph, which goes from \\((0, 12)\\) to \\((6, 0)\\).\n\nBuying the same number of each means \\(y = x\\). Substitute: \\(8x + 4x = 48\\).\n\nSo \\(12x = 48\\) and \\(x = 4\\). The point \\((4, 4)\\) is on the graph.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-02",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "36 measures with 4 beats each is \\(36 \\times 4 = 144\\) beats.\n\nThese beats take 2 minutes, so \\(B(2) = 144\\).\n\nThen \\(2c = 144\\), so \\(c = 72\\).\n\n**Answer:** 72",
+  "explanation_source": "drafted",
+  "answer_stated": "72",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-07",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Let \\(m\\) be the number of medals. The number of coins is \\(m^2\\).\n\nThere are 72 items in all, so \\(m^2 + m = 72\\), or \\(m^2 + m - 72 = 0\\).\n\nFactoring gives \\((m + 9)(m - 8) = 0\\). The number of medals cannot be negative, so \\(m = 8\\).\n\nThe number of coins is \\(8^2 = 64\\).\n\n**Answer:** 64",
+  "explanation_source": "drafted",
+  "answer_stated": "64",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

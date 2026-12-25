@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m1-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Set the score equal to 64:\n\\[100 - 1.5|g - k| = 64\\]\n\nSubtract 100 from both sides and divide by \\(-1.5\\):\n\\[|g - k| = 24\\]\n\nSo a guess that scores 64 is 24 beans from the actual number: \\(g = k + 24\\) or \\(g = k - 24\\).\n\nThe two groups made different guesses, so one guessed \\(k + 24\\) and the other guessed \\(k - 24\\). The positive difference is\n\\[(k + 24) - (k - 24) = 48\\]\n\n**Answer:** 48",
+  "explanation_source": "drafted",
+  "answer_stated": "48",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

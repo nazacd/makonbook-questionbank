@@ -12,7 +12,7 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
 - A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
-- Revised after review or similarity inspection: 1. Adjudicated in their final version: 0.
+- Revised after review or similarity inspection: 5. Adjudicated in their final version: 0.
 - Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 80 of 98 and rated 10 items easier and 8 harder (see audit.csv).
 
 ## Unresolved
@@ -21,7 +21,11 @@ None.
 
 ## Revisions
 
+- math-m1-13 (similarity): The map-scale item repeated an older one; replaced with a highway mile-marker function that asks what the sign of the rate means.
+- math-m2-02 (similarity): The x-intercept item repeated an older one; replaced with an item that orders three outputs of a decreasing linear function with an unknown constant.
+- math-m2-04 (similarity): The number puzzle repeated an older verbal frame; replaced with a pearl-sorting situation that asks for the equation comparing two equally increased amounts.
 - math-m2-05 (classification): The item turned on recalling the circle area formula, so the area expression is now given and the question asks only for an equivalent expression.
+- math-m2-08 (similarity): The scanning item repeated an older archive item; replaced with a shelf-space equation whose solution is used to find the leftover length.
 
 ## Blueprint
 
@@ -48,7 +52,7 @@ $ REVIEW_JSONL=DAY151/questions.jsonl go test -count=1 ./internal/practice -run 
     partner_offline_test.go:24: DAY151 98 items, 0 yellow
 --- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.043s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.034s
 exit 0
 
 structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 6, missing or mismatched assets [] -> ok

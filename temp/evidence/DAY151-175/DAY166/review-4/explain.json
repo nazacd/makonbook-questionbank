@@ -1,0 +1,15 @@
+[
+ {
+  "qid": "math-m2-11",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The two rows form one rectangle, so the rows have the same length:\n\\[5x = 2y\\]\nThis gives \\(y = 2.5x\\).\n\nThe large rectangle has length \\(5x\\). Its height is the sum of the row heights, \\(y + x\\).\n\nIts perimeter is 340, so\n\\[2(5x) + 2(x + y) = 340\\]\nwhich simplifies to \\(6x + y = 170\\).\n\nSubstitute \\(y = 2.5x\\): \\(8.5x = 170\\), so \\(x = 20\\).\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Systems of two linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

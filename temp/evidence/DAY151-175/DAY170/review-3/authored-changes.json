@@ -1,0 +1,135 @@
+[
+ {
+  "day": "DAY170",
+  "qid": "math-m1-16",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "Pumps A and B are used to empty a full cistern. Each pump removes water at its own constant rate. The line segment in the graph shows all the combinations of \\(x\\) hours of running pump A and \\(y\\) hours of running pump B that remove exactly enough water to empty the cistern.\n\n![Graph with Time pump A runs, x (hours), on the horizontal axis from 0 to 8 and Time pump B runs, y (hours), on the vertical axis from 0 to 12. Each axis has a grid line at every unit. A line segment falls from left to right from the vertical axis to the horizontal axis, passing through the labeled points (2, 9) and (6, 3).](new:fig1)\n\nPump A removes 75 gallons of water per hour. How many gallons of water does pump B remove per hour?",
+  "choices": null,
+  "key": "50",
+  "accepted": [
+   "50"
+  ],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Graph with Time pump A runs, x (hours), on the horizontal axis from 0 to 8 and Time pump B runs, y (hours), on the vertical axis from 0 to 12. Each axis has a grid line at every unit. A line segment falls from left to right from the vertical axis to the horizontal axis, passing through the labeled points (2, 9) and (6, 3).",
+    "spec": {
+     "type": "graph",
+     "x": [
+      0,
+      8,
+      1
+     ],
+     "y": [
+      0,
+      12,
+      1
+     ],
+     "xnum": 1,
+     "ynum": 2,
+     "curves": [],
+     "segments": [
+      {
+       "points": [
+        [
+         0,
+         12
+        ],
+        [
+         8,
+         0
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "at": [
+        2,
+        9
+       ],
+       "label": "(2, 9)",
+       "offset": [
+        12,
+        -10
+       ]
+      },
+      {
+       "at": [
+        6,
+        3
+       ],
+       "label": "(6, 3)",
+       "offset": [
+        12,
+        -10
+       ]
+      }
+     ],
+     "xlabel": "Time pump A runs, x (hours)",
+     "ylabel": "Time pump B runs, y (hours)"
+    }
+   }
+  ],
+  "rationale": "If pump B removes \\(b\\) gallons per hour, both labeled points give the same total volume: \\(75(2) + 9b = 75(6) + 3b\\). Then \\(6b = 300\\), so \\(b = 50\\).",
+  "distractors": {},
+  "note": "The barrel that fills at a constant rate until full repeated another new item, so it was replaced with a two-pump trade-off graph that asks for the second pump’s rate.",
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium"
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m2-08",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "A sealed sample contains two radioactive tracers. At first, the sample contains \\(6m\\) milligrams of tracer X and \\(8m + 4\\) milligrams of tracer Y, where \\(m\\) is a positive constant. After a certain amount of time, \\(\\frac{1}{2}\\) of the original amount of tracer X and \\(\\frac{1}{4}\\) of the original amount of tracer Y remain. Which expression represents the total amount, in milligrams, of the two tracers that remains?",
+  "choices": {
+   "A": "\\(9m + 3\\)",
+   "B": "\\(7m + 2\\)",
+   "C": "\\(5m + 4\\)",
+   "D": "\\(5m + 1\\)"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The remaining amount is \\(\\frac{1}{2}(6m) + \\frac{1}{4}(8m + 4) = 3m + 2m + 1 = 5m + 1\\).",
+  "distractors": {
+   "A": "Finds the total amount that has decayed instead of the amount that remains.",
+   "B": "Takes half of both original amounts.",
+   "C": "Multiplies only the first term of 8m + 4 by 1/4."
+  },
+  "note": "Rewriting a power with a new base repeated an older template, so it was replaced with a sum of fractional parts of two tracer amounts.",
+  "skill": "Equivalent expressions",
+  "domain": "Advanced Math",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m2-19",
+  "passage": null,
+  "action": "rewrite",
+  "stem": "In the \\(xy\\)-plane, the parabolas \\(x^2 = 4y + 37\\) and \\(y^2 = 4x + 37\\) intersect at exactly four points. Two of these points lie on the line \\(y = x\\), and the other two do not. For each of the two points that do not lie on the line \\(y = x\\), what is the product of the \\(x\\)-coordinate and the \\(y\\)-coordinate?",
+  "choices": {
+   "A": "\\(-42\\)",
+   "B": "\\(-37\\)",
+   "C": "\\(-21\\)",
+   "D": "\\(21\\)"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Subtracting the equations gives \\((x - y)(x + y) = -4(x - y)\\), so \\(x + y = -4\\) because \\(x \\ne y\\) at these points. Adding them gives \\(x^2 + y^2 = 4(-4) + 74 = 58\\). Then \\(2xy = (-4)^2 - 58 = -42\\), so \\(xy = -21\\).",
+  "distractors": {
+   "A": "Finds 2xy but does not divide by 2.",
+   "B": "Uses the x-coordinates of the two points on the line y = x, the solutions of x² = 4x + 37, and gives their product.",
+   "D": "Makes a sign error when solving for xy."
+  },
+  "note": "The product-of-factors equation with two cases for k repeated an older question’s reasoning, so it was replaced with two mirror-image parabolas and the coordinates of their off-diagonal intersections.",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "hard"
+ }
+]
