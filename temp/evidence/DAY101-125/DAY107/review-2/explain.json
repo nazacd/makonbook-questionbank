@@ -1,0 +1,93 @@
+[
+ {
+  "qid": "english-m1-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The first sentence says Phobos moves around Mars much faster than the ground below it turns. The second says a person on Mars would see it rise in the west and set in the east.\n\nThe second fact is a consequence of the first: because Phobos outpaces the planet’s spin, it appears to cross the sky in the reverse direction. “As a result” shows this cause and effect.\n\n- A is wrong because “Otherwise” describes what would happen if the first statement were not true.\n- B is wrong because “Similarly” introduces a comparable case, not a consequence.\n- C is wrong because “Nevertheless” signals a result that happens despite the first fact, but this one happens because of it.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "english-m1-23",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The text describes a process in order: a researcher first draws out a core of wood, and then the core is dried, mounted, and sanded before the rings are measured.\n\nThe blank introduces the step that follows the first one, so “Next” fits.\n\n- A is wrong because “However” signals a contrast, and there is none.\n- B is wrong because “For instance” introduces an example, but preparing the core is not an example of drawing it out.\n- C is wrong because “Similarly” compares two like things rather than ordering steps.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "english-m1-25",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The goal is to emphasize a difference between red mangroves and black mangroves, so the sentence must mention both and contrast them.\n\nChoice D does this: red mangroves keep most salt out at their roots, *but* black mangroves release salt through their leaves.\n\n- A is wrong because it states a similarity between the two.\n- B is wrong because it contrasts mangroves with most plants, not one mangrove with the other.\n- C is wrong because it describes only black mangroves.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-11",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Divide both sides of \\(5r^2 = 180\\) by 5:\n\\[ r^2 = 36 \\]\n\nTake the square root. Since \\(r\\) is a number of rows, it must be positive, so \\(r = 6\\).\n\nCheck: 6 rows with \\(5(6) = 30\\) photographs each gives \\(6 \\cdot 30 = 180\\) photographs.\n\n**Answer:** 6",
+  "explanation_source": "drafted",
+  "answer_stated": "6",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-12",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Both performances satisfy \\(12a + 8s = 900\\), so the income is the same on both days.\n\nSelling 10 more adult tickets on Saturday adds \\(12(10) = 120\\) dollars from adult tickets.\n\nTo keep the total at $900, student ticket income must be $120 lower. Each student ticket is $8, so the number of fewer student tickets is\n\\[ \\frac{120}{8} = 15 \\]\n\n**Answer:** 15",
+  "explanation_source": "drafted",
+  "answer_stated": "15",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in two variables",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-22",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Use the given information, \\(P(2) = 12\\):\n\\[ k(2)^2 = 12 \\]\n\nSo \\(4k = 12\\), which gives \\(k = 3\\) and \\(P(x) = 3x^2\\).\n\nEvaluate at 5:\n\\[ P(5) = 3(5)^2 = 75 \\]\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-13",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The point halfway between \\(P\\) and \\(Q\\) is the average of their positions:\n\\[ \\frac{(2x - 7) + (5x + 4)}{2} = 4x - 3 \\]\n\nMultiply both sides by 2: \\(7x - 3 = 8x - 6\\), so \\(x = 3\\).\n\nThen \\(P\\) is at \\(2(3) - 7 = -1\\) and \\(Q\\) is at \\(5(3) + 4 = 19\\).\n\nThe distance between them is \\(19 - (-1) = 20\\).\n\n**Answer:** 20",
+  "explanation_source": "drafted",
+  "answer_stated": "20",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear equations in one variable",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "qid": "math-m1-08",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "exact evaluation of C(10)=0.03*10^2+0.25"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "8",
+  "choice_results": null,
+  "all_answers": [
+   "8"
+  ],
+  "method": "solve r(r+6)=112 for positive integer r (sympy and exhaustive search)"
+ }
+]

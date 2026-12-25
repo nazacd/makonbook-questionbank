@@ -1,0 +1,106 @@
+[
+ {
+  "day": "DAY105",
+  "qid": "english-m1-12",
+  "passage": "A fur seal mother returning from the sea must find her own pup on a beach crowded with others. A student who watched films of one such beach noticed that the pups called out as their mothers came ashore. The student proposed that a mother recognizes her pup by the sound of its call.",
+  "stem": "Which finding, if true, would most directly support the student’s proposal?",
+  "choices": {
+   "A": "Mothers returned to the spot where they had last fed their pups, even when no pups were calling.",
+   "B": "Mothers moved toward a recording of their own pup’s call but ignored recordings of other pups.",
+   "C": "Mothers sniffed each pup that came near them and then pushed away any that were not their own.",
+   "D": "Mothers moved toward a recording of any pup’s call, whether or not the pup was their own."
+  },
+  "rationale": "If mothers respond to their own pup’s recorded call and not to others, they must be able to tell the pup’s call apart by sound alone.",
+  "distractors": {
+   "A": "This suggests that mothers rely on place, not on sound.",
+   "C": "This suggests that mothers rely on smell, not on sound.",
+   "D": "Responding equally to every call would suggest that mothers do not tell the calls apart."
+  },
+  "action": "rewrite",
+  "note": "The study of frogs beside a stream repeated an older question, so a new proposal about seal mothers recognizing pups by their calls replaces it.",
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY105",
+  "qid": "english-m1-18",
+  "passage": "Before a young salmon swims out to the open ocean, it may linger for days or weeks where its river meets the sea. Because the fish must go from living in fresh water to living in salt ______ gradual mixing of the two in an estuary can ease the change.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "water. The",
+   "B": "water; the",
+   "C": "water the",
+   "D": "water, the"
+  },
+  "rationale": "The dependent clause that begins with “Because” comes before the main clause, so a comma must separate the two.",
+  "distractors": {
+   "A": "Leaves the “Because” clause standing alone as a sentence fragment.",
+   "B": "Uses a semicolon after a dependent clause, which cannot stand on its own.",
+   "C": "Omits the comma needed between an opening dependent clause and the main clause."
+  },
+  "action": "rewrite",
+  "note": "The oyster reef text repeated another question, so a new text on young salmon testing the comma after an opening dependent clause replaces it.",
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY105",
+  "qid": "english-m2-08",
+  "passage": "Hazel shrubs are common in northwestern California, but most of their branches are of little use to a basket weaver: they fork, bend, and snap. Yurok and Karuk weavers look instead for patches that have been burned on purpose. Low flames kill the old stems but leave the roots alive, and the new shoots that rise from those roots are long, straight, and flexible. Weavers gather them before side branches have time to form. In this sense, work on a basket starts well before the first strand is bent, with the tending of the shrubs themselves.",
+  "stem": "Which choice best states the main idea of the text?",
+  "choices": {
+   "A": "Hazel shrubs can recover from a low fire because their roots stay alive even when the old stems are killed.",
+   "B": "Yurok and Karuk weavers must gather hazel shoots before side branches form if a basket is to be strong.",
+   "C": "Burning hazel patches is part of how Yurok and Karuk weavers obtain shoots suited to making baskets.",
+   "D": "Yurok and Karuk weavers use fire to clear away hazel shrubs so that better basket plants can grow."
+  },
+  "rationale": "The text explains that unburned branches are poor material, that deliberate burning yields good shoots, and that basket making therefore begins with tending the shrubs.",
+  "distractors": {
+   "A": "States a supporting detail about why the shrubs regrow and leaves out the weavers’ purpose.",
+   "B": "Focuses on the timing of the gathering, a supporting detail, and adds a point about strength that the text does not make.",
+   "D": "Misstates the purpose of the fire, which is to renew the hazel rather than replace it."
+  },
+  "action": "rewrite",
+  "note": "The early-season burning in northern Australia repeated another question, so a new passage on burning hazel for basketry replaces it.",
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "skill": "Central Ideas and Details",
+  "domain": "Information and Ideas",
+  "difficulty": "medium"
+ },
+ {
+  "qid": "math-m2-03",
+  "passage": null,
+  "stem": "The equation \\(3s^2 = 588\\) gives the relationship between the side length \\(s\\), in centimeters, of the square top of a potter’s clay slab and the slab’s volume, 588 cubic centimeters. Which value of \\(s\\) satisfies the equation and could be the side length of the slab’s top, in centimeters?",
+  "choices": {
+   "A": "14",
+   "B": "42",
+   "C": "98",
+   "D": "196"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Dividing both sides of the equation by 3 gives s² = 196, so s = 14 or s = −14. A side length must be positive, so s = 14.",
+  "distractors": {
+   "B": "multiplies 588 by 3 instead of dividing by 3, then takes the square root",
+   "C": "divides 196 by 2 instead of taking its square root",
+   "D": "gives the value of s² instead of s"
+  },
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "day": "DAY105",
+  "action": "edit",
+  "note": "The stem made students set up a volume formula, so it read as Area and volume; it now gives the quadratic equation and asks for its solution that fits the context, with choices and key unchanged."
+ }
+]

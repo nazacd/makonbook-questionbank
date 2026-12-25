@@ -1,0 +1,232 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "figure line through (0,4),(3,0); compare f(x)>0 with each set on a grid"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "median after removing max"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "17/2",
+  "choice_results": null,
+  "all_answers": [
+   "17/2"
+  ],
+  "method": "match coefficients identically in x"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "simulate repeated halving"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "annulus area ratio 7/5 tested per radius"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "asin(8/16)=30.000000 deg"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "roots 3/2,11/2"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "check f(4)=5 and +1 per +2"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "115",
+  "choice_results": null,
+  "all_answers": [
+   "115"
+  ],
+  "method": "central angles sum to 360 (labels read from figure)"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "feasible and maximal at x=4"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "quadrilateral angle sum 360"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "reasoned: R(x)=price*tickets so R(12)/12 = tickets sold 150-6(12)=78 at price $12; A false (revenue is 936), B treats 12 as tickets, C wrong (price +12 lowers tickets by 72)"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "(7-0.2t)^2=4 on domain"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "26",
+  "choice_results": null,
+  "all_answers": [
+   "26"
+  ],
+  "method": "exhaustive over long-form count among 71 completed"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "check both balances"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "81",
+  "choice_results": null,
+  "all_answers": [
+   "81"
+  ],
+  "method": "solve f(x)=15 on x>=0"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "max feasible volume under both limits"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "105",
+  "choice_results": null,
+  "all_answers": [
+   "105"
+  ],
+  "method": "solve for n then 30%"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "61",
+  "choice_results": null,
+  "all_answers": [
+   "61"
+  ],
+  "method": "match coefficients; all solutions"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "check all table rows"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "Thales right angle; legs from perimeter; shaded=-120 + 169*pi/2"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "difference of sides is constant 9"
+ }
+]

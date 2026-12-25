@@ -1,0 +1,163 @@
+[
+ {
+  "day": "DAY107",
+  "qid": "english-m1-22",
+  "passage": "Phobos, the larger of the two moons of Mars, travels around the planet in the same direction that Mars spins, but it moves much faster than the ground below it turns. ______ a person standing on Mars would see Phobos rise in the west and set in the east, the opposite of the path that the Sun follows across the Martian sky.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Otherwise,",
+   "B": "Similarly,",
+   "C": "Nevertheless,",
+   "D": "As a result,"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Because Phobos outruns the turning ground, it appears to rise in the west; the second sentence states an effect of the first, so “As a result” fits.",
+  "distractors": {
+   "A": "Signals what would happen if the first statement were not true, but the second depends on its being true.",
+   "B": "Signals likeness, but the second sentence gives a consequence, not a parallel case.",
+   "C": "Signals a contrast with what was expected, but the moon’s speed is the reason for its path."
+  },
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The Saturn’s rings passage repeated an older question, so a new cause-and-effect passage on the Martian moon Phobos replaces it."
+ },
+ {
+  "day": "DAY107",
+  "qid": "english-m1-23",
+  "passage": "Learning about past climate from a living tree does not require cutting the tree down. A researcher first twists a hollow tool into the trunk and draws out a core of wood about as thin as a pencil. ______ the core is dried, glued to a wooden mount, and sanded until its rings are easy to see. Only then can the width of each ring be measured.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "However,",
+   "B": "For instance,",
+   "C": "Similarly,",
+   "D": "Next,"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The text gives the steps of a procedure in order (“first,” “only then”), so a transition that introduces the following step is needed.",
+  "distractors": {
+   "A": "Signals a contrast, but drying and sanding the core does not oppose taking it from the tree.",
+   "B": "Signals an example, but preparing the core is a separate, later step.",
+   "C": "Signals likeness, but the two sentences describe different steps in one process."
+  },
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The narrow-ring drought inference repeated an older question, so a new passage on preparing a tree core, with a sequence transition, replaces it."
+ },
+ {
+  "day": "DAY107",
+  "qid": "english-m1-25",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- Mangroves are trees and shrubs that grow along warm coasts, often in salty water.\n- Too much salt is harmful to most plants.\n- Red mangroves keep most of the salt out at their roots.\n- Black mangroves take in more salt and release it through their leaves.\n- White salt crystals can often be seen on the leaves of black mangroves.",
+  "stem": "The student wants to emphasize a difference between red mangroves and black mangroves. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "Red mangroves and black mangroves grow along warm coasts, where they often stand in salty water.",
+   "B": "Although too much salt is harmful to most plants, mangroves are often found growing in salty water.",
+   "C": "Black mangroves release salt through their leaves, where white salt crystals can often be seen.",
+   "D": "Red mangroves keep most salt out at their roots, but black mangroves release salt through their leaves."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "This choice names both kinds of mangrove and contrasts the ways in which they deal with salt.",
+  "distractors": {
+   "A": "States what the two kinds have in common.",
+   "B": "Contrasts mangroves with most other plants, not one kind of mangrove with the other.",
+   "C": "Describes only black mangroves."
+  },
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "The coral bleaching notes repeated an older question’s facts and point, so new notes on how two mangroves handle salt, with a contrast goal, replace them."
+ },
+ {
+  "day": "DAY107",
+  "qid": "math-m1-11",
+  "passage": null,
+  "stem": "An exhibit crew covers a wall with 180 small photographs arranged in equal rows. The number of photographs in each row is 5 times the number of rows. The equation \\(5r^2 = 180\\) represents this situation, where \\(r\\) is the number of rows. How many rows of photographs are there?",
+  "choices": null,
+  "key": "6",
+  "accepted": [
+   "6"
+  ],
+  "figures": [],
+  "rationale": "Dividing by 5 gives \\(r^2 = 36\\). The number of rows must be positive, so \\(r = 6\\).",
+  "distractors": {},
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "action": "rewrite",
+  "note": "Finding a cube’s edge from its volume was tagged as geometry, so a new item that solves a stated quadratic equation about rows of photographs replaces it."
+ },
+ {
+  "day": "DAY107",
+  "qid": "math-m1-12",
+  "passage": null,
+  "stem": "The equation \\(12a + 8s = 900\\) represents the income, in dollars, from one performance of a school play, where \\(a\\) is the number of adult tickets sold and \\(s\\) is the number of student tickets sold. This equation is true for both the Friday performance and the Saturday performance. If 10 more adult tickets were sold on Saturday than on Friday, how many fewer student tickets were sold on Saturday than on Friday?",
+  "choices": null,
+  "key": "15",
+  "accepted": [
+   "15"
+  ],
+  "figures": [],
+  "rationale": "Ten more adult tickets add \\(12(10) = 120\\) dollars. For the income to stay at 900 dollars, student ticket income must fall by 120 dollars, which is \\(\\frac{120}{8} = 15\\) tickets.",
+  "distractors": {},
+  "skill": "Linear equations in two variables",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "The second condition made the item a system of equations, so the question now asks how the two variables trade off within the single equation."
+ },
+ {
+  "day": "DAY107",
+  "qid": "math-m1-22",
+  "passage": null,
+  "stem": "The function \\(P(x) = kx^2\\), where \\(k\\) is a constant, gives the amount of paint, in milliliters, needed to cover the entire outside of a model cube with an edge length of \\(x\\) inches. A model cube with an edge length of 2 inches needs 12 milliliters of paint. What is the value of \\(P(5)\\)?",
+  "choices": {
+   "A": "30",
+   "B": "60",
+   "C": "75",
+   "D": "187.5"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Since \\(P(2) = 4k = 12\\), \\(k = 3\\). Therefore, \\(P(5) = 3(5)^2 = 75\\).",
+  "distractors": {
+   "A": "Treats the function as linear and multiplies 12 by \\(\\frac{5}{2}\\).",
+   "B": "Multiplies the 12 milliliters by the new edge length.",
+   "D": "Multiplies 12 by the cube, not the square, of \\(\\frac{5}{2}\\)."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "action": "edit",
+  "note": "The surface-area wording made the item look like geometry, so it now gives a quadratic function with an unknown constant and asks for a function value."
+ },
+ {
+  "day": "DAY107",
+  "qid": "math-m2-13",
+  "passage": null,
+  "stem": "On a number line, point \\(P\\) is at \\(2x - 7\\), point \\(Q\\) is at \\(5x + 4\\), and the point halfway between \\(P\\) and \\(Q\\) is at \\(4x - 3\\), where \\(x\\) is a constant. How many units apart are \\(P\\) and \\(Q\\)?",
+  "choices": null,
+  "key": "20",
+  "accepted": [
+   "20"
+  ],
+  "figures": [],
+  "rationale": "The halfway point is the average of the two positions, so \\(\\frac{(2x - 7) + (5x + 4)}{2} = 4x - 3\\). Then \\(7x - 3 = 8x - 6\\), so \\(x = 3\\). The points are at \\(-1\\) and 19, which are 20 units apart.",
+  "distractors": {},
+  "skill": "Linear equations in one variable",
+  "domain": "Algebra",
+  "difficulty": "medium",
+  "action": "rewrite",
+  "note": "An absolute value equation belongs to the nonlinear equations skill, so a new item that requires setting up and solving a linear equation from a midpoint replaces it."
+ }
+]

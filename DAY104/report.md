@@ -11,8 +11,8 @@ Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 ## Review
 
 - Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
-- Revised after review or similarity inspection: 3. Adjudicated in their final version: 0.
-- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 73 of 98 and rated 17 items easier and 8 harder (see audit.csv).
+- Revised after review or similarity inspection: 8. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 74 of 98 and rated 17 items easier and 7 harder (see audit.csv).
 
 ## Unresolved
 
@@ -20,7 +20,12 @@ None.
 
 ## Revisions
 
+- english-m1-04 (similarity): The chilies-reaching-Asia argument matched DAY102/english-m2-05; replaced with a new item on long pepper and black pepper.
+- english-m1-22 (similarity): The Aboriginal low-intensity burning passage matched DAY103/english-m1-20; replaced with a new item on cedar bark harvesting that tests an introductory dependent clause.
 - english-m2-18 (similarity): The Giant’s Causeway columns repeated another question, so a new text on lava tubes testing modifier placement replaces it.
+- english-m2-20 (similarity): The deep sound channel explanation matched DAY102/english-m1-15; replaced with a new item on bubble curtains that tests the boundary before a sentence-opening “because” clause.
+- english-m2-24 (similarity): The interlocking-levers scenario matched DAY101/english-m2-21; replaced with a new contrast item on fog warnings placed on rails.
+- english-m2-26 (similarity): The ha-ha scenario matched DAY103/english-m2-06; replaced with new notes on espalier and a definition goal.
 - math-m1-21 (classification): The question could be solved as a plain scale problem, so the square orchard became a rectangle whose width comes from solving a quadratic equation.
 - math-m2-01 (classification): The equation gave height as a linear function of time, so it was replaced with an equation in two variables in standard form and a question about one of its terms.
 

@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "math-m1-19",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The graph meets the \\(x\\)-axis where \\(f(x) = 0\\), so solve \\(3x^2 - 21x = 0\\).\n\nFactor out \\(3x\\): \\(3x(x - 7) = 0\\).\n\nOne of the factors must be 0, so \\(x = 0\\) or \\(x = 7\\). Do not divide both sides by \\(x\\), because that would lose the solution \\(x = 0\\).\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Advanced Math",
+  "skill": "Nonlinear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m2-08",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Both faces include the 6-centimeter edge, so divide each area by 6 to find the other side of each face: \\(54 \\div 6 = 9\\) and \\(90 \\div 6 = 15\\).\n\nThe prism therefore has dimensions 6, 9, and 15 centimeters.\n\nThe third kind of face has area \\(9 \\times 15 = 135\\) square centimeters.\n\nA rectangular prism has two faces of each kind, so the total surface area is \\(2(54 + 90 + 135) = 2(279) = 558\\) square centimeters.\n\n**Answer:** 558",
+  "explanation_source": "drafted",
+  "answer_stated": "558",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

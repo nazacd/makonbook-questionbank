@@ -1,0 +1,47 @@
+[
+ {
+  "day": "DAY117",
+  "qid": "math-m1-19",
+  "action": "edit",
+  "note": "The equation f(x) = g(x) tested solving an equation; it now asks for the x-intercepts of the graph of a quadratic function.",
+  "passage": null,
+  "stem": "The function \\(f\\) is defined by \\(f(x) = 3x^2 - 21x\\). In the xy-plane, which of the following gives the \\(x\\)-coordinates of all the points where the graph of \\(y = f(x)\\) meets the \\(x\\)-axis?",
+  "choices": {
+   "A": "7 only",
+   "B": "\\(-7\\) and 0",
+   "C": "\\(-7\\) and 7",
+   "D": "0 and 7"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The graph meets the \\(x\\)-axis where \\(f(x) = 0\\). Since \\(f(x) = 3x(x - 7)\\), this happens at \\(x = 0\\) and \\(x = 7\\).",
+  "distractors": {
+   "A": "Divides by x and overlooks that the graph also passes through the origin.",
+   "B": "Factors correctly but reverses the sign of the nonzero intercept.",
+   "C": "Treats the function as if it were 3x^2 - 147, whose graph is symmetric about the y-axis."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy"
+ },
+ {
+  "day": "DAY117",
+  "qid": "math-m2-08",
+  "action": "rewrite",
+  "note": "The original was a percent-change question; replaced it with a question about the surface area of a rectangular prism.",
+  "passage": null,
+  "stem": "Two faces of a right rectangular prism share an edge that is 6 centimeters long. The areas of these two faces are 54 square centimeters and 90 square centimeters. What is the total surface area, in square centimeters, of the prism?",
+  "choices": null,
+  "key": "558",
+  "accepted": [
+   "558"
+  ],
+  "figures": [],
+  "rationale": "The other two dimensions are \\(54 \\div 6 = 9\\) and \\(90 \\div 6 = 15\\) centimeters, so the third pair of faces each have area \\(9 \\cdot 15 = 135\\). The surface area is \\(2(54 + 90 + 135) = 558\\) square centimeters.",
+  "distractors": {},
+  "skill": "Area and volume",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "medium"
+ }
+]

@@ -4847,5 +4847,631 @@
    "domain": "Expression of Ideas",
    "difficulty": "medium"
   }
+ },
+ {
+  "day": "DAY115",
+  "qid": "english-m2-01",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The mesh dish repeated the subject of another item; wrote a new item about motors that correct the sagging of a tilted dish.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY114/english-m1-22",
+    "reason": "Both say that a radio telescope dish made of wire mesh still reflects waves because its holes are much smaller than the wavelength, and the first item even states the other's answer word."
+   }
+  ],
+  "before": {
+   "day": "DAY115",
+   "qid": "english-m2-01",
+   "action": "rewrite",
+   "note": "The original repeated the subject and reasoning of an existing item; rewrote it around the way a wire-mesh dish handles radio waves.",
+   "passage": "The dish of a radio telescope does not have to be a solid sheet of metal. Some dishes are made of wire mesh, which weighs less and lets wind pass through. Because the holes in the mesh are tiny compared with the incoming radio waves, the waves do not slip through them. Instead, the mesh ______ the waves, sending them back up to a receiver held above the dish.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "absorbs",
+    "B": "reflects",
+    "C": "produces",
+    "D": "outlasts"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The mesh sends arriving waves back up to the receiver, which is what it means to reflect them.",
+   "distractors": {
+    "A": "Absorbed waves would be taken in by the mesh, not sent back up to the receiver.",
+    "C": "The waves are described as incoming, so the mesh does not create them.",
+    "D": "The text compares hole size with the waves and says nothing about how long either lasts."
+   },
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY117",
+  "qid": "math-m1-19",
+  "round": "v5",
+  "action": "edit",
+  "note": "The equation f(x) = g(x) tested solving an equation; it now asks for the x-intercepts of the graph of a quadratic function.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Nonlinear equations in one variable and systems of equations in two variables; the slot needs Nonlinear functions. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-19",
+   "passage": null,
+   "stem": "The functions \\(f\\) and \\(g\\) are defined by \\(f(x) = 3x^2\\) and \\(g(x) = 21x\\). What are all values of \\(x\\) for which \\(f(x) = g(x)\\)?",
+   "choices": {
+    "A": "7 only",
+    "B": "147 only",
+    "C": "\\(-7\\) and 7",
+    "D": "0 and 7"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Setting \\(3x^2 = 21x\\) gives \\(3x(x - 7) = 0\\), so \\(x = 0\\) or \\(x = 7\\).",
+   "distractors": {
+    "A": "Divides both sides by x and loses the solution 0.",
+    "B": "Reports the shared output at x = 7 instead of the input.",
+    "C": "Treats the equation as x^2 = 49, but the outputs at -7 are 147 and -147."
+   },
+   "skill": "Nonlinear functions",
+   "domain": "Advanced Math",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY117",
+  "qid": "math-m2-08",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The original was a percent-change question; replaced it with a question about the surface area of a rectangular prism.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Percentages; the slot needs Area and volume. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-08",
+   "passage": null,
+   "stem": "The length of a rectangle is increased by 35%, and its width is decreased by 20%. The area of the resulting rectangle is what percent greater than the area of the original rectangle? (Disregard the percent sign when entering your answer.)",
+   "choices": null,
+   "key": "8",
+   "accepted": [
+    "8",
+    "8.0"
+   ],
+   "figures": [],
+   "rationale": "The area is multiplied by (1.35)(0.80) = 1.08, an increase of 8%.",
+   "distractors": {},
+   "skill": "Area and volume",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY118",
+  "qid": "english-m1-09",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The Benesh notation facts repeated another item; wrote a new passage about rehearsing choreography without mirrors.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY115/english-m1-27",
+    "reason": "Both present the same facts about Benesh notation: a five-line staff standing for head, shoulders, waist, knees and floor, with marks for hands and feet."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-09",
+   "passage": "Anyone who reads music knows the staff: five horizontal lines on which notes sit higher or lower. Benesh Movement Notation, a system for writing down dance, borrows those five lines but gives them another job. Here the lines stand for levels of the body, from the top of the head through the shoulders, waist, and knees to the floor, and small marks show where the hands and feet are placed. Because the notation reads from left to right, it can be written beneath the musical score, so that each position lines up with the sound it accompanies.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": {
+    "A": "Benesh notation adds marks for hands and feet to the musical staff so that musicians can follow the dancers.",
+    "B": "Benesh notation adapts the layout of the musical staff to record a dancer’s positions in time with the music.",
+    "C": "Benesh notation shows that dance and music can be written down with a single shared set of symbols.",
+    "D": "Benesh notation is easier to learn than other dance notations because its five lines are already familiar."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text explains that a familiar five-line layout is given a new meaning, levels of the body, and can be aligned with the score.",
+   "distractors": {
+    "A": "The dance staff is a separate line under the score, and helping musicians is never given as its purpose.",
+    "C": "The two share a five-line layout, but the lines and marks mean different things in each.",
+    "D": "The text never compares how easy different systems are to learn."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY118",
+  "qid": "english-m1-16",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The Karuk and Yurok hazel burning repeated another item; wrote a new inference about timing fires beneath oaks to reduce acorn insects.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY105/english-m2-08",
+    "reason": "Both passages give the same account of Karuk and Yurok weavers using straight hazel shoots that resprout after a light fire."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-16",
+   "passage": "Among the Karuk and Yurok peoples of northern California, basket weavers value the long, straight shoots that hazel shrubs send up soon after a fire. As the years pass without another burn, new growth becomes more branched and brittle, and weavers find little they can use. A light fire removes the old stems but spares the buds at and below the ground from which fresh shoots rise. A fire hot enough to kill those buds, however, leaves nothing to resprout. It follows that whether a hazel shrub will supply good weaving material depends on ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "how completely the shrub has been protected from fires of every kind.",
+    "B": "how recently the shrub burned, regardless of how hot the fire was.",
+    "C": "both how recently the shrub burned and how severe the fire was.",
+    "D": "both how old the shrub is and how many buds lie above its stems."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Useful shoots appear soon after a fire (recency), but only if the fire was light enough to spare the buds (severity), so both conditions matter.",
+   "distractors": {
+    "A": "Without fire, growth becomes branched and brittle, so protection from fire would not supply good material.",
+    "B": "Captures recency but ignores that a very hot fire kills the buds, leaving no shoots.",
+    "D": "The text never discusses the shrub’s age or buds above the stems."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY118",
+  "qid": "english-m2-26",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "Sprouting tests on stored seeds repeated another item; wrote new notes about why seed banks keep wild relatives of crops.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY99/english-m2-15",
+    "reason": "Same scenario of frozen stored seeds sampled every few years for sprouting and regrown when too few sprout, with the same underlying inference."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Seeds of old bean varieties can be kept in cold storage for many years.\n- Drying the beans first prevents ice from damaging them in the freezer.\n- Even in good conditions, stored seeds slowly lose the ability to sprout.\n- Every few years, workers plant a small sample and count how many sprout.\n- When too few sprout, workers grow the variety in a field to collect fresh seeds before the old ones die.",
+   "stem": "The student wants to explain why it is important to test samples of the stored beans. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "To test stored beans, workers plant a small sample every few years and then count how many of the seeds sprout.",
+    "B": "Testing samples shows workers when a variety is losing its ability to sprout, so they can grow fresh seeds in time.",
+    "C": "Drying beans before they go into the freezer is important because it prevents ice from damaging the stored seeds.",
+    "D": "Beans of old varieties can be kept in cold storage for many years, though they slowly lose the ability to sprout."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "It states what the tests make possible: noticing the decline early enough to replace the seeds.",
+   "distractors": {
+    "A": "Describes how the test is done, not why it matters.",
+    "C": "Explains the importance of drying, a different step.",
+    "D": "Mentions the decline but says nothing about testing."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY118",
+  "qid": "math-m1-10",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The original tested a linear inequality; replaced it with a question about using a linear function for containers left on a freight train.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear inequalities in one or two variables; the slot needs Linear functions. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-10",
+   "passage": null,
+   "stem": "A freight train consists of one locomotive with a mass of 132 metric tons and a number of loaded cars, each with a mass of 84 metric tons. If the total mass of the train, including the locomotive, may not exceed 2,100 metric tons, what is the greatest number of loaded cars the train can have?",
+   "choices": {
+    "A": "9",
+    "B": "22",
+    "C": "23",
+    "D": "24"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The number of cars n must satisfy 132 + 84n ≤ 2,100, so n ≤ 1,968/84 ≈ 23.4. The greatest whole number of cars is 23.",
+   "distractors": {
+    "A": "Divides 2,100 by 132 + 84, as if each car came with its own locomotive.",
+    "B": "Finds 23 but then counts the locomotive as one of the 23 cars.",
+    "D": "Rounds 23.4 up, which would exceed the limit."
+   },
+   "skill": "Linear functions",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY118",
+  "qid": "math-m2-08",
+  "round": "v5",
+  "action": "edit",
+  "note": "The absolute value equation counted as a nonlinear equation; the point is now stated to be left of 9, which gives a linear equation.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Nonlinear equations in one variable and systems of equations in two variables; the slot needs Linear equations in one variable. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-08",
+   "passage": null,
+   "stem": "On a number line, the point with coordinate \\(x\\) is exactly 14 units away from the point with coordinate 9, so \\(|x - 9| = 14\\). Which of the following could be the value of \\(x\\)?",
+   "choices": {
+    "A": "−5",
+    "B": "−9",
+    "C": "−14",
+    "D": "−23"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "\\(|-5 - 9| = |-14| = 14\\), so \\(-5\\) is a solution. The other solution, 23, is not listed.",
+   "distractors": {
+    "B": "Changes the sign of the 9 in the equation, which gives a distance of 18",
+    "C": "Finds a point 14 units from 0 instead of from 9",
+    "D": "Makes a sign error and solves an equation with x + 9 in place of x − 9"
+   },
+   "skill": "Linear equations in one variable",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY119",
+  "qid": "english-m1-27",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The Karuk and Yurok hazel burning repeated two other items; wrote new notes about how the Menominee harvest timber while keeping their forest.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY105/english-m2-08",
+    "reason": "Same content: Karuk and Yurok managed burns make hazel send up straight, flexible shoots for baskets, and the keys state the same point."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY118/english-m1-16",
+    "reason": "Both describe Karuk and Yurok weavers relying on straight hazel shoots that grow after a light or managed fire."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The Karuk and Yurok peoples live in what is now northern California.\n- They have long used small, carefully managed fires to care for hazel shrubs.\n- After a burn, hazel sends up new shoots that are straight and flexible.\n- Weavers gather these shoots to make baskets.\n- The fires also clear away dry brush that could feed larger blazes.",
+   "stem": "The student wants to explain how managed fires can help basket weavers. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "By clearing away dry brush, the small fires that the Karuk and Yurok manage can leave less fuel for larger blazes.",
+    "B": "The Karuk and Yurok peoples, who live in what is now northern California, have long cared for hazel shrubs.",
+    "C": "Once a managed fire has burned hazel shrubs, they send up the straight, flexible shoots that weavers use in baskets.",
+    "D": "Among the Karuk and Yurok peoples of what is now northern California, weavers gather hazel shoots to make baskets."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "It connects the fire to its effect on hazel, new straight and flexible shoots, and to the weavers’ use of those shoots.",
+   "distractors": {
+    "A": "It describes a different benefit of the fires, not one for weavers.",
+    "B": "It mentions neither fire nor basket weaving.",
+    "D": "It names the weavers’ material but does not say how fire helps produce it."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY119",
+  "qid": "english-m2-08",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The truffle passage repeated another item; wrote a new passage about fungi carrying nitrogen into fresh leaf litter.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY117/english-m1-25",
+    "reason": "Same truffle passage content and the same ask of how the fungus benefits when animals eat truffles, with the same answer."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "Truffles are the spore-bearing bodies of certain fungi, and they ripen underground, where no breeze can reach them. Instead, a ripe truffle gives off a strong smell. Squirrels, voles, and other forest animals follow the scent, dig up the truffle, and eat it. The animals gain a meal, and the fungus gains something as well: its spores pass through the animals unharmed and are dropped in new parts of the forest.",
+   "stem": "According to the text, how does the fungus benefit when animals eat its truffles?",
+   "choices": {
+    "A": "It obtains food from the animals that dig it up.",
+    "B": "Its spores are carried to other places in the forest.",
+    "C": "Its truffles are able to ripen more quickly underground.",
+    "D": "It is protected from the wind that blows through the forest."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text says that the spores pass through the animals unharmed and are dropped in new parts of the forest.",
+   "distractors": {
+    "A": "Food is what the animals gain, not the fungus.",
+    "C": "The text says where truffles ripen but not that being eaten speeds ripening.",
+    "D": "The text mentions the lack of a breeze underground, not protection provided by animals."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY119",
+  "qid": "english-m2-15",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The tree-stump support argument repeated an older item, so this is a new question about statues roughed out at the quarry.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY64/english-m2-17",
+    "reason": "Same scenario and argument: tree stumps on marble statues copied from bronzes, explained by marble bearing strain less well than bronze."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-15",
+   "passage": "Bronze resists being pulled and bent, so a hollow bronze figure can stand on two slender ankles. Marble is heavy and brittle by comparison: where a full-size body narrows to an ankle, the stone may crack under the weight above it. Many ancient marble statues are copies of earlier bronzes, and carved tree stumps often press against their legs. These stumps accompany athletes, gods, and speakers alike, whatever the setting of the scene. If a bronze figure had no stump but its marble copy does, then the carver most likely added the stump to ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "help the copy bear a load that the bronze could support on its own.",
+    "B": "show that the figure was meant to be standing in a wooded place.",
+    "C": "replace a detail of the bronze that the carver had misunderstood.",
+    "D": "supply a kind of strength that the bronze original had also needed."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Marble ankles may crack under weight that bronze ankles can carry, and the stumps appear regardless of the scene, so the added stump most likely served as a support.",
+   "distractors": {
+    "B": "Treats the stump as part of the story, although stumps appear whatever the setting.",
+    "C": "Assumes a copying error, but the bronze had no stump and no misunderstanding is mentioned.",
+    "D": "Reverses the comparison; the bronze could stand on slender ankles without help."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY119",
+  "qid": "english-m2-25",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The penny-farthing content repeated an older item, so this is a new question about bicycle lights powered by a dynamo.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY69/english-m2-20",
+    "reason": "Same content: pedals fixed to the high-wheeler's front wheel, one turn per pedal turn, larger wheel goes farther, later chain drive to the rear wheel."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The penny-farthing was a popular bicycle of the 1870s and 1880s.\n- Its pedals were attached directly to its front wheel, so one turn of the pedals produced one turn of the wheel.\n- A larger wheel covers more ground with each turn.\n- Riders sat high above the ground, and falls could be serious.\n- The later safety bicycle used a chain to drive the rear wheel and had two wheels of similar size.",
+   "stem": "The student wants to explain why the front wheel of the penny-farthing was so large. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Riders of the penny-farthing, which was popular in the 1870s and 1880s, sat high above the ground and risked serious falls.",
+    "B": "Unlike the penny-farthing, the later safety bicycle had two wheels of similar size and used a chain to drive the rear one.",
+    "C": "Because each turn of the penny-farthing’s pedals turned the front wheel just once, a large wheel let riders go farther per turn.",
+    "D": "The penny-farthing, a popular bicycle of the 1870s and 1880s, had pedals that were attached directly to its front wheel."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice links the one-to-one pedal and wheel motion to the advantage of a large wheel, which is the reason for its size.",
+   "distractors": {
+    "A": "Describes a consequence of the design, not the reason for the wheel’s size.",
+    "B": "Contrasts the later bicycle without explaining the earlier wheel’s size.",
+    "D": "States where the pedals were but never explains why a large wheel helped."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY119",
+  "qid": "math-m1-03",
+  "round": "v5",
+  "action": "edit",
+  "note": "The table fit a rule exactly, so the item read as a linear-function question; the data are now measured values that only approximately follow a line, and the ask is for the best model.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear functions; the slot needs Two-variable data: models and scatterplots. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-03",
+   "passage": null,
+   "stem": "A transit agency built four straight access ramps to platforms of different heights. The table shows the rise and the length of each ramp.\n\n**Access Ramps**\n\n| Rise, \\(r\\) (feet) | Ramp length, \\(L\\) (feet) |\n|---|---|\n| 1.5 | 18 |\n| 2 | 24 |\n| 2.5 | 30 |\n| 4 | 48 |\n\nWhich equation gives the ramp length \\(L\\) in terms of the rise \\(r\\) for these four ramps?",
+   "choices": {
+    "A": "\\(L = 12r\\)",
+    "B": "\\(L = \\frac{r}{12}\\)",
+    "C": "\\(L = r + 16.5\\)",
+    "D": "\\(L = 15r - 4.5\\)"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "In every row the length divided by the rise is 12, so L = 12r.",
+   "distractors": {
+    "B": "inverts the ratio",
+    "C": "uses an additive rule that fits only the first ramp",
+    "D": "fits only the first ramp with a linear rule that has the wrong slope"
+   },
+   "skill": "Two-variable data: models and scatterplots",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY120",
+  "qid": "english-m1-12",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The coins-on-pleated-paper scenario repeated another new item, so this is a new data question about folding times, sheet size, and experience.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY107/english-m2-26",
+    "reason": "Same distinctive scenario of same-size paper sheets, flat and pleated, laid across a gap and loaded with coins until they fail."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-12",
+   "passage": "**Coins Supported by Pleated Paper Sheets**\n\n| Number of pleats | Fold depth (cm) | Coins supported |\n|---|---|---|\n| 0 | 0 | 1 |\n| 4 | 4 | 12 |\n| 8 | 2 | 25 |\n| 16 | 1 | 24 |\n\nMembers of an origami club folded identical sheets of paper into accordion pleats, laid each sheet across the same gap, and added coins until it sagged. Because all the sheets were the same size, those with more pleats had shallower folds. The members had first supposed that adding pleats would always make a sheet stronger. After the test, they revised this idea, proposing instead that additional pleats stop helping once the folds become too shallow.",
+   "stem": "Which choice best describes data from the table that support the club members’ revised idea?",
+   "choices": {
+    "A": "Going from 8 pleats to 16 reduced the fold depth from 2 cm to 1 cm, and the number of coins supported did not increase.",
+    "B": "Going from 4 pleats to 8 reduced the fold depth from 4 cm to 2 cm, and the number of coins supported roughly doubled.",
+    "C": "The sheet with 16 pleats had a fold depth of only 1 cm, yet it supported twice as many coins as the sheet with 4 pleats did.",
+    "D": "The sheet with no pleats supported only 1 coin, whereas each of the three pleated sheets supported at least 12 coins."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "From 8 to 16 pleats the folds became shallower and the sheet held 24 coins rather than 25, so the added pleats no longer helped.",
+   "distractors": {
+    "B": "These data are accurate but show extra pleats still helping, as in the original idea.",
+    "C": "These data are accurate but suggest that a sheet with many shallow folds is stronger, so they do not show pleats ceasing to help.",
+    "D": "These data show that pleating helps in general, not that added pleats eventually stop helping."
+   },
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY120",
+  "qid": "english-m1-24",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The content about the Javanese dalang repeated an older item, so this is a new question about a stage scrim.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY67/english-m1-19",
+    "reason": "Same content: the Javanese dalang as single performer who moves the leather puppets, speaks every character and cues the musicians."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-24",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- *Wayang kulit* is a form of shadow puppet theater from the Indonesian island of Java.\n- The flat puppets are made of leather and pierced with fine patterns.\n- A lamp casts the puppets’ shadows onto a screen.\n- The performer who leads the show is called the *dalang*.\n- The *dalang* moves the puppets, speaks for all the characters, and signals the musicians.",
+   "stem": "The student wants to emphasize how many jobs the *dalang* performs during a show. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "In *wayang kulit*, a show led by a *dalang*, a lamp casts the shadows of flat puppets onto a screen.",
+    "B": "A single performer, the *dalang*, moves the puppets, voices every character, and signals the musicians.",
+    "C": "The leather puppets that the *dalang* uses in *wayang kulit* are flat and pierced with many fine patterns.",
+    "D": "*Wayang kulit*, a form of shadow puppet theater from Java, is led by a performer called the *dalang*."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Only this choice lists the several tasks that one person carries out, which emphasizes the many jobs of the *dalang*.",
+   "distractors": {
+    "A": "Describes how the shadows are made, not what the *dalang* does.",
+    "C": "Focuses on the material and look of the puppets.",
+    "D": "Identifies the *dalang* as leader but names none of the separate jobs."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY120",
+  "qid": "english-m2-12",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The coronagraph glare argument repeated another new item, so this is a new question about one-time microlensing signals.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY103/english-m1-09",
+    "reason": "Both passages explain direct imaging of exoplanets where blocked starlight still leaves glare that hides close-in planets, and both answers turn on that fact."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-12",
+   "passage": "One way to find a planet around a distant star is simply to photograph it. The difficulty is glare. Astronomers can block much of a star’s light with a device called a coronagraph, but some glare remains near the star, and it can hide any planet that orbits close in. Planets that orbit farther out are easier to pick out against the dark sky. Therefore, if a photograph of a star made in this way shows no planets, ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "the star must have no planets in orbit around it.",
+    "B": "the star may still have planets that orbit close to it.",
+    "C": "the coronagraph must have blocked none of the star’s light.",
+    "D": "the star probably has more planets than other stars do."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Leftover glare can hide close-in planets, so their absence from a photograph does not show that none exist.",
+   "distractors": {
+    "A": "The text says that close-in planets can be hidden, so an empty photograph is not proof.",
+    "C": "The device still blocks much of the light; the glare that remains is enough to hide a planet.",
+    "D": "Nothing in the text supports a comparison with the number of planets around other stars."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY120",
+  "qid": "math-m2-14",
+  "round": "v5",
+  "action": "rewrite",
+  "note": "The line-translation template repeated another new item, so this is a new question about trading wide pleats for narrow ones in a linear equation.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY103/math-m2-09",
+    "reason": "Same template of translating a line 5x - 2y = c and asking for its equation, with the same coefficients and the same answer 5x - 2y = 26."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-14",
+   "passage": null,
+   "stem": "In the \\(xy\\)-plane, line \\(p\\) has equation \\(5x - 2y = 6\\). Line \\(q\\) is the result of translating line \\(p\\) to the right 4 units. Which equation defines line \\(q\\)?",
+   "choices": {
+    "A": "\\(5x - 2y = -14\\)",
+    "B": "\\(5x - 2y = 10\\)",
+    "C": "\\(5x - 2y = 26\\)",
+    "D": "\\(9x - 2y = 6\\)"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Shifting right 4 units replaces \\(x\\) with \\(x - 4\\): \\(5(x - 4) - 2y = 6\\), which simplifies to \\(5x - 2y = 26\\).",
+   "distractors": {
+    "A": "Replaces \\(x\\) with \\(x + 4\\), which shifts the line left.",
+    "B": "Adds 4 to the constant without accounting for the coefficient 5.",
+    "D": "Adds 4 to the coefficient of \\(x\\), which changes the slope instead of shifting the line."
+   },
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "medium"
+  }
  }
 ]

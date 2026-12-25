@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "english-m1-26",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The goal is to emphasize an advantage ROVs have over crewed submersibles, so the sentence must compare the two in a way that favors ROVs.\n\nChoice A does this: an ROV can stay underwater for days, while a crewed dive usually lasts less than a day.\n\n- B is wrong because it states what the two have in common, not an advantage.\n- C is wrong because it describes only crewed submersibles.\n- D is wrong because it describes how ROVs work without comparing them to crewed submersibles.\n\n**Answer:** A",
+  "explanation_source": "drafted",
+  "answer_stated": "A",
+  "key_concern": null,
+  "domain": "Expression of Ideas",
+  "skill": "Rhetorical Synthesis",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-10",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The angles around knot \\(K\\) add to \\(360^\\circ\\), so\n\\[ m\\angle BKW = 360^\\circ - 87^\\circ - 128^\\circ = 145^\\circ \\]\n\nExtend the vertical cord upward from \\(K\\) until it meets the ceiling at a point \\(M\\). Angles \\(BKM\\) and \\(BKW\\) form a straight line, so \\(m\\angle BKM = 180^\\circ - 145^\\circ = 35^\\circ\\).\n\nThe cord is vertical and the ceiling is horizontal, so triangle \\(BKM\\) has a right angle at \\(M\\).\n\nTherefore \\(m\\angle ABK = 90^\\circ - 35^\\circ = 55^\\circ\\).\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Lines, angles, and triangles",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-17",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "After burning 8.5 centimeters, the candle’s length is \\(34 - 8.5 = 25.5\\) centimeters. This is the hypotenuse of a right triangle whose horizontal leg is the distance we want.\n\nSince \\(\\sin \\theta = \\frac{15}{17}\\), an 8-15-17 right triangle shows that \\(\\cos \\theta = \\frac{8}{17}\\).\n\nThe horizontal distance is\n\\[ 25.5 \\cos \\theta = 25.5 \\cdot \\frac{8}{17} = 12 \\]\n\n**Answer:** C",
+  "explanation_source": "drafted",
+  "answer_stated": "C",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Right triangles and trigonometry",
+  "difficulty": "medium",
+  "issues": []
+ }
+]
