@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  24,
+  2
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "80*0.5**(x/6)",
+   "domain": [
+    0,
+    24
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Mass (grams)"
+}

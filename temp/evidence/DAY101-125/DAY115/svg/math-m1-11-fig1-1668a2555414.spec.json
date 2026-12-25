@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  24,
+  2
+ ],
+ "y": [
+  0,
+  80,
+  8
+ ],
+ "xnum": 4,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "x*(24-x)/2",
+   "domain": [
+    0,
+    24
+   ]
+  }
+ ],
+ "xlabel": "Base length (inches)",
+ "ylabel": "Area (square inches)"
+}

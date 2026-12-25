@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "People Sitting in a Public Square on a Warm Day",
+ "categories": [
+  "9 a.m.",
+  "11 a.m.",
+  "1 p.m.",
+  "3 p.m.",
+  "5 p.m."
+ ],
+ "y": [
+  0,
+  30,
+  2
+ ],
+ "ylabel": "Number of people sitting",
+ "xlabel": "Time of day",
+ "series": [
+  {
+   "name": "Sunny half",
+   "values": [
+    28,
+    24,
+    10,
+    8,
+    16
+   ]
+  },
+  {
+   "name": "Shaded half",
+   "values": [
+    6,
+    12,
+    26,
+    28,
+    18
+   ]
+  }
+ ]
+}

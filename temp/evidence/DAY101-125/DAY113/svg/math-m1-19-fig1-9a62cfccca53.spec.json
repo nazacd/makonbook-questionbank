@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  1000,
+  100
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "3*x/80+10",
+   "domain": [
+    0,
+    1000
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    10
+   ]
+  },
+  {
+   "at": [
+    400,
+    25
+   ]
+  },
+  {
+   "at": [
+    800,
+    40
+   ]
+  }
+ ],
+ "xlabel": "Batch size (bottles)",
+ "ylabel": "Bottles checked"
+}

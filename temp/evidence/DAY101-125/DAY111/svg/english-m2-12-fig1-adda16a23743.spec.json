@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Animal Records by Time of Day",
+ "categories": [
+  "Dawn",
+  "Day",
+  "Dusk",
+  "Night"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Number of records",
+ "xlabel": "Time of day",
+ "series": [
+  {
+   "name": "Deer",
+   "values": [
+    30,
+    10,
+    25,
+    5
+   ]
+  },
+  {
+   "name": "Foxes",
+   "values": [
+    10,
+    5,
+    15,
+    35
+   ]
+  }
+ ]
+}

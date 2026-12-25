@@ -1,0 +1,24 @@
+{
+ "type": "bar",
+ "title": "Time for a Click to Travel 15 Meters",
+ "categories": [
+  "Air",
+  "Water"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Travel time (milliseconds)",
+ "xlabel": "Medium",
+ "series": [
+  {
+   "name": "Travel time",
+   "values": [
+    44,
+    10
+   ]
+  }
+ ]
+}

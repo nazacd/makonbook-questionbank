@@ -1,0 +1,40 @@
+{
+ "type": "bar",
+ "title": "Club Tournament: Forecast and Actual Wins",
+ "categories": [
+  "Ana",
+  "Ben",
+  "Cy",
+  "Dee",
+  "Eli"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Number of wins",
+ "xlabel": "Player",
+ "series": [
+  {
+   "name": "Forecast",
+   "values": [
+    9,
+    6,
+    3,
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Actual",
+   "values": [
+    5,
+    6,
+    7,
+    4,
+    6
+   ]
+  }
+ ]
+}

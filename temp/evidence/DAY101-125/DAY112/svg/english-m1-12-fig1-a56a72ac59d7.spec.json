@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Visitors Able to Find Polaris",
+ "categories": [
+  "Before show",
+  "Right after",
+  "One month later"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Percent of visitors",
+ "xlabel": "Time of test",
+ "series": [
+  {
+   "name": "Lecture",
+   "values": [
+    20,
+    72,
+    35
+   ]
+  },
+  {
+   "name": "Hands-on",
+   "values": [
+    21,
+    74,
+    63
+   ]
+  }
+ ]
+}

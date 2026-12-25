@@ -551,5 +551,814 @@
    "domain": "Advanced Math",
    "difficulty": "easy"
   }
+ },
+ {
+  "day": "DAY103",
+  "qid": "english-m1-06",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The crease-pattern passage repeated an older origami question, so a new passage on how pop-up book pieces stand up, with an overall-structure question, replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY74/english-m1-13",
+    "reason": "Both contrast step-by-step origami diagrams with a single-drawing crease pattern that gives no fold order, which experienced folders can work out but beginners cannot."
+   }
+  ],
+  "before": {
+   "day": "DAY103",
+   "qid": "english-m1-06",
+   "passage": "Most origami books teach a model through a series of drawings, each showing the next fold to make. A crease pattern works differently: it is a single drawing of the flat sheet, marked with the lines that the main folds of the finished model leave behind. <u>Reading one is less like following directions to an address than like being handed a map of the whole city.</u> A beginner may find nothing in the drawing that says where to start. An experienced folder, however, can see how the paper is divided, with one region set aside for a wing and another for a leg, and can work out an order of folding from there.",
+   "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": {
+    "A": "It explains how an experienced folder works out an order of folding from a crease pattern.",
+    "B": "It suggests that crease patterns are easier for most people to use than step-by-step drawings are.",
+    "C": "It gives an example of a model whose crease pattern would be likely to confuse a beginner.",
+    "D": "It uses an analogy to clarify a contrast between two ways of showing how a model is folded."
+   },
+   "rationale": "The sentence likens step-by-step drawings to directions and a crease pattern to a map, making vivid the difference described in the two sentences before it.",
+   "distractors": {
+    "A": "Describes the job of the final sentence, not of the underlined one.",
+    "B": "The next sentence says that a beginner may not know where to start, so the comparison is not a claim about ease.",
+    "C": "Beginners’ difficulty comes up next, but no particular model is ever given as an example."
+   },
+   "action": "rewrite",
+   "note": "The Miura fold passage repeated an older question, so a new passage on crease patterns with a sentence-function question replaces it.",
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY106",
+  "qid": "english-m2-16",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The Archaeopteryx passage repeated the facts of an older question, so a new passage on megalodon teeth, testing the boundary between two independent clauses, replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY101/english-m1-27",
+    "reason": "Same facts in both: Bavarian limestone, feathered wings like modern birds, but teeth and a long bony tail like dinosaurs."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-16",
+   "passage": "Birds living today have beaks without teeth, and their tail bones are short and largely fused together. The ancient animal *Archaeopteryx*, one of the best-known creatures preserved in the limestone of southern ______ feathered wings much like those of a modern bird, but it also had small teeth and a long, bony tail like those of many dinosaurs.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "Germany, had",
+    "B": "Germany—had",
+    "C": "Germany had",
+    "D": "Germany; had"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The descriptive phrase beginning with “one of” interrupts the subject and its verb. It opens with a comma, so it must close with a comma before “had.”",
+   "distractors": {
+    "B": "Closes with a dash an interruption that was opened with a comma.",
+    "C": "Leaves the interrupting phrase open, with only one comma between subject and verb.",
+    "D": "Uses a semicolon to cut the subject off from its verb."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY107",
+  "qid": "english-m1-22",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The Saturn’s rings passage repeated an older question, so a new cause-and-effect passage on the Martian moon Phobos replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m1-09",
+    "reason": "Nearly the same text: Saturn's rings look smooth and solid in a small telescope but are countless pieces from tiny grains to house-size chunks."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m1-09",
+    "reason": "Both make the same argument in nearly the same words: Saturn's rings look smooth and solid through a small telescope but are countless separate pieces, from grains to house-sized chunks."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-22",
+   "passage": "Seen through a small telescope on Earth, Saturn’s rings look like smooth, solid sheets surrounding the planet. ______ they are made up of countless separate pieces of ice and rock, ranging from tiny grains to chunks as large as houses.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Similarly,",
+    "B": "Therefore,",
+    "C": "For example,",
+    "D": "In reality,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The first sentence says how the rings appear, and the second corrects that impression with the facts, so “In reality” fits.",
+   "distractors": {
+    "A": "Signals likeness, but the sentences contrast appearance with fact.",
+    "B": "Signals a result, but the makeup of the rings does not follow from how they look.",
+    "C": "Signals an instance, but the second sentence contradicts the solid appearance."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY107",
+  "qid": "english-m1-23",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The narrow-ring drought inference repeated an older question, so a new passage on preparing a tree core, with a sequence transition, replaces it.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m1-02",
+    "reason": "Same scenario and inference: in dry regions a run of narrow tree rings indicates years of scarce rain."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m1-02",
+    "reason": "Both present the same scenario: a run of narrow tree rings in a dry region points to years of scarce rain."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-23",
+   "passage": "Trees in dry regions tend to grow little when rain is scarce, so one unusually narrow ring in a trunk may point to a single year of low rainfall. ______ ten narrow rings in a row, found in many trees across the same region, may point to a drought that lasted a decade.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Otherwise,",
+    "B": "Nevertheless,",
+    "C": "Instead,",
+    "D": "By the same token,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The second sentence applies the reasoning of the first (narrow ring, dry year) to a longer run of rings, so a transition signaling parallel logic is needed.",
+   "distractors": {
+    "A": "Signals what happens if a condition is not met, but no such alternative is given.",
+    "B": "Signals a concession, but the two inferences agree.",
+    "C": "Signals replacement, but the second inference extends the first."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY107",
+  "qid": "english-m1-25",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The coral bleaching notes repeated an older question’s facts and point, so new notes on how two mangroves handle salt, with a contrast goal, replace them.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY66/english-m2-25",
+    "reason": "Same facts and point: bleached corals are weakened but alive and can regain algae if the water cools soon enough."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Many corals have algae living in their tissues.\n- The algae provide the coral with food and give it much of its color.\n- When the water is too warm, corals may expel the algae and turn white, a change known as bleaching.\n- A bleached coral is still alive, though it is weakened.\n- If the water cools soon enough, algae can return and the coral can recover.",
+   "stem": "The student wants to refute the misconception that a bleached coral is always a dead coral. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Bleaching, which can happen when the water is too warm, is the name for the change that occurs when corals expel their algae and turn white.",
+    "B": "The algae that live in the tissues of many corals provide food and are also responsible for much of the corals’ color.",
+    "C": "When corals lose the algae living in their tissues, they lose a source of food along with much of their color.",
+    "D": "Though weakened, a bleached coral is still alive, and it can recover if the water cools soon enough for algae to return."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice directly contradicts the misconception by stating that a bleached coral is alive and able to recover.",
+   "distractors": {
+    "A": "Defines bleaching but does not say whether the coral is alive.",
+    "B": "Describes the role of the algae and does not address bleached coral.",
+    "C": "Tells what bleaching costs the coral, leaving the misconception unchallenged."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY107",
+  "qid": "math-m1-11",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "Finding a cube’s edge from its volume was tagged as geometry, so a new item that solves a stated quadratic equation about rows of photographs replaces it.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Area and volume; the slot needs Nonlinear equations in one variable and systems of equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-11",
+   "passage": null,
+   "stem": "For a new sculpture exhibit, a museum crew casts a solid concrete plinth in the shape of a cube. The volume of the plinth is 27 cubic feet. What is the length, in feet, of one edge of the plinth?",
+   "choices": null,
+   "key": "3",
+   "accepted": [
+    "3"
+   ],
+   "figures": [],
+   "rationale": "If the edge length is \\(s\\) feet, then \\(s^3 = 27\\), so \\(s = 3\\).",
+   "distractors": {},
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY107",
+  "qid": "math-m1-12",
+  "round": "v3",
+  "action": "edit",
+  "note": "The second condition made the item a system of equations, so the question now asks how the two variables trade off within the single equation.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Systems of two linear equations in two variables; the slot needs Linear equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-12",
+   "passage": null,
+   "stem": "The equation \\(12a + 8s = 900\\) represents the income, in dollars, from one performance of a school play, where \\(a\\) is the number of adult tickets sold and \\(s\\) is the number of student tickets sold. For this performance, the number of student tickets sold was 3 times the number of adult tickets sold. How many student tickets were sold?",
+   "choices": null,
+   "key": "75",
+   "accepted": [
+    "75"
+   ],
+   "figures": [],
+   "rationale": "Substituting \\(s = 3a\\) gives \\(12a + 24a = 900\\), so \\(a = 25\\) and \\(s = 75\\).",
+   "distractors": {},
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY107",
+  "qid": "math-m1-22",
+  "round": "v3",
+  "action": "edit",
+  "note": "The surface-area wording made the item look like geometry, so it now gives a quadratic function with an unknown constant and asks for a function value.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Area and volume; the slot needs Nonlinear functions. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-22",
+   "passage": null,
+   "stem": "The amount of paint needed to cover the entire outside of a model cube is directly proportional to the cube’s surface area. A model cube with an edge length of 2 inches needs 12 milliliters of paint. At this rate, how many milliliters of paint are needed for a model cube with an edge length of 5 inches?",
+   "choices": {
+    "A": "30",
+    "B": "60",
+    "C": "75",
+    "D": "187.5"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Surface area is proportional to the square of the edge length, so the amount is \\(12\\left(\\frac{5}{2}\\right)^2 = 75\\) milliliters.",
+   "distractors": {
+    "A": "Scales the paint by the ratio of the edge lengths.",
+    "B": "Multiplies the 12 milliliters by the new edge length.",
+    "D": "Scales by the cube of the edge ratio, as for volume."
+   },
+   "skill": "Nonlinear functions",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY107",
+  "qid": "math-m2-13",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "An absolute value equation belongs to the nonlinear equations skill, so a new item that requires setting up and solving a linear equation from a midpoint replaces it.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Nonlinear equations in one variable and systems of equations in two variables; the slot needs Linear equations in one variable. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-13",
+   "passage": null,
+   "stem": "On a number line, points \\(P\\) and \\(Q\\) mark the two values of \\(x\\) that satisfy the equation \\(4|5x - 7| + 9 = 41\\). How many units apart are \\(P\\) and \\(Q\\)?",
+   "choices": null,
+   "key": "3.2",
+   "accepted": [
+    "3.2",
+    "16/5"
+   ],
+   "figures": [],
+   "rationale": "Isolating the absolute value gives \\(|5x - 7| = 8\\), so \\(5x - 7 = 8\\) or \\(5x - 7 = -8\\). The values are 3 and \\(-\\frac{1}{5}\\), which are \\(\\frac{16}{5} = 3.2\\) units apart.",
+   "distractors": {},
+   "skill": "Linear equations in one variable",
+   "domain": "Algebra",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY108",
+  "qid": "english-m1-26",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The tubeworm notes repeated an older question’s explanation and answer, so new notes comparing underwater robots with crewed submersibles, with an advantage goal, replace them.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY101/english-m1-08",
+    "reason": "Same explanation and same answer: mouthless, gutless tube worms are nourished by bacteria inside them."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Giant tubeworms live around hydrothermal vents on the deep seafloor.\n- Adult tubeworms have no mouth and no gut.\n- Large numbers of bacteria live inside the worms’ bodies.\n- The bacteria use hydrogen sulfide from the vent water to make food, which nourishes the worms.\n- The worms’ feathery red plumes extend into the water.",
+   "stem": "The student wants to explain how adult giant tubeworms get nourishment without eating. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Bacteria inside adult giant tubeworms use hydrogen sulfide from vent water to make food that nourishes the worms.",
+    "B": "Adult giant tubeworms, which live around hydrothermal vents, are unusual animals in that they have no mouth and no gut.",
+    "C": "Giant tubeworms live around deep-sea hydrothermal vents, where the water contains a chemical called hydrogen sulfide.",
+    "D": "With neither a mouth nor a gut, adult giant tubeworms extend their feathery red plumes into the water around vents."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice names the actual source of nourishment: food made by the bacteria living inside the worms.",
+   "distractors": {
+    "B": "Says that the worms cannot eat but not how they are nourished.",
+    "C": "Describes the habitat and its chemistry without linking them to nourishment.",
+    "D": "Repeats the puzzle and mentions the plumes without explaining a food source."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY108",
+  "qid": "math-m1-10",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The extended-side triangle PQR setup repeated an older item, so it is replaced with a parcel hung from two strings, using perpendicular lines and a triangle's angle sum.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY3/math-m2-17",
+    "reason": "Same distinctive setup: triangle PQR with QR extended to S, angles P, Q and PRS as expressions, and the measure of PRS sought."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY33/math-m2-17",
+    "reason": "Same distinctive setup: triangle PQR with QR extended to S, angles P, Q and PRS as expressions, and the measure of PRS sought."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-10",
+   "passage": null,
+   "stem": "In triangle \\(PQR\\), side \\(QR\\) is extended through \\(R\\) to point \\(S\\). The measure of angle \\(P\\) is \\((2x + 7)^\\circ\\), the measure of angle \\(Q\\) is \\((3x - 19)^\\circ\\), and the measure of angle \\(PRS\\) is \\((4x + 10)^\\circ\\). What is the measure, in degrees, of angle \\(PRS\\)?",
+   "choices": {
+    "A": "129",
+    "B": "98",
+    "C": "82",
+    "D": "22"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "An exterior angle equals the sum of the two remote interior angles, so \\(4x + 10 = (2x + 7) + (3x - 19)\\). This gives \\(x = 22\\), and angle \\(PRS\\) measures \\(4(22) + 10 = 98\\) degrees.",
+   "distractors": {
+    "A": "Gives the exterior angle at \\(P\\), \\(180 - 51\\), instead of the one at \\(R\\).",
+    "C": "Gives the interior angle \\(PRQ\\), \\(180 - 98\\).",
+    "D": "Reports the value of \\(x\\)."
+   },
+   "skill": "Lines, angles, and triangles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY108",
+  "qid": "math-m1-17",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The old item tested only radian conversion and an angle sum, so it is replaced with a tilted candle that requires sine, cosine, and a right triangle.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Lines, angles, and triangles; the slot needs Right triangles and trigonometry. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-17",
+   "passage": null,
+   "stem": "In triangle \\(PQR\\), the measure of angle \\(P\\) is \\(\\frac{\\pi}{12}\\) radians and the measure of angle \\(Q\\) is \\(\\frac{5\\pi}{18}\\) radians. What is the measure, in degrees, of angle \\(R\\)?",
+   "choices": {
+    "A": "50",
+    "B": "65",
+    "C": "115",
+    "D": "295"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Since π radians equals 180°, angle P measures 15° and angle Q measures 50°. Angle R measures 180 - (15 + 50) = 115 degrees.",
+   "distractors": {
+    "A": "Converts with π radians equal to 360°, getting 30° and 100°, or reports the measure of angle Q.",
+    "B": "Gives the sum of the measures of angles P and Q.",
+    "D": "Subtracts the sum of the two angles from 360° instead of 180°."
+   },
+   "skill": "Right triangles and trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY109",
+  "qid": "english-m1-06",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The salmon and fish-ladder subject repeated another item, so the passage and choices are replaced with a text on temperature layers in reservoirs.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY105/english-m1-01",
+    "reason": "Both describe salmon going upriver to spawn, blocked by a dam and climbing past it by a fish ladder of stepped pools; borderline, since the second goes on to young salmon heading downstream."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-06",
+   "passage": "A dam can block salmon on their way upriver to spawn. Many dams therefore include a fish ladder, a chain of stepped pools that lets adult salmon climb past the barrier a short leap at a time. Where ladders are well placed, large numbers of adults get through. <u>Young salmon, however, meet the dam while traveling the other way, toward the sea.</u> Carried along by the current, many are drawn toward the turbines rather than the ladder’s small upper opening. Engineers have had to develop separate measures for them, such as screens and bypass channels.",
+   "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": {
+    "A": "It offers evidence that fish ladders do little to help the adult salmon they were built for.",
+    "B": "It explains a feature of fish ladders that allows salmon to move past a dam in stages.",
+    "C": "It turns from a difficulty that ladders can ease to a related one that they largely leave in place.",
+    "D": "It identifies the reason that engineers began adding fish ladders to dams in the first place."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text first shows ladders helping adults go upstream; the underlined sentence introduces juveniles going downstream, whom ladders do not serve well.",
+   "distractors": {
+    "A": "“However” signals a contrast, but the text says that adults do get through; the contrast concerns young salmon.",
+    "B": "The stepped pools are explained earlier, not in the underlined sentence.",
+    "D": "Ladders were added for adults going upriver; the needs of young salmon led to other measures."
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY109",
+  "qid": "english-m2-08",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The argument about casts preserving weathered details repeated an older item, so it is replaced with a text on playable replicas of old flutes.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY78/english-m2-05",
+    "reason": "Same argument: casts stored as mere copies are valued again because they keep details that weathered originals lost."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "Plaster casts of famous sculptures once filled museum halls, but many curators later came to see them as mere copies and moved them to storage. Some of those casts are now being studied again. While the stone originals stood outdoors, rain and polluted air wore away their finer details. Casts made before that damage may still show the edge of a sleeve or the curl of a lip that the stone itself has lost.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": {
+    "A": "Casts that were kept in storage have proved more beautiful than the sculptures they copy.",
+    "B": "Casts once dismissed as copies can now serve as records of details lost from the originals.",
+    "C": "Museums moved plaster casts into storage in order to protect them from polluted air.",
+    "D": "Sculptures displayed outdoors should be replaced with plaster casts of the same works."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text moves from casts being dismissed as “mere copies” to casts preserving details that weathered originals have lost.",
+   "distractors": {
+    "A": "The text compares surviving detail, not beauty.",
+    "C": "The casts were stored because curators undervalued them, not to protect them from air.",
+    "D": "The text makes no recommendation about replacing outdoor works."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY109",
+  "qid": "english-m2-22",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The astrolabe procedure repeated another item, so it is replaced with a text on medieval Easter tables and a transition that introduces a justification.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY108/english-m2-08",
+    "reason": "Both describe the same astrolabe procedure: find a star's height, turn the pierced map to match it, then read the hour from the date."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-22",
+   "passage": "With an astrolabe, a medieval astronomer could measure the height of a star, tell the time at night, and find a direction, all on one brass instrument. These tasks often depended on one another: a reading taken for the first could supply the answer to the second. ______ once a star’s height was known, the user could turn a pierced star map until that star’s pointer met the matching height line and then, given the date, work out the hour.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "In sum,",
+    "B": "More specifically,",
+    "C": "On the contrary,",
+    "D": "In addition,"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The last sentence spells out exactly how a height reading leads to the time, giving the precise details behind the general statement before it.",
+   "distractors": {
+    "A": "The sentence details one procedure; it does not recap the whole text.",
+    "C": "The sentence supports the claim that the tasks were connected; it does not deny it.",
+    "D": "Treats the procedure as a further function, although it explains the link just described between star height and time."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY109",
+  "qid": "math-m1-12",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The old item had only one unknown, so it is replaced with a two-variable equation for a shop's spending on paper and toner.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear equations in one variable; the slot needs Linear equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-12",
+   "passage": null,
+   "stem": "A print shop charges a one-time setup fee of $20 plus the same price for each poster in an order. An order of 40 posters costs $160 in total. What price, in dollars, does the shop charge for each poster?",
+   "choices": {
+    "A": "3.50",
+    "B": "4.00",
+    "C": "4.50",
+    "D": "7.00"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Subtracting the setup fee leaves 160 − 20 = 140 dollars for 40 posters, and 140 ÷ 40 = 3.50.",
+   "distractors": {
+    "B": "Divides the full cost by 40 without removing the setup fee.",
+    "C": "Adds the setup fee to the total before dividing.",
+    "D": "Divides the 140 dollars by the fee, 20, instead of by the number of posters."
+   },
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY110",
+  "qid": "english-m1-09",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The oyster-reef facts repeated another item, so the passage and question are replaced with a text on mummichogs feeding in a flooded salt marsh.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m2-24",
+    "reason": "Both rest on the same oyster-reef facts: feeding oysters clear the water, and gaps among the shells shelter young fish from predators; borderline, since the questions asked differ."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-09",
+   "passage": "On an oyster reef, generations of shells lie cemented together in a rough, uneven mass. Feeding oysters draw in water, strain out tiny drifting algae, and release the water clearer than before. Young fish slip into the gaps between shells, where larger hunters cannot follow, and drifting oyster larvae need something hard on which to settle. When an oyster dies, its feeding stops at once, but its shell may remain in place for years. A reef that has lost many of its oysters is therefore diminished in some ways and not in others.",
+   "stem": "Based on the text, what can the shells of dead oysters on a reef continue to provide?",
+   "choices": {
+    "A": "Shelter for young fish and a firm surface for oyster larvae",
+    "B": "Clearer water for the plants and animals living near the reef",
+    "C": "A supply of tiny algae for young fish and oyster larvae to eat",
+    "D": "Openings through which larger hunters can reach young fish"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The gaps between shells and the hard surface depend on the shells, which stay in place after the oysters die.",
+   "distractors": {
+    "B": "Clearing water depends on feeding, which stops when an oyster dies.",
+    "C": "Algae drift in the water and are eaten by oysters; shells do not supply them.",
+    "D": "The text says that larger hunters cannot follow young fish into the gaps."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY110",
+  "qid": "english-m1-27",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The Anna Atkins facts repeated an older item, so the notes and goal are replaced with ones on Karl Blossfeldt's plant photographs as teaching tools.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY65/english-m2-15",
+    "reason": "Same scenario and facts: Atkins's 1843 algae book, made without a camera by laying specimens on treated paper in sunlight."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Anna Atkins was a nineteenth-century English botanist and photographer.\n- In 1843, she began issuing *Photographs of British Algae*, a book of blue images called cyanotypes.\n- She laid algae specimens on chemically treated paper.\n- She exposed the paper to sunlight, which left an image of each specimen.\n- The process did not require a camera.",
+   "stem": "The student wants to refute the claim that every photographic image is made with a camera. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "In 1843, the English botanist and photographer Anna Atkins began issuing *Photographs of British Algae*.",
+    "B": "The blue images in Anna Atkins’s *Photographs of British Algae* are known as cyanotypes.",
+    "C": "Anna Atkins, who was both a botanist and a photographer, created images of algae for a book.",
+    "D": "Anna Atkins made photographs with no camera by laying algae on treated paper in sunlight."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "A single counterexample refutes a claim about “every” image, and this choice describes photographs that Atkins made without a camera.",
+   "distractors": {
+    "A": "Gives the date and title of the book but nothing about how the images were made.",
+    "B": "Highlights the color and name of the images, which does not challenge the claim.",
+    "C": "Identifies Atkins and her subject but does not mention that no camera was used."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY110",
+  "qid": "english-m2-18",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The fact about softened sericin and a continuous filament repeated another item, so it is replaced with a subject-verb agreement question on the flightless silk moth.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY101/english-m1-17",
+    "reason": "Same single fact in the same terms: hot water softens sericin so the cocoon filament comes off in one continuous strand."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "Before silk can be reeled, workers place the cocoons in hot water. The heat softens sericin, the natural gum that binds each cocoon together, and allows the long filament ______ in one continuous strand.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "unwinds",
+    "B": "unwinding",
+    "C": "unwound",
+    "D": "to unwind"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "After “allows” and its object, “the long filament,” standard English requires a to-infinitive: “allows the long filament to unwind.”",
+   "distractors": {
+    "A": "Treats “filament” as the subject of a finite verb, but it is the object of “allows.”",
+    "B": "Uses a participle, which cannot complete “allows” plus an object.",
+    "C": "Uses a past form, which cannot complete “allows” plus an object."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY110",
+  "qid": "english-m2-26",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The went/goed sequence repeated another item, so the notes and goal are replaced with ones on the order in which children master speech sounds.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY104/english-m2-22",
+    "reason": "Same scenario and same sequence: children first copy 'went' from adults, then say 'goed' after learning the -ed rule."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY104/english-m2-22",
+    "reason": "Both present the same scenario and example: children first say 'went' as adults do, then 'goed' after learning the -ed rule."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Children learning English often go through stages with irregular verbs such as *go*.\n- At first, many children correctly say *went*, a form they have heard from adults.\n- Later, they may begin to say *goed*.\n- This error shows that they have learned the rule of adding *-ed* to form the past tense.\n- Eventually, they return to saying *went*.",
+   "stem": "The student wants to emphasize the order of the stages a child may pass through in learning the past tense of *go*. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "When children say *goed*, they show that they have learned the rule of adding *-ed* to form the past tense.",
+    "B": "A child may use both *went* and *goed* while learning English, since *go* is an irregular verb.",
+    "C": "A child may first say *went*, later switch to *goed*, and eventually return to *went*.",
+    "D": "Children may begin by saying *goed* and only later learn to say *went*, the form that adults use."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice gives all three stages in sequence: “went,” then “goed,” then “went” again.",
+   "distractors": {
+    "A": "Explains what the error shows, not the order of the stages.",
+    "B": "Names both forms but gives no order.",
+    "D": "Gives an order but wrongly puts “goed” before any use of “went.”"
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY110",
+  "qid": "english-m2-27",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The item reused the air and seawater sound speeds and the contrast from DAY103/english-m1-22, so it was replaced with a new item asking how the male oyster toadfish produces its call.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY103/english-m1-22",
+    "reason": "Same data and same contrast: sound at about 340 m/s in air versus about 1,500 m/s in seawater."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY103/english-m1-22",
+    "reason": "Both contrast the speed of sound in air and seawater using the same figures, 340 and 1,500 meters per second."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Sound travels as waves of pressure.\n- These waves can move through air and through seawater.\n- In air, sound travels at about 340 meters per second.\n- In seawater, sound travels at about 1,500 meters per second.\n- Whales and dolphins use sound to communicate underwater.",
+   "stem": "The student wants to contrast the speed of sound in seawater with its speed in air. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Whether it moves through seawater or through air, sound travels in the form of pressure waves.",
+    "B": "Sound travels at about 1,500 meters per second in seawater but at only about 340 in air.",
+    "C": "Whales and dolphins communicate with sound, which travels through seawater as waves of pressure.",
+    "D": "In seawater, sound travels at about 1,500 meters per second, carrying the calls of whales and dolphins."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice gives both speeds and uses “but ... only” to contrast them.",
+   "distractors": {
+    "A": "States a similarity between sound in seawater and in air rather than a difference in speed.",
+    "C": "Discusses how animals use sound and mentions no speed.",
+    "D": "Gives the speed in seawater but never compares it with the speed in air."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY110",
+  "qid": "math-m2-19",
+  "round": "v3",
+  "action": "rewrite",
+  "note": "The item shared its sentence frame and its y-intercept ask with DAY100/math-m1-19, so it was replaced with a new item that uses the slope of a given model to compare a mooring line’s length under two pulling forces.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY100/math-m1-19",
+    "reason": "Same sentence frame (linear f decreases by a each time x increases by b, one value given) and the same ask, since f(0) is the y-intercept; only the constants and the answer format differ."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-19",
+   "passage": null,
+   "stem": "For a linear function \\(f\\), the value of \\(f(x)\\) decreases by 4 each time the value of \\(x\\) increases by 1. If \\(f(3) = 2\\), what is the value of \\(f(0)\\)?",
+   "choices": null,
+   "key": "14",
+   "accepted": [
+    "14"
+   ],
+   "figures": [],
+   "rationale": "Going from x = 3 back to x = 0 lowers x by 3, so f(x) rises by 3(4) = 12. Therefore f(0) = 2 + 12 = 14.",
+   "distractors": {},
+   "skill": "Linear functions",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
  }
 ]

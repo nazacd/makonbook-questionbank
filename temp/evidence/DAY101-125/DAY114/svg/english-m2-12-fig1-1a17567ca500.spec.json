@@ -1,0 +1,43 @@
+{
+ "type": "line",
+ "title": "Height of Two Simulated Dunes",
+ "categories": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  0,
+  4,
+  0.5
+ ],
+ "xlabel": "Year",
+ "ylabel": "Dune height (meters)",
+ "series": [
+  {
+   "name": "Planted dune",
+   "values": [
+    3,
+    3,
+    2,
+    2.5,
+    3,
+    3
+   ]
+  },
+  {
+   "name": "Bare dune",
+   "values": [
+    2.5,
+    2.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5
+   ]
+  }
+ ]
+}

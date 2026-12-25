@@ -1,0 +1,65 @@
+{
+ "type": "geometry",
+ "points": {
+  "P": [
+   0,
+   15
+  ],
+  "Q": [
+   0,
+   0
+  ],
+  "R": [
+   36,
+   0
+  ]
+ },
+ "segments": [
+  [
+   "P",
+   "Q"
+  ],
+  [
+   "Q",
+   "R",
+   {
+    "label": "36 m",
+    "side": -1
+   }
+  ],
+  [
+   "P",
+   "R",
+   {
+    "dashed": true
+   }
+  ]
+ ],
+ "right": [
+  [
+   "Q",
+   "P",
+   "R"
+  ]
+ ],
+ "labels": [
+  {
+   "at": [
+    -2.2,
+    7.5
+   ],
+   "text": "15 m"
+  }
+ ],
+ "names": {
+  "P": true,
+  "Q": true,
+  "R": true
+ },
+ "dots": [
+  "P",
+  "Q",
+  "R"
+ ],
+ "note": true
+}

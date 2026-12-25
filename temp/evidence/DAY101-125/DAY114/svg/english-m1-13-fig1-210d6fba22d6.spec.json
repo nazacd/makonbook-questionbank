@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Pinhole Images by Hole Width",
+ "categories": [
+  "0.2",
+  "0.4",
+  "0.8",
+  "1.6"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Score",
+ "xlabel": "Pinhole width (millimeters)",
+ "series": [
+  {
+   "name": "Sharpness",
+   "values": [
+    60,
+    85,
+    55,
+    25
+   ]
+  },
+  {
+   "name": "Brightness",
+   "values": [
+    5,
+    15,
+    40,
+    90
+   ]
+  }
+ ]
+}

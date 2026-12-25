@@ -24,7 +24,7 @@ def quiet(f,*a):
 def batches(day):
     seeds={}
     for p in (EV/'seeds').glob('*.json'):
-        if p.stem not in('wic-avoid','retopic'): seeds.update(rj(p))
+        if p.stem not in('wic-avoid','retopic','topic-dups'): seeds.update(rj(p))
     ret=rj(EV/'seeds'/'retopic.json')
     for mod,cut in(('english-m1',14),('english-m2',14),('math-m1',11),('math-m2',11)):
         S=[s for s in slots(day) if s['module']==mod]
@@ -141,6 +141,8 @@ def pairs(days,name,thr=.42):
             for l,o,why in X.hits(k,new[k]): P.setdefault((k,o),[]).append(f'{l}: {why}')
     for a,b,why in tfidf_pairs(new,cor,thr):
         if a in focus: P.setdefault((a,b),[]).append(why)
+    for k,o in (rj(EV/'seeds'/'topic-dups.json') if (EV/'seeds'/'topic-dups.json').exists() else {}).items():
+        if k in new and o in new and (k in focus or o in focus): P.setdefault((k,o),[]).append('planned subjects overlap')
     import pickle                                      # algebraic equivalence, with the same kind of ask
     ep=WK/'eqs.pkl'
     if ep.exists(): ce=pickle.load(open(ep,'rb'))
@@ -177,7 +179,7 @@ def record_decisions():
 def topics_used(t,_c={}):
     if not _c:
         for p in (EV/'seeds').glob('*.json'):
-            if p.stem not in('wic-avoid','retopic'):
+            if p.stem not in('wic-avoid','retopic','topic-dups'):
                 for k,v in rj(p).items():
                     if 'pure math' not in v['topic'].lower(): _c.setdefault(MAN[k]['territory'],[]).append(v['topic'])
     return _c.get(t,[])

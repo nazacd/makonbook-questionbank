@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Main Purpose of Items in a Club’s Sample",
+ "categories": [
+  "Arranging visits",
+  "Greetings",
+  "Sharing news"
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "ylabel": "Percentage of items",
+ "xlabel": "Main purpose",
+ "series": [
+  {
+   "name": "Postcards",
+   "values": [
+    40,
+    45,
+    15
+   ]
+  },
+  {
+   "name": "Letters",
+   "values": [
+    60,
+    20,
+    20
+   ]
+  }
+ ]
+}

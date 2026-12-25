@@ -1,0 +1,43 @@
+{
+ "type": "graph",
+ "x": [
+  -4,
+  6,
+  1
+ ],
+ "y": [
+  -3,
+  12,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 3,
+ "equal": true,
+ "curves": [
+  {
+   "expr": "3*3**x+2"
+  },
+  {
+   "expr": "2+0*x",
+   "dashed": true
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    5
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1.6,
+    10.5
+   ],
+   "text": "f",
+   "italic": true
+  }
+ ]
+}
