@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Bookplates by storage method",
+ "categories": [
+  "Folders",
+  "Cards",
+  "Albums",
+  "In books"
+ ],
+ "y": [
+  0,
+  250,
+  50
+ ],
+ "ylabel": "Number of bookplates",
+ "xlabel": "Storage method",
+ "series": [
+  {
+   "name": "Bookplates",
+   "values": [
+    140,
+    90,
+    60,
+    210
+   ]
+  }
+ ]
+}

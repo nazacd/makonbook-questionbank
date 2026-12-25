@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "xlabel": "Time (minutes)",
+ "ylabel": "Bid (dollars)",
+ "curves": [
+  {
+   "expr": "25+5*x",
+   "domain": [
+    0,
+    8
+   ]
+  },
+  {
+   "expr": "9+9*x",
+   "domain": [
+    0,
+    7.8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    45
+   ],
+   "label": "(4, 45)",
+   "offset": [
+    10,
+    14
+   ]
+  }
+ ]
+}

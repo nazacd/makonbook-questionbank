@@ -1,0 +1,30 @@
+{
+ "type": "line",
+ "title": "Pool visitors by day",
+ "categories": [
+  "Mon (22°C)",
+  "Tue (24°C)",
+  "Wed (28°C)",
+  "Thu (32°C)",
+  "Fri (26°C)"
+ ],
+ "y": [
+  0,
+  200,
+  20
+ ],
+ "ylabel": "Visitors",
+ "xlabel": "Day (forecast high)",
+ "series": [
+  {
+   "name": "Visitors",
+   "values": [
+    60,
+    80,
+    120,
+    180,
+    100
+   ]
+  }
+ ]
+}

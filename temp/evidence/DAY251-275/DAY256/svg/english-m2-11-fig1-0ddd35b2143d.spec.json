@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Three radio bands",
+ "categories": [
+  "Band A",
+  "Band B",
+  "Band C"
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "ylabel": "Value (see legend)",
+ "xlabel": "Band",
+ "series": [
+  {
+   "name": "Range (km)",
+   "values": [
+    60,
+    40,
+    20
+   ]
+  },
+  {
+   "name": "Data rate (Mbit/s)",
+   "values": [
+    10,
+    40,
+    80
+   ]
+  }
+ ]
+}

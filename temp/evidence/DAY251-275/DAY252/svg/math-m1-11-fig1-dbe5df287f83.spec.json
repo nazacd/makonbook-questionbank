@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  5
+ ],
+ "y": [
+  0,
+  14,
+  1
+ ],
+ "xnum": 5,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "0.01*(x-20)**2+7",
+   "domain": [
+    0,
+    40
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    11
+   ]
+  },
+  {
+   "at": [
+    20,
+    7
+   ]
+  },
+  {
+   "at": [
+    40,
+    11
+   ]
+  }
+ ],
+ "xlabel": "Distance (meters)",
+ "ylabel": "Height (meters)"
+}

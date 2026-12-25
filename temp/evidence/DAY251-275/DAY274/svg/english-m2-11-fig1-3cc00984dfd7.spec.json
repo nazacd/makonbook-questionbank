@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Food thrown out",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  0,
+  600,
+  100
+ ],
+ "ylabel": "Grams per person",
+ "xlabel": "Week",
+ "series": [
+  {
+   "name": "Home A",
+   "values": [
+    500,
+    420,
+    360,
+    300,
+    260
+   ]
+  },
+  {
+   "name": "Home B",
+   "values": [
+    500,
+    480,
+    470,
+    460,
+    450
+   ]
+  }
+ ]
+}

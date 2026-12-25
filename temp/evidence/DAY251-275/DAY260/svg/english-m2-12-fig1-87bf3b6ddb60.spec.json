@@ -1,0 +1,36 @@
+{
+ "type": "line",
+ "title": "Share of lost items reclaimed (%)",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr"
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "ylabel": "Percent reclaimed",
+ "series": [
+  {
+   "name": "Plain description",
+   "values": [
+    30,
+    31,
+    30,
+    32
+   ]
+  },
+  {
+   "name": "With photo",
+   "values": [
+    29,
+    38,
+    46,
+    55
+   ]
+  }
+ ]
+}

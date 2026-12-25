@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  96,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "42+3*x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "12+8*x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1,
+    51
+   ],
+   "text": "Album P"
+  },
+  {
+   "at": [
+    2,
+    18
+   ],
+   "text": "Album Q"
+  }
+ ],
+ "xlabel": "Months",
+ "ylabel": "Number of stamps"
+}

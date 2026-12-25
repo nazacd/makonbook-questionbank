@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "4*x+35",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    35
+   ],
+   "label": "(0, 35)",
+   "offset": [
+    30,
+    14
+   ]
+  },
+  {
+   "at": [
+    4,
+    51
+   ],
+   "label": "(4, 51)",
+   "offset": [
+    10,
+    16
+   ]
+  }
+ ],
+ "xlabel": "Pages",
+ "ylabel": "Fee (dollars)"
+}

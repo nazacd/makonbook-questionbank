@@ -1,0 +1,58 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  16,
+  2
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "(x-8)**2/16+5",
+   "domain": [
+    0,
+    16
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    9
+   ]
+  },
+  {
+   "at": [
+    4,
+    6
+   ]
+  },
+  {
+   "at": [
+    8,
+    5
+   ]
+  },
+  {
+   "at": [
+    12,
+    6
+   ]
+  },
+  {
+   "at": [
+    16,
+    9
+   ]
+  }
+ ],
+ "xlabel": "Distance from first pole (meters)",
+ "ylabel": "Height (meters)"
+}

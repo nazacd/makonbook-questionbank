@@ -1,0 +1,81 @@
+[
+ {
+  "qid": "english-m1-03",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key D stands because the pin's time saving is real at first but proves deceptive once pins slip out, which is \"illusory\"; \"imaginary\" would mean the advantage was made up, although the tailor does find the pin quicker to insert."
+ },
+ {
+  "qid": "english-m2-06",
+  "verdict": "key_wrong",
+  "proposed_key": "B",
+  "proof": "The underlined sentence, \"Their quarrel begins only when the models split,\" states when the disagreement starts. Choice C (the key) says it gives the reason one forecaster trusts the recently best model, but the sentence mentions neither forecaster individually, nor recent performance, nor any reason for trust; that forecaster first appears in the next sentence. Choice B matches: the previous sentence says both see identical maps and model runs (shared information), the underlined sentence names the circumstance (the models split), and the following sentences give the two differing judgments. A contradicts \"both see identical maps and model runs,\" and D contradicts \"Neither choice is careless,\" since both forecasters use the models. Only B is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is C, \"It gives the reason one forecaster trusts the model that has recently performed best,\" but the underlined sentence says only when the quarrel begins; B describes it correctly."
+   }
+  ],
+  "proposed_fix": {
+   "key": "B"
+  },
+  "explanation": "The sentence before the underlined one says both forecasters see the same maps and model runs. The underlined sentence tells when they start to disagree: when the models split. The next sentences describe their different judgments.\n\nSo the sentence identifies the circumstance in which shared information leads to differing judgments.\n\nA fails: both forecasters see identical data.\nC fails: the sentence says when they disagree, not why anyone trusts a model.\nD fails: the author calls neither choice careless and gives no verdict against the models.\n\n**Answer:** B",
+  "answer_stated": "B",
+  "reason": "The underlined sentence says when the forecasters' judgments diverge (B) and gives no reason for trusting any model, so the key C fails."
+ },
+ {
+  "qid": "english-m2-08",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "Choice B (the key) says the ferrite antenna \"follows the length rule,\" but the text says small radios that pick up very long waves \"cannot follow this rule\" and that they \"instead\" wind wire around ferrite, so B contradicts the text; the text also never says the wound wire is full length. Choice C matches each point: it departs from the rule (\"cannot follow this rule\"), accepts some loss (\"weaker than a full-size antenna would be\"), and gains compactness (a straight wire \"would be far larger than the device\"). A contradicts \"weaker than a full-size antenna,\" and D adds a nearness condition where the text says only \"powerful stations.\" Only C is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is B, \"It follows the length rule by winding a full-length wire into a small space,\" but the text says these radios \"cannot follow this rule\"; C is the choice the text supports."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "The text says small radios “cannot follow this rule” because a suitable straight wire would be far larger than the device. The ferrite antenna fits, but it is “weaker than a full-size antenna would be.”\n\nSo it departs from the sizing rule and accepts some loss in exchange for compactness.\n\nA fails: the text says it is weaker than a full-size antenna.\nB fails: the text says these radios cannot follow the rule; nothing says the wound wire is full length.\nD fails: the condition given is powerful stations, not nearby ones.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "The key B contradicts the text's statement that these radios \"cannot follow this rule,\" while C matches the text on every point."
+ },
+ {
+  "qid": "english-m2-14",
+  "verdict": "key_wrong",
+  "proposed_key": "D",
+  "proof": "Choice B (the key) claims the line will \"necessarily carry exactly twice as many messages each hour.\" The line is unchanged and every message takes about the same time to send, so its hourly capacity is fixed. If the line was already more than half full, it cannot carry twice as many: for example, a line that can carry 10 messages an hour and already carries 8 cannot carry 16. So \"necessarily\" is false and B fails. Choice D follows: twice as many offices, each writing about as many messages as before, produce about twice the demand on a line of fixed capacity, so demand may exceed capacity and messages may wait. A fails because the time to send a message is unchanged, and C fails because nothing links message length to being understood. Only D is correct.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is B, \"the central line will necessarily carry exactly twice as many messages each hour as before,\" but an unchanged line has a fixed capacity and need not be able to do this; D is the logical conclusion."
+   }
+  ],
+  "proposed_fix": {
+   "key": "D"
+  },
+  "explanation": "Twice as many offices, each writing as many messages as before, means about twice as many messages for one unchanged line. That may be more than the line can handle, so messages may have to wait.\n\nA fails: the sending time per message is unchanged; waiting is different from travel time.\nB fails: the line’s capacity has not changed, so it may be unable to carry twice as many messages each hour.\nC fails: nothing in the text links the length of a message to being understood.\n\n**Answer:** D",
+  "answer_stated": "D",
+  "reason": "The key B is not necessary because the unchanged line has a fixed capacity, while D follows directly from doubled demand on that line."
+ }
+]

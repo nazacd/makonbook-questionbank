@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Attempts needed to open a puzzle box",
+ "categories": [
+  "Box 1",
+  "Box 2",
+  "Changed box"
+ ],
+ "y": [
+  0,
+  25,
+  5
+ ],
+ "ylabel": "Attempts",
+ "xlabel": "Round",
+ "series": [
+  {
+   "name": "Group A",
+   "values": [
+    20,
+    8,
+    7
+   ]
+  },
+  {
+   "name": "Group B",
+   "values": [
+    21,
+    9,
+    18
+   ]
+  }
+ ]
+}

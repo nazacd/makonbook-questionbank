@@ -1,0 +1,46 @@
+[
+ {
+  "qid": "english-m1-25",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "The goal is to correct the common belief that a shared birthday in a small group is very unlikely. Choice B (the key) only restates that belief (\"Many people believe that a shared birthday is very unlikely in a small group\") and gives nothing that contradicts it, so it cannot correct it. Choice C acknowledges the belief (\"may seem unlikely\") and refutes it with the fact in the fourth note (among 23 people the chance is just over 50%). A gives only assumptions and D gives only the number of pairs; neither mentions the belief or the probability. Only C meets the goal.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is B, \"Many people believe that a shared birthday is very unlikely in a small group,\" which only repeats the mistaken belief; C is the choice that corrects it."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "Correcting the belief means giving the fact that overturns it. The notes say that among just 23 people, the chance of a shared birthday is just over 50%, so it is not very unlikely at all.\n\nChoice C mentions the belief (“may seem unlikely”) and then corrects it with that fact.\n\nA fails: it gives assumptions without addressing the belief.\nB fails: it only states the mistaken belief and does not correct it.\nD fails: the number of pairs alone does not say the belief is wrong.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "The key B only repeats the mistaken belief, while C alone refutes it with the over-50% figure, so the key should be C."
+ },
+ {
+  "qid": "english-m2-09",
+  "verdict": "key_wrong",
+  "proposed_key": "C",
+  "proof": "The owner's claim is that each sheet cost labor and time well beyond the minute under the lamp. Support must therefore show extra work or time per sheet after or besides exposure. Choice D (the key) says only that the price matched competitors' prices, which gives no information about time or labor per sheet, so it does not support the claim. Choice C says each sheet had to be washed, hung up, and left to dry after exposure, which is exactly additional labor and time per sheet. A (who the customers were) and B (lasting color) also say nothing about time or labor. Only C supports the claim.",
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "wrong_key",
+    "severity": "content",
+    "source": "question",
+    "detail": "The key is D, \"The shop charged the same price for a copy as its competitors did,\" which says nothing about time or labor per sheet; C is the choice that supports the owner."
+   }
+  ],
+  "proposed_fix": {
+   "key": "C"
+  },
+  "explanation": "The owner says each sheet took labor and time well beyond the minute under the lamp. Support must show extra work on each sheet besides the exposure.\n\nChoice C does this: after exposure, each sheet still had to be washed, hung up, and dried.\n\nA fails: who the customers were does not bear on the time per copy.\nB fails: lasting color concerns quality, not effort.\nD fails: matching competitors’ prices says nothing about time spent.\n\n**Answer:** C",
+  "answer_stated": "C",
+  "reason": "The key D concerns price and is irrelevant to the claim, while C alone shows extra time and labor per sheet, so the key should be C."
+ }
+]

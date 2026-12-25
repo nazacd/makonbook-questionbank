@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  90,
+  9
+ ],
+ "xnum": 1,
+ "ynum": 9,
+ "curves": [
+  {
+   "expr": "81*(2/3)**(x/3)",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    81
+   ]
+  },
+  {
+   "at": [
+    3,
+    54
+   ]
+  },
+  {
+   "at": [
+    6,
+    36
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Data remaining (gigabytes)"
+}

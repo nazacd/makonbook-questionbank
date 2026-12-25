@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Orla’s day",
+ "categories": [
+  "Week 1",
+  "Week 2",
+  "Week 3",
+  "Week 4"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Minutes per day",
+ "xlabel": "Week",
+ "series": [
+  {
+   "name": "Lettering",
+   "values": [
+    30,
+    40,
+    55,
+    70
+   ]
+  },
+  {
+   "name": "Chatting",
+   "values": [
+    60,
+    50,
+    35,
+    20
+   ]
+  }
+ ]
+}

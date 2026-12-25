@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Average successful loads out of 10 tries",
+ "categories": [
+  "Picture card",
+  "Written steps"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Successful loads",
+ "series": [
+  {
+   "name": "First session",
+   "values": [
+    4,
+    6
+   ]
+  },
+  {
+   "name": "Second session",
+   "values": [
+    8,
+    7
+   ]
+  }
+ ]
+}

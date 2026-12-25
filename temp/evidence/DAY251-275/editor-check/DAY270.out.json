@@ -1,0 +1,20 @@
+[
+ {
+  "qid": "english-m1-05",
+  "kind": "fact",
+  "detail": "The underlined example is meant to show context resolving a word that is unclear on the lips, but 'bread' and 'dread' are not lip-reading look-alikes: 'b' is made with visibly closed lips and 'd' is not. This also does not match the passage's own confusable set 'p,' 'b,' 'm'.",
+  "fix": "Use words that differ only in p/b/m: 'can reasonably guess that an unclear word is “meat” and not “beat.”'"
+ },
+ {
+  "qid": "english-m1-09",
+  "kind": "finish",
+  "detail": "The key, A, reads 'unless they are proven checked', which is unidiomatic and unclear English.",
+  "fix": "Change A to 'The shop rejects electrical items unless they come with proof of a safety check.'"
+ },
+ {
+  "qid": "english-m2-24",
+  "kind": "ambiguous",
+  "detail": "'In fact,' (D) is defensible: 'A child cannot tell how much is in her piggy bank . . . In fact, she refuses to guess aloud, saying only that it has grown heavy' reads naturally as an intensifying elaboration of her uncertainty, alongside the causal 'Accordingly,'.",
+  "fix": "Replace choice D with 'For example,'."
+ }
+]

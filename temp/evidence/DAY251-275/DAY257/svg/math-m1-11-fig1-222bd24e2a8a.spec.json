@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  18,
+  3
+ ],
+ "y": [
+  0,
+  51,
+  3
+ ],
+ "xnum": 3,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "18-x",
+   "domain": [
+    0,
+    18
+   ]
+  },
+  {
+   "expr": "48-3*x",
+   "domain": [
+    0,
+    16
+   ]
+  }
+ ],
+ "xlabel": "3-point cards",
+ "ylabel": "1-point cards"
+}

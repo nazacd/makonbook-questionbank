@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "5*x+25",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    25
+   ],
+   "label": "(0, 25)",
+   "offset": [
+    32,
+    12
+   ]
+  },
+  {
+   "at": [
+    6,
+    55
+   ],
+   "label": "(6, 55)",
+   "offset": [
+    -30,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Data (gigabytes)",
+ "ylabel": "Cost (dollars)"
+}

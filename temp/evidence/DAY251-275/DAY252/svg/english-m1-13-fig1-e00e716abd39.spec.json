@@ -1,0 +1,27 @@
+{
+ "type": "bar",
+ "title": "Average pleasantness rating of phone greetings",
+ "categories": [
+  "Warm, quiet",
+  "Warm, noisy",
+  "Flat, quiet",
+  "Flat, noisy"
+ ],
+ "y": [
+  0,
+  10,
+  2
+ ],
+ "ylabel": "Rating (0 to 10)",
+ "series": [
+  {
+   "name": "Rating",
+   "values": [
+    8,
+    6,
+    5,
+    3
+   ]
+  }
+ ]
+}
