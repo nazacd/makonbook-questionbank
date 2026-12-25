@@ -1,3 +1,7 @@
+> **Moved:** the finished tests DAY63 to DAY100 and their figures are now in the repository root
+> (`DAY63/` … `DAY100/`, `figures/`). The scripts here expect them inside `temp/`, so to run one
+> again, first link them back: `for d in ../DAY{63..100} ../figures; do ln -s $d .; done`
+
 # Claude Code cloud · three parallel assignments
 
 Open https://claude.ai/code in each account, select nazacd/makonbook-questionbank and start from main. Each worker should have repository access and permission to create a branch. No SSH key or VPS environment variable is needed. Paste only the matching prompt.
