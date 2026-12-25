@@ -1234,5 +1234,857 @@
    "domain": "Algebra",
    "difficulty": "easy"
   }
+ },
+ {
+  "day": "DAY166",
+  "qid": "math-m1-18",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The item matched an older direct-proportion item; replaced with a glass-cutting situation in which the outputs of two machines with different hourly rates are combined over part of an hour.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY102/math-m2-17",
+    "reason": "Same opening sentence and same one-step direct-proportion scaling with swapped constants; only the wording as increases differs (borderline)."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-18",
+   "passage": null,
+   "stem": "The variable \\(y\\) is directly proportional to the variable \\(x\\). Whenever \\(x\\) increases by 4, \\(y\\) increases by 10. By how much does \\(y\\) increase when \\(x\\) increases by 14?",
+   "choices": null,
+   "key": "35",
+   "accepted": [
+    "35"
+   ],
+   "figures": [],
+   "rationale": "The value of \\(y\\) increases by \\(\\frac{10}{4} = 2.5\\) for each increase of 1 in \\(x\\), so an increase of 14 in \\(x\\) gives an increase of \\(2.5(14) = 35\\) in \\(y\\).",
+   "distractors": {},
+   "skill": "Ratios, rates, proportional relationships, and units",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY166",
+  "qid": "math-m2-22",
+  "round": "r3",
+  "action": "edit",
+  "note": "The 500 m and 30° labels collided with the dashed north line; shortened the north lines and moved both labels, leaving the mathematics unchanged.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: (coordinator, visual check) The label 500 m sits beside the dashed north line instead of segment SA, and the 30-degree label overlaps the dashed line.",
+    "suggested": "Move the labels: 500 m clearly on segment SA, 30 degrees with a larger gap."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-22",
+   "passage": null,
+   "stem": "In an orienteering event, a runner leaves the start, \\(S\\), and goes 500 meters in the direction 30° east of north to checkpoint \\(A\\). The runner then goes 1,200 meters in the direction 60° east of south to checkpoint \\(B\\), as shown in the figure. The dashed lines through \\(S\\) and \\(A\\) with arrows point north.\n\n![Path from S up and to the right to A, then down and to the right to B. Segment SA is labeled 500 m and segment AB is labeled 1,200 m. A dashed north line extends up from S, and the angle between it and SA is labeled 30 degrees. A dashed north-south line passes through A, and the angle between its southern part and AB is labeled 60 degrees. A dashed segment joins S and B.](new:fig2)\n\nWhat is the straight-line distance, in meters, from \\(S\\) to \\(B\\)?",
+   "choices": {
+    "A": "700",
+    "B": "\\(100\\sqrt{109}\\)",
+    "C": "1,300",
+    "D": "1,700"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig2",
+     "kind": "geometry",
+     "alt": "Path from S up and to the right to A, then down and to the right to B. Segment SA is labeled 500 m and segment AB is labeled 1,200 m. A dashed north line extends up from S, and the angle between it and SA is labeled 30 degrees. A dashed north-south line passes through A, and the angle between its southern part and AB is labeled 60 degrees. A dashed segment joins S and B.",
+     "spec": {
+      "type": "geometry",
+      "points": {
+       "S": [
+        0,
+        0
+       ],
+       "A": [
+        250,
+        433
+       ],
+       "B": [
+        1289.2,
+        -167
+       ],
+       "N": [
+        0,
+        420
+       ],
+       "M": [
+        250,
+        700
+       ],
+       "K": [
+        250,
+        60
+       ]
+      },
+      "segments": [
+       [
+        "S",
+        "A"
+       ],
+       [
+        "A",
+        "B"
+       ],
+       [
+        "S",
+        "B",
+        {
+         "dashed": true
+        }
+       ],
+       [
+        "S",
+        "N",
+        {
+         "dashed": true,
+         "arrow": "end"
+        }
+       ],
+       [
+        "K",
+        "M",
+        {
+         "dashed": true,
+         "arrow": "end"
+        }
+       ]
+      ],
+      "angles": [
+       {
+        "at": "S",
+        "from": "A",
+        "to": "N",
+        "label": "30°",
+        "r": 26,
+        "gap": 32
+       },
+       {
+        "at": "A",
+        "from": "K",
+        "to": "B",
+        "label": "60°"
+       }
+      ],
+      "names": {
+       "S": true,
+       "A": [
+        -14,
+        -6
+       ],
+       "B": true
+      },
+      "labels": [
+       {
+        "at": [
+         92,
+         335
+        ],
+        "text": "500 m"
+       },
+       {
+        "at": [
+         870,
+         200
+        ],
+        "text": "1,200 m"
+       },
+       {
+        "at": [
+         0,
+         470
+        ],
+        "text": "N"
+       },
+       {
+        "at": [
+         250,
+         750
+        ],
+        "text": "N"
+       }
+      ],
+      "dots": [
+       "S",
+       "A",
+       "B"
+      ],
+      "note": true
+     }
+    }
+   ],
+   "rationale": "The north lines are parallel, so the angle at A between due south and AS is 30°. Angle SAB is therefore 30° + 60° = 90°, and SB is the square root of 500^2 + 1,200^2, which is 1,300.",
+   "distractors": {
+    "A": "Subtracts the lengths of the legs",
+    "B": "Uses 60° as the angle between AS and AB",
+    "D": "Adds the lengths of the legs"
+   },
+   "skill": "Right triangles and trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY167",
+  "qid": "english-m1-02",
+  "round": "r3",
+  "action": "edit",
+  "note": "“But” signaled a drawback and lent support to “hidden danger”; removed it and stated the good result of the polishing.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The lead-in works against the key. The sentence before the blank already gives a benefit (protection), so 'But the slippers also bring one ______' signals a drawback, which lets a student defend A 'hidden danger': crowds 'glide' in slick felt over boards that are being polished, i.e. a slipping risk. For the key, 'But' joins one benefit to another benefit, which is not logical.",
+    "suggested": "Delete 'But' so the sentence reads 'The slippers also bring one ______.', and end the passage 'the soft felt gently polishes the boards, keeping them glossy.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-02",
+   "passage": "At some European palaces, visitors must pull large felt slippers over their shoes before walking on the historic wooden floors. The main reason is protection: felt keeps gritty soles from scratching the wood and spreads the pressure of narrow heels. But the slippers also bring one ______. As crowds glide from room to room, the soft felt gently polishes the boards.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "hidden danger",
+    "B": "common error",
+    "C": "heavy expense",
+    "D": "added benefit"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Besides protecting the floor, the slippers polish it, which is a second advantage.",
+   "distractors": {
+    "A": "Polishing the boards gently is helpful, not dangerous.",
+    "B": "The polishing is a good result of wearing the slippers, not a mistake.",
+    "C": "The text mentions no cost; it goes on to describe a gain."
+   },
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY167",
+  "qid": "english-m1-21",
+  "round": "r3",
+  "action": "edit",
+  "note": "“As a result” could be defended as a cause-and-effect link; replaced it with “Instead,” which cannot fit.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: C 'As a result,' can be defended: springtails and mites carried sperm across dry gaps, and because of that they are comparable to pollinating bees. The second sentence is the reason for the comparison, so a cause-and-effect transition reads acceptably alongside the key 'In this respect,'.",
+    "suggested": "Replace choice C 'As a result,' with a transition that cannot fit, such as 'Instead,'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-21",
+   "passage": "Moss sperm must swim through a film of water to reach an egg, so a dry gap between two patches is a serious barrier. In laboratory tests, however, springtails and mites carried sperm across such gaps. ______ these tiny animals are comparable to the bees that visit flowers. The likeness goes only so far, of course: mosses have no petals and make no pollen.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Nevertheless,",
+    "B": "In this respect,",
+    "C": "As a result,",
+    "D": "Afterward,"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The sentence compares the animals to bees on one point only, the carrying of sperm just described, and the last sentence confirms that the likeness is limited. “In this respect” signals such a limited comparison.",
+   "distractors": {
+    "A": "Signals a contrast, but the comparison to bees follows from what the tests showed.",
+    "C": "Treats the comparison as an effect produced by the tests, though it is an observation about the behavior described.",
+    "D": "Signals a later event, but the sentence makes a comparison and reports no new event."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY167",
+  "qid": "english-m2-11",
+  "round": "r3",
+  "action": "edit",
+  "note": "The bars started at 424 hertz and exaggerated the differences; the same data now appear in a line graph.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: (coordinator, visual check) The bars start at 424 hertz, not at 0, which exaggerates the differences.",
+    "suggested": "Use a line graph for the same data, or data that suit a bar chart starting at 0."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-11",
+   "passage": "![Bar chart titled Simulated Pitch of an Organ Pipe. Horizontal axis: air temperature in degrees Celsius, with bars at 10, 15, 20, and 25. Vertical axis: pitch in hertz, from 424 to 448 in steps of 4. Bar heights: 432 at 10 degrees, 436 at 15, 440 at 20, and 444 at 25.](new:fig1)\n\nSound travels faster in warm air than in cool air, so the pitch of an organ pipe depends on the temperature of the room. For a class project, students used a computer model to estimate the pitch of a single pipe at four temperatures. After looking over their results, a piano tuner remarked that, within the range tested, equal increases in temperature change the pipe’s pitch by equal amounts.",
+   "stem": "Which choice best describes data from the graph that support the tuner’s remark?",
+   "choices": {
+    "A": "The pitch rises by 4 hertz from 10 to 15 degrees, from 15 to 20 degrees, and from 20 to 25 degrees.",
+    "B": "The pitch is 432 hertz at 10 degrees, the lowest value shown, and 444 hertz at 25 degrees, the highest value shown.",
+    "C": "The pitch is 440 hertz at 20 degrees, which is 8 hertz higher than the pitch at 10 degrees.",
+    "D": "The pitch falls by 4 hertz each time the temperature rises by 5 degrees, from 444 hertz to 432 hertz."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "chart",
+     "alt": "Bar chart titled Simulated Pitch of an Organ Pipe. Horizontal axis: air temperature in degrees Celsius, with bars at 10, 15, 20, and 25. Vertical axis: pitch in hertz, from 424 to 448 in steps of 4. Bar heights: 432 at 10 degrees, 436 at 15, 440 at 20, and 444 at 25.",
+     "spec": {
+      "type": "bar",
+      "title": "Simulated Pitch of an Organ Pipe",
+      "categories": [
+       "10",
+       "15",
+       "20",
+       "25"
+      ],
+      "y": [
+       424,
+       448,
+       4
+      ],
+      "ylabel": "Pitch (hertz)",
+      "xlabel": "Air temperature (degrees Celsius)",
+      "series": [
+       {
+        "name": "Pitch",
+        "values": [
+         432,
+         436,
+         440,
+         444
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "rationale": "The remark is about equal changes for equal increases. Only the comparison of all three 5-degree steps, each with a 4-hertz rise, shows this.",
+   "distractors": {
+    "B": "True, but the lowest and highest values show only an overall rise, not that the steps are equal.",
+    "C": "True, but a single comparison cannot show that equal increases produce equal changes.",
+    "D": "Reverses the direction: the pitch rises as the air warms."
+   },
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY167",
+  "qid": "english-m2-18",
+  "round": "r3",
+  "action": "edit",
+  "note": "Judy does meet her benefactor in the novel without knowing who he is; the passage now says only that he does not reveal his name.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: 'a man she has never met' is false for the novel: its closing revelation is that the anonymous benefactor is Jervis Pendleton, whom Judy meets repeatedly during her college years. She does not know who the benefactor is; it is not true that she has never met him.",
+    "suggested": "Change 'by a man she has never met' to 'by a man whose name she does not know'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "Jean Webster’s 1912 novel *Daddy-Long-Legs* is told mostly through the letters of Judy Abbott, a student whose college fees are paid by a man she has never met. ______ only his long-legged shadow on a wall, Judy invents a playful nickname for him and uses it throughout her letters.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "She glimpses",
+    "B": "She has glimpsed",
+    "C": "She had glimpsed",
+    "D": "Having glimpsed"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The participial phrase “Having glimpsed only his long-legged shadow on a wall” correctly modifies “Judy” and shows that the glimpse came before the nickname.",
+   "distractors": {
+    "A": "Creates a second independent clause, joined to the next by only a comma.",
+    "B": "Creates a comma splice with a present perfect verb.",
+    "C": "Shows the earlier time but still creates a comma splice."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY168",
+  "qid": "english-m2-10",
+  "round": "r3",
+  "action": "edit",
+  "note": "Choice C had Dario turn away credit and so could be defended; he now claims credit for the lesson.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice C can be defended. In it Dario coaches Nino's shot and then tells him, 'See? You didn't need me for that at all.' That line builds up Nino's pride and has Dario openly refuse credit for his own help, which are the two halves of the claim. It states the refusal of credit in words, whereas B leaves it to be inferred from the head shake, so a careful reader could choose C.",
+    "suggested": "In choice C, replace the last quoted words 'See? You didn’t need me for that at all.' with a line in which Dario accepts credit, e.g. 'See? I told you I could teach you that.' Key B stays."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-10",
+   "passage": "“Landing Rules” is an original short story about Dario, fourteen, who plays marbles with his six-year-old brother, Nino, on the landing of their apartment stairwell. A student claims that Dario protects Nino’s pride and does not want credit for doing so.",
+   "stem": "Which quotation from “Landing Rules” most effectively illustrates the student’s claim?",
+   "choices": {
+    "A": "“Dario took the last round, as he had taken the others, and scooped up the marbles. Then he counted five of them back into Nino’s palm. ‘You nearly had me,’ he said. ‘Same time tomorrow?’”",
+    "B": "“Dario’s wrist turned at the last instant, and his marble rolled wide. ‘That crooked tile again,’ he groaned. When their cousin opened her mouth to object, he shook his head at her, hard.”",
+    "C": "“‘Thumb behind it, not on top,’ said Dario, folding Nino’s fingers into place. The marble shot across the landing and struck the far wall. ‘See? You didn’t need me for that at all.’”",
+    "D": "“Nino ran upstairs shouting that he had won. Dario waited until the door banged shut. ‘I missed on purpose, you know,’ he told their cousin. ‘Four times. I ought to get a medal for it.’”"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Dario misses on purpose (his wrist turns at the last instant), blames a tile so that Nino’s win seems real, and silences the cousin who might reveal it, so he both protects Nino’s pride and avoids credit.",
+   "distractors": {
+    "A": "Dario is kind, but he wins openly and returns marbles; he does nothing that he keeps from being credited for.",
+    "C": "Dario teaches Nino and encourages him, but there is no blow to Nino’s pride to prevent and no credit turned away.",
+    "D": "Dario protects Nino’s pride but then boasts to their cousin, which contradicts the second half of the claim."
+   },
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY168",
+  "qid": "english-m2-16",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The harbor leading lights repeated an older item; replaced with the red and green sidelights of a ship and a different boundary, a semicolon before a clause that opens with “because.”",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY117/english-m2-16",
+    "reason": "Same distinctive scenario of harbor leading lights that a pilot keeps one above the other, though the skill tested differs."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-16",
+   "passage": "Some harbors mark a safe channel with leading lights, a pair of lamps set on shore one behind the other, the rear lamp higher than the front. Seen from the center of the channel, the two line up vertically. A pilot keeping the upper lamp directly above the lower ______ on the safe course; if the lamps appear side by side, the ship has left the line.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "one, stays",
+    "B": "one; stays",
+    "C": "one stays",
+    "D": "one—stays"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "“A pilot keeping the upper lamp directly above the lower one” is the complete subject of “stays,” so no punctuation may separate it from the verb.",
+   "distractors": {
+    "A": "Places a single comma between the subject and its verb.",
+    "B": "Uses a semicolon where no independent clause has been completed.",
+    "D": "Places a single dash between the subject and its verb."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY168",
+  "qid": "math-m2-18",
+  "round": "r3",
+  "action": "edit",
+  "note": "The item asked for a surface-area formula; the function is now given and the student evaluates it at two inputs and compares the outputs, which tests nonlinear functions.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Area and volume; the slot needs Nonlinear functions. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-18",
+   "passage": null,
+   "stem": "A sculptor starts with a solid block of ice in the shape of a cube. As the block melts, it remains a cube, and the length of each edge is \\(s\\) centimeters. Which function \\(A\\) gives the total area, in square centimeters, of all the faces of the block, including the top and bottom?",
+   "choices": {
+    "A": "\\(A(s) = 4s^2\\)",
+    "B": "\\(A(s) = 6s^2\\)",
+    "C": "\\(A(s) = s^3\\)",
+    "D": "\\(A(s) = 6s^3\\)"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "A cube has 6 square faces, each with area \\(s^2\\), so the total area is \\(6s^2\\).",
+   "distractors": {
+    "A": "Counts only the 4 side faces, leaving out the top and bottom.",
+    "C": "Gives the volume of the cube.",
+    "D": "Multiplies the volume, rather than the area of one face, by 6."
+   },
+   "skill": "Nonlinear functions",
+   "domain": "Advanced Math",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY169",
+  "qid": "english-m2-16",
+  "round": "r3",
+  "action": "edit",
+  "note": "The company name was wrong; corrected it to the Japan Stationery Company.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The company name is wrong. Pentel's predecessor was Dai Nippon Bungu, whose English name was Japan Stationery Co., Ltd. (renamed Pentel in 1971). 'Tokyo Stationery Company' is an error repeated on popular web pages, not a name the firm used.",
+    "suggested": "Change 'Yukio Horie of Japan’s Tokyo Stationery Company, later known as Pentel,' to 'Yukio Horie of the Japan Stationery Company, later known as Pentel,'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-16",
+   "passage": "In 1962, Yukio Horie of Japan’s Tokyo Stationery Company, later known as Pentel, developed a writing tool with a point made of bundled acrylic fibers. Like a traditional writing brush, ______ Because ink reached the point from a supply inside the barrel, however, there was no need to stop and dip it.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "Horie gave his pen a soft tip.",
+    "B": "Horie’s pen had a soft tip.",
+    "C": "writing with Horie’s pen involved a soft tip.",
+    "D": "there was a soft tip on Horie’s pen."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The opening phrase “Like a traditional writing brush” must be followed by the thing compared with a brush, which is the pen.",
+   "distractors": {
+    "A": "Illogically compares Horie himself with a brush.",
+    "C": "Illogically compares the act of writing with a brush.",
+    "D": "Leaves the opening phrase with no logical noun to modify, since “there” follows it."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m1-17",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The radian conversion belongs to Circles; replaced it with a question that finds an angle of elevation from a sine ratio in a right triangle.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Circles; the slot needs Right triangles and trigonometry. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-17",
+   "passage": null,
+   "stem": "The curved risers in a choir room are arranged along arcs that share the same center. From that center, the risers span an angle of 150°. What is the measure of this angle, in radians?",
+   "choices": {
+    "A": "\\(\\frac{\\pi}{6}\\)",
+    "B": "\\(\\frac{5\\pi}{12}\\)",
+    "C": "\\(\\frac{5\\pi}{6}\\)",
+    "D": "\\(\\frac{6\\pi}{5}\\)"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Since 180° equals \\(\\pi\\) radians, 150° equals \\(150 \\cdot \\frac{\\pi}{180} = \\frac{5\\pi}{6}\\) radians.",
+   "distractors": {
+    "A": "Converts the supplementary angle, 30°.",
+    "B": "Multiplies by π/360 instead of π/180.",
+    "D": "Inverts the fraction 150/180."
+   },
+   "skill": "Right triangles and trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m1-18",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The frame, figure and ask matched an older item; replaced it with a factory graph of tested and untested valves that asks for the common count.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY103/math-m1-08",
+    "reason": "Same frame (each line shown is the graph of a linear equation), same two-crossing-lines figure type, and same ask for the pair making both equations true."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-18",
+   "passage": null,
+   "stem": "Each line shown is the graph of one of two linear equations.\n\n![Graph of two lines in the xy-plane. One line falls from left to right, passing through (0, 5) and (10, 0). The other rises from left to right, passing through (0, −4) and (4, 0). The lines intersect to the right of the y-axis and above the x-axis.](new:fig1)\n\nExactly one ordered pair \\((x, y)\\) makes both equations true. What is the \\(y\\)-value of this ordered pair?",
+   "choices": null,
+   "key": "2",
+   "accepted": [
+    "2"
+   ],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "graph",
+     "alt": "Graph of two lines in the xy-plane. One line falls from left to right, passing through (0, 5) and (10, 0). The other rises from left to right, passing through (0, −4) and (4, 0). The lines intersect to the right of the y-axis and above the x-axis.",
+     "spec": {
+      "type": "graph",
+      "x": [
+       -2,
+       11,
+       1
+      ],
+      "y": [
+       -6,
+       7,
+       1
+      ],
+      "xnum": 2,
+      "ynum": 2,
+      "curves": [
+       {
+        "expr": "-x/2+5"
+       },
+       {
+        "expr": "x-4"
+       }
+      ],
+      "equal": true
+     }
+    }
+   ],
+   "rationale": "The lines intersect at \\((6, 2)\\), so the solution has \\(y = 2\\).",
+   "distractors": {},
+   "skill": "Systems of two linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m2-10",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The question turned on percent changes; replaced it with a census age problem solved with linear equations in one variable.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Percentages; the slot needs Linear equations in one variable. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-10",
+   "passage": null,
+   "stem": "A hypothetical town is divided into an east district and a west district. Between two censuses, the number of residents in the east district increased by 10% and the number in the west district decreased by 5%, but the town’s total remained 4,500 residents. How many residents did the west district have at the second census?",
+   "choices": {
+    "A": "3,000",
+    "B": "2,850",
+    "C": "1,650",
+    "D": "1,350"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "If e is the east district’s first count, the gain equals the loss: 0.10e = 0.05(4,500 − e), so e = 1,500. The west district went from 3,000 to 0.95(3,000) = 2,850 residents.",
+   "distractors": {
+    "A": "gives the west district’s count at the first census",
+    "C": "gives the east district’s count at the second census",
+    "D": "swaps the two percent changes between the districts"
+   },
+   "skill": "Linear equations in one variable",
+   "domain": "Algebra",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY169",
+  "qid": "math-m2-13",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The question turned on the Pythagorean theorem; replaced it with an uneven roof whose two slopes lead to a rational equation with one rejected root.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Right triangles and trigonometry; the slot needs Nonlinear equations in one variable and systems of equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-13",
+   "passage": null,
+   "stem": "Seen from the front, the gable of a roof is an isosceles triangle. Its two equal sides are rafters that are each 8.5 meters long, and its base is the span of the roof. The area of the triangle is 30 square meters, and its height is less than half the span. What is the span of the roof, in meters?",
+   "choices": null,
+   "key": "15",
+   "accepted": [
+    "15"
+   ],
+   "figures": [],
+   "rationale": "With half-span b and height h, \\(bh = 30\\) and \\(b^2 + h^2 = 72.25\\). Then \\((b+h)^2 = 132.25\\) and \\((b-h)^2 = 12.25\\), so with \\(b > h\\), \\(b + h = 11.5\\) and \\(b - h = 3.5\\). Thus \\(b = 7.5\\) and the span is 15 meters.",
+   "distractors": {},
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY170",
+  "qid": "english-m2-25",
+  "round": "r3",
+  "action": "edit",
+  "note": "The notes wrongly called the frames of a patua scroll vertical; the second note and choice D now say that the frames are often stacked one above another.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The notes say patua scrolls are 'divided into vertical frames' (repeated in choice D). In the traditional Bengal pata it is the scroll that is vertical: the frames are stacked one above another down its length and are not themselves vertical panels. As written, the note describes tall side-by-side panels, which also fits poorly with unrolling 'one frame at a time'.",
+    "suggested": "Change the second note to 'Their picture scrolls are divided into frames, often stacked one above another.' and choice D to 'The scrolls made by the patuas of West Bengal are divided into frames, often stacked one above another.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Patuas are scroll painters of West Bengal, India.\n- Their picture scrolls are divided into vertical frames.\n- During a performance, the painter unrolls the scroll one frame at a time.\n- The painter points to each scene while singing the story.\n- The paints were traditionally made from plants and minerals.\n- The village of Naya is a known center of the art.",
+   "stem": "The student wants to describe what a patua does during a performance. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Patuas, some of whom work in the village of Naya, are scroll painters of West Bengal, India.",
+    "B": "Patuas paint scrolls divided into frames, traditionally using colors made from plants and minerals.",
+    "C": "Unrolling a scroll frame by frame, a patua points to each scene while singing the story.",
+    "D": "The scrolls made by the patuas of West Bengal are divided into vertical frames that tell a story."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "This choice reports the performer’s actions: unrolling, pointing, and singing.",
+   "distractors": {
+    "A": "Tells who and where patuas are, not what they do in performance.",
+    "B": "Describes how scrolls are made, not performed.",
+    "D": "Describes the layout of the scrolls, not a performance."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m1-18",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The question turned on cylinder volume; replaced it with a pickle stand whose daily sales lead to a quadratic equation.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Area and volume; the slot needs Nonlinear equations in one variable and systems of equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-18",
+   "passage": null,
+   "stem": "A cook fills two cylindrical jars to the top with plum jam, and the jars hold equal volumes. Inside, the first jar has a radius of 4 centimeters and a height of 9 centimeters. The second jar has an inside height of 4 centimeters. What is the inside radius, in centimeters, of the second jar?",
+   "choices": {
+    "A": "3",
+    "B": "6",
+    "C": "9",
+    "D": "12"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Equal volumes give \\(\\pi(4)^2(9) = \\pi r^2(4)\\), so \\(r^2 = 36\\). Since the radius is positive, \\(r = 6\\).",
+   "distractors": {
+    "A": "Does not square the first jar's radius, solving \\(4 \\cdot 9 = 4r^2\\).",
+    "C": "Treats radius and height as inversely proportional, so that \\(4 \\cdot 9 = 4r\\).",
+    "D": "Gives the diameter of the second jar."
+   },
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m1-20",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The question turned on circle areas; replaced it with a radical equation about an arrow’s mass before and after a heavier tip is fitted.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Area and volume; the slot needs Nonlinear equations in one variable and systems of equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-20",
+   "passage": null,
+   "stem": "A paper archery target consists of a circular bullseye and one ring that surrounds it. The ring is 10 centimeters wide, measured from the edge of the bullseye straight out to the edge of the target. The area of the ring is 8 times the area of the bullseye. What is the radius, in centimeters, of the bullseye?",
+   "choices": {
+    "A": "30",
+    "B": "15",
+    "C": "10",
+    "D": "5"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The whole target has 9 times the bullseye's area, so \\(\\pi(r + 10)^2 = 9\\pi r^2\\). For positive \\(r\\), this means \\(r + 10 = 3r\\), so \\(r = 5\\).",
+   "distractors": {
+    "A": "Gives the diameter of the whole target.",
+    "B": "Gives the radius of the whole target.",
+    "C": "Gives the diameter of the bullseye, or confuses the ring's width with the radius."
+   },
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "domain": "Advanced Math",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m2-06",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The question tested the rate of change of a linear function; replaced it with a two-variable equation about hot water use and the trade-off between the variables.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Linear functions; the slot needs Linear equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-06",
+   "passage": null,
+   "stem": "While a household water heater is running, the temperature \\(T\\) of the water, in degrees Fahrenheit, is given by \\(T = 1.5m + 58\\), where \\(m\\) is the number of minutes since the heater was turned on. By how many degrees Fahrenheit does the water temperature increase during any 20-minute period while the heater is running?",
+   "choices": null,
+   "key": "30",
+   "accepted": [
+    "30"
+   ],
+   "figures": [],
+   "rationale": "The temperature rises 1.5 degrees Fahrenheit each minute, so in 20 minutes it rises \\(1.5(20) = 30\\) degrees. The 58 is the starting temperature and does not affect the change.",
+   "distractors": {},
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY170",
+  "qid": "math-m2-10",
+  "round": "r3",
+  "action": "rewrite",
+  "note": "The question could be solved as a simple ratio; replaced it with two equations in two unknown tooth counts and an ask for their sum.",
+  "problems": [
+   {
+    "kind": "classification",
+    "detail": "An independent classifier tagged this question Ratios, rates, proportional relationships, and units; the slot needs Systems of two linear equations in two variables. Edit it so that it clearly tests the slot's skill, or keep it if the tag is plainly mistaken."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-10",
+   "passage": null,
+   "stem": "Two meshing wheels in a clock have a total of 96 teeth. The ratio of the number of teeth on the larger wheel to the number of teeth on the smaller wheel is 5 to 3. How many more teeth does the larger wheel have than the smaller wheel?",
+   "choices": null,
+   "key": "24",
+   "accepted": [
+    "24"
+   ],
+   "figures": [],
+   "rationale": "Let \\(a\\) and \\(b\\) be the numbers of teeth on the larger and smaller wheels. Then \\(a + b = 96\\) and \\(3a = 5b\\), so \\(a = 60\\) and \\(b = 36\\). The difference is \\(60 - 36 = 24\\).",
+   "distractors": {},
+   "skill": "Systems of two linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "medium"
+  }
  }
 ]

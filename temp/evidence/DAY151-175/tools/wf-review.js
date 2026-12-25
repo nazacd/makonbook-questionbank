@@ -7,6 +7,7 @@ const M = ['english-m1', 'english-m2', 'math-m1', 'math-m2'], J = [...(args.jobs
 for (const f of (args.files || {}).pairs || []) J.push(['pairs', [[f, `work/pairs/${f}.json`, `work/pairs/${f}.out.json`]]])
 for (const f of (args.files || {}).revise || []) J.push(['revise', [[f, `work/revise/in/${f}.json`, `work/revise/out/${f}.json`]]])
 for (const d of args.edit || []) J.push(['edit', [[d, `work/edit/${d}.json`, `work/edit/${d}.out.json`]]])
+if (args.sweep) for (const k of ['e', 'ma', 'mv', 'mg']) J.push(['sweep', [[`sweep ${k}${args.sweep}`, `work/plan/sweepin-${k}${args.sweep}.txt`, `work/plan/sweep-${k}${args.sweep}.json`]]])
 for (const g of args.editGroups || []) J.push(['edit', g.map(d => [d, `work/edit/${d}.json`, `work/edit/${d}.out.json`])])
 for (const d of args.days || []) {
  for (const s of ['solve_a', 'solve_b']) for (const m of M) J.push([s, [[`${d} ${m}`, `work/${d}/in/solve/${m}.json`, `work/${d}/out/${s}/${m}.json`]]])

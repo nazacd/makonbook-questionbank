@@ -1,0 +1,41 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  5
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "60-5*x"
+  },
+  {
+   "expr": "10+5*x"
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    9.5,
+    62.5
+   ],
+   "text": "Tested"
+  },
+  {
+   "at": [
+    7.6,
+    7.5
+   ],
+   "text": "Not yet tested"
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Number of valves"
+}
