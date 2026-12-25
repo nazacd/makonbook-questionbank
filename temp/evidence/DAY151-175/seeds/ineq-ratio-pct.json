@@ -1,0 +1,577 @@
+{
+ "DAY151/math-m1-04": {
+  "topic": "Grain ground per hundred turns of a millstone",
+  "task": "A stone grinds 8 kilograms per 100 turns at a constant ratio. Find the kilograms ground in 350 turns.",
+  "trap": "Adding the difference in turns; dividing the wrong way"
+ },
+ "DAY151/math-m2-10": {
+  "topic": "How much farther a rover may drive in one shift",
+  "task": "Rover may drive at most 140 meters per shift and has driven 52. Choose the inequality for the additional d meters it may still drive.",
+  "trap": "Reversed sign; subtracting d; strict sign for \"at most\""
+ },
+ "DAY151/math-m2-11": {
+  "topic": "Average climb speed of a model rocket",
+  "task": "Rocket rises 330 meters in 5.5 seconds. Compute average speed, then convert meters per second to kilometers per hour, using given unit facts.",
+  "trap": "Stopping at 60; multiplying by only 60 or 3,600"
+ },
+ "DAY151/math-m2-17": {
+  "topic": "Ordering spare bricks against breakage",
+  "task": "A mason orders 8% more bricks than a wall needs and orders 1,350. Find the number the wall needs.",
+  "trap": "Taking 8% off 1,350; adding 8% again"
+ },
+ "DAY152/math-m1-01": {
+  "topic": "pure math",
+  "task": "Find 9% of 400 directly.",
+  "trap": "Decimal slip giving 3.6 or 360; subtracting the 9%"
+ },
+ "DAY152/math-m1-03": {
+  "topic": "Shadow turning on an equatorial sundial's dial",
+  "task": "The shadow turns at a constant 15 degrees per hour. Find how many minutes it takes to turn 40 degrees.",
+  "trap": "Leaving the answer in hours; multiplying 15 by 40"
+ },
+ "DAY152/math-m2-03": {
+  "topic": "pure math",
+  "task": "Given that 35% of x is 21, find 70% of x by noticing that the percent doubles.",
+  "trap": "Answering x itself; taking 70% of 21"
+ },
+ "DAY153/math-m1-01": {
+  "topic": "An archer's share of arrows in the gold",
+  "task": "Of 48 arrows shot, 36 land in the gold center. Find the percent landing in the gold.",
+  "trap": "Percent that missed; entering 0.75"
+ },
+ "DAY153/math-m1-21": {
+  "topic": "pure math",
+  "task": "Solve the proportion x/9 = 20/12 for x.",
+  "trap": "Inverting one ratio; adding differences"
+ },
+ "DAY153/math-m2-01": {
+  "topic": "Drawing a real cycling route at map scale",
+  "task": "On a map, 3 centimeters represent 12 kilometers. Find the map length of a 34-kilometer route.",
+  "trap": "Converting the wrong direction; dividing by 12 only"
+ },
+ "DAY153/math-m2-10": {
+  "topic": "pure math",
+  "task": "Three ordered pairs are listed. Choose the one inequality that all three satisfy; one pair lies on the correct boundary, and each wrong choice fails exactly one pair.",
+  "trap": "Testing only the first pair; ignoring whether the boundary counts"
+ },
+ "DAY153/math-m2-18": {
+  "topic": "A barrel's level after watering a garden",
+  "task": "Barrel is 60% full; 25% of the water in it is used. Find the percent of capacity still filled.",
+  "trap": "Subtracting 25 points; giving the percent used"
+ },
+ "DAY154/math-m1-16": {
+  "topic": "pure math",
+  "task": "Number x is 40% of y, and y is 150% of z. Find what percent x is of z.",
+  "trap": "Adding or subtracting percents; reporting a decimal"
+ },
+ "DAY154/math-m1-20": {
+  "topic": "Hourly capacity of a circulating cable car line",
+  "task": "A full 8-person cabin leaves every 24 seconds. Find passengers carried away per hour by finding cabins per hour, then multiplying.",
+  "trap": "Using 60 seconds as an hour; giving cabins, not passengers"
+ },
+ "DAY154/math-m2-03": {
+  "topic": "pure math",
+  "task": "The ratio of a to b is 5 to 2. Choose the product equation without fractions that relates a and b.",
+  "trap": "Writing 5a = 2b; turning the ratio into a sum or difference"
+ },
+ "DAY154/math-m2-06": {
+  "topic": "Working back to a flock's size after shearing",
+  "task": "Shearers finish 45% of a flock in the morning and 60% of the rest after lunch, leaving 44 unshorn. Find the flock's size.",
+  "trap": "Adding percents and exceeding the whole; undoing only one stage"
+ },
+ "DAY154/math-m2-10": {
+  "topic": "Splitting a day's milk between hard and soft cheese",
+  "task": "Hard cheese uses 10 liters of milk per kilogram, soft 6; 240 liters available; hard mass must be at least twice soft mass. Choose the system.",
+  "trap": "Factor 2 on wrong variable; coefficients swapped; milk limit reversed"
+ },
+ "DAY155/math-m1-04": {
+  "topic": "pure math",
+  "task": "The number 0.6 is what percent of 2.4? Form the part-over-whole quotient with decimals.",
+  "trap": "Inverting the quotient, giving 400; subtracting; reporting 0.25%"
+ },
+ "DAY155/math-m2-03": {
+  "topic": "pure math",
+  "task": "For x > 0, choose the statement describing 1.07x compared with x: 7% greater.",
+  "trap": "Reading 1.07 as 107% greater, 70% greater, or 0.07% greater"
+ },
+ "DAY155/math-m2-06": {
+  "topic": "Stocking audio guides for expected visitors",
+  "task": "Museum prepares 3 guides per 8 expected visitors. Find the guides prepared for 160 visitors.",
+  "trap": "Dividing by 3; using 3 parts of 11"
+ },
+ "DAY155/math-m2-10": {
+  "topic": "pure math",
+  "task": "All solutions of k - 3x >= 7 are x <= 4, where k is a constant. Isolate x in terms of k, match the endpoint, find k.",
+  "trap": "Treating 4 as k; sign slip when moving 7; dividing only one term"
+ },
+ "DAY156/math-m1-05": {
+  "topic": "A printing press losing value steadily",
+  "task": "Value falls $2,400 in 8 months at a constant rate. Express the loss as dollars per year.",
+  "trap": "Giving the monthly loss; multiplying by 8; using 10 months"
+ },
+ "DAY156/math-m2-03": {
+  "topic": "Mass of a small solid bronze cone",
+  "task": "A cone's volume is given as 150 cubic centimeters and bronze's density as 8.8 grams per cubic centimeter. Find its mass.",
+  "trap": "Dividing instead of multiplying; applying an unnecessary one-third"
+ },
+ "DAY156/math-m2-05": {
+  "topic": "Campers choosing between climbing and archery",
+  "task": "Each of 160 campers chooses one activity; 45% choose climbing and 30% archery. Find how many choose either of these two.",
+  "trap": "Counting one activity; those choosing neither; using the percent as count"
+ },
+ "DAY156/math-m2-19": {
+  "topic": "Keeping coriander's share of a pepper blend within limits",
+  "task": "Blend has x grams pepper, y grams coriander; coriander must be 40% to 70% of total mass. Choose the equivalent compound inequality bounding y by multiples of x.",
+  "trap": "Using 0.4x and 0.7x, percent of pepper rather than total; inverted fractions"
+ },
+ "DAY157/math-m1-01": {
+  "topic": "Bonus credit on a laundromat card",
+  "task": "Adding money to a card earns bonus credit equal to 10% of the amount paid. Find total credit received for paying $35.",
+  "trap": "Giving only the bonus; adding $10; taking 10% off"
+ },
+ "DAY157/math-m1-02": {
+  "topic": "pure math",
+  "task": "Which listed value is a solution to 4x - 3 > 2x + 9? Collect x terms, then pick the only choice above the boundary.",
+  "trap": "Choosing the boundary value 6; adding x terms; sign slip with 3"
+ },
+ "DAY157/math-m2-03": {
+  "topic": "pure math",
+  "task": "Two numbers are in the ratio 2 to 7 and the smaller is 18. Find their sum.",
+  "trap": "Giving the larger number; treating 18 as the sum"
+ },
+ "DAY157/math-m2-09": {
+  "topic": "Wheeling a statue on its base under a low doorway",
+  "task": "Dolly is 25 cm high, base 40 cm, doorway 210 cm; the stacked total height may be at most the doorway. Find the statue's greatest height.",
+  "trap": "Subtracting only one of the two heights"
+ },
+ "DAY157/math-m2-17": {
+  "topic": "Total printed pages when a yearbook grows",
+  "task": "Pages per copy rise 30% and number of copies falls 10%. Find the percent change in total pages printed.",
+  "trap": "Netting 20%; wrong direction; giving 117%"
+ },
+ "DAY158/math-m1-08": {
+  "topic": "pure math",
+  "task": "Figure shades the half-plane below a dashed horizontal line. Choose the matching one-variable inequality, y < a constant.",
+  "trap": "Using x instead of y; reversed direction; including the dashed line"
+ },
+ "DAY158/math-m1-20": {
+  "topic": "Keeping a rose-to-lily ratio when enlarging an arrangement",
+  "task": "Arrangement has 12 roses and 8 lilies. Six lilies are added; find how many roses must be added to keep the ratio unchanged.",
+  "trap": "Adding equal numbers; giving the new total; inverting the ratio"
+ },
+ "DAY158/math-m1-22": {
+  "topic": "pure math",
+  "task": "Increasing n by 20% gives a result 54 greater than decreasing n by 10%. Find n from the combined 30% gap.",
+  "trap": "Using a 10% gap; giving an adjusted value rather than n"
+ },
+ "DAY158/math-m2-03": {
+  "topic": "Evening parking discount plus a flat charge",
+  "task": "Evening rate is 25% off the daytime price, then a $2 charge is added, totaling $14. Find the daytime price.",
+  "trap": "Discounting the charge too; adding 25% of 12; ignoring $2"
+ },
+ "DAY158/math-m2-10": {
+  "topic": "pure math",
+  "task": "A speed is x feet per minute. Choose the expression for it in inches per second, combining both conversions.",
+  "trap": "Inverting a conversion; converting only length; multiplying by 60"
+ },
+ "DAY159/math-m1-06": {
+  "topic": "The depth band a caver may explore",
+  "task": "Caver must stay deeper than 30 meters and shallower than 85 meters below the entrance. Choose the compound inequality for depth d.",
+  "trap": "Limits reversed; inclusive signs; describing depths outside the band"
+ },
+ "DAY159/math-m1-22": {
+  "topic": "What a baking-rate equation says about an oven",
+  "task": "Equation L = 36t gives loaves baked in t hours. Interpret 36 as loaves baked per hour.",
+  "trap": "Reading 36 as total loaves, hours, or hours per loaf"
+ },
+ "DAY159/math-m2-09": {
+  "topic": "Glaze powder and water that fit in one bucket",
+  "task": "Figure shades allowed grams of powder x and water y under one line. Choose the powder-water pair that fits by locating points on the graph.",
+  "trap": "Swapping coordinates; picking a point just outside the line"
+ },
+ "DAY159/math-m2-18": {
+  "topic": "A swimmer's pace per hundred meters",
+  "task": "Swimmer completes 48 lengths of a 25-meter pool in 18 minutes at constant speed. Find seconds per 100 meters.",
+  "trap": "Treating one length as 100 meters; leaving minutes; inverting pace"
+ },
+ "DAY159/math-m2-22": {
+  "topic": "pure math",
+  "task": "For positive a and b, 30% of a equals 50% of b. Find what percent a - b is of a + b.",
+  "trap": "Inverting the ratio; comparing the difference with a or b alone"
+ },
+ "DAY160/math-m1-02": {
+  "topic": "Felt hats and caps limited by felt and time",
+  "task": "Region lies under lines with intercepts (12,0),(0,18) and (24,0),(0,12). Equal whole numbers of hats and caps are made; find the greatest number of hats.",
+  "trap": "Using the nonbinding line; rounding 7.2 up; giving total items"
+ },
+ "DAY160/math-m1-05": {
+  "topic": "Turning a runner's pace into a speed",
+  "task": "Runner keeps a pace of 5 minutes per kilometer. Find the speed in kilometers per hour.",
+  "trap": "Answering 0.2; multiplying 5 by 60"
+ },
+ "DAY160/math-m1-06": {
+  "topic": "pure math",
+  "task": "The number 54 is what percent of 40? The answer exceeds 100.",
+  "trap": "Inverting to keep below 100; giving 35, the percent greater"
+ },
+ "DAY160/math-m2-02": {
+  "topic": "When yes votes outnumber no votes in a club",
+  "task": "All 45 members vote yes or no; a proposal passes if yes votes y exceed no votes. Choose the inequality, writing no votes as 45 - y.",
+  "trap": "Comparing y with 45; reversing; writing no votes as y - 45"
+ },
+ "DAY161/math-m1-15": {
+  "topic": "pure math",
+  "task": "Choose the inequality equivalent to x/4 - 2 >= 3: add, then multiply by a positive number.",
+  "trap": "Dividing by 4; subtracting 2; needless sign reversal"
+ },
+ "DAY161/math-m1-20": {
+  "topic": "How much of a dose remains over two hours",
+  "task": "In the first hour 30% of a dose leaves the body; in the second, 20% of what remains. Find the percent of the dose left.",
+  "trap": "Adding to 50% lost; giving percent removed"
+ },
+ "DAY161/math-m2-01": {
+  "topic": "pure math",
+  "task": "Find the result when 1,500 is increased by 4%.",
+  "trap": "Giving only the increase; adding 4; using 40%"
+ },
+ "DAY161/math-m2-07": {
+  "topic": "pure math",
+  "task": "Find how many integers satisfy -5 < 2x + 3 <= 12: solve the compound inequality, then count, watching open and noninteger endpoints.",
+  "trap": "Counting excluded -4; forgetting zero; including 5"
+ },
+ "DAY161/math-m2-22": {
+  "topic": "pure math",
+  "task": "Given m/n = 4/9, find the value of 3n/m by taking the reciprocal, then scaling.",
+  "trap": "Forgetting to invert; scaling both numerator and denominator"
+ },
+ "DAY162/math-m1-01": {
+  "topic": "pure math",
+  "task": "Find 0.4% of 500, handling a percent smaller than 1.",
+  "trap": "Treating it as 40% or 4%; multiplying by 0.4"
+ },
+ "DAY162/math-m1-05": {
+  "topic": "Finding a coiled rope's length by weighing",
+  "task": "Rope has mass 0.35 kilogram per meter and the coil has mass 14 kilograms. Find the coil's length.",
+  "trap": "Multiplying instead of dividing; decimal slip"
+ },
+ "DAY162/math-m1-15": {
+  "topic": "Wins needed to reach a tournament section's rating floor",
+  "task": "Player rated 1,265 gains 15 points per win, with no losses, and needs at least 1,400. Choose the inequality for w wins, without solving.",
+  "trap": "Adding 15 instead of multiplying; reversed sign; swapping start and rate"
+ },
+ "DAY162/math-m2-04": {
+  "topic": "pure math",
+  "task": "Convert a volume of 2 cubic yards to cubic feet, given 1 yard = 3 feet, by cubing the linear factor.",
+  "trap": "Multiplying by 3 or 9 only; cubing the 2"
+ },
+ "DAY162/math-m2-05": {
+  "topic": "Expressing a roof's pitch as a percent",
+  "task": "Define percent slope as vertical rise as a percent of horizontal run. A roof rises 3 meters over a 12-meter run; find it.",
+  "trap": "Run over rise; dividing by the sum; giving 4%"
+ },
+ "DAY162/math-m2-10": {
+  "topic": "pure math",
+  "task": "Given y >= 2x + 1 and x >= 4, choose the inequality that must hold for y by chaining the smallest possible bound.",
+  "trap": "Adding instead of multiplying; claiming an upper bound; using x's bound for y"
+ },
+ "DAY163/math-m1-15": {
+  "topic": "What the revenue goal means for a dome show",
+  "task": "Inequality 9a + 6c >= 540 models dollars from a adult and c child tickets. Interpret 540 as the least revenue wanted.",
+  "trap": "Reading 540 as number of tickets, greatest revenue, or a price"
+ },
+ "DAY163/math-m1-17": {
+  "topic": "Pages left to scan before a weekly target",
+  "task": "Library has scanned 60% of 900 pages and aims for 85% by Friday. Find how many more pages to scan.",
+  "trap": "Giving the target count; pages already scanned; unscanned total"
+ },
+ "DAY163/math-m2-10": {
+  "topic": "Buying packs of eight and packs of four batteries",
+  "task": "At least 60 batteries are needed in at most 10 packs of 8 or 4. Choose the pack combination meeting both conditions by checking each.",
+  "trap": "Meeting the battery count but exceeding packs, or the reverse"
+ },
+ "DAY163/math-m2-11": {
+  "topic": "Finding a poll's size from undecided members",
+  "task": "In a club poll 55% say yes, 35% no, and the remaining 18 are undecided. Find how many members were polled.",
+  "trap": "Treating 18 as a percent; adding only 18 to 90"
+ },
+ "DAY164/math-m1-06": {
+  "topic": "pure math",
+  "task": "Shaded region shown is the graph of y <= 2x + k, with the boundary's y-intercept on a gridline. Read the constant k.",
+  "trap": "Reading the x-intercept; losing its sign; giving the slope"
+ },
+ "DAY164/math-m1-08": {
+  "topic": "pure math",
+  "task": "The number 45 is what percent greater than 30? Compare the difference with the smaller number.",
+  "trap": "Dividing by 45; giving 150"
+ },
+ "DAY164/math-m2-10": {
+  "topic": "Seating a tour party in canoes and kayaks",
+  "task": "Each canoe carries 3 people and each kayak 2; at least 26 people need places. Choose the two-variable inequality for c and k.",
+  "trap": "Coefficients swapped; sign reversed; adding boats instead of people"
+ },
+ "DAY164/math-m2-12": {
+  "topic": "Restoring a string's full vibrating length",
+  "task": "Pressing a string shortens its vibrating length by 20%. Find the percent increase from the shortened length that restores the original.",
+  "trap": "Answering 20; comparing with the original length"
+ },
+ "DAY165/math-m1-02": {
+  "topic": "pure math",
+  "task": "Choose which one of four different one-variable inequalities has -2 as a solution, substituting a negative number into each.",
+  "trap": "Sign errors multiplying negatives; accepting equality for a strict sign"
+ },
+ "DAY165/math-m1-03": {
+  "topic": "Color and black-and-white pages in a yearbook",
+  "task": "For every 5 pages, 3 are color and the rest are black-and-white. There are 90 black-and-white pages; find total pages.",
+  "trap": "Treating 90 as color pages; giving the color count"
+ },
+ "DAY165/math-m2-03": {
+  "topic": "pure math",
+  "task": "Choose the expression equal to 45% of 2x, for x > 0.",
+  "trap": "Taking 45% of x; adding 0.45 to 2; dividing by 2"
+ },
+ "DAY165/math-m2-06": {
+  "topic": "Track still unlaid on a 500-meter stretch",
+  "task": "Crew has laid more than 320 of 500 meters. Choose the inequality for remaining length R, recognizing that more laid means less remaining.",
+  "trap": "R > 180; using 320 as the bound; adding lengths"
+ },
+ "DAY165/math-m2-17": {
+  "topic": "Distance a bicycle covers each minute of pedaling",
+  "task": "Pedal gear has 48 teeth, rear gear 16; pedals turn 80 times per minute, wheel travels 2.1 meters per turn. Find meters per minute.",
+  "trap": "Inverting the gear ratio; ignoring gears"
+ },
+ "DAY166/math-m1-01": {
+  "topic": "pure math",
+  "task": "25% of 48 equals 40% of what number? Find the part, then recover the unknown whole.",
+  "trap": "Taking 40% of 12; stopping at 12; adding percents"
+ },
+ "DAY166/math-m1-05": {
+  "topic": "pure math",
+  "task": "Figure shades a corner region right of a solid vertical line and below a solid horizontal line. Choose the system matching both boundaries.",
+  "trap": "Swapping x and y; reversing one direction"
+ },
+ "DAY166/math-m1-18": {
+  "topic": "pure math",
+  "task": "Variable y is directly proportional to x; y increases by 10 whenever x increases by 4. Find y's increase when x increases by 14.",
+  "trap": "Adding 10 to 10; inverting the rate"
+ },
+ "DAY166/math-m2-01": {
+  "topic": "pure math",
+  "task": "A quantity grows by u units every v minutes at a constant rate. Choose the expression for the minutes needed to grow w units.",
+  "trap": "Inverted rate; multiplying all three; growth instead of time"
+ },
+ "DAY166/math-m2-10": {
+  "topic": "Complete brick courses from a single pallet",
+  "task": "Every course uses 64 bricks and the pallet holds 500. Find the greatest number of complete courses that can be laid.",
+  "trap": "Rounding up to 8; entering the decimal quotient"
+ },
+ "DAY167/math-m1-05": {
+  "topic": "pure math",
+  "task": "A proportional relationship's graph passes through (4, 14). Choose another point on it by preserving y/x.",
+  "trap": "Adding the same amount to coordinates; swapping coordinates"
+ },
+ "DAY167/math-m1-15": {
+  "topic": "pure math",
+  "task": "Solve 2(x - 3) < x + 4: distribute, collect x, and choose the solution set.",
+  "trap": "Distributing 2 to x only; reversing the sign; subtracting 6"
+ },
+ "DAY167/math-m2-03": {
+  "topic": "pure math",
+  "task": "A number increased by 10% becomes 66. Find the amount of the increase, not the original number.",
+  "trap": "Taking 10% of 66; giving the original, 60"
+ },
+ "DAY167/math-m2-10": {
+  "topic": "Bounding the passengers aboard after five tram stops",
+  "task": "Tram starts with 30 passengers; at each of 5 stops at most 12 board and at least 4 leave. Choose the inequality giving the upper limit for n aboard.",
+  "trap": "Ignoring those leaving; adding only one stop; subtracting only once"
+ },
+ "DAY167/math-m2-22": {
+  "topic": "Walking forward on a moving escalator",
+  "task": "Escalator moves 0.5 meter per second; a rider walks up at 0.7 meter per second relative to its steps. Find seconds to travel its 36-meter length.",
+  "trap": "Using one speed only; subtracting speeds"
+ },
+ "DAY168/math-m1-01": {
+  "topic": "Sprouts from two trays with different success rates",
+  "task": "One tray has 40 seeds and 90% sprout; another has 60 seeds and 80% sprout. Find the total number sprouted.",
+  "trap": "Averaging percents to 85; adding percents"
+ },
+ "DAY168/math-m1-02": {
+  "topic": "When a monthly pass beats single fares",
+  "task": "Pass costs $64; single rides cost $2.50 each. Choose the inequality for the numbers of rides r for which the pass is cheaper.",
+  "trap": "Reversed comparison; adding 2.50 to r; multiplying 64 by r"
+ },
+ "DAY168/math-m1-20": {
+  "topic": "Swimmers and hikers in two camp groups",
+  "task": "In one group of 24, swimmers to hikers is 5 to 3; in another of 30, 2 to 3. Find total swimmers.",
+  "trap": "Merging the ratios as 7 to 6; counting hikers"
+ },
+ "DAY168/math-m2-01": {
+  "topic": "Paper mass in a book from its dimensions",
+  "task": "Book has n pages, two per leaf; leaves are w by h centimeters; paper is g grams per square meter. Choose the expression for paper mass in kilograms.",
+  "trap": "Counting pages as leaves; dividing area by 100; leaving grams"
+ },
+ "DAY168/math-m2-08": {
+  "topic": "pure math",
+  "task": "The sum of 20% of a and 20% of b is 18. Find a + b by factoring out the common percent.",
+  "trap": "Using 40%; taking 20% of 18; dividing by two"
+ },
+ "DAY168/math-m2-10": {
+  "topic": "Two lamps sharing one can of oil",
+  "task": "Can holds 480 mL; shaded hours x and y satisfy ax + by <= 480, with boundary intercepts (24,0) and (0,16). Find b using the vertical intercept.",
+  "trap": "Using the other intercept, giving 20; reporting 16 itself"
+ },
+ "DAY169/math-m1-02": {
+  "topic": "pure math",
+  "task": "Choose the ordered pair that is NOT a solution to 2x + 3y <= 12, by substitution; include one choice lying on the boundary.",
+  "trap": "Rejecting the boundary pair; swapping coordinates"
+ },
+ "DAY169/math-m1-05": {
+  "topic": "pure math",
+  "task": "Choose the whole-number ratio equivalent to 0.6 to 1.5, by scaling and simplifying.",
+  "trap": "Reversing order; scaling the decimals unequally; subtracting"
+ },
+ "DAY169/math-m2-11": {
+  "topic": "When a tide pool's rim is not covered",
+  "task": "Seawater covers a rim whenever water height is over 1.8 meters. Choose the inequality for all heights h at which it is not covered.",
+  "trap": "Describing covered heights; excluding exactly 1.8"
+ },
+ "DAY169/math-m2-14": {
+  "topic": "Cake left after a two-day party",
+  "task": "On Saturday 40% of a cake is eaten; on Sunday, 30% of the original cake. Sunday's leftovers are what percent of Saturday's leftovers?",
+  "trap": "Giving percent of whole cake; treating Sunday's 30% as of leftovers"
+ },
+ "DAY170/math-m1-05": {
+  "topic": "Turns in a round with a sand timer",
+  "task": "Each turn in a dice game lasts exactly 15 seconds, with no gaps. Find how many turns fit in a 4-minute round.",
+  "trap": "Dividing 60 by 15 only; multiplying 15 by 4"
+ },
+ "DAY170/math-m1-15": {
+  "topic": "Minimum water volume for stocking a pond",
+  "task": "A guideline asks for at least 40 liters of water per fish. Choose the inequality relating volume V and number of fish f.",
+  "trap": "Multiplying V by 40; reversed sign; adding 40"
+ },
+ "DAY170/math-m2-01": {
+  "topic": "pure math",
+  "task": "A fixed distance is traveled at constant speed. If the speed is made 3 times as great, choose how the travel time changes.",
+  "trap": "Time tripled; reduced by 3 units; reduced by one-third"
+ },
+ "DAY170/math-m2-15": {
+  "topic": "Turning an oven down partway through baking",
+  "task": "A dial setting is lowered from 240 to 210 degrees. Find the percent decrease in the number on the dial.",
+  "trap": "Dividing by 210; giving 30%; giving 87.5%"
+ },
+ "DAY171/math-m1-02": {
+  "topic": "Reading a pearl grade's size range",
+  "task": "Grade is defined by 6 <= d < 6.5 millimeters. Choose the verbal description that treats inclusion at each endpoint correctly.",
+  "trap": "Calling both ends included; swapping which endpoint is excluded"
+ },
+ "DAY171/math-m1-16": {
+  "topic": "pure math",
+  "task": "A positive number is increased by 25%, then decreased by p%; the result is 10% less than the original. Find p.",
+  "trap": "Answering 35 or 15 from adding percents; giving 72"
+ },
+ "DAY171/math-m2-05": {
+  "topic": "pure math",
+  "task": "Given only a < b, choose which statement must be true, comparing adding a constant, multiplying by -3, squaring, and reciprocals.",
+  "trap": "Forgetting negative multiplication reverses; assuming positive numbers"
+ },
+ "DAY171/math-m2-13": {
+  "topic": "Filling a rectangular lock chamber",
+  "task": "Water must rise 3 meters in a 40-by-5-meter chamber, flowing in at 2.5 cubic meters per second. Find filling time in minutes.",
+  "trap": "Leaving seconds; omitting a dimension; multiplying by the rate"
+ },
+ "DAY172/math-m1-03": {
+  "topic": "Sunflower and millet in a feeder mix",
+  "task": "Mix has 5 parts sunflower to 2 parts millet by mass, 14 kilograms total. Find how many more kilograms are sunflower than millet.",
+  "trap": "Giving sunflower or millet mass alone; dividing 14 by 5"
+ },
+ "DAY172/math-m1-15": {
+  "topic": "pure math",
+  "task": "Find the greatest integer x satisfying 4x + 7 < 30: isolate x, then take the largest integer below the noninteger bound.",
+  "trap": "Rounding 5.75 up; adding 7"
+ },
+ "DAY172/math-m2-04": {
+  "topic": "pure math",
+  "task": "The ratio 14 to 8 is equivalent to the ratio n to 1. Find n.",
+  "trap": "Reversing the division; subtracting to make 1"
+ },
+ "DAY172/math-m2-06": {
+  "topic": "Steady hourly melting of an ice block",
+  "task": "An 80-kilogram block loses 5% of its original mass every hour. Find its mass after 3 hours, using a constant hourly loss.",
+  "trap": "Subtracting one hour only; giving mass lost; subtracting 15 kilograms"
+ },
+ "DAY172/math-m2-09": {
+  "topic": "Keeping a bulb batch's overall failure rate low",
+  "task": "Of 150 bulbs, 4 failed; 100 more will be tested and overall failure rate must be at most 3%. Choose the inequality for f further failures.",
+  "trap": "Denominator 100 or 150; omitting the first 4; using 3 for 0.03"
+ },
+ "DAY173/math-m1-03": {
+  "topic": "Converting a head measurement for a hat pattern",
+  "task": "Head circumference is 57.15 centimeters and 1 inch = 2.54 centimeters. Choose the measurement in inches.",
+  "trap": "Multiplying instead of dividing; decimal misplacement"
+ },
+ "DAY173/math-m1-19": {
+  "topic": "pure math",
+  "task": "Choose the verbal description of the graph of y < (1/2)x + 6: which side is shaded and whether the boundary line is included.",
+  "trap": "Above versus below; including a strict boundary"
+ },
+ "DAY173/math-m2-03": {
+  "topic": "pure math",
+  "task": "A quantity changes by 3/4 unit for every 1/2 unit of another at a constant rate. Find the change per one unit.",
+  "trap": "Multiplying the fractions; inverting the quotient"
+ },
+ "DAY173/math-m2-04": {
+  "topic": "pure math",
+  "task": "Choose the expression that represents p% of q for positive p and q.",
+  "trap": "Omitting division by 100; p/q; dividing by p"
+ },
+ "DAY173/math-m2-10": {
+  "topic": "A millstone geared to a slow waterwheel",
+  "task": "Stone turns 5 times for each wheel turn, and the wheel makes fewer than 9 turns per minute. Choose the inequality for stone speed s.",
+  "trap": "Dividing by 5; adding 5; reversing the sign"
+ },
+ "DAY174/math-m1-01": {
+  "topic": "Cooler air on the way up a mountain",
+  "task": "Assume air temperature drops 6.5 degrees Celsius per kilometer climbed. Find the drop over a 2,000-meter climb.",
+  "trap": "Not converting meters; dividing; giving the one-kilometer drop"
+ },
+ "DAY174/math-m1-02": {
+  "topic": "pure math",
+  "task": "Choose the value satisfying both x + 3 > 7 and 2x < 14: each wrong choice meets at most one or sits on a boundary.",
+  "trap": "Checking just one condition; accepting 4 or 7"
+ },
+ "DAY174/math-m1-11": {
+  "topic": "pure math",
+  "task": "For positive numbers, x is 80% of y. Find what percent y is of x by reversing the comparison.",
+  "trap": "Answering 120 by adding 20; repeating 80; giving 20"
+ },
+ "DAY174/math-m2-10": {
+  "topic": "Leaving a usable remnant on a carpet roll",
+  "task": "Pieces 4.5 meters long are cut from a 30-meter roll, leaving at least 3 meters. Choose the inequality for p pieces.",
+  "trap": "Reversed sign; adding cut lengths to 30; swapping remnant and piece"
+ },
+ "DAY175/math-m1-01": {
+  "topic": "Blue's share of a pale paint mixture",
+  "task": "Painter mixes 8 liters of blue paint with 12 liters of white. Find the percent of the mixture that is blue paint.",
+  "trap": "Comparing blue with white; giving white's percent"
+ },
+ "DAY175/math-m1-06": {
+  "topic": "pure math",
+  "task": "Figure shades the region on and below a line of negative slope. For a solution with x = 2, find the greatest possible y from the grid.",
+  "trap": "Reading the y-intercept; swapping axes"
+ },
+ "DAY175/math-m2-10": {
+  "topic": "pure math",
+  "task": "For solutions of y >= 2x - 5 and y <= 7, find the greatest possible x by combining the bounds on y.",
+  "trap": "Substituting 7 for x; stopping at 12; sign slip giving 1"
+ },
+ "DAY175/math-m2-16": {
+  "topic": "Compressing a night sky into a show",
+  "task": "Projector shows each hour of night in 20 seconds. Find how many minutes of show a 9-hour night takes.",
+  "trap": "Leaving seconds as minutes; dividing 20 by 9"
+ },
+ "DAY175/math-m2-18": {
+  "topic": "Adding trout to change a pond's makeup",
+  "task": "Trout are 40% of a pond's 50 fish. Only trout are added until they are 50% of all fish. Find how many are added.",
+  "trap": "Keeping the total at 50, giving 5; reporting trout's final count"
+ }
+}

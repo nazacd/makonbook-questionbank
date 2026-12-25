@@ -1,0 +1,437 @@
+{
+ "DAY151/math-m1-16": {
+  "topic": "Pointer tip sweeping around an aneroid altimeter's round dial",
+  "task": "Pointer tip is 4 cm from the pivot and traces an arc of 3π cm; find the sweep in degrees (135) by comparing the arc with the full circumference.",
+  "trap": "Using area instead of circumference; using diameter as radius; giving the angle left over."
+ },
+ "DAY151/math-m1-17": {
+  "topic": "A straight tram line crossing a footpath between two parallel streets",
+  "task": "Figure: AB and CD perpendicular to path BC; tram line AD crosses BC at E. AB=60, BE=80, EC=200 meters. Use a Pythagorean triple and similarity to find AD (350).",
+  "trap": "Reporting only one hypotenuse, or matching noncorresponding legs."
+ },
+ "DAY151/math-m2-09": {
+  "topic": "pure math",
+  "task": "Figure: right angle C, angle A = 60°, bisector AD meets BC at D, CD = 5. Use the 30-60-90 triangle, then isosceles triangle ADB, to find BC (15).",
+  "trap": "Assuming D is the midpoint of BC (10); stopping at AD; using 5√3."
+ },
+ "DAY151/math-m2-20": {
+  "topic": "Bending a circular-arc roof for a garden shed from its span and rise",
+  "task": "Roof cross section is a circular arc, eaves 24 feet apart, peak 6 feet above the eave line. Set r² = 12² + (r − 6)² to find the arc's radius (15).",
+  "trap": "Taking half the span as radius; using 24 instead of 12; computing eave-to-peak distance."
+ },
+ "DAY152/math-m1-16": {
+  "topic": "Stretch of straight highway that receives a rural radio station",
+  "task": "Signal reaches 25 miles from the tower; the highway's nearest point is 7 miles away. Find the length of highway inside the range (48) by halving a chord.",
+  "trap": "Giving half the chord (24); subtracting 25 − 7; using the diameter (50)."
+ },
+ "DAY152/math-m1-19": {
+  "topic": "Triangular painted no-parking island at a garage corner",
+  "task": "Figure: right triangle with legs 12 and 35 feet, hypotenuse 37, angle x° opposite the 35-foot side. Read off tan x° as a fraction (35/12).",
+  "trap": "Inverting the ratio, or dividing by the hypotenuse."
+ },
+ "DAY152/math-m2-17": {
+  "topic": "pure math",
+  "task": "A 30-60-90 triangle has a side of 6 opposite the 30° angle; give the length of the side opposite the 60° angle (6√3).",
+  "trap": "Choosing the hypotenuse 12; using 6√2; dividing by √3."
+ },
+ "DAY152/math-m2-20": {
+  "topic": "pure math",
+  "task": "Given x² + y² − 10x + 4y − 7 = 0, complete both squares and name the coordinates of the center (5, −2).",
+  "trap": "Reversing signs; using the unhalved coefficients; swapping coordinates."
+ },
+ "DAY153/math-m1-16": {
+  "topic": "Outer and inner rails on a curved stretch of railway",
+  "task": "Rails are arcs with one center, 1.5 meters apart, turning through 1.2 radians. Find how much longer the outer rail is (1.8) although the radius is unknown.",
+  "trap": "Believing the radius is required, or treating radians as degrees."
+ },
+ "DAY153/math-m1-17": {
+  "topic": "Height of one bucket on an old mill's water wheel",
+  "task": "Wheel radius is 13 feet; a bucket on the rim is above the axle and 12 feet horizontally from the axle's vertical line. Find its height above the wheel's lowest point (18).",
+  "trap": "Stopping at height above axle (5); subtracting it (8); adding 12 to 13."
+ },
+ "DAY153/math-m2-09": {
+  "topic": "Triangular corner tile in a Roman-style floor mosaic",
+  "task": "Figure: right-triangle tile with a 30° angle and hypotenuse 18 centimeters; find the side x opposite the 30° angle (9).",
+  "trap": "Finding the longer leg, or halving the angle rather than hypotenuse."
+ },
+ "DAY154/math-m1-17": {
+  "topic": "Paddling a rented canoe diagonally away from a straight shoreline",
+  "task": "Canoe's straight path makes 52° with the shore and ends 400 meters perpendicularly from shore. Select the expression for path length, 400/sin 52°.",
+  "trap": "Multiplying by sine instead of dividing; choosing cosine; using tangent."
+ },
+ "DAY154/math-m1-18": {
+  "topic": "pure math",
+  "task": "Read the center directly from (x + 3)² + (y − 8)² = 81, giving (−3, 8).",
+  "trap": "Keeping the displayed signs; flipping only one sign; swapping coordinates."
+ },
+ "DAY154/math-m2-17": {
+  "topic": "Cutting a square sheet cake once from corner to corner",
+  "task": "Square cake top has perimeter 40 inches and is cut along a diagonal. Find the perimeter of one triangular piece's top (20 + 10√2).",
+  "trap": "Halving the square's perimeter; omitting the cut; counting two diagonals."
+ },
+ "DAY154/math-m2-20": {
+  "topic": "pure math",
+  "task": "Figure: triangle ABC inscribed in a circle, its three arcs labeled 3x°, 4x°, 5x°. Find x from 360°, then the triangle's largest angle by halving its arc (75°).",
+  "trap": "Setting the arc sum to 180°; reporting the arc 150°; reporting the smallest angle."
+ },
+ "DAY155/math-m1-17": {
+  "topic": "Sizing a rectangular photo with a fixed shape for a yearbook spread",
+  "task": "Photo's width-to-height ratio is 4 to 3 and its diagonal is 15 inches. Use a scaled 3-4-5 triangle to find the width (12).",
+  "trap": "Splitting 15 in a 4:3 ratio, or giving the height."
+ },
+ "DAY155/math-m1-20": {
+  "topic": "pure math",
+  "task": "Circle (x − 8)² + (y − 5)² = 100 crosses the y-axis twice. Substitute x = 0 and find the distance between the crossing points (12).",
+  "trap": "Substituting y = 0, or giving only half the distance."
+ },
+ "DAY155/math-m2-13": {
+  "topic": "pure math",
+  "task": "Triangle ABC has right angle C, with sin A = r and cos A = s. Identify the expression for tan B in terms of r and s (s/r).",
+  "trap": "Giving tan A (r/s); multiplying rs; swapping sine and cosine for B."
+ },
+ "DAY155/math-m2-21": {
+  "topic": "Wedge-shaped bricks forming a bread oven's semicircular doorway arch",
+  "task": "The arch is a semicircle built of identical bricks, each spanning a central angle of π/15 radian, without gaps. Find how many bricks it needs (15).",
+  "trap": "Using a full circle, 2π, and getting 30."
+ },
+ "DAY156/math-m1-19": {
+  "topic": "Trimming one corner from a rectangular pane of glass",
+  "task": "A 40-by-30-centimeter pane loses a right-triangular corner with legs 9 and 12 centimeters along its edges. Find the perimeter of the remaining five-sided pane (134).",
+  "trap": "Subtracting the legs but forgetting the new cut edge, 15."
+ },
+ "DAY156/math-m1-20": {
+  "topic": "pure math",
+  "task": "A circle passes through (0, 0) and (8, 0) and is tangent to y = −2, center above the x-axis. Use symmetry and equal distances to find its radius (5).",
+  "trap": "Taking 4 as radius, or reporting the center's height 3."
+ },
+ "DAY156/math-m2-08": {
+  "topic": "How high a wave runs up a sloping beach beside tide pools",
+  "task": "Water travels 20 meters along a flat sloping beach whose angle with the horizontal has sine 1/10. Find the vertical rise (2 meters).",
+  "trap": "Dividing by sine (200); halving; treating 20 as the horizontal distance."
+ },
+ "DAY156/math-m2-09": {
+  "topic": "pure math",
+  "task": "Figure: diameter AB, center O, point C on the circle, radius OC, angle ABC = 34°. Find angle BOC (112°) through equal radii or the intercepted arc.",
+  "trap": "Answering 68, the angle AOC, or taking BOC as 34."
+ },
+ "DAY157/math-m1-04": {
+  "topic": "Guy wire steadying a small community radio mast",
+  "task": "A wire joins a point 48 feet up a vertical mast to level ground 20 feet from its base. Find the wire's length (52).",
+  "trap": "Adding legs; subtracting squares; averaging the lengths."
+ },
+ "DAY157/math-m1-17": {
+  "topic": "Walking between benches spaced evenly around a camp's fire circle",
+  "task": "Twelve benches, numbered in order, are evenly spaced on a circle of radius 18 feet. Find the shorter arc from bench 1 to bench 5 (12π feet).",
+  "trap": "Counting five gaps (15π); using radius as diameter (6π); taking the longer arc."
+ },
+ "DAY157/math-m2-08": {
+  "topic": "pure math",
+  "task": "Figure: right triangle with marked angle θ, adjacent leg 20, opposite leg x. Given tan θ = 3/4, find x (15).",
+  "trap": "Inverting the ratio, or taking 20 as the hypotenuse."
+ },
+ "DAY157/math-m2-19": {
+  "topic": "Tip of a metronome's rod swinging back and forth",
+  "task": "Rod tip is 15 centimeters from the pivot and swings through 0.6 radian on every beat. Find the total distance the tip travels in 20 beats (180).",
+  "trap": "Reporting one swing, or converting radians as though they were degrees."
+ },
+ "DAY158/math-m1-18": {
+  "topic": "Front panel of a wooden pyramid-style metronome",
+  "task": "Figure: isosceles trapezoid with bases 6 and 20 centimeters and slanted sides 25. Drop perpendiculars, find the overhang 7, then the height (24).",
+  "trap": "Using the whole base difference 14, or half the lower base, as a leg."
+ },
+ "DAY158/math-m1-19": {
+  "topic": "Four legs attached around a round stool seat",
+  "task": "Four legs are attached at equal spacing on a circle under the seat; the arc between neighboring legs is 6π inches. Find that circle's diameter (24).",
+  "trap": "Reporting the radius 12, or taking 6π as the whole circumference."
+ },
+ "DAY158/math-m2-08": {
+  "topic": "Two runners taking different ways across a rectangular practice field",
+  "task": "Field is 90 by 120 yards. Both runners go 5 yards per second between opposite corners, one along two sides, one diagonally. Find the difference in seconds (12).",
+  "trap": "Reporting yards saved (60); giving diagonal time (30); giving side-route time (42)."
+ },
+ "DAY158/math-m2-20": {
+  "topic": "pure math",
+  "task": "Circle (x − 3)² + (y + 2)² = 16 is reflected across the y-axis. Choose the image's equation, (x + 3)² + (y + 2)² = 16.",
+  "trap": "Reflecting over the x-axis; changing both signs; changing the radius."
+ },
+ "DAY159/math-m1-17": {
+  "topic": "Riding a sloped escalator between two station levels",
+  "task": "Escalator makes a 30° angle with the horizontal and rises 6 meters; riders move 0.5 meter per second along it. Find ride time in seconds (24).",
+  "trap": "Using the vertical rise as path length (12 seconds)."
+ },
+ "DAY159/math-m1-21": {
+  "topic": "Stops on a circular city tram loop",
+  "task": "Figure: stops A, B, C on a circular loop 10 kilometers around, inscribed angle ACB = 36°. Find the length of arc AB not containing C (2 kilometers).",
+  "trap": "Using 36° as central angle (1); taking the major arc (8); halving the inscribed angle."
+ },
+ "DAY159/math-m2-17": {
+  "topic": "pure math",
+  "task": "A right triangle has legs 5 and 6. Find the exact length of its hypotenuse (√61).",
+  "trap": "Adding legs (11); taking √11; subtracting squares."
+ },
+ "DAY159/math-m2-20": {
+  "topic": "Rolling a flat paper sector into a cone-shaped water cup",
+  "task": "A sector with radius 12 centimeters and central angle 150° is rolled edge to edge into a cone. Its arc becomes the rim; find the rim's radius (5).",
+  "trap": "Giving 12 as rim radius; giving diameter 10; comparing areas rather than lengths."
+ },
+ "DAY160/math-m1-15": {
+  "topic": "Splash zone of rotating fountain jets between two concentric circles",
+  "task": "Figure: center O, radii 6 and 10 feet, 90° angle, shaded part between the two arcs. Find its area as a difference of sectors (16π square feet).",
+  "trap": "Squaring the difference of radii; ignoring the inner sector; using the full ring."
+ },
+ "DAY160/math-m1-19": {
+  "topic": "Three round buttons packed so that each touches the others",
+  "task": "Figure: two circles on a flat line, a third resting above, each radius 5 millimeters. Join centers into an equilateral triangle and find total height (10 + 5√3).",
+  "trap": "Stacking diameters (20); omitting outer radii; using 5√2 for the triangle height."
+ },
+ "DAY160/math-m2-08": {
+  "topic": "pure math",
+  "task": "In triangle ABC, angle C is right and sin A = 0.8. Find cos B (0.8) from the complementary acute angles.",
+  "trap": "Computing cos A, 0.6, or using 1 − 0.8."
+ },
+ "DAY161/math-m1-10": {
+  "topic": "A straight straw standing in an open drink can",
+  "task": "Can interior is a cylinder 12 centimeters high with diameter 5. A 16-centimeter straw is wholly inside except above the rim. Find the least length that can stick out (3).",
+  "trap": "Using vertical height only, giving 4, or using the radius."
+ },
+ "DAY161/math-m1-17": {
+  "topic": "pure math",
+  "task": "Triangle ABC has AB = 10, BC = 21, AC = 17. Draw the altitude to BC, equate two Pythagorean expressions, and find tan B (4/3).",
+  "trap": "Assuming a right triangle, or assuming the altitude bisects BC."
+ },
+ "DAY161/math-m1-19": {
+  "topic": "pure math",
+  "task": "Figure: circle inside triangle ABC, touching each side; tangent segments from A, B, C are labeled 4, 6, 7. Use equal tangent lengths to find the perimeter (34).",
+  "trap": "Adding each label once (17); doubling only one length; assuming tangency at midpoints."
+ },
+ "DAY161/math-m2-17": {
+  "topic": "pure math",
+  "task": "Triangle ABC has right angle C, AC = 28, BC = 45, AB = 53. Similar triangle DEF, corresponding in order, has sides four times as long. Find sin D (45/53).",
+  "trap": "Multiplying the ratio by 4; dividing it by 4; giving cos D."
+ },
+ "DAY162/math-m1-17": {
+  "topic": "Paper edge around a kite with two crossed sticks",
+  "task": "Figure: kite ABCD, diagonals perpendicular at E, AC bisects BD; AE = 15, EC = 48, BD = 40 inches. Find the kite's perimeter (154).",
+  "trap": "Using 40 rather than 20 as a leg, or adding only two sides."
+ },
+ "DAY162/math-m1-18": {
+  "topic": "pure math",
+  "task": "Given (x − 2)² + (y + 1)² = 25, test ordered pairs to find the one on the circle, such as (5, 3).",
+  "trap": "Misreading center signs; comparing with 5 not 25; choosing an interior point."
+ },
+ "DAY163/math-m1-20": {
+  "topic": "Round cheese wheel after one wedge has been sold",
+  "task": "Wheel's circular top has diameter 18 centimeters; a wedge with central angle 40° is removed. Find the top area of the remaining cheese (72π).",
+  "trap": "Giving the wedge's area (9π); using 18 as radius; using circumference."
+ },
+ "DAY163/math-m1-21": {
+  "topic": "Two taut chains holding a marker buoy to a level seabed",
+  "task": "Figure: buoy B above A and C on opposite sides; chain angles 45° at A, 30° at C, AC = 12 + 12√3 meters. Find total chain length (24 + 12√2).",
+  "trap": "Reporting depth 12; swapping special-triangle ratios; adding horizontal parts instead."
+ },
+ "DAY163/math-m2-08": {
+  "topic": "Fan-shaped pieces for a stained-glass window",
+  "task": "A glass piece is a sector with a 60° angle and area 24π square inches. Solve the sector-area relation for its radius (12 inches).",
+  "trap": "Using circumference; forgetting the square root; giving the diameter."
+ },
+ "DAY164/math-m1-19": {
+  "topic": "An ant climbing a straight stick propped against a garden wall",
+  "task": "Figure: right triangle, stick (hypotenuse) 12 inches, 38° at the ground, height x. Choose the equation that can be solved for x: sin 38° = x/12.",
+  "trap": "Using cosine; using tangent; inverting the sine ratio."
+ },
+ "DAY164/math-m1-21": {
+  "topic": "pure math",
+  "task": "Line y = 2x + b, with b > 0, touches x² + y² = 20 at exactly one point. Use a perpendicular radius or a zero discriminant to find b (10).",
+  "trap": "Setting b equal to the radius, or forgetting the slope's effect."
+ },
+ "DAY164/math-m2-09": {
+  "topic": "Working out a pizza's size from one slice's crust",
+  "task": "A sector-shaped slice has area 24π square inches and curved crust length 4π inches. Relate the same fraction of area and circumference to find the radius (12).",
+  "trap": "Dividing area by arc without doubling (6); reporting diameter; treating 4π as full circumference."
+ },
+ "DAY165/math-m1-17": {
+  "topic": "Seam along the side of a cone-shaped costume hat",
+  "task": "Hat is a right circular cone 24 centimeters tall whose base has circumference 14π. Find the straight distance along its side from rim to tip (25).",
+  "trap": "Using diameter 14 as the leg, or reporting the height."
+ },
+ "DAY165/math-m1-20": {
+  "topic": "pure math",
+  "task": "A circle has center (−1, 5), and (3, 8) is one endpoint of a diameter. Find the other endpoint (−5, 2) using the center as midpoint.",
+  "trap": "Averaging the two given points; moving only one coordinate; doubling the given endpoint."
+ },
+ "DAY165/math-m2-20": {
+  "topic": "pure math",
+  "task": "Figure: A, B, C on a circle with center O, B on minor arc AC, angle ABC = 104°. Use the major arc to find the marked angle AOC, less than 180° (152°).",
+  "trap": "Doubling to 208; taking 180 − 104; assuming equal angles."
+ },
+ "DAY166/math-m1-15": {
+  "topic": "pure math",
+  "task": "A(−2, 1), B(10, 1), and C(10, 6) are vertices of a triangle. Recognize the right angle at B, find the lengths, then sin A (5/13).",
+  "trap": "Giving tangent 5/12, or miscounting a length across zero."
+ },
+ "DAY166/math-m1-20": {
+  "topic": "Two walking routes between opposite gates of a round park",
+  "task": "Gates lie at opposite ends of a 200-meter diameter. One route follows the park's edge, one goes straight. Find how much longer the edge route is (100π − 200).",
+  "trap": "Using the full circumference; using radius for the straight route; comparing with quarter arc."
+ },
+ "DAY166/math-m2-09": {
+  "topic": "Steel hoop fastened around a wooden rain barrel",
+  "task": "A 75-inch steel strip wraps once around a circular barrel, its ends overlapping by 3 inches. Find the outer radius in terms of π (36/π).",
+  "trap": "Adding the overlap; ignoring it; giving the diameter 72/π."
+ },
+ "DAY166/math-m2-22": {
+  "topic": "Two compass legs between orienteering checkpoints",
+  "task": "Figure: from S, 600 meters 30° east of north to A, then 800 meters 60° east of south to B; north lines shown. Deduce the right angle at A; find SB (1,000).",
+  "trap": "Adding legs; treating the angle at A as 60°; subtracting legs."
+ },
+ "DAY167/math-m1-18": {
+  "topic": "pure math",
+  "task": "An isosceles right triangle has hypotenuse 14. Find its area (49) from its equal legs.",
+  "trap": "Using 14 as a leg (98), or halving the hypotenuse for the legs."
+ },
+ "DAY167/math-m1-22": {
+  "topic": "pure math",
+  "task": "The circle x² + y² + 6x − 4y + c = 0 has radius 3. Complete the squares and solve for the constant c (4).",
+  "trap": "Setting c = 9, or using radius 3 instead of its square."
+ },
+ "DAY167/math-m2-19": {
+  "topic": "Bird feeder sagging at the middle of a wire between posts",
+  "task": "Equal posts; feeder at the wire's midpoint hangs 5 feet below the post tops; the two straight wire halves total 2 feet more than the post spacing. Find the spacing (24).",
+  "trap": "Making each half 2 feet longer, or reporting half the spacing."
+ },
+ "DAY168/math-m1-11": {
+  "topic": "pure math",
+  "task": "Choose the expanded equation of the circle with center (−4, 3) and radius 5: x² + y² + 8x − 6y = 0.",
+  "trap": "Reversing linear signs; leaving 25 on the right; omitting the doubled middle terms."
+ },
+ "DAY168/math-m1-17": {
+  "topic": "pure math",
+  "task": "Figure: right angle C, D on BC, AC = 12, AD = 13, AB = 20. Apply the Pythagorean theorem in two triangles and subtract to find BD (11).",
+  "trap": "Subtracting 13 from 20, or reporting BC or DC."
+ },
+ "DAY168/math-m2-17": {
+  "topic": "Cross section of a raised embankment carrying a new railway",
+  "task": "Embankment section is a symmetric trapezoid: top 6 meters wide, height 4, sides at 30° to level ground. Find the bottom width (6 + 8√3).",
+  "trap": "Adding only one overhang; using 4/√3; using the slanted lengths."
+ },
+ "DAY169/math-m1-01": {
+  "topic": "A test rover driving along a circular practice track",
+  "task": "Figure: center O, radius 9 meters, angle AOB = 60°. Find the length of the marked arc AB (3π meters).",
+  "trap": "Computing sector area; giving the whole circumference; using radius as diameter."
+ },
+ "DAY169/math-m1-17": {
+  "topic": "Fan-shaped opening angle of a choir's curved risers",
+  "task": "The risers span a central angle of 150°. Convert that measure to radians (5π/6).",
+  "trap": "Multiplying by π/360; inverting the fraction; using the supplementary angle."
+ },
+ "DAY169/math-m2-09": {
+  "topic": "Equal wedge panels in the flat round top of a cap",
+  "task": "Cap top is a circle of radius 10 centimeters made of 8 equal wedges without overlap. Find the area of one wedge (12.5π).",
+  "trap": "Dividing circumference by 8; doubling instead of squaring; giving the whole area."
+ },
+ "DAY169/math-m2-21": {
+  "topic": "Straight drip hose laid slantwise across parallel vine rows",
+  "task": "Ten parallel rows are 8 feet apart. A straight hose crosses all at acute angle θ, sin θ = 4/5. Find the distance along the row direction between first and last crossings (54).",
+  "trap": "Counting ten gaps (60); giving hose length (90); giving total row spacing (72)."
+ },
+ "DAY170/math-m1-17": {
+  "topic": "pure math",
+  "task": "A circle has center (−4, 6) and is tangent to the x-axis. Choose its equation, using distance 6 to the axis as radius.",
+  "trap": "Using 4 as radius; leaving 6 unsquared; reversing center signs."
+ },
+ "DAY170/math-m1-19": {
+  "topic": "pure math",
+  "task": "Decide which of four sets of three lengths forms a right triangle, applying the converse of the Pythagorean theorem to radicals; the correct set is 2, √5, 3.",
+  "trap": "Adding lengths rather than squares; treating radicals as already squared; trusting consecutive integers."
+ },
+ "DAY170/math-m2-18": {
+  "topic": "A collector's coin rolling on its edge along a ruler",
+  "task": "Coin diameter is 24 millimeters. It rolls without slipping in a straight line for 60π millimeters. Find the number of complete turns, including any fraction (2.5).",
+  "trap": "Using radius for circumference (5); using 48π (1.25); dividing by area."
+ },
+ "DAY171/math-m1-19": {
+  "topic": "Harp strings meeting a straight, sloping neck",
+  "task": "Figure: parallel strings, lengths 12 and 20 inches, perpendicular to the base 15 inches apart. Extended neck and base meet at P. Find distance along the neck from P to the longer string (42.5).",
+  "trap": "Giving the neck segment between strings (17); base distance 37.5; distance to shorter string."
+ },
+ "DAY171/math-m1-20": {
+  "topic": "pure math",
+  "task": "Choose the line that divides the circle (x − 2)² + (y − 5)² = 10 into two equal parts: only y = 3x − 1 passes through the center.",
+  "trap": "Testing (−2, −5); swapping center coordinates; choosing a line through the origin."
+ },
+ "DAY171/math-m2-10": {
+  "topic": "pure math",
+  "task": "In a right triangle with acute angles A and B, tan A = 7/24. Find tan B (24/7).",
+  "trap": "Keeping 7/24 unchanged; using 25 as a leg; subtracting from 1."
+ },
+ "DAY171/math-m2-20": {
+  "topic": "pure math",
+  "task": "Circle x² + y² + 10x − 14y + 58 = 0. Complete the squares and find the greatest y-coordinate of any point on it (11).",
+  "trap": "Giving the center's y-coordinate 7, or adding 16 rather than 4."
+ },
+ "DAY172/math-m1-17": {
+  "topic": "pure math",
+  "task": "Figure: rectangle ABCD, E on side CD, AD = 12, DE = 5, EC = 9, with AE and BE drawn. Find the perimeter of triangle ABE (42).",
+  "trap": "Omitting AB, or finding the rectangle's perimeter."
+ },
+ "DAY172/math-m1-20": {
+  "topic": "Projected planet spot crossing a planetarium's hemispherical dome",
+  "task": "The spot follows a semicircle of radius 12 meters from horizon to opposite horizon at 2π meters per minute. Find the crossing time (6 minutes).",
+  "trap": "Using the full circle (12); stopping overhead (3); using straight distance."
+ },
+ "DAY172/math-m2-17": {
+  "topic": "Shadow of a bronze sculpture standing on a stone base",
+  "task": "Sun's elevation angle has tangent 2/3; the sculpture and its base together cast a 12-meter shadow. The base is 1.5 meters tall. Find the sculpture's own height (6.5).",
+  "trap": "Including the base (8); dividing by tangent; adding the base height."
+ },
+ "DAY172/math-m2-20": {
+  "topic": "Singers spaced along one curved choir row",
+  "task": "Twenty-one singers stand along an arc of radius 8 meters, neighbors 0.6 meter apart along the arc. Find the central angle in radians from first to last singer (1.5).",
+  "trap": "Counting 21 gaps, or answering in degrees."
+ },
+ "DAY173/math-m1-17": {
+  "topic": "Partly opened hard cover above a flat bound book",
+  "task": "A stiff cover 24 centimeters wide is hinged at the spine and raised 60° from flat pages of equal width. Find how far its edge's vertical projection lies from the pages' outer edge (12).",
+  "trap": "Finding the cover edge's height, or using sine instead of cosine."
+ },
+ "DAY173/math-m2-06": {
+  "topic": "pure math",
+  "task": "A circle centered at the origin passes through (0, −9). Choose its equation, x² + y² = 81.",
+  "trap": "Leaving 9 unsquared; shifting the center to the point; using negative 81."
+ },
+ "DAY173/math-m2-17": {
+  "topic": "Line of sight from a descending glass elevator to a fountain",
+  "task": "Fountain is on level ground 60 meters from the tower's base. Elevator descends from 80 to 25 meters high. Find the decrease in straight-line distance to the fountain (35).",
+  "trap": "Giving the descent (55); giving one distance only; assuming equal changes."
+ },
+ "DAY174/math-m1-19": {
+  "topic": "pure math",
+  "task": "A right triangle has an acute angle whose cosine is 3/5 and a perimeter of 72. Scale a 3-4-5 triangle to find the shorter leg (18).",
+  "trap": "Taking 72 as the hypotenuse, or reporting the scale factor 6."
+ },
+ "DAY174/math-m2-20": {
+  "topic": "pure math",
+  "task": "For (x − 1)² + (y + 2)² = 9 and (x − 9)² + (y − 13)² = 16, find the shortest distance between a point on each circle (10).",
+  "trap": "Giving distance between centers 17, or subtracting 9 and 16."
+ },
+ "DAY175/math-m1-10": {
+  "topic": "Tipping a boxed water heater upright under a basement ceiling",
+  "task": "Box side is a 20-by-48-inch rectangle, tipped upright about a bottom edge on the floor. The ceiling is 60 inches high. Find the smallest gap during tipping (8).",
+  "trap": "Using the upright height, giving 12, instead of the diagonal."
+ },
+ "DAY175/math-m1-19": {
+  "topic": "pure math",
+  "task": "Tangents from P touch a circle, center O, radius 6, at A and B; OP = 12. Find the area bounded by PA, PB, and minor arc AB (36√3 − 12π).",
+  "trap": "Using one triangle; subtracting a 60° sector; treating OP as a leg."
+ },
+ "DAY175/math-m2-17": {
+  "topic": "pure math",
+  "task": "Given sin(π/9) = cos(kπ), with kπ an acute angle in radians, use complementary angles to find k (7/18).",
+  "trap": "Using π rather than π/2 as the sum, or answering 1/9."
+ },
+ "DAY175/math-m2-20": {
+  "topic": "pure math",
+  "task": "Two points split a circle into arcs of lengths 5π and 13π. Find the central angle, in degrees, of the shorter arc (100).",
+  "trap": "Using 5/13 of 360°, or giving the longer arc's angle."
+ }
+}

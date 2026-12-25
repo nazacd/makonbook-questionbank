@@ -1,0 +1,567 @@
+{
+ "DAY151/math-m1-02": {
+  "topic": "A partly opened handmade book standing on end, with one page halfway between its two covers",
+  "task": "Covers form a 76° angle seen from above; one page bisects it. Ask the angle between that page and the front cover (38°).",
+  "trap": "Reports the whole angle, doubles it, or takes the complement"
+ },
+ "DAY151/math-m1-05": {
+  "topic": "A round boat mat coiled from a single length of old rope",
+  "task": "Flat circular mat is 10 feet across. Ask its area in terms of π (25π square feet).",
+  "trap": "Uses diameter as radius; gives circumference, 10π"
+ },
+ "DAY151/math-m2-03": {
+  "topic": "pure math",
+  "task": "Two lines intersect; the two angles of one vertical pair total 124°. Ask the measure of either angle in the other vertical pair (118°).",
+  "trap": "Subtracts 124 from 180, or gives half of 124"
+ },
+ "DAY151/math-m2-12": {
+  "topic": "A wooden metronome case shaped like a square pyramid with its top removed",
+  "task": "Whole pyramid: base side 12 cm, height 24 cm; removed top pyramid: base side 6 cm, height 12 cm. Subtract volumes; ask remaining cubic centimeters (1,008).",
+  "trap": "Omits one third; removes half the volume because the height is halved"
+ },
+ "DAY152/math-m1-02": {
+  "topic": "pure math",
+  "task": "Ask which of four sets of three lengths can be the sides of a triangle; compare the two shorter lengths' sum with the longest.",
+  "trap": "Accepts sums equal to the longest side; checks only one easy pair"
+ },
+ "DAY152/math-m1-05": {
+  "topic": "A plus-shaped mosaic motif made from five identical square tiles",
+  "task": "Five squares, each with 4 cm sides, meet edge to edge without overlap. Ask the motif's total area (80 square centimeters).",
+  "trap": "Finds perimeter, 48; gives one tile's area; multiplies 5 by 4"
+ },
+ "DAY152/math-m2-07": {
+  "topic": "Pouring loose tea from a narrow cylindrical caddy into a wider one",
+  "task": "First caddy: interior diameter 8 cm, filled 15 cm deep. Same tea volume levels in a caddy of diameter 10 cm; ask its depth (9.6).",
+  "trap": "Scales depth by diameter ratio without squaring, 12"
+ },
+ "DAY152/math-m2-10": {
+  "topic": "pure math",
+  "task": "In triangle ABC, angle A is 68°; the bisectors of angles B and C meet at I. Ask angle BIC: halve the other two angles' sum (124°).",
+  "trap": "Uses 180 − 68, 68 doubled, or only the half-sum"
+ },
+ "DAY153/math-m1-02": {
+  "topic": "A diagonal brace screwed across three parallel slats on the back of a crib panel",
+  "task": "Brace makes a 72° angle with the top slat. Ask the obtuse angle it makes with the bottom slat, using three parallel lines (108°).",
+  "trap": "Repeats 72, takes the complement, or changes the angle at each slat"
+ },
+ "DAY153/math-m1-07": {
+  "topic": "The floor plan of a planetarium lobby with a tapering entrance corner",
+  "task": "Figure: rectangle 12 m by 9 m joined along its 9 m side to a right triangle with other leg 8 m. Ask total area (144).",
+  "trap": "Omits one half for the triangle, 180; ignores the triangle"
+ },
+ "DAY153/math-m2-04": {
+  "topic": "pure math",
+  "task": "A triangle has three equal sides, and one side is extended past a vertex. Ask the exterior angle formed there (120°).",
+  "trap": "Gives the interior 60, or treats the exterior angle as 90 or 150"
+ },
+ "DAY153/math-m2-20": {
+  "topic": "A small bandstand roof shaped like a square pyramid",
+  "task": "Square base side is 16 feet and the peak is 6 feet above the base's center. Find slant height 10; ask total area of four sloping faces (320).",
+  "trap": "Uses vertical height 6 as slant height; includes the base"
+ },
+ "DAY154/math-m1-02": {
+  "topic": "A waterwheel with eight equally spaced spokes meeting at the axle",
+  "task": "Figure: circle, center O, eight equal spokes, ends lettered A–H in order. Ask the angle AOD, spanning three equal gaps (135°).",
+  "trap": "Counts spoke ends instead of gaps; gives one gap, 45"
+ },
+ "DAY154/math-m1-13": {
+  "topic": "pure math",
+  "task": "A parallelogram has area 96 square inches and a base of 12 inches. Ask the perpendicular height to that base (8 inches).",
+  "trap": "Uses the triangle formula, 16; subtracts 12; divides by twice the base"
+ },
+ "DAY154/math-m2-04": {
+  "topic": "A handrail parallel to a stair's slope line, held up by vertical posts",
+  "task": "A vertical post makes a 54° acute angle with the handrail, which is parallel to the stair's slope line. Ask the slope line's angle with the level floor (36).",
+  "trap": "Answers 54 by corresponding angles alone, forgetting the right angle"
+ },
+ "DAY154/math-m2-09": {
+  "topic": "An oval-based laundry hamper with straight vertical sides",
+  "task": "Every horizontal cross section has area 2.5 square feet; inside height is 2.8 feet. Volume is cross-section area times height; ask cubic feet (7).",
+  "trap": "Adds dimensions, 5.3; squares the base area; takes one third"
+ },
+ "DAY154/math-m2-11": {
+  "topic": "pure math",
+  "task": "Ask the sum, in degrees, of the interior angles of a convex polygon with eight sides (1080).",
+  "trap": "Uses 8 × 180, or finds one interior angle of a regular octagon"
+ },
+ "DAY155/math-m1-02": {
+  "topic": "pure math",
+  "task": "Triangle angles measure x°, (x + 20)°, and (x + 40)°. Ask the measure of the largest angle (80°).",
+  "trap": "Stops at x = 40, gives the middle angle, or uses a 360° sum"
+ },
+ "DAY155/math-m1-07": {
+  "topic": "A solid concrete flight of four steps, filled down to the ground",
+  "task": "Each step is 30 cm deep, 15 cm high, and 120 cm wide. Add stacked rectangular columns; ask volume in cubic meters (0.54).",
+  "trap": "Counts four equal blocks, 0.216; fills the full rectangular box, 0.864; misconverts units"
+ },
+ "DAY155/math-m1-22": {
+  "topic": "pure math",
+  "task": "Figure: triangle PQR, S on QR, tick marks PQ = PS, angle PSR = 112°, angle R = 30°. Ask angle QPR through linear pair, equal base angles, sum (82°).",
+  "trap": "Finds only QPS or SPR; assumes PS bisects the angle"
+ },
+ "DAY155/math-m2-09": {
+  "topic": "pure math",
+  "task": "Each side of a square is made 3 times as long. Ask how many times the original area the new area is (9).",
+  "trap": "Says 3, 6, or 12 from length, addition, or perimeter thinking"
+ },
+ "DAY155/math-m2-20": {
+  "topic": "pure math",
+  "task": "Figure: D on AB, E on AC, equal marks on angles AED and B; AD = 6, DB = 10, AE = 8. Match reversed similar triangles; ask EC (4).",
+  "trap": "Assumes DE is parallel to BC; reports AC instead of EC"
+ },
+ "DAY156/math-m1-02": {
+  "topic": "Two elevator cables running from one pulley on a top beam to a floor parallel to that beam",
+  "task": "Figure: pulley P on a beam parallel to the floor; cables PA, PB make outside angles 50° and 65° with the beam. Ask angle PAB (50°).",
+  "trap": "Picks the other cable's 65, the angle at P, or the supplement"
+ },
+ "DAY156/math-m1-13": {
+  "topic": "The water in a straight canal section whose sides slope inward toward the bottom",
+  "task": "Cross section is a trapezoid 12 m wide at the surface, 8 m at the bottom, 2 m deep; section is 500 m long. Ask water volume (10,000 cubic meters).",
+  "trap": "Uses only top or bottom width; omits one half"
+ },
+ "DAY156/math-m2-16": {
+  "topic": "A spherical weather balloon expanding as it climbs into thinner air",
+  "task": "Balloon stays spherical, and its volume becomes 8 times the original. Find radius factor, then ask the surface-area factor (4).",
+  "trap": "Uses 8 for area; stops at radius factor 2; squares 8"
+ },
+ "DAY156/math-m2-18": {
+  "topic": "Two taut mooring lines that cross underwater between two buoys and two seabed anchors",
+  "task": "Figure: parallel surface and seabed 35 m apart; crossing lines join buoys 12 m apart to anchors 30 m apart. Ask crossing point's depth below the surface (10).",
+  "trap": "Uses 12/30 of the full depth; gives height above the seabed"
+ },
+ "DAY156/math-m2-20": {
+  "topic": "A triangular corner plot of vines bounded by two perpendicular farm roads",
+  "task": "The plot's edges along the roads are 80 m and 45 m; the third edge is straight. Ask its area in square meters (1,800).",
+  "trap": "Multiplies the legs without halving"
+ },
+ "DAY157/math-m1-07": {
+  "topic": "pure math",
+  "task": "A sphere has radius 6. Its surface area is kπ square units; ask k (144).",
+  "trap": "Uses the volume formula, 288, or the circle area, 36"
+ },
+ "DAY157/math-m1-22": {
+  "topic": "Straight-line distances among three tram stops that do not lie on one line",
+  "task": "Two distances are 7 km and 12 km; the third is a whole number of kilometers. Ask how many values are possible (6 through 18: 13).",
+  "trap": "Includes 5 or 19; subtracts endpoints without adding 1"
+ },
+ "DAY157/math-m2-11": {
+  "topic": "Two straight roads on a town map, each crossing the same three parallel streets",
+  "task": "Consecutive parallel streets cut 240 m and 360 m on one road and 200 m on the other's first part. Ask the second road's total length between outer streets (500 m).",
+  "trap": "Gives only the second part, or adds equal differences instead of scaling"
+ },
+ "DAY157/math-m2-20": {
+  "topic": "The circular area swept by a turbine's blades before and after longer blades are fitted",
+  "task": "Swept radius equals blade length. Lengthening each blade 10 m adds 1,900π square meters of swept area. Ask the original circle's diameter (180 m).",
+  "trap": "Squares only the added 10; reports radius 90 or the new diameter 200"
+ },
+ "DAY158/math-m1-06": {
+  "topic": "Two congruent triangular felt pieces cut for the crown of a cap",
+  "task": "State triangle PQR congruent to triangle XYZ in that vertex order. Ask which side of XYZ must have the same length as QR (YZ).",
+  "trap": "Matches sides by position in a drawing rather than by vertex order"
+ },
+ "DAY158/math-m1-13": {
+  "topic": "A paper label wrapped once around the curved side of a jam jar",
+  "task": "Figure: cylinder with diameter 8 cm and height 10 cm. Label covers the full curved surface without overlap; ask its area (80π square centimeters).",
+  "trap": "Finds volume, 160π; includes the ends; uses 2π times diameter"
+ },
+ "DAY158/math-m2-05": {
+  "topic": "A thin glass ant farm partly filled with sand",
+  "task": "Figure: rectangular tank inside 30 cm long, 2 cm wide, 20 cm high; level sand line labeled 15 cm above the floor. Ask sand volume (900).",
+  "trap": "Uses tank height 20, giving 1,200; adds dimensions"
+ },
+ "DAY158/math-m2-18": {
+  "topic": "pure math",
+  "task": "Triangles ABC and DEF have equal angles A and D. Ask which extra statement alone proves similarity: proportional sides that include the equal angle.",
+  "trap": "Chooses proportional sides not including the angle, or one equal side pair"
+ },
+ "DAY159/math-m1-02": {
+  "topic": "pure math",
+  "task": "Angles P and Q are complementary, and P is four times Q. Ask the measure of angle P (72°).",
+  "trap": "Uses a 180° total; reports the smaller angle; divides 90 by 4"
+ },
+ "DAY159/math-m1-12": {
+  "topic": "A solid model-rocket display piece with a cylindrical body and cone nose",
+  "task": "Body diameter is 6 cm and body length 30 cm; cone has the same diameter and height 10 cm. Ask total volume (300π cubic centimeters).",
+  "trap": "Omits one third for the cone; uses 6 as the radius"
+ },
+ "DAY159/math-m2-10": {
+  "topic": "pure math",
+  "task": "Parallel lines and a transversal: corresponding angles are (4x + 10)° and (6x − 32)°. Ask the angle forming a linear pair with either (86°).",
+  "trap": "Reports x or the 94° angle; adds the expressions to 180"
+ },
+ "DAY159/math-m2-16": {
+  "topic": "Repainting the outer walls of a box-shaped cable car cabin around its windows",
+  "task": "Cabin floor is 3 m by 2 m, walls 2.5 m high; each of four walls has a 1.5 square meter window. Ask painted wall area (19 square meters).",
+  "trap": "Includes roof and floor; subtracts one window; counts only two walls"
+ },
+ "DAY160/math-m1-12": {
+  "topic": "pure math",
+  "task": "A right circular cone has radius 6 and height 7. Ask its volume (84π).",
+  "trap": "Omits one third, 252π; uses one half; does not square the radius"
+ },
+ "DAY160/math-m1-18": {
+  "topic": "A triangular gable on a wooden bird feeder and a smaller similar cardboard pattern",
+  "task": "Gable sides are 18, 24, and 24 cm; the similar pattern's shortest side is 6 cm. Ask the pattern's perimeter (22 cm).",
+  "trap": "Subtracts 12 from each side; gives one side; scales by the wrong ratio"
+ },
+ "DAY160/math-m2-18": {
+  "topic": "A square shearing pen fitted into the right-angled corner of a triangular paddock",
+  "task": "Paddock legs are 30 m and 60 m; two pen sides lie on the legs, and the opposite corner touches the hypotenuse. Use leftover similar triangles; ask side (20).",
+  "trap": "Takes half the shorter leg, 15; assumes the corner is the hypotenuse's midpoint"
+ },
+ "DAY160/math-m2-21": {
+  "topic": "Glazing only the inner surface of a hemispherical pottery bowl",
+  "task": "Bowl's inside is a hemisphere with greatest depth 9 cm. Recognize depth as radius; ask glazed curved area in square centimeters (162π).",
+  "trap": "Uses the full sphere, 324π; adds the open circular top; finds volume"
+ },
+ "DAY161/math-m1-01": {
+  "topic": "pure math",
+  "task": "In triangle PQR, angle P is 40° and angle Q is 70°. Find angle R, then ask which two sides must be equal (PQ and PR).",
+  "trap": "Pairs sides meeting at the wrong vertex; says no sides are equal"
+ },
+ "DAY161/math-m1-14": {
+  "topic": "The water surface of a racing pool divided into equal lanes",
+  "task": "Pool has 8 side-by-side lanes, each 2.5 m wide and 50 m long, with no space elsewhere. Ask total surface area (1,000 square meters).",
+  "trap": "Finds one lane, 125; computes perimeter; divides by lanes"
+ },
+ "DAY161/math-m2-11": {
+  "topic": "Roof rafters that cross and extend a little beyond the ridge",
+  "task": "Figure: two rafters cross at the ridge; the angle above it is 104°, left eave angle 40°, right eave x°. Use vertical angles, then triangle sum (36°).",
+  "trap": "Uses 76 at the ridge; assumes both eave angles are equal"
+ },
+ "DAY161/math-m2-16": {
+  "topic": "pure math",
+  "task": "A rectangle has width 10 and diagonal 26. Find the other side by the Pythagorean theorem; ask the area (240).",
+  "trap": "Multiplies width by diagonal, 260; halves the area"
+ },
+ "DAY161/math-m2-20": {
+  "topic": "pure math",
+  "task": "Each exterior angle of a regular polygon measures 24°. Ask the number of sides (15).",
+  "trap": "Divides 180 by 24, or treats 24 as an interior angle"
+ },
+ "DAY162/math-m1-11": {
+  "topic": "Laying a uniform layer of asphalt over a rectangular parking area",
+  "task": "Area measures 50 m by 24 m, and asphalt is 5 cm thick. Ask asphalt volume in cubic meters, converting thickness first (60).",
+  "trap": "Uses 5 or 0.5 m as thickness"
+ },
+ "DAY162/math-m1-19": {
+  "topic": "pure math",
+  "task": "Figure: segments AB and CD cross at M, their shared midpoint; angle A = 42°, angle AMC = 95°. Ask angle D through congruent triangles AMC and BMD (43°).",
+  "trap": "Matches D with A; gives 95 or its supplement"
+ },
+ "DAY162/math-m2-07": {
+  "topic": "An exhibit label reprinted at larger size for easier reading",
+  "task": "A 12 cm by 8 cm rectangular label has both dimensions doubled. Ask how many square centimeters larger the new area is (288).",
+  "trap": "Assumes area doubles, giving 96 more; reports the new area, 384"
+ },
+ "DAY162/math-m2-09": {
+  "topic": "The oil reservoir of a cylindrical glass lamp",
+  "task": "Cylindrical reservoir has interior radius 3 inches and holds 90π cubic inches when full. Ask its interior height in inches (10).",
+  "trap": "Divides by the radius without squaring, 30; doubles the radius"
+ },
+ "DAY162/math-m2-11": {
+  "topic": "pure math",
+  "task": "An exterior angle of a triangle is three times one remote interior angle; the other remote angle is 84°. Ask the exterior angle's measure (126°).",
+  "trap": "Reports the remote 42; sets the angles' sum to 180"
+ },
+ "DAY162/math-m2-16": {
+  "topic": "pure math",
+  "task": "Figure: triangle ABC; D on AB, E on AC, F on AD; DE parallel to BC, FE parallel to DC. AF = 8, FD = 4. Chain equal ratios; ask DB (6).",
+  "trap": "Assumes DB equals FD; reports AB = 18; applies the ratio once"
+ },
+ "DAY163/math-m1-01": {
+  "topic": "pure math",
+  "task": "Line t crosses lines j and k; one same-side interior angle is 112°. Ask what the other must measure for j and k to be parallel (68°).",
+  "trap": "Makes same-side interior angles equal; uses a complement"
+ },
+ "DAY163/math-m1-19": {
+  "topic": "A painted wooden cube sawn into small equal cubes",
+  "task": "Cube with 3-inch edges is painted on all faces, then cut into 27 one-inch cubes. Ask total unpainted surface area of the small cubes (108).",
+  "trap": "Reports all small-cube area, 162, or painted area, 54"
+ },
+ "DAY163/math-m2-03": {
+  "topic": "pure math",
+  "task": "A, B, C are consecutive vertices of a regular n-sided polygon, and angle BAC is 10°. Use isosceles triangle ABC to get the exterior angle; ask n (18).",
+  "trap": "Treats 10 as the exterior angle and answers 36"
+ },
+ "DAY163/math-m2-09": {
+  "topic": "A round button packed snugly in a square tray compartment",
+  "task": "Figure: circle inside a square touching all four sides; side labeled 14 mm; corners shaded. Ask shaded area (196 − 49π square millimeters).",
+  "trap": "Uses 14 as radius; subtracts circumference; swaps square's perimeter for area"
+ },
+ "DAY163/math-m2-22": {
+  "topic": "A path joining the midpoints of two edges of a triangular flower bed",
+  "task": "In triangle ABC, M and N are midpoints of AB and AC; angle AMN is 58° and angle C is 47°. Midsegment is parallel to BC; ask angle A (75°).",
+  "trap": "Halves an angle along with the length; matches 58 with C"
+ },
+ "DAY164/math-m1-02": {
+  "topic": "pure math",
+  "task": "Two interior angles of a triangle measure 38° and 67°. Ask the exterior angle at the third vertex (105).",
+  "trap": "Gives the third interior angle, 75"
+ },
+ "DAY164/math-m1-07": {
+  "topic": "pure math",
+  "task": "A circle has area 81π square units. Find its radius, then ask the circumference (18π).",
+  "trap": "Stops at radius expression 9π; uses 81 as diameter; halves the area"
+ },
+ "DAY164/math-m2-07": {
+  "topic": "A rectangular shipping carton for yearbooks, described only by the areas of its faces",
+  "task": "Three faces meeting at one corner have areas 40, 55, and 88 square inches. Multiply areas to get volume squared; ask volume in cubic inches (440).",
+  "trap": "Adds areas, or multiplies them without taking the square root"
+ },
+ "DAY164/math-m2-17": {
+  "topic": "Estimating a sea rock's height from its reflection in a still tide pool",
+  "task": "Light reflects at equal angles. Eyes are 1.6 m high, 2 m from the reflection point; vertical rock is 7 m beyond it. Similar right triangles; ask height (5.6 m).",
+  "trap": "Adds the 5 m difference; inverts the ratio; uses the 9 m total distance"
+ },
+ "DAY164/math-m2-20": {
+  "topic": "A solid concrete anchor block that holds a harbor buoy in place",
+  "task": "Block is a rectangular prism 0.8 m by 0.8 m by 0.5 m, with density 2,400 kilograms per cubic meter. Ask mass (768 kg).",
+  "trap": "Divides density by volume; uses one face's area; omits a dimension"
+ },
+ "DAY165/math-m1-05": {
+  "topic": "A triangular garden pond with equal angles at two of its corners",
+  "task": "Pond ABC has equal angles at B and C; AB = 3x + 4 and AC = 5x − 10 feet. Set opposite sides equal; ask AB (25 feet).",
+  "trap": "Reports x = 7; adds expressions to 180 as though they were angles"
+ },
+ "DAY165/math-m1-19": {
+  "topic": "pure math",
+  "task": "A cone-shaped tank, vertex down, holds 500 liters; water fills it to three fifths of its height. Ask additional liters needed (392), using cubed scale factor.",
+  "trap": "Uses three fifths directly, 200; squares the factor; reports the water present, 108"
+ },
+ "DAY165/math-m2-09": {
+  "topic": "Identical trapezoid-shaped choir risers set side by side to form half a ring",
+  "task": "Five identical isosceles trapezoid platforms make a 180° arc, legs pointing to one center. Find each 36° wedge; ask the angle at a short-side corner (108°).",
+  "trap": "Gives the long-side angle, 72; divides 360 by 5"
+ },
+ "DAY165/math-m2-11": {
+  "topic": "pure math",
+  "task": "In a parallelogram, one interior angle is 52° greater than an adjacent angle. Ask the measure of the larger angle (116).",
+  "trap": "Gives the smaller, 64; assumes adjacent angles total 90 or are equal"
+ },
+ "DAY165/math-m2-16": {
+  "topic": "A wooden game die redesigned at a larger size",
+  "task": "Both dice are cubes. Making each edge 2 cm longer increases total surface area by 168 square centimeters. Ask the original volume in cubic centimeters (216).",
+  "trap": "Reports edge 6 or new volume 512; compares one face only"
+ },
+ "DAY166/math-m1-02": {
+  "topic": "A triangular open-water swim course marked by three buoys",
+  "task": "Course PQR has PQ = 300 m, QR = 400 m, PR = 450 m. Ask which corner has the greatest angle: the one opposite the longest leg (Q).",
+  "trap": "Chooses an endpoint of the longest leg, or the corner by the shortest leg"
+ },
+ "DAY166/math-m1-13": {
+  "topic": "A cylindrical cheese wheel after one wedge has been cut out",
+  "task": "Wheel has diameter 30 cm and height 10 cm; a straight-down wedge with a 60° central angle is removed. Ask remaining volume (1,875π cubic centimeters).",
+  "trap": "Gives wedge volume, 375π; uses diameter as radius; subtracts 60 percent"
+ },
+ "DAY166/math-m2-15": {
+  "topic": "Decorative glass stones dropped into a square-based flower vase",
+  "task": "Vase's inside base is 10 cm by 10 cm. Five identical stones sink fully, raising water 1.5 cm with no overflow. Ask one stone's volume (30).",
+  "trap": "Gives total displaced volume, 150; divides the rise only"
+ },
+ "DAY166/math-m2-17": {
+  "topic": "A rectangular banner crossed by its diagonal and a ribbon to the midpoint of its lower edge",
+  "task": "Figure: rectangle ABCD, AB on top, height 36 inches; E is midpoint of lower side CD. BE meets AC at F. Ask F's distance from AB (24).",
+  "trap": "Assumes F is at mid-height, 18; gives distance from CD, 12"
+ },
+ "DAY167/math-m1-02": {
+  "topic": "How a gondola cable bends slightly as it passes over a support tower",
+  "task": "Figure: at the tower top, angle between the two cable parts, containing the vertical tower, is 172°; one part makes 55° with tower. Ask the other angle (117°).",
+  "trap": "Assumes the cable is straight, 125; halves 172"
+ },
+ "DAY167/math-m1-17": {
+  "topic": "A full sheet of identical postage stamps with no margins",
+  "task": "Sheet has 5 rows of 4 stamps; each stamp is 3 cm by 2.5 cm. Ask sheet area (150 square centimeters).",
+  "trap": "Uses 9 stamps instead of 20; finds stamp or sheet perimeter"
+ },
+ "DAY167/math-m2-09": {
+  "topic": "A square tabletop whose four corners have been trimmed at a slant",
+  "task": "Figure: square of side 10 inches with four identical right triangles, legs 2 inches, removed from corners. Ask remaining area (92).",
+  "trap": "Removes four 2-by-2 squares, 84, or only one triangle"
+ },
+ "DAY167/math-m2-13": {
+  "topic": "pure math",
+  "task": "In triangle ABC, D is on AB and E on AC with DE parallel to BC; angle ADE is 63°. Ask angle ABC (63°).",
+  "trap": "Uses the supplement or complement; halves the angle as if DE were a midsegment"
+ },
+ "DAY167/math-m2-16": {
+  "topic": "pure math",
+  "task": "Figure: net of a right triangular prism; triangle sides 5, 12, 13, rectangles all 10 long. Ask total surface area (360).",
+  "trap": "Counts one triangle; omits the 13-by-10 rectangle; finds volume, 300"
+ },
+ "DAY168/math-m1-22": {
+  "topic": "One rhombus-shaped opening in a stretched fishing net",
+  "task": "Figure: rhombus ABCD with diagonal AC; angle BAC is 37°. Diagonal bisects angle A and adjacent angles are supplementary; ask angle ABC (106°).",
+  "trap": "Stops at 74; uses 180 − 37; treats the rhombus as a square"
+ },
+ "DAY168/math-m2-03": {
+  "topic": "pure math",
+  "task": "In triangle ABC, BC extends to D. The bisectors of angles ABC and ACD meet at E; angle BEC is 29°. Link both exterior-angle relations; ask angle A (58).",
+  "trap": "Treats both bisectors as interior bisectors; leaves 29 or takes its supplement"
+ },
+ "DAY168/math-m2-09": {
+  "topic": "pure math",
+  "task": "Two rectangles are similar, with areas 45 and 80. The smaller one's shorter side is 6; ask the larger one's shorter side (8).",
+  "trap": "Uses area ratio as length ratio, 32/3; adds the difference"
+ },
+ "DAY169/math-m1-04": {
+  "topic": "pure math",
+  "task": "Parallel lines are cut by a transversal; alternate exterior angles measure (2x + 6)° and 74°. Ask x (34).",
+  "trap": "Sets the sum to 180 or reports the angle"
+ },
+ "DAY169/math-m1-06": {
+  "topic": "A kite's outline with two pairs of equal neighboring edges",
+  "task": "Kite frame is symmetric about its spine; top angle 100°, bottom angle 50°. The two side angles are equal; ask one of them (105°).",
+  "trap": "Gives both side angles together, 210; averages the top and bottom angles"
+ },
+ "DAY169/math-m1-15": {
+  "topic": "A round millstone with a square hole cut through its middle for the axle",
+  "task": "Figure: stone of radius 60 cm, thickness 20 cm, centered square hole of side 30 cm. Ask stone volume (72,000π − 18,000 cubic centimeters).",
+  "trap": "Treats the hole as circular; subtracts only its area; adds the hole"
+ },
+ "DAY169/math-m2-17": {
+  "topic": "Six cylindrical batteries packed upright in a snug rectangular box",
+  "task": "Batteries have diameter 2 cm and height 5 cm, in 2 rows of 3, touching box and neighbors. Ask empty volume (120 − 30π cubic centimeters).",
+  "trap": "Uses diameter as radius; subtracts one battery; computes box as six cubes"
+ },
+ "DAY169/math-m2-18": {
+  "topic": "Paired lock gates that close in a shallow V against the canal water",
+  "task": "Figure: equal gates hinged on parallel walls meet at 140°; dashed line joins hinges, perpendicular to walls. Ask marked angle, gate to wall across the dashed line (110°).",
+  "trap": "Stops at the 20° base angle; subtracts from 90, giving 70"
+ },
+ "DAY170/math-m1-07": {
+  "topic": "pure math",
+  "task": "Lines AB and CD are perpendicular at E; ray EF lies between EA and EC, with angle AEF 31°. Ask angle FEB (149°).",
+  "trap": "Gives angle FEC, 59; adds 90 to 31"
+ },
+ "DAY170/math-m1-13": {
+  "topic": "A long compost heap with a triangular cross section",
+  "task": "Figure: triangular prism; end triangle base 4 feet, height 3 feet, length 10 feet. Ask heap volume (60 cubic feet).",
+  "trap": "Omits one half, 120; uses pyramid formula, 20 or 40; adds dimensions"
+ },
+ "DAY170/math-m2-16": {
+  "topic": "A rectangular ice block that shrinks evenly as it melts",
+  "task": "Every dimension falls to 80 percent of its original length. Ask percent of original volume lost (48.8%).",
+  "trap": "Reports 20 or 60 percent loss, or the 51.2 percent remaining"
+ },
+ "DAY170/math-m2-17": {
+  "topic": "pure math",
+  "task": "Triangles ABC and DEF are similar in that order: AB = x, DE = x + 6, BC = 10, EF = 14. Ask x from the proportion (15).",
+  "trap": "Reports DE = 21; adds the difference of 4; crosses noncorresponding sides"
+ },
+ "DAY170/math-m2-22": {
+  "topic": "A cave passage that keeps descending in the same direction but becomes less steep",
+  "task": "Figure: vertical cross section; AB descends 40° below horizontal, BC continues onward at 25° below. Horizontal dashed line through B. Ask angle ABC (165°).",
+  "trap": "Adds 40 and 25; gives the 15° change; uses only 180 − 40"
+ },
+ "DAY171/math-m1-06": {
+  "topic": "A yearbook page design made of a square photo frame and a triangular color block",
+  "task": "Figure: square ABCD and equilateral triangle BCE outside it share side BC. Ask angle ABE (150°).",
+  "trap": "Gives 90 or 60 alone; uses 45 for the triangle's angle"
+ },
+ "DAY171/math-m1-13": {
+  "topic": "pure math",
+  "task": "A sphere has diameter 6. Ask its volume (36π).",
+  "trap": "Uses 6 as radius, 288π; omits the cube or the one third in four thirds"
+ },
+ "DAY171/math-m2-18": {
+  "topic": "A triangular scrap marked between the parallel edges of a carpet strip",
+  "task": "Figure: A, B on top edge, C on parallel bottom edge, CA = CB. At C, left angle (x + 20)°, middle angle ACB 2x°. Ask x (35).",
+  "trap": "Leaves out the right-hand angle at C, giving 160/3"
+ },
+ "DAY171/math-m2-19": {
+  "topic": "pure math",
+  "task": "Figure: right trapezoid, vertical side 12, top base 9, slanted side 13, longer bottom base unlabeled. Find its extra 5 units; ask area (138).",
+  "trap": "Uses 13 as height; takes the lower base as 5 or 9"
+ },
+ "DAY172/math-m1-19": {
+  "topic": "pure math",
+  "task": "A closed cylinder has radius r and height 2r. Ask an expression for its total surface area in terms of r (6πr²).",
+  "trap": "Gives lateral area, 4πr²; counts one base; gives volume, 2πr³"
+ },
+ "DAY172/math-m1-22": {
+  "topic": "pure math",
+  "task": "A segment joining midpoints of two sides of a triangle has length 3x − 1; the third side has length 34. Ask x (6).",
+  "trap": "Sets the lengths equal, or doubles the wrong length"
+ },
+ "DAY172/math-m2-13": {
+  "topic": "A triangle formed by a clock face's center and two of its hour marks",
+  "task": "Join center O to the marks at 2 and 7 on a round clock. Find central angle 150°, then a base angle of the isosceles triangle (15).",
+  "trap": "Stops at 150; uses 12 marks with wrong spacing"
+ },
+ "DAY172/math-m2-16": {
+  "topic": "A steel panel shaped like an isosceles triangle on a radio mast",
+  "task": "Figure: triangle with two sides 25 feet and base 14 feet, dashed altitude to base unlabeled. Find altitude 24; ask area in square feet (168).",
+  "trap": "Uses 25 as height, 175; forgets to halve the product"
+ },
+ "DAY173/math-m1-06": {
+  "topic": "A rover's closed three-leg drive that turns the same way at every corner",
+  "task": "Rover drives a triangle and finally turns to its original heading. First two turns are 110° and 130°. Ask the final turn from exterior-angle sum (120).",
+  "trap": "Uses a 180 total, or finds an interior angle, 60"
+ },
+ "DAY173/math-m1-09": {
+  "topic": "The wooden front board of a trapezoid-shaped plucked instrument with a round sound hole",
+  "task": "Figure: trapezoid with parallel sides 40 cm and 20 cm, height 30 cm, circular hole of radius 5 cm. Ask wood area (900 − 25π square centimeters).",
+  "trap": "Uses 10π for hole; omits one half in trapezoid area; uses one base"
+ },
+ "DAY173/math-m2-09": {
+  "topic": "Air space above a cone of fallen rubble in a vertical cave shaft",
+  "task": "Model shaft as a cylinder, radius 4 m, depth 20 m; rubble cone covers its floor and is 6 m high. Air volume is kπ; ask k (288).",
+  "trap": "Subtracts a 6 m cylinder; reports the rubble, 32"
+ },
+ "DAY173/math-m2-22": {
+  "topic": "Two garden stakes beside a compost heap, with strings crossing between them",
+  "task": "Figure: vertical stakes 20 and 30 inches tall; each string joins one stake's top to the other's base. Combine two similarities; ask crossing height (12 inches).",
+  "trap": "Averages to 25; halves the shorter; claims the missing ground distance is needed"
+ },
+ "DAY174/math-m1-06": {
+  "topic": "One regular six-sided cell opening in a honeycomb comb",
+  "task": "Model the opening as a regular hexagon. Ask the measure of one interior angle (120°).",
+  "trap": "Gives the exterior or central angle, 60; reports the total, 720; uses pentagon's 108"
+ },
+ "DAY174/math-m1-20": {
+  "topic": "pure math",
+  "task": "Two similar solids have surface areas in the ratio 4 to 9. The smaller has volume 40 cubic inches; ask the larger volume (135).",
+  "trap": "Uses area ratio directly, 90; uses length ratio, 60; squares the area ratio"
+ },
+ "DAY174/math-m2-04": {
+  "topic": "Identical narrow triangular mosaic pieces whose tips meet at one point",
+  "task": "Nine identical tips fill all the space around a point with no gaps or overlap. Ask each tip angle in degrees (40).",
+  "trap": "Uses 180 in place of 360"
+ },
+ "DAY174/math-m2-07": {
+  "topic": "The brick face of a garden wall around one rectangular window opening",
+  "task": "Wall face is 5 m by 2 m; opening is 1 m by 1.5 m. Ask area covered by brick (8.5 square meters).",
+  "trap": "Ignores the opening, 10; adds it; subtracts its perimeter"
+ },
+ "DAY174/math-m2-09": {
+  "topic": "pure math",
+  "task": "Figure: rectangle ABCD, AB = 16, BC = 10; interior point P joined to all vertices; triangles PAB and PCD shaded. Heights total 10; ask shaded area (80).",
+  "trap": "Thinks P's position is needed; uses one quarter or the whole rectangle"
+ },
+ "DAY175/math-m1-13": {
+  "topic": "pure math",
+  "task": "An equilateral triangle has perimeter 24. Find side and altitude; ask area (16√3).",
+  "trap": "Uses side as altitude, 32; uses 24 as a side; omits one half, 32√3"
+ },
+ "DAY175/math-m1-18": {
+  "topic": "A rectangular book leaning on a shelf with one bottom corner resting on it",
+  "task": "Side view: spine and bottom edge meet at a right angle at the corner touching the shelf; spine makes 64° with shelf. Ask bottom edge's angle on opposite side (26).",
+  "trap": "Subtracts from 180 only, 116; repeats 64"
+ },
+ "DAY175/math-m2-11": {
+  "topic": "pure math",
+  "task": "Figure: AB = AC; D on BC, E on AC, AD = AE; angle BAD = 44°. Compare exterior angles at D and E; ask angle CDE (22°).",
+  "trap": "Assumes AD bisects angle A; equates CDE with BAD; says information is insufficient"
+ },
+ "DAY175/math-m2-12": {
+  "topic": "Cutting the largest possible square pane from a circular sheet of glass",
+  "task": "Circle has radius 10 inches; the square's vertices lie on it. Use diameter as diagonal; ask leftover glass area (100π − 200 square inches).",
+  "trap": "Takes 20 or 10 as the square's side; gives the square's area"
+ },
+ "DAY175/math-m2-19": {
+  "topic": "A rectangular forest used for an orienteering course, measured in mixed units",
+  "task": "Forest is 1.2 kilometers long and 800 meters wide. Ask its area in square kilometers (0.96).",
+  "trap": "Multiplies unconverted numbers, 960; converts 800 m to 0.08 or 8 km"
+ }
+}

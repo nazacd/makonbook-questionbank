@@ -1,0 +1,647 @@
+{
+ "DAY151/math-m1-06": {
+  "topic": "Hours spent sewing wool hats and felt hats at a small workshop",
+  "task": "Given w + f = 20 and 3w + 2f = 48 for wool hats, felt hats and hours worked, choose what the second equation states.",
+  "trap": "Reading it as a hat count; swapping hours per hat with number of hats"
+ },
+ "DAY151/math-m1-12": {
+  "topic": "Warming of a wood-fired bread oven after the fire is lit",
+  "task": "Line graph of oven temperature against minutes since lighting. Read across from a stated temperature to find the number of minutes needed to reach it.",
+  "trap": "Reading the starting temperature, or misreading the axis scale"
+ },
+ "DAY151/math-m1-18": {
+  "topic": "Three-legged stools and four-legged tables put together from one box of legs",
+  "task": "A workshop builds 14 items, stools and tables, using exactly 47 legs. Set up count and leg totals; find the number of tables (5).",
+  "trap": "Giving the number of stools, 9"
+ },
+ "DAY151/math-m1-20": {
+  "topic": "Sloping line that just touches the front edges of a staircase's steps",
+  "task": "The line passes through step edges (22, 21) and (55, 42), in inches from a wall. Find its height at the wall, x = 0 (7).",
+  "trap": "Giving the slope, or subtracting the rise from the wrong point"
+ },
+ "DAY151/math-m2-21": {
+  "topic": "Beads held by a large jar and by a slim tube",
+  "task": "4 jars and 7 tubes hold 650 beads; replacing one jar with one tube lowers the total by 25. Turn the replacement into j - t = 25; find beads per jar (75).",
+  "trap": "Giving the tube's 50; reversing the sign of the difference"
+ },
+ "DAY151/math-m2-22": {
+  "topic": "A club's simple rating rule: fixed points per win and per loss",
+  "task": "A rating rises 12 per win and falls 9 per loss. For the same final rating, how many extra wins offset 4 extra losses? Use slope of 12w - 9l = constant (3).",
+  "trap": "Using 4 wins, inverting the ratio, or adding the point values"
+ },
+ "DAY152/math-m1-04": {
+  "topic": "Height of a garden wall built in equal courses on a footing",
+  "task": "A footing is 6 inches high and each course, mortar included, adds 3 inches. Choose the equation for total height h after n courses.",
+  "trap": "Swapping the fixed height and the rate; multiplying both by n"
+ },
+ "DAY152/math-m1-08": {
+  "topic": "pure math",
+  "task": "Graph shows a line through (0, -2) and (3, 4). Find which listed point, outside the visible window, also lies on the line, such as (20, 38).",
+  "trap": "Dropping the intercept; using run over rise; wrong intercept sign"
+ },
+ "DAY152/math-m1-11": {
+  "topic": "pure math",
+  "task": "(k + 1)x + 6y = 9 and 4x + (k - 1)y = 6. Equal slope ratios give k = 5 or -5; test constants to find which gives no solution (-5).",
+  "trap": "Choosing 5, which gives infinitely many; accepting both values"
+ },
+ "DAY152/math-m2-04": {
+  "topic": "A medicine bottle emptied by the same daily dose",
+  "task": "y = 240 - 15x gives milliliters left after x days. Choose the meaning of the point (16, 0) on its graph.",
+  "trap": "Taking 16 as the daily dose or as milliliters left"
+ },
+ "DAY152/math-m2-15": {
+  "topic": "pure math",
+  "task": "Graph shows y = x + 1 and y = -2x + 7 unlabeled. The falling line is translated up 3 units; find where the new line meets the rising line, (3, 4).",
+  "trap": "Moving the old intersection up 3; moving the wrong line"
+ },
+ "DAY153/math-m1-10": {
+  "topic": "Seed used to fill tube feeders and tray feeders",
+  "task": "A tube feeder takes 1.5 pounds and a tray 2 pounds; exactly 18 pounds are used. Choose the listed pair (tubes, trays) that fits, (4, 6).",
+  "trap": "Reversing the pair; pairs giving the right feeder count but wrong weight"
+ },
+ "DAY153/math-m1-11": {
+  "topic": "Two swimmers' distances, one starting ahead in the pool",
+  "task": "Graph shows distances y = 50x and y = 30x + 80, meters by minutes, to just past crossing. Find the minute after crossing when they are 60 meters apart (7).",
+  "trap": "Giving the crossing time 4, or only the added 3 minutes"
+ },
+ "DAY153/math-m2-05": {
+  "topic": "Letters mailed with either one stamp or two stamps",
+  "task": "Ten letters each carry one or two identical stamps, 14 stamps in all. Use letter and stamp totals to find how many letters carry one stamp (6).",
+  "trap": "Giving the number of two-stamp letters, 4"
+ },
+ "DAY153/math-m2-17": {
+  "topic": "Cooling of air as a mountain hiker climbs",
+  "task": "T = 15 - 6.5h links temperature in degrees Celsius to height in kilometers. Find the climb in meters that lowers T by 2.6 degrees (400).",
+  "trap": "Setting T equal to 2.6; leaving the answer as 0.4 kilometer"
+ },
+ "DAY154/math-m1-06": {
+  "topic": "Two model rockets drifting down on parachutes of different sizes",
+  "task": "Graph shows two falling height lines crossing at (8, 120), seconds and feet. Choose the best interpretation of the crossing point.",
+  "trap": "Claiming they land together, fall equally fast, or swapping the coordinates"
+ },
+ "DAY154/math-m1-12": {
+  "topic": "Running count of clicks from a steady metronome",
+  "task": "Graph through the origin shows total clicks against seconds, passing (10, 20). Find how many clicks occur from second 5 to second 20 (30).",
+  "trap": "Reading the total at second 20 instead of the change"
+ },
+ "DAY154/math-m1-14": {
+  "topic": "pure math",
+  "task": "Slope -3 and a point (2, -1), not on an axis, are given. Choose the slope-intercept equation, y = -3x + 5.",
+  "trap": "Using -1 as the intercept; sign slip when multiplying -3 by 2"
+ },
+ "DAY154/math-m2-13": {
+  "topic": "Dry ingredients weighed for a 50-kilogram glaze batch",
+  "task": "A 50-kilogram batch contains 15 kilograms of clay; the rest is x kilograms of feldspar and y kilograms of silica. Choose the equation relating x and y.",
+  "trap": "Ignoring the clay; adding 15 to 50; multiplying x or y by 15"
+ },
+ "DAY154/math-m2-14": {
+  "topic": "Two mosaic rows of equal-size square and narrow tiles",
+  "task": "A row of 6 squares and 3 narrow tiles is 60 cm; one of 4 squares and 6 narrow tiles is 64 cm. Find the two tile widths' sum (13).",
+  "trap": "Reporting one width; adding the row lengths without solving"
+ },
+ "DAY155/math-m1-01": {
+  "topic": "pure math",
+  "task": "Graph shows a line with two clear lattice points. Find its slope and choose the listed equation whose graph is parallel to it but different.",
+  "trap": "Negated slope, reciprocal slope, or matching the intercept instead"
+ },
+ "DAY155/math-m1-11": {
+  "topic": "Two friends who each owe money to the same cousin",
+  "task": "Ana and Ben owe $90 altogether. After Ana repays $20, both owe equal amounts. Find what Ana owed at first (55).",
+  "trap": "Halving 90; giving Ben's amount; subtracting 20 from Ben instead"
+ },
+ "DAY155/math-m2-11": {
+  "topic": "pure math",
+  "task": "7x + 2y = 31 and 2x + 7y = 14. Notice that subtracting gives 5x - 5y = 17; find x - y without solving separately.",
+  "trap": "Giving 17 undivided; finding x + y by adding instead"
+ },
+ "DAY155/math-m2-15": {
+  "topic": "pure math",
+  "task": "Given 3x - 5y = 15, choose the line perpendicular to it that has the same y-intercept, y = -(5/3)x - 3.",
+  "trap": "Reciprocal without sign change; parallel slope; intercept sign error"
+ },
+ "DAY156/math-m1-08": {
+  "topic": "Show-of-hands vote with some members abstaining",
+  "task": "All 40 members were counted: 5 abstained, and yes votes were three times no votes. Choose the system for y yes votes and n no votes.",
+  "trap": "Ignoring abstentions; reversing the factor of three"
+ },
+ "DAY156/math-m1-09": {
+  "topic": "pure math",
+  "task": "A line meets the axes at (5, 0) and (0, -2). Choose its equation in standard form, 2x - 5y = 10, by testing both intercepts.",
+  "trap": "Using intercepts as coefficients; losing the negative sign"
+ },
+ "DAY156/math-m1-12": {
+  "topic": "pure math",
+  "task": "A line of slope 3 passes through (2, k) and (k, 10). Write the slope equation in k and solve (4).",
+  "trap": "Inverting the slope fraction; mismatched subtraction order"
+ },
+ "DAY156/math-m1-14": {
+  "topic": "Two rain barrels rising equally fast from different levels",
+  "task": "Water levels are y = 5x + 8 and y = 5x + 20 centimeters after x hours. Choose what the system shows: the levels are never equal.",
+  "trap": "Believing they meet at a time found from 20 - 8; believing always equal"
+ },
+ "DAY156/math-m2-10": {
+  "topic": "Break-even number of rides for a reduced-fare bus pass",
+  "task": "A pass costs $30 plus $0.50 a ride; without it, rides cost $2. If the pass price rises $6, by how many rides does break-even increase (4)?",
+  "trap": "Giving a break-even total; dividing 6 by 2 or by 0.50"
+ },
+ "DAY156/math-m2-15": {
+  "topic": "pure math",
+  "task": "The graph of kx + 2y = 24 crosses the x-axis at x = 8. Substitute y = 0 to find constant k (3).",
+  "trap": "Putting 8 in for y, which gives a different equation"
+ },
+ "DAY157/math-m1-12": {
+  "topic": "A model rocket's steady fall after its parachute opens",
+  "task": "Graph shows height falling from (0, 90) to (4, 66), feet and seconds, and stops there. At the same rate, find seconds from opening to landing (15).",
+  "trap": "Dividing 66 by 6 and forgetting the first 4 seconds"
+ },
+ "DAY157/math-m1-21": {
+  "topic": "Honey frames and brood frames weighed in two beehives",
+  "task": "6 honey and 4 brood frames weigh 24 kg; 3 honey and 5 brood weigh 16.5 kg. Find the weight of 7 honey and 3 brood frames (25.5).",
+  "trap": "Swapping the two weights; assuming equal frame weights"
+ },
+ "DAY157/math-m2-05": {
+  "topic": "pure math",
+  "task": "ax + by = 17 and bx + ay = 13 have solution (4, 2), with a and b constants. Substitute to form a new system; find a/b (7/3).",
+  "trap": "Giving b/a, or 17/13; treating a and b as 4 and 2"
+ },
+ "DAY157/math-m2-15": {
+  "topic": "Party portions from small pizzas and round cakes",
+  "task": "Each pizza gives 8 portions and each cake 12, for exactly 100 portions. Count the possible pairs of positive whole numbers (4), from 2p + 3c = 25.",
+  "trap": "Counting non-integer pairs; stopping after the first pair"
+ },
+ "DAY158/math-m1-12": {
+  "topic": "People at a summer camp arranged in groups with leaders",
+  "task": "Each of g groups has 9 campers and 2 leaders, and 4 cooks belong to no group. Choose the equation for the total number of people P.",
+  "trap": "Putting 4 inside the group multiple; counting only campers"
+ },
+ "DAY158/math-m1-16": {
+  "topic": "Lead strip used in a two-pane leaded window",
+  "task": "A window uses 3 vertical strips of length h and 2 horizontal strips of length w, 240 cm altogether. Choose w in terms of h.",
+  "trap": "Failing to halve 240; swapping 3 and 2; sign error"
+ },
+ "DAY158/math-m1-17": {
+  "topic": "pure math",
+  "task": "One line passes through (0, -4) and (3, 2); another through (0, 16) and (3, 10). Build both equations, then find their intersection, (5, 6).",
+  "trap": "Swapping coordinates; giving a slope sign error point"
+ },
+ "DAY158/math-m2-11": {
+  "topic": "pure math",
+  "task": "Find the area enclosed by y = 2x, y = -x + 12 and the x-axis: vertices from the axis and the lines' intersection (4, 8), area 48.",
+  "trap": "Omitting the half; using the y-intercept 12 as the height"
+ },
+ "DAY158/math-m2-15": {
+  "topic": "pure math",
+  "task": "A line of slope -3/2 and the positive axes form a triangle of area 27. Express both intercepts through one unknown; choose the line, 3x + 2y = 18.",
+  "trap": "Forgetting the half in area; inverting the slope; intercepts swapped"
+ },
+ "DAY159/math-m1-01": {
+  "topic": "A runner's training session with a fixed stretching time",
+  "task": "t = 8m + 10 gives total session minutes for m miles run after stretching. Choose the meaning of 8 in the equation.",
+  "trap": "Miles per minute; stretching time; total miles"
+ },
+ "DAY159/math-m1-04": {
+  "topic": "pure math",
+  "task": "Choose the equation of the horizontal line that passes through (-3, 5).",
+  "trap": "Choosing x = -3, x = 5, or y = -3"
+ },
+ "DAY159/math-m1-08": {
+  "topic": "pure math",
+  "task": "y = 4 and 3x - 2y = 13. Substitute the known value and choose the solution (7, 4).",
+  "trap": "Subtracting 8 instead of adding; reversing the ordered pair"
+ },
+ "DAY159/math-m2-15": {
+  "topic": "Ribbon left on a milliner's spool as hats are trimmed",
+  "task": "44 feet remain after 3 hats and 34 feet after 8 hats, equal use per hat. Find feet of ribbon used per hat (2).",
+  "trap": "Using 10 without dividing; dividing 34 by 8"
+ },
+ "DAY159/math-m2-21": {
+  "topic": "Two blocks of ice melting at different steady rates",
+  "task": "Two blocks total 50 kg at first. One loses 2 kg per hour, the other 1; after 8 hours their masses are equal. Find the faster-melting block's starting mass (29).",
+  "trap": "Giving the other block, 21, or the equal mass 13"
+ },
+ "DAY160/math-m1-08": {
+  "topic": "A boat climbing through deep and shallow canal locks",
+  "task": "A canal's 7 locks lift boats 65 feet: some lift 8 feet, the others 11. Choose the system for a locks of 8 feet and b of 11.",
+  "trap": "Swapping totals; attaching 8 and 11 to the wrong variables"
+ },
+ "DAY160/math-m1-09": {
+  "topic": "Height of a shed roof above ground from its lower edge",
+  "task": "A roof edge is 96 inches above ground and rises 5 inches for every 12 inches horizontally. Choose the equation for height y at horizontal distance x.",
+  "trap": "Slope 12/5; slope 5; using 96 as slope"
+ },
+ "DAY160/math-m1-13": {
+  "topic": "Thickness of a hand-bound book by number of folded sections",
+  "task": "T = 1.5s + 5 gives thickness in millimeters for s sections plus covers. Choose the equation giving s in terms of T.",
+  "trap": "Dividing before subtracting; adding 5 instead of subtracting"
+ },
+ "DAY160/math-m2-11": {
+  "topic": "Balancing soda cans against paper cups on a pan scale",
+  "task": "2 cans balance 5 cups plus a 9-gram weight; one can and one cup total 22 grams. Find one can's mass (17).",
+  "trap": "Giving the cup's 5 grams; placing the 9 on the wrong side"
+ },
+ "DAY160/math-m2-17": {
+  "topic": "pure math",
+  "task": "The line y = 3x - 2 is translated 4 units to the left. Choose the new equation, y = 3x + 10.",
+  "trap": "Replacing x by x - 4; adding or subtracting 4 from the constant"
+ },
+ "DAY161/math-m1-05": {
+  "topic": "Hall carpet and stair carpet bought by the meter",
+  "task": "Hall carpet costs $14 a meter and stair carpet $20 a meter; x and y meters cost $620 together. Choose the equation.",
+  "trap": "Swapping prices; adding prices then multiplying by x + y"
+ },
+ "DAY161/math-m1-13": {
+  "topic": "pure math",
+  "task": "y = 2x + 1 and y = -x + 10. Set the expressions equal and choose the solution, (3, 7).",
+  "trap": "A pair fitting only one line; reversed coordinates"
+ },
+ "DAY161/math-m1-21": {
+  "topic": "Long side and short end of a standard clay brick",
+  "task": "A brick's length is 1 cm more than twice its width; length and width total 31 cm. Find the length (21).",
+  "trap": "Giving the width 10; doubling without the extra 1"
+ },
+ "DAY161/math-m2-03": {
+  "topic": "pure math",
+  "task": "Given y = 0.8x + 4, choose the correct description of its graph: whether it rises or falls and where it crosses the y-axis.",
+  "trap": "Reading 4 as slope, or as the x-intercept"
+ },
+ "DAY161/math-m2-19": {
+  "topic": "pure math",
+  "task": "2x + y = 11 and 2x - y = 5. Adding the equations gives 4x directly; find 4x (16).",
+  "trap": "Giving x = 4; subtracting to get 2y = 6"
+ },
+ "DAY162/math-m1-08": {
+  "topic": "Rose and tulip prices in two bouquets of unknown total cost",
+  "task": "5 roses and 4 tulips cost 2k dollars; 3 roses and 8 tulips cost 3k - 14. Eliminate tulips; choose one rose's price in terms of k, (k + 14)/7.",
+  "trap": "Not doubling 2k; sign error subtracting 3k - 14"
+ },
+ "DAY162/math-m1-12": {
+  "topic": "Shadow turning across the dial face of an equatorial sundial",
+  "task": "a = 15h gives degrees the shadow turns in h hours. Find the hours needed for a turn of 52.5 degrees (3.5).",
+  "trap": "Multiplying 52.5 by 15 instead of dividing"
+ },
+ "DAY162/math-m1-21": {
+  "topic": "pure math",
+  "task": "y = 2x + 5 and y = 3x + 5. Compare slopes and intercepts to decide how many solutions the system has: exactly one.",
+  "trap": "Equal intercepts mistaken for the same line or parallel lines"
+ },
+ "DAY162/math-m2-19": {
+  "topic": "Two riders passing on side-by-side up and down escalators",
+  "task": "Graph shows one rider's height rising and another's falling over time. Read the height, in feet, at which they are level.",
+  "trap": "Reporting the seconds instead of the height"
+ },
+ "DAY162/math-m2-22": {
+  "topic": "Mass of a melting ice block tracked by the minute",
+  "task": "M = 12 - 1.5h gives kilograms after h hours. Choose the equivalent equation using t minutes, M = 12 - 0.025t.",
+  "trap": "Multiplying by 60; converting the starting mass too"
+ },
+ "DAY163/math-m1-12": {
+  "topic": "Sopranos and altos counted for choir seating",
+  "task": "The number of sopranos s is 4 more than twice the number of altos a. Choose the matching equation.",
+  "trap": "Doubling the wrong group; 2(a + 4); subtracting 4"
+ },
+ "DAY163/math-m1-18": {
+  "topic": "pure math",
+  "task": "Graph shows a line through (0, 3) and (2, 0). For what k does this line form a system with no solution with 12x + ky = 5 (8)?",
+  "trap": "Negating k; using the reciprocal slope, 18"
+ },
+ "DAY163/math-m2-05": {
+  "topic": "Seawater draining from a rock pool after high tide",
+  "task": "Graph shows pool depth falling linearly with hours since high tide. Choose the meaning of the y-intercept.",
+  "trap": "Rate of draining; time until empty; depth at the last reading"
+ },
+ "DAY163/math-m2-15": {
+  "topic": "White tiles bordering a single row of blue tiles",
+  "task": "A row of 1, 2, 3 blue tiles needs 8, 10, 12 white border tiles. Choose the equation relating w white tiles to n blue tiles, w = 2n + 6.",
+  "trap": "w = 8n; w = 2n + 8; fitting only the first case"
+ },
+ "DAY163/math-m2-21": {
+  "topic": "pure math",
+  "task": "x + 2y = 5a, 3x - y = a. Their graphs meet on the line y = x + 4. Solve in terms of a, then find x + y (12).",
+  "trap": "Stopping at a = 4; giving x or y alone"
+ },
+ "DAY164/math-m1-05": {
+  "topic": "Balance of an interest-free loan falling month by month",
+  "task": "Graph shows loan balance falling steadily from $600 to $300 in 6 months. Choose the statement interpreting the slope: $50 repaid each month.",
+  "trap": "Using 300 as the rate; taking the starting balance as slope"
+ },
+ "DAY164/math-m1-13": {
+  "topic": "pure math",
+  "task": "x + y = 6n and x - y = 2n + 8, n constant. Add the equations and choose x in terms of n, 4n + 4.",
+  "trap": "Not halving the constant; giving y instead"
+ },
+ "DAY164/math-m1-14": {
+  "topic": "pure math",
+  "task": "Choose which listed line passes through the origin, 4x + y = 0, by testing (0, 0) in standard and slope-intercept forms.",
+  "trap": "Choosing a line with an intercept of 4, or a horizontal line"
+ },
+ "DAY164/math-m2-13": {
+  "topic": "Minutes a shearer spends on ewes and lambs in one session",
+  "task": "A ewe takes 7 minutes and a lamb 5; a session lasts exactly 3 hours. Choose the equation for x lambs and y ewes in matching units.",
+  "trap": "Setting the total to 3; swapping 5 and 7"
+ },
+ "DAY164/math-m2-16": {
+  "topic": "A hand of red and black cards with different point values",
+  "task": "Graph shows x + y = 12 cards and 5x + 2y = 36 points. Choose what point (6, 3), on the points line only, means about that hand.",
+  "trap": "Saying it meets both conditions; confusing cards with points"
+ },
+ "DAY165/math-m1-06": {
+  "topic": "An observation elevator descending from the top deck",
+  "task": "h = 210 - 6t gives height in feet after t seconds of descent. Find the height half a minute into the descent (30).",
+  "trap": "Using 0.5 for t; giving distance descended, 180"
+ },
+ "DAY165/math-m1-08": {
+  "topic": "Cups of seed held by a large feeder and a small feeder",
+  "task": "A large feeder holds 3 cups more than a small one; filling one large and two small takes 15 cups. Find the large feeder's capacity (7).",
+  "trap": "Giving the small feeder's 4 cups"
+ },
+ "DAY165/math-m1-13": {
+  "topic": "Two ready-made greens blended to get set amounts of blue and yellow",
+  "task": "Light green is 1 part blue to 4 yellow; dark green is 3 to 2. Choose the system giving 12 liters blue and 28 liters yellow.",
+  "trap": "Using parts as decimals of wrong wholes; swapping blue and yellow totals"
+ },
+ "DAY165/math-m1-15": {
+  "topic": "Rope shortened by tying equal knots",
+  "task": "A 120-inch rope gets 4 inches shorter with each identical knot. Choose the equation for length y after x knots.",
+  "trap": "Adding instead of subtracting; swapping 120 and 4"
+ },
+ "DAY165/math-m2-05": {
+  "topic": "pure math",
+  "task": "3x - 2y = 7 and 5x + 6y = 21. The first is multiplied to eliminate y by adding; choose the resulting equation, 14x = 42.",
+  "trap": "Not multiplying the 7; subtracting instead of adding"
+ },
+ "DAY165/math-m2-07": {
+  "topic": "pure math",
+  "task": "px + qy = r, with nonzero constants, passes through (2, 5) and (6, -1). Use slope for p/q, a point for r/q; find (p + q)/r (5/16).",
+  "trap": "Inverting p/q; assuming p = 3, q = 2 but miscomputing r"
+ },
+ "DAY165/math-m2-18": {
+  "topic": "Sprouting rates in two seed trays",
+  "task": "Trays A and B hold 200 seeds; 80% of A and 60% of B sprout, 142 altogether. Find how many seeds sprouted in A (88).",
+  "trap": "Giving seeds planted in A, 110, or B's sprouts, 54"
+ },
+ "DAY166/math-m1-12": {
+  "topic": "A jar of nickels and quarters worth six dollars",
+  "task": "0.05n + 0.25q = 6 describes the jar's value. Choose the equivalent equation without decimals, n + 5q = 120.",
+  "trap": "Scaling only the left side; scaling terms by different factors"
+ },
+ "DAY166/math-m1-14": {
+  "topic": "Two metronomes whose click counters started at different readings",
+  "task": "Counters read 2x and 1.5x + 10 clicks x seconds after noon. Find when the readings are equal (20 seconds).",
+  "trap": "Giving the reading 40; adding the two rates"
+ },
+ "DAY166/math-m1-19": {
+  "topic": "A faulty thermometer compared with a true one",
+  "task": "Graph to 20 degrees shows faulty reading y through (0, 3) and (10, 12) for true temperature x. Find where reading equals true temperature (30).",
+  "trap": "Assuming a constant error of 3; giving a graphed value"
+ },
+ "DAY166/math-m2-02": {
+  "topic": "pure math",
+  "task": "A graphed line is shown; four short lists of (x, y) pairs are offered. Choose the list whose every pair lies on the line.",
+  "trap": "Lists with reversed coordinates, or only the first pair correct"
+ },
+ "DAY166/math-m2-08": {
+  "topic": "Paint for walls needing two coats and ceilings needing one",
+  "task": "One square meter needs 0.1 liter per coat; w square meters of wall get two coats, c of ceiling one. Choose the equation for 14 liters.",
+  "trap": "Ignoring the second coat; doubling the ceiling"
+ },
+ "DAY166/math-m2-11": {
+  "topic": "Battery packs of four and of ten, ordered in mixed numbers",
+  "task": "Packs of 4 and packs of 10 total 82 batteries; with the two pack counts exchanged, 100. Add equations to find the total number of packs (13).",
+  "trap": "Giving one pack type; dividing 182 by the wrong sum"
+ },
+ "DAY167/math-m1-08": {
+  "topic": "Peak of a gable roof drawn as two crossing lines",
+  "task": "In a cross-section, roof sides follow y = 0.5x + 3 and y = -0.5x + 9, in meters. Find the peak's height (6).",
+  "trap": "Averaging or adding intercepts; giving an intercept, 9"
+ },
+ "DAY167/math-m1-13": {
+  "topic": "Milk shared between cheese making and butter making",
+  "task": "10x + 20y = 300 gives liters used for x kilograms of cheese and y of butter. If equal masses are made, find kilograms of cheese (10).",
+  "trap": "Halving the milk equally, giving 15 kilograms of cheese"
+ },
+ "DAY167/math-m2-05": {
+  "topic": "pure math",
+  "task": "Four systems of two equations are listed in simple form. Choose the one with no solution, by spotting equal slopes and different intercepts.",
+  "trap": "Choosing identical lines; choosing equal intercepts"
+ },
+ "DAY167/math-m2-17": {
+  "topic": "Fewest train tickets that make an exact group fare",
+  "task": "Adult tickets cost $9, child tickets $4; a group with both spends exactly $100. Use divisibility to find the least possible number of tickets (15).",
+  "trap": "Stopping at 4 adults and 16 children, 20 tickets; ignoring integers"
+ },
+ "DAY168/math-m1-05": {
+  "topic": "Paying per train trip compared with buying a discount card",
+  "task": "y = 4x and y = 2x + 18 give dollar costs without and with a card for x trips. Interpret the system's solution (9, 36).",
+  "trap": "Swapping trips and dollars; reading 36 as savings"
+ },
+ "DAY168/math-m1-09": {
+  "topic": "A lathe losing the same value every year",
+  "task": "v = 18,000 - 1,200t gives dollars after t years. Find the years until the value is half the original (7.5).",
+  "trap": "Giving the time to reach zero, 15"
+ },
+ "DAY168/math-m2-15": {
+  "topic": "Shells and pearls sorted into trays",
+  "task": "There are 4 times as many shells as pearls and 21 more shells than pearls. Find the number of pearls (7).",
+  "trap": "Giving the shells, 28; dividing 21 by 4 or 5"
+ },
+ "DAY168/math-m2-22": {
+  "topic": "A card game of exactly twelve rounds",
+  "task": "Each of 12 rounds is won for +5 or lost for -2. Total score is linear in wins; find how much one additional win raises the score (7).",
+  "trap": "Answering 5, forgetting that a loss disappears"
+ },
+ "DAY169/math-m1-12": {
+  "topic": "pure math",
+  "task": "Every point on a line has x-coordinate 3 more than its y-coordinate. Choose the line's equation, y = x - 3.",
+  "trap": "y = x + 3; y = 3x; x + y = 3"
+ },
+ "DAY169/math-m1-18": {
+  "topic": "pure math",
+  "task": "Two lines are graphed, crossing at a lattice point with unequal coordinates. The solution is (x, y); give y.",
+  "trap": "Giving x; reading an axis intercept"
+ },
+ "DAY169/math-m2-01": {
+  "topic": "pure math",
+  "task": "Unscaled axes show a falling line crossing the y-axis above the origin. Choose the only possible equation by the signs of slope and intercept.",
+  "trap": "Reversing slope sign; confusing intercept sign with x-intercept sign"
+ },
+ "DAY169/math-m2-19": {
+  "topic": "Two printing presses that become equally valuable after five years",
+  "task": "Press A starts at $20,000 and loses $1,800 yearly; Press B starts at $17,000. They have equal values after 5 years. Find B's yearly loss (1,200).",
+  "trap": "Dividing 3,000 by 5 and stopping at 600; giving 2,400"
+ },
+ "DAY170/math-m1-02": {
+  "topic": "pure math",
+  "task": "One line contains (1, 7), (3, 11), (5, 15); another contains (1, 13), (3, 11), (5, 9). Choose the solution to their system, the shared pair.",
+  "trap": "Matching only x-values; taking a middle or averaged pair"
+ },
+ "DAY170/math-m1-14": {
+  "topic": "Kayak rental with a pricier first hour",
+  "task": "A kayak costs $15 for the first hour and $9 for each additional hour. Choose the equation for cost C of h whole hours, C = 9h + 6.",
+  "trap": "C = 9h + 15, charging the first hour twice; swapped rates"
+ },
+ "DAY170/math-m1-16": {
+  "topic": "A rain barrel filling during a steady shower",
+  "task": "Graph shows volume through (2, 26) and (6, 50), minutes and liters, not extended to full. Find the minute it reaches its 80-liter capacity (11).",
+  "trap": "Dividing 80 by 6, ignoring starting water; adding time from the wrong point"
+ },
+ "DAY170/math-m2-06": {
+  "topic": "Water temperature climbing in a household heater",
+  "task": "T = 1.5m + 58 gives degrees Fahrenheit after m minutes. Find how many degrees the temperature rises in any 20-minute period (30).",
+  "trap": "Including 58 and giving 88"
+ },
+ "DAY170/math-m2-10": {
+  "topic": "Teeth on two meshing wheels in a clock",
+  "task": "A large and a small wheel have 96 teeth in total, in the ratio 5 to 3. Write two equations; find how many more teeth the large has (24).",
+  "trap": "Giving 60 or 36; dividing 96 by 5"
+ },
+ "DAY171/math-m1-09": {
+  "topic": "Two track crews working toward each other from opposite ends",
+  "task": "An 18 km gap is closed: one crew lays 0.7 km daily from the west, the other 0.5 from the east. Choose the system for meeting position y, day d.",
+  "trap": "Both lines starting at zero; adding rather than subtracting for the east crew"
+ },
+ "DAY171/math-m1-14": {
+  "topic": "pure math",
+  "task": "Find the slope of the line through the origin and (-4, 10), and choose it (-5/2).",
+  "trap": "Dropping the sign; run over rise"
+ },
+ "DAY171/math-m1-22": {
+  "topic": "Height of a seedling measured on three days",
+  "task": "Height grows steadily: 3.5 cm on day 4, 8 cm on day 10, 12.5 cm on day k. Use equal rises to find k (16).",
+  "trap": "Doubling 10; computing the rate from zero height on day 0"
+ },
+ "DAY171/math-m2-09": {
+  "topic": "pure math",
+  "task": "4x + 3y = k + 9 and x + 2y = k - 3, k constant. The solution has x = y. Find k (12).",
+  "trap": "Giving x = 3; equating the right sides"
+ },
+ "DAY171/math-m2-17": {
+  "topic": "Straight leg between two controls on an orienteering map grid",
+  "task": "Controls are at (-3, 2) and (5, 8) on a map grid. Choose the standard-form equation of the line joining them, 3x - 4y = -17.",
+  "trap": "Reciprocal slope; an equation satisfied by only one control"
+ },
+ "DAY172/math-m1-02": {
+  "topic": "Distance a bicycle covers per turn of its pedals",
+  "task": "One pedal turn makes the wheel turn 3 times, and each wheel turn moves the bicycle 2 meters. Choose the equation for distance d after p pedal turns.",
+  "trap": "Adding 3 and 2; using only one rate; dividing"
+ },
+ "DAY172/math-m1-14": {
+  "topic": "Two walking routes made of long and short city blocks",
+  "task": "Route one: 3 long and 2 short blocks, 1,300 feet. Route two: 3 long and 5 short, 1,900 feet. Subtract to find a short block's length (200).",
+  "trap": "Giving 600 undivided; giving a long block, 300"
+ },
+ "DAY172/math-m1-18": {
+  "topic": "pure math",
+  "task": "Given 2x - 3y = 12, choose the second equation that makes (3, -2) the system's only solution, such as 5x + y = 13.",
+  "trap": "An equivalent of the given line; an equation true for (-2, 3)"
+ },
+ "DAY172/math-m2-11": {
+  "topic": "Shifting yearbook pages between color and black-and-white",
+  "task": "A 240-page plan changes: color pages rise 10%, black-and-white fall 20%, total unchanged. Use 0.1x = 0.2y; find the new number of color pages (176).",
+  "trap": "Giving the original 160; assuming equal page counts"
+ },
+ "DAY172/math-m2-15": {
+  "topic": "pure math",
+  "task": "Graph shows a line through (0, 1) and marked point (4, 3). Choose the equation of the perpendicular line through the marked point, y = -2x + 11.",
+  "trap": "Keeping intercept 1; slope 2; slope -1/2"
+ },
+ "DAY173/math-m1-12": {
+  "topic": "A clock that loses time because of a worn gear",
+  "task": "A clock is 10 seconds fast when set, then loses 4 seconds every day. Choose the equation for seconds ahead, s, after d days.",
+  "trap": "Adding 4d; treating 10 as the daily change"
+ },
+ "DAY173/math-m1-14": {
+  "topic": "pure math",
+  "task": "In y = mx + b, both m and b are negative. Decide which quadrant the line never enters (the first).",
+  "trap": "Choosing the third or fourth from intercept or slope sign alone"
+ },
+ "DAY173/math-m1-18": {
+  "topic": "pure math",
+  "task": "Graph shows two parallel, distinct lines. Choose the number of solutions of the system they represent, zero.",
+  "trap": "Two solutions for two lines; infinitely many because parallel"
+ },
+ "DAY173/math-m1-21": {
+  "topic": "Green tea and mint measured for a house blend",
+  "task": "g + m = 100 and g = 4m describe grams of green tea and mint. Choose what the second equation says about the blend.",
+  "trap": "Reversing which is larger; reading 4 as grams more"
+ },
+ "DAY173/math-m2-02": {
+  "topic": "Two kinds of battery cells joined in one 12-volt pack",
+  "task": "1.5x + 1.2y = 12 relates x alkaline cells and y rechargeable cells in series. With 5 rechargeable cells, find the number of alkaline cells (4).",
+  "trap": "Substituting 5 for x; dividing 12 by 1.5 first"
+ },
+ "DAY173/math-m2-11": {
+  "topic": "Points for inner-ring and outer-ring arrows in a club game",
+  "task": "Three inner hits score 7 more than five outer hits; one of each scores 13. Find the score for 2 inner and 4 outer hits (34).",
+  "trap": "Swapping ring values; giving one ring's value"
+ },
+ "DAY173/math-m2-20": {
+  "topic": "Quarters, dimes and nickels in a collector's tin",
+  "task": "31 coins worth $3.90 are quarters, dimes and nickels, with twice as many nickels as dimes. Reduce to two unknowns; find the quarters' value, $2.50.",
+  "trap": "Giving the number 10 or the value of the other coins, $1.40"
+ },
+ "DAY174/math-m1-14": {
+  "topic": "Assembly shift divided between chairs and desks",
+  "task": "Chairs take 25 minutes, desks 40. An 8-hour shift includes a 30-minute break and is otherwise full. Choose the simplified equation, 5x + 8y = 90.",
+  "trap": "Ignoring or adding the break; swapping coefficients; mixing hours with minutes"
+ },
+ "DAY174/math-m1-16": {
+  "topic": "pure math",
+  "task": "mx - 4y = 3 and 6x - 8y = 5 have exactly one solution. Choose the value that m cannot equal (3).",
+  "trap": "Using 12 or 6; comparing constants instead of coefficients"
+ },
+ "DAY174/math-m1-18": {
+  "topic": "pure math",
+  "task": "y = 3x and y = x + 10. Solve for x, then report y (15).",
+  "trap": "Stopping at x = 5"
+ },
+ "DAY174/math-m2-05": {
+  "topic": "Height of a nested stack of paper cups",
+  "task": "One cup is 11 cm tall; each additional nested cup adds 1.5 cm, so h = 11 + 1.5(n - 1). Find the height of 7 cups (20).",
+  "trap": "Multiplying 1.5 by 7; multiplying 11 by 7"
+ },
+ "DAY174/math-m2-16": {
+  "topic": "Moving fish weekly from a crowded pond to an emptier one",
+  "task": "Pond A has 200 fish and pond B 80. Each week 15 fish move from A to B. Find the weeks until the ponds hold equal numbers (4).",
+  "trap": "Dividing 120 by 15, overlooking that both ponds change"
+ },
+ "DAY174/math-m2-17": {
+  "topic": "Water depth in a canal lock being filled",
+  "task": "d - 0.5t = 6 relates depth d in feet to minutes t since filling began. Find the depth at the moment filling began (6).",
+  "trap": "Giving the rate 0.5, or solving for t when d is 0"
+ },
+ "DAY174/math-m2-19": {
+  "topic": "Mooring chain length for a buoy in tidal water",
+  "task": "A chain is 1 meter longer than twice the low-tide depth and 6 meters longer than the high-tide depth, which is 3 meters deeper. Find its length (17).",
+  "trap": "Giving a depth, 8 or 11; using one depth for both conditions"
+ },
+ "DAY175/math-m1-08": {
+  "topic": "pure math",
+  "task": "Choose the listed line that has the same y-intercept as y = 3x - 7, such as 2x + y = -7.",
+  "trap": "Matching the slope instead; intercept sign slip in standard form"
+ },
+ "DAY175/math-m1-09": {
+  "topic": "Two laundromat bills with proportional loads",
+  "task": "One wash and two dries cost $7; two washes and four dries cost $14. Decide whether the prices can be determined: infinitely many price pairs fit.",
+  "trap": "Believing two equations always give one answer; claiming the bills conflict"
+ },
+ "DAY175/math-m1-12": {
+  "topic": "pure math",
+  "task": "The point (2, -1) lies on 3x + ky = 10. Substitute and choose the constant k (-4).",
+  "trap": "Dropping the negative sign; swapping the coordinates"
+ },
+ "DAY175/math-m1-16": {
+  "topic": "pure math",
+  "task": "Choose which of four systems has (2, 5) as its solution, by checking the point in both equations.",
+  "trap": "Systems where the point fits only one equation, or (5, 2) fits"
+ },
+ "DAY175/math-m2-03": {
+  "topic": "A caver descending a passage at a steady pace",
+  "task": "A caver's depth goes from 18 to 60 meters in 14 minutes at a steady rate. Find the depth 5 minutes later (75).",
+  "trap": "Dividing 60 by 14; giving only the 15 meters added"
+ },
+ "DAY175/math-m2-07": {
+  "topic": "Tower heights and blade lengths of two wind turbines",
+  "task": "Turbine 1: highest blade tip 150 meters up. Turbine 2: tower 10% taller, blades 20% longer, highest tip 169. Find turbine 2's lowest tip height in meters (73).",
+  "trap": "Giving turbine 1's lowest tip, 70, or a blade length"
+ }
+}

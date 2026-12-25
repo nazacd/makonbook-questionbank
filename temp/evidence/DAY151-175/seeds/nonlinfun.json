@@ -1,0 +1,902 @@
+{
+ "DAY151/math-m1-09": {
+  "topic": "Daily audio guide loans at a small museum when the fee is changed",
+  "task": "L(p) = 900 - 4p^2 gives daily loans at a fee of p dollars. Choose the best interpretation of L(5) - L(6) = 44.",
+  "trap": "Reading 44 as total loans, as a fee change, or as an increase in loans"
+ },
+ "DAY151/math-m1-14": {
+  "topic": "pure math",
+  "task": "Table gives (0, 11), (1, 17), (2, 35) for f(x) = a(b)^x + c. Differences 6 and 18 give b = 3, a = 3; ask for c = 8.",
+  "trap": "Taking 11 as c, using ratio 17/11, or reporting a or b"
+ },
+ "DAY151/math-m1-19": {
+  "topic": "Number of bus pass holders in a growing suburb",
+  "task": "P(t) = 500(1.2)^(t/3), t in years. Percent increase over every 6 years? Two three-year periods give 1.44, so 44.",
+  "trap": "Adding 20 and 20 to get 40, or using 1.2^6"
+ },
+ "DAY151/math-m1-21": {
+  "topic": "Sounding length of a guitar string from fret n to the bridge",
+  "task": "L(n) = 64(0.5)^(n/12) gives length in centimeters at fret n. Interpret the 12: each 12 frets the length is halved.",
+  "trap": "Length drops 12 cm, 12 frets in total, or halves each fret"
+ },
+ "DAY151/math-m2-07": {
+  "topic": "pure math",
+  "task": "f(x) = 4 sqrt(x) - x. Find f(9) = 3.",
+  "trap": "Taking half of 9, or multiplying 4 by 9 before the root"
+ },
+ "DAY151/math-m2-14": {
+  "topic": "Daily ticket revenue on a scenic railway and riders implied at a given fare",
+  "task": "Graph: revenue parabola R(p) through origin with vertex (30, 1800). Revenue is fare times riders. Build R = 2p(60 - p), divide by p, find riders at fare 12: 96.",
+  "trap": "Reporting revenue 1152, or assuming riders are constant at 60"
+ },
+ "DAY151/math-m2-16": {
+  "topic": "Days for crews of different sizes to lay one stretch of track",
+  "task": "Table: crew 6, 9, 12 workers; 60, 40, 30 days. Notice constant product 360, model D(n) = 360/n, find days for 15 workers: 24.",
+  "trap": "Extending linearly to 20 days, or subtracting 10 again"
+ },
+ "DAY152/math-m1-06": {
+  "topic": "Launch speed of water from a vertical fountain nozzle and jet height",
+  "task": "H(v) = v^2/20 gives height in meters for launch speed v in meters per second. Find H(12) = 7.2.",
+  "trap": "Doubling 12 instead of squaring, or dividing before squaring"
+ },
+ "DAY152/math-m1-13": {
+  "topic": "Counting ordered results when one die is rolled repeatedly",
+  "task": "A six-sided die is rolled n times and results are written in order. Choose the function for the number of possible lists: 6^n.",
+  "trap": "6n, n^6, or 6 + n"
+ },
+ "DAY152/math-m1-20": {
+  "topic": "Sail area when a kite's two crossing sticks are cut from one rod",
+  "task": "Table: one stick x cm 20, 50, 80; area 800, 1250, 800. Choose the quadratic matching all rows: x(100 - x)/2.",
+  "trap": "Omitting the half, matching only one row, or a linear rule"
+ },
+ "DAY152/math-m1-22": {
+  "topic": "Triangular display of beads with one more bead in each row",
+  "task": "T(n) = n(n + 1)/2 gives beads in n rows. Choose the expression for the extra beads needed to go from n to n + 3 rows: 3n + 6.",
+  "trap": "T(3) = 6 alone, 3n, or adding 3 to T(n)"
+ },
+ "DAY152/math-m2-11": {
+  "topic": "Yearbook order whose price per copy falls with order size",
+  "task": "Price per copy is 40 - 0.02n dollars when n copies are ordered. Choose the total cost function: n(40 - 0.02n).",
+  "trap": "40 - 0.02n^2, 40n - 0.02n, or leaving the per-copy price"
+ },
+ "DAY152/math-m2-14": {
+  "topic": "Yearly balance on a car loan paid off with equal payments",
+  "task": "Graph: concave decreasing curve through (0, 9000), (1, 7400), (2, 5500), (3, 3100), (4, 0). Choose the true statement: the yearly drop in balance gets larger each year.",
+  "trap": "Equal drops, equal percent drops, or shrinking drops"
+ },
+ "DAY152/math-m2-16": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 + 2kx + k^2 + 3k - 5. As constant k varies, every vertex (-k, 3k - 5) lies on one line; choose it: y = -3x - 5.",
+  "trap": "Sign of k lost, giving y = 3x - 5, or using y-intercepts"
+ },
+ "DAY153/math-m1-06": {
+  "topic": "pure math",
+  "task": "f(x) = abs(x - 7) + abs(x). Find f(-2) = 11.",
+  "trap": "Keeping negative values, giving -11 or 7, or combining the bars"
+ },
+ "DAY153/math-m1-08": {
+  "topic": "Overstay penalty that doubles with each extra hour in a garage",
+  "task": "Table: hours over 1, 2, 3, 4; penalty 3, 6, 12, 24 dollars. Choose the function: 3(2)^(h - 1).",
+  "trap": "3(2)^h starts at 6, 3h is linear, 2(3)^(h - 1) swaps numbers"
+ },
+ "DAY153/math-m1-14": {
+  "topic": "pure math",
+  "task": "f(x) = (x - 3)(x + 5)(x - k) has y-intercept (0, 60). Substitute 0, giving 15k = 60, and find k = 4.",
+  "trap": "Sign slip gives -4, or treating 60 as a zero"
+ },
+ "DAY153/math-m1-20": {
+  "topic": "pure math",
+  "task": "f(x) = sqrt(12 - x). Choose the inequality describing all x with real f(x): x at most 12.",
+  "trap": "Reversing the inequality, or excluding 12, or x at least 0"
+ },
+ "DAY153/math-m2-06": {
+  "topic": "Choir risers where each row back holds two more singers",
+  "task": "S(n) = n^2 + 9n singers fit in n rows. Find the fewest rows needed to seat a choir of 100: S(6) = 90, S(7) = 112.",
+  "trap": "Rounding down to 6, or treating the first row of 10 as every row"
+ },
+ "DAY153/math-m2-08": {
+  "topic": "Converting a runner's pace per kilometer into speed",
+  "task": "v(p) = 60/p gives speed in km/h for pace p minutes. Compare lowering pace from 6 to 5 and from 5 to 4; speed gains are 2 and 3.",
+  "trap": "Assuming equal gains, or that lower pace means lower speed"
+ },
+ "DAY153/math-m2-13": {
+  "topic": "Carved ice cube whose edges all shrink steadily",
+  "task": "V(t) = (60 - 2t)^3 cubic centimeters after t minutes. When is the volume one-eighth of the starting volume? Edge halves to 30, so t = 15.",
+  "trap": "Dividing the edge by 8, or answering 30"
+ },
+ "DAY153/math-m2-15": {
+  "topic": "Long-case clock pendulum length and its swing time",
+  "task": "T(L) = 2 sqrt(L) seconds, L in meters. Which length gives a period 1.5 times that of a 1-meter pendulum? 2.25 meters.",
+  "trap": "Scaling length by 1.5, or by the square root of 1.5"
+ },
+ "DAY154/math-m1-04": {
+  "topic": "pure math",
+  "task": "Table: x = -1, 0, 1, 2; f(x) = 5, 2, 1, 2. Choose the quadratic matching every row: x^2 - 2x + 2.",
+  "trap": "Rules that match only f(0) = 2, or sign of the middle term"
+ },
+ "DAY154/math-m1-09": {
+  "topic": "Cans whose height is always twice the base radius",
+  "task": "Cylinder volume formula with height 2r. Choose V as a function of r: 2 pi r^3.",
+  "trap": "2 pi r^2, pi r^3, or squaring the 2"
+ },
+ "DAY154/math-m1-11": {
+  "topic": "Test calls between every pair of offices in a small company",
+  "task": "C(n) = n(n - 1)/2 gives calls so each pair of n offices speaks once. Find C(8) = 28.",
+  "trap": "Forgetting the half gives 56, or using n squared over 2"
+ },
+ "DAY154/math-m1-19": {
+  "topic": "Wind speed and power captured by a small turbine",
+  "task": "Power is proportional to the cube of wind speed. Speed rises from 6 to 9 meters per second; power is multiplied by 27/8.",
+  "trap": "Using 3/2, 9/4, or 3 cubed"
+ },
+ "DAY154/math-m2-05": {
+  "topic": "pure math",
+  "task": "Give the x-coordinate of the only point where the graph of y = (x - 9)^2 meets the x-axis: 9.",
+  "trap": "Sign error -9, using 81 from the y-intercept, or 3"
+ },
+ "DAY154/math-m2-19": {
+  "topic": "pure math",
+  "task": "f(x) = a(4)^x with a positive. For every x, f(x + h) = 8f(x). Reason 4^h = 8 and find h = 3/2.",
+  "trap": "Dividing 8 by 4 to get 2, or answering 2/3"
+ },
+ "DAY154/math-m2-21": {
+  "topic": "Arc of water from a nozzle mounted above a pool",
+  "task": "Graph shows start (0, 2) and vertex (2, 6). Choose the horizontal distance at which water returns to nozzle height: 4, by symmetry.",
+  "trap": "Giving the vertex distance 2, or the pool landing distance"
+ },
+ "DAY155/math-m1-05": {
+  "topic": "pure math",
+  "task": "Table gives f(2) = -3, f(4) = 5, f(6) = 0. With g(x) = (f(x))^2 - 1, find g(2) = 8.",
+  "trap": "Squaring to -9, squaring the input 2, or subtracting first"
+ },
+ "DAY155/math-m1-14": {
+  "topic": "Area of square target faces of different sizes",
+  "task": "Graph of area against side length passes through labeled points (2, 4) and (4, 16). How much greater is the area at side 4 than at side 2?",
+  "trap": "Answering 4 times, the area 16, or the side difference 2"
+ },
+ "DAY155/math-m1-18": {
+  "topic": "pure math",
+  "task": "f(x) = (x^2 - 1)/(x + 4). Find f(6) = 3.5.",
+  "trap": "Subtracting 1 after dividing, or doubling 6"
+ },
+ "DAY155/math-m1-21": {
+  "topic": "Exhibit banner with a cloth border sewn around it",
+  "task": "Printed part is w feet by w + 5 feet; a 1-foot border goes on all sides. Choose total area function: (w + 2)(w + 7).",
+  "trap": "Adding 1 only once per dimension, or adding 2 to the area"
+ },
+ "DAY155/math-m2-07": {
+  "topic": "Stone cone with its tip sliced off to make a flat stand",
+  "task": "Cone height 10, volume 500. Cut parallel to base x below the tip; the removed cone is similar. Choose the remaining volume function: 500 - 0.5x^3.",
+  "trap": "Scaling volume linearly or by square, or giving the removed part"
+ },
+ "DAY155/math-m2-14": {
+  "topic": "pure math",
+  "task": "f(x) = (x - a)^2 + 3 and f(2) = f(10). Midpoint gives a = 6; find f(9) = 12.",
+  "trap": "Taking a as 2 or 10, or forgetting to add 3"
+ },
+ "DAY155/math-m2-16": {
+  "topic": "pure math",
+  "task": "Table: x = 0, 1, 2, 3; quadratic f gives 5, 4, 7, 14. Use constant second difference 4 or build the rule to find f(4) = 25.",
+  "trap": "Repeating the last difference to get 21, or doubling"
+ },
+ "DAY156/math-m1-06": {
+  "topic": "pure math",
+  "task": "f(x) = 7 - (x + 2)^2. Choose the greatest value of f: 7.",
+  "trap": "Giving -2, 2, or f(0) = 3"
+ },
+ "DAY156/math-m1-10": {
+  "topic": "pure math",
+  "task": "f(x) = 4^x - 4x. Find f(3) = 52.",
+  "trap": "Computing 4 times 3 for the power, giving 0"
+ },
+ "DAY156/math-m1-15": {
+  "topic": "Knockout chess event halving its field after every round",
+  "task": "Table: round 1, 2, 3 has 64, 32, 16 players. The pattern continues; how many players start round 5? 4.",
+  "trap": "Subtracting 16 again, or stopping at round 4"
+ },
+ "DAY156/math-m1-17": {
+  "topic": "pure math",
+  "task": "Graph of a cubic crosses the x-axis at -2, 1, 3 and the y-axis at 6. Choose its equation: (x + 2)(x - 1)(x - 3).",
+  "trap": "Reversed signs in factors, or a leading minus sign"
+ },
+ "DAY156/math-m2-01": {
+  "topic": "pure math",
+  "task": "f(x) = 90/(x^2 - 1). Find f(4) = 6.",
+  "trap": "Dividing 90 by 16 and then subtracting 1, or doubling 4"
+ },
+ "DAY156/math-m2-06": {
+  "topic": "Length of a post's shadow before and after midday",
+  "task": "Table lists shadow length at hours from noon: -2 gives 5, 0 gives 3, 4 gives 11; entry for 2 is blank. Model is L = ah^2 + c. Find it: 5.",
+  "trap": "Averaging 3 and 11 linearly to get 7"
+ },
+ "DAY156/math-m2-12": {
+  "topic": "Square blue mosaic framed by one ring of white tiles",
+  "task": "An n by n block of blue tiles gets a one-tile white ring. Choose the function for the blue fraction of all tiles: n^2/(n + 2)^2.",
+  "trap": "Using n + 1, or comparing blue to white only"
+ },
+ "DAY156/math-m2-21": {
+  "topic": "Two fish species in one pond, one spreading and one declining",
+  "task": "Graph: rising and falling exponential curves meet at (2, 400), t in years. Choose the statement true at and after the meeting point: equal at year 2, then rising species is larger.",
+  "trap": "Reading 400 as a total, or swapping the curves"
+ },
+ "DAY157/math-m1-11": {
+  "topic": "Folding and slitting a large sheet to make a book section",
+  "task": "A sheet folded in half n times and slit open makes 2^n leaves, each with two pages. Choose the page function: 2(2)^n.",
+  "trap": "4^n, 2n, or counting leaves instead of pages"
+ },
+ "DAY157/math-m1-13": {
+  "topic": "pure math",
+  "task": "f(x) = (x - 2)(x - 8). The graph of y = f(x + c) passes through the origin and its vertex has positive x-coordinate. Candidates c = 2, 8; vertex 5 - c positive gives 2.",
+  "trap": "Choosing 8, or c = -2 from shifting the wrong way"
+ },
+ "DAY157/math-m1-15": {
+  "topic": "pure math",
+  "task": "f(x) = k(2)^x + 5 and f(1) = 17. Find k = 6, then f(3) = 53.",
+  "trap": "Multiplying k by 2 before raising, or forgetting the 5"
+ },
+ "DAY157/math-m1-20": {
+  "topic": "pure math",
+  "task": "f(x) = (ax + 6)/(x - 2) and f(4) = 13. Find a = 5, then f(3) = 21.",
+  "trap": "Stopping at a, or dropping the denominator 2"
+ },
+ "DAY157/math-m2-01": {
+  "topic": "Capacity of round cisterns that share one depth",
+  "task": "Table: radius 1, 2, 3 meters; volume 3, 12, 27 kiloliters (rounded). Volume is proportional to the square of radius. Find volume at radius 4: 48.",
+  "trap": "Adding 15 again to get 42, or doubling 12"
+ },
+ "DAY157/math-m2-04": {
+  "topic": "Nacre surface of a round pearl by diameter",
+  "task": "S(d) = pi d^2 gives surface area in square millimeters. Find S(8) = 64 pi.",
+  "trap": "16 pi from doubling, 256 pi from using 4 pi d^2, or 8 pi"
+ },
+ "DAY157/math-m2-12": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - 6x + c lies entirely above the x-axis. Which value could c be? Minimum c - 9 is positive, so 10 fits.",
+  "trap": "Allowing c = 9, which touches, or thinking any positive c works"
+ },
+ "DAY157/math-m2-14": {
+  "topic": "Pebble dropped down a deep cave shaft",
+  "task": "d(t) = 5t^2 meters fallen after t seconds. Distance fallen from t = 2 to t = 4 is how many times the distance in the first 2 seconds? 3.",
+  "trap": "Answering 1, 2, or 4 by comparing totals"
+ },
+ "DAY158/math-m1-05": {
+  "topic": "Tool dropped from a platform on the Moon",
+  "task": "h(t) = 20 - 0.8t^2 gives height in meters after t seconds. When does the tool reach the ground? t = 5.",
+  "trap": "Leaving 25 unrooted, or dividing 20 by 1.6"
+ },
+ "DAY158/math-m1-07": {
+  "topic": "Air pressure falling as a hiker or balloon climbs",
+  "task": "P(h) = 100(0.5)^(h/5.5) gives percent of sea-level pressure at h kilometers. At what altitude is it 12.5 percent? Three halvings, 16.5.",
+  "trap": "Using two halvings, or one-eighth of 5.5"
+ },
+ "DAY158/math-m1-14": {
+  "topic": "Comparing round pizzas by diameter",
+  "task": "A(d) = pi d^2/4 gives pizza area. A 16-inch pizza has how many times the area of an 8-inch pizza? 4.",
+  "trap": "Answering 2 from diameters, or 8 from the difference"
+ },
+ "DAY158/math-m1-21": {
+  "topic": "pure math",
+  "task": "Table: f(1) = 11, f(3) = p, f(5) = 11, f(7) = 35, f quadratic. Symmetry puts the vertex at x = 3; solve a = 2, p = 3.",
+  "trap": "Assuming p equals 11, or averaging 11 and 35"
+ },
+ "DAY158/math-m2-07": {
+  "topic": "pure math",
+  "task": "Find the y-intercept value of the graph of y = (x + 2)(x - 3)(x - 5): 30.",
+  "trap": "Sign error -30, adding constants, or giving a zero"
+ },
+ "DAY158/math-m2-09": {
+  "topic": "pure math",
+  "task": "f(x) = 2^x and g(x) = f(x - 3). Choose the equal description of g: f(x) multiplied by 1/8.",
+  "trap": "f(x) minus 8, f(x) times 8, or f(x) minus 3"
+ },
+ "DAY158/math-m2-14": {
+  "topic": "pure math",
+  "task": "f(x) = x(x - 4)^2. Choose the correct statement: the graph crosses the x-axis at 0 and touches it without crossing at 4.",
+  "trap": "Three crossings, roles of 0 and 4 swapped, or zero at -4"
+ },
+ "DAY159/math-m1-03": {
+  "topic": "Amount of a medicine left when it falls steadily between doses",
+  "task": "The amount falls 36 percent every 4 hours exponentially. By what percent does it fall every 2 hours? Square root of 0.64 is 0.8, so 20.",
+  "trap": "Halving to 18, or taking the root of 0.36 to get 60 or 6"
+ },
+ "DAY159/math-m1-14": {
+  "topic": "pure math",
+  "task": "f(x) = sqrt(2x - 1) and f(a) = 5. Find a = 13.",
+  "trap": "Forgetting to square, giving 3, or subtracting 1 to get 12"
+ },
+ "DAY159/math-m1-16": {
+  "topic": "pure math",
+  "task": "Graph of f is an upward parabola with vertex (2, -1) and points (1, 0), (3, 0). g(x) = -2f(x) + 5. Find the greatest value of g: 7.",
+  "trap": "Computing -2(-1) wrongly to get 3, or giving x = 2"
+ },
+ "DAY159/math-m2-01": {
+  "topic": "Cost per wash when one flat-price pass is spread over many washes",
+  "task": "Graph of c = 24/n shows cost per wash falling. For how many washes does the cost per wash equal 3 dollars? 8.",
+  "trap": "Reading the cost at 3 washes, which is also 8 dollars; author should mark grid clearly"
+ },
+ "DAY159/math-m2-05": {
+  "topic": "Tray of seeds sprouting quickly and then levelling off",
+  "task": "G(t) = 80(1 - 0.5^t) models sprouted seeds after t days. Interpret 80: the number the total approaches as days pass.",
+  "trap": "Sprouted on day one, sprouted per day, or percent per day"
+ },
+ "DAY159/math-m2-08": {
+  "topic": "pure math",
+  "task": "The graph of y = abs(x) is moved 3 units left and 2 units down. Choose the new equation: y = abs(x + 3) - 2.",
+  "trap": "abs(x - 3) - 2, abs(x + 2) - 3, or +2"
+ },
+ "DAY160/math-m1-04": {
+  "topic": "Covering a square panel with small square tiles",
+  "task": "N(s) = 144/s^2 gives how many tiles of side s inches fill a panel. Find N(3) = 16.",
+  "trap": "Dividing by 3 only gives 48, or by 6 gives 24"
+ },
+ "DAY160/math-m1-14": {
+  "topic": "pure math",
+  "task": "Give the equation of the axis of symmetry of y = 5(x - 4)^2 + 1: x = 4.",
+  "trap": "x = -4, x = 1, or y = 1"
+ },
+ "DAY160/math-m1-17": {
+  "topic": "pure math",
+  "task": "f(x) = x - 5, g(x) = x^2 + 4, h(x) = f(x) times g(x). How many x-intercepts does h have? One, since g is never zero.",
+  "trap": "Counting degree 3, or taking zeros of g as plus and minus 2"
+ },
+ "DAY160/math-m1-22": {
+  "topic": "Camp tournament in which every group plays every other group once",
+  "task": "G(n) = n(n - 1)/2 gives games for n groups. The schedule has 45 games; find n = 10.",
+  "trap": "Answering 9, or square root of 90 rounded"
+ },
+ "DAY160/math-m2-09": {
+  "topic": "pure math",
+  "task": "Table: x = -1, 0, 1, 2; exponential f gives 2, 6, 18, 54. The graph of y = f(x) - 54 crosses the x-axis where? At (2, 0).",
+  "trap": "(0, 0), (54, 0), or claiming exponentials never cross"
+ },
+ "DAY160/math-m2-12": {
+  "topic": "pure math",
+  "task": "f(x) = 2x^2 - 12x + 23. Find the minimum value: at x = 3 it is 5.",
+  "trap": "Reporting x = 3, using x = 6, or giving 23"
+ },
+ "DAY160/math-m2-20": {
+  "topic": "Mass of a compost heap settling toward a stable amount",
+  "task": "Graph: exponential curve from (0, 120) through (2, 60) with dashed asymptote y = 40; t in weeks. The excess goes 80 to 20. Find mass at week 4: 45.",
+  "trap": "Halving total mass to 30, or giving excess 5"
+ },
+ "DAY161/math-m1-03": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - x. Find f(7) - f(6) = 12.",
+  "trap": "Computing f(1) = 0, or using 7^2 - 6^2 = 13"
+ },
+ "DAY161/math-m1-07": {
+  "topic": "Flight of an arrow shot upward across a field",
+  "task": "Graph: height against seconds, crossing height 20 feet at labeled times 1 and 3. For how many seconds is the arrow higher than 20 feet? 2.",
+  "trap": "Reporting 3, or the whole flight time"
+ },
+ "DAY161/math-m1-09": {
+  "topic": "Water in a home tank warming toward a thermostat setting",
+  "task": "T(t) = 60 - 45(0.5)^(t/10) degrees Celsius after t minutes. Interpret 45: how far the water was below 60 degrees at the start.",
+  "trap": "Starting temperature, final temperature, or degrees gained per minute"
+ },
+ "DAY161/math-m1-16": {
+  "topic": "Speed of long waves crossing a shallow tide flat",
+  "task": "v(d) = 3.1 sqrt(d) meters per second at depth d meters. By how much does speed rise as depth goes from 4 to 9? 3.1.",
+  "trap": "Taking the root of the difference 5, or giving 9.3"
+ },
+ "DAY161/math-m2-06": {
+  "topic": "pure math",
+  "task": "Graph: downward parabola through (-1, 0), (3, 0), (0, 6). Line y = k meets it at two points 6 units apart. Find equation, vertex x = 1, evaluate at x = 4: k = -10.",
+  "trap": "Using distance 6 from vertex, or assuming leading coefficient -1"
+ },
+ "DAY161/math-m2-08": {
+  "topic": "pure math",
+  "task": "f(x) = sqrt(x + 5)/(x - 2). Choose all x for which f(x) is real: x at least -5 and x not 2.",
+  "trap": "Ignoring the denominator, excluding -5, or x greater than 2 only"
+ },
+ "DAY161/math-m2-14": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - 4. For how many real x is f(f(x)) = 0? Need f(x) = 2 or -2, giving four values.",
+  "trap": "Answering 2 by solving f(x) = 0, or 3 by merging cases"
+ },
+ "DAY162/math-m1-04": {
+  "topic": "Flat ring of felt cut for the brim of a hat",
+  "task": "A felt circle of radius 15 centimeters has a head hole of radius r cut from its center. Choose brim area: pi(225 - r^2).",
+  "trap": "pi(15 - r)^2, pi(15 - r^2), or adding areas"
+ },
+ "DAY162/math-m1-10": {
+  "topic": "pure math",
+  "task": "Table: polynomial f has f(1) = -5, f(2) = -2, f(3) = 4, f(4) = 13. Between which consecutive inputs must a zero lie? 2 and 3.",
+  "trap": "Choosing where the change is largest, or 0 and 1"
+ },
+ "DAY162/math-m1-13": {
+  "topic": "pure math",
+  "task": "f(x) = x^3 and g(x) = f(x - 2) + 1. Find g(5) = 28.",
+  "trap": "5^3 - 2 + 1 = 124, 344 from adding 2, or 10 from tripling"
+ },
+ "DAY162/math-m1-16": {
+  "topic": "Pot of jam cooling on a counter after boiling",
+  "task": "Graph: temperature against minutes, starting at (0, 95) and curving down toward room temperature. Choose the meaning of the point (0, 95).",
+  "trap": "Room temperature, time to cool, or degrees lost"
+ },
+ "DAY162/math-m2-01": {
+  "topic": "pure math",
+  "task": "f(x) = x^4 - 16. Choose all real zeros: -2 and 2.",
+  "trap": "Only 2, plus and minus 4, or 16"
+ },
+ "DAY162/math-m2-12": {
+  "topic": "pure math",
+  "task": "f(x) = (x - 1)^2 + (x + 1)^2. Find f(4) = 34.",
+  "trap": "Adding before squaring to get 64, or 32 from dropping constants"
+ },
+ "DAY162/math-m2-15": {
+  "topic": "Price of a collectible postcard stamp rising over decades",
+  "task": "A stamp worth 20 cents tripled in value every 24 years, growing exponentially. Choose value after t years: 20(3)^(t/24).",
+  "trap": "20(3)^(24t), 20(3)^t, or linear 20 + 3t/24"
+ },
+ "DAY162/math-m2-20": {
+  "topic": "pure math",
+  "task": "f(x) = abs(x - 4). For how many integers x is f(x) less than 3? Between 1 and 7 exclusive, five.",
+  "trap": "Counting endpoints to get 7, or counting one side only"
+ },
+ "DAY163/math-m1-07": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - 8x + 3 and g(x) = f(x) + 2x. Find the x-coordinate of the vertex of g: 3.",
+  "trap": "Leaving 4 from f, adding 2 to get 6, or giving 5"
+ },
+ "DAY163/math-m1-11": {
+  "topic": "pure math",
+  "task": "f(x) = 5^x. Find f(-2) = 1/25.",
+  "trap": "-25, -10, or 1/10"
+ },
+ "DAY163/math-m1-14": {
+  "topic": "Auction value of an old coin gaining the same share each period",
+  "task": "The value rises 50 percent every 8 years. After 24 years it is how many times the starting value? 27/8.",
+  "trap": "2.5 from adding percents, 4.5 from multiplying 1.5 by 3, or 1.5"
+ },
+ "DAY163/math-m1-22": {
+  "topic": "pure math",
+  "task": "f(x) = a(x + 2)(x - 6) has minimum value -8. The vertex is at x = 2; solve -16a = -8, so a = 0.5.",
+  "trap": "Using the y-intercept -12a, or vertex x = 4"
+ },
+ "DAY163/math-m2-07": {
+  "topic": "pure math",
+  "task": "Table: f(1) = 8, f(3) = 16, f(5) = 32, with f(x) = x^2 + c. Find c = 7.",
+  "trap": "Reading 8 as c, or doubling x instead of squaring"
+ },
+ "DAY163/math-m2-12": {
+  "topic": "pure math",
+  "task": "The graphs of y = 80(0.5)^x and y = 5(2)^x meet at (a, b). Matching values at x = 2 gives b = 20.",
+  "trap": "Reporting a = 2, or 42.5 as the average of starts"
+ },
+ "DAY163/math-m2-17": {
+  "topic": "End view of a garage with a symmetric peaked roof",
+  "task": "y = -0.5 abs(x - 12) + 10 gives roof height in feet, x feet from the left wall, 0 to 24. How far is the peak above the wall top? 6.",
+  "trap": "Giving 10, wall height 4, or 12"
+ },
+ "DAY164/math-m1-09": {
+  "topic": "Price of a square glass pane with polished edges",
+  "task": "C(s) = 0.05s^2 + s dollars: glass costs 0.05 per square inch and edge polishing 0.25 per inch. Which does the term s represent? Total cost of polishing four edges.",
+  "trap": "Cost of glass, cost of one edge, or a flat fee"
+ },
+ "DAY164/math-m1-11": {
+  "topic": "Stirring extra dried mint into a tea blend that has none",
+  "task": "x grams of mint are added to 30 grams of black tea. Choose the function for the fraction that is mint: x/(x + 30).",
+  "trap": "x/30, 30/(x + 30), or (x + 30)/x"
+ },
+ "DAY164/math-m1-17": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - 2x. Choose the expression equal to f(a + 1): a^2 - 1.",
+  "trap": "a^2 - 2a + 1, losing the middle term, or f(a) + 1"
+ },
+ "DAY164/math-m2-03": {
+  "topic": "Vine plot with five more vines per row than rows",
+  "task": "V(n) = n(n + 5) gives vines in n rows. The plot holds 84 vines; find n = 7.",
+  "trap": "Answering 12, the vines per row, or 84 divided by 5"
+ },
+ "DAY164/math-m2-05": {
+  "topic": "pure math",
+  "task": "Choose the function whose graph never meets the x-axis: 2^x + 1, against x^2 - 1, x^3, and abs(x) - 2.",
+  "trap": "Thinking x^3 misses the axis, or judging by the constant's size"
+ },
+ "DAY164/math-m2-08": {
+  "topic": "Quick-answer bonus in a buzzer quiz",
+  "task": "B(t) = 1000/(t + 1) points for answering after t seconds. How many fewer points at 4 seconds than at 1 second? 300.",
+  "trap": "Dividing by t rather than t + 1 to get 750, or reporting 200"
+ },
+ "DAY164/math-m2-21": {
+  "topic": "pure math",
+  "task": "Graph: half-curve starting at (-4, -1) and passing (0, 1) and (5, 2). Choose the equation: y = sqrt(x + 4) - 1.",
+  "trap": "sqrt(x - 4) - 1, sqrt(x + 4) + 1, or sqrt(x) + 1"
+ },
+ "DAY165/math-m1-04": {
+  "topic": "pure math",
+  "task": "Graph of a parabola has marked x-intercepts -3 and 4. Find the distance between them: 7.",
+  "trap": "Subtracting absolute values to get 1, or using the y-intercept"
+ },
+ "DAY165/math-m1-14": {
+  "topic": "pure math",
+  "task": "Graph of a downward parabola f has vertex (3, 2). Choose the vertex of the graph of y = f(-x): (-3, 2).",
+  "trap": "(3, -2), (-3, -2), or unchanged (3, 2)"
+ },
+ "DAY165/math-m1-21": {
+  "topic": "pure math",
+  "task": "Quadratic f(x) = ax^2 + bx + c has vertex (4, -18) and positive c. Which value could a be? c = 16a - 18 is positive, so 2 fits, 1 does not.",
+  "trap": "Allowing any positive a, or using -18 as c"
+ },
+ "DAY165/math-m2-12": {
+  "topic": "pure math",
+  "task": "Table: x = 0, 2, 4; exponential f gives 5, 20, 80. Choose the equation: 5(2)^x.",
+  "trap": "5(4)^x from ignoring steps of 2, 20(2)^x, or linear"
+ },
+ "DAY165/math-m2-15": {
+  "topic": "Model rocket launched from the top of a hill",
+  "task": "h(t) = -5t^2 + 40t + 45 meters above the valley floor. How many seconds pass from highest point to landing on the valley floor? 9 - 4 = 5.",
+  "trap": "Assuming 4 by symmetry from launch, or giving 9"
+ },
+ "DAY165/math-m2-21": {
+  "topic": "Region covered by a station when transmitter power changes",
+  "task": "Range is r = 4 sqrt(p) kilometers for power p kilowatts; coverage is a circle. Compose to choose area in terms of p: 16 pi p.",
+  "trap": "4 pi p, 16 pi p^2, or 8 pi sqrt(p)"
+ },
+ "DAY166/math-m1-06": {
+  "topic": "pure math",
+  "task": "f(x) = ax^2 + 7 and f(5) = 57. Without needing a, find f(-5) = 57.",
+  "trap": "-57, -43 from changing the sign of the square term, or 7"
+ },
+ "DAY166/math-m1-08": {
+  "topic": "pure math",
+  "task": "Choose the function that shows exponential growth: 4(1.3)^x, against 4(0.3)^x, 4 + 1.3x, and 4x^1.3 or 4x^2.",
+  "trap": "Mistaking power for exponential, or any base for growth"
+ },
+ "DAY166/math-m1-22": {
+  "topic": "pure math",
+  "task": "f(x) = x^3 + ax and f(2) = 18. Find a = 5, then f(3) = 42.",
+  "trap": "Scaling 18 by 3/2 to get 27, or stopping at a"
+ },
+ "DAY166/math-m2-06": {
+  "topic": "pure math",
+  "task": "f(x) = (x - 3)/(x + 2). For what x is f(x) = 0? 3.",
+  "trap": "Choosing -2 where f is undefined, or evaluating f(0)"
+ },
+ "DAY166/math-m2-13": {
+  "topic": "Teacher's square-root curve applied to quiz scores",
+  "task": "C(s) = 10 sqrt(s) turns raw score s into a curved score. Compare points gained by raw scores 16 and 81: 24 and 9; choose the true statement.",
+  "trap": "Judging by curved totals, or assuming equal boosts"
+ },
+ "DAY166/math-m2-16": {
+  "topic": "Most pieces possible from straight cuts across a round cake",
+  "task": "Table: cuts 1, 2, 3, 4; greatest pieces 2, 4, 7, 11. Each increase is one more than the last. Find the entry for 5 cuts: 16.",
+  "trap": "Repeating 4 to get 15, or doubling to get 22"
+ },
+ "DAY166/math-m2-20": {
+  "topic": "pure math",
+  "task": "f(x) = a abs(x - 3) + 2 and f(5) = 10. Find a = 4, then f(0) = 14.",
+  "trap": "Getting -10 by keeping the bar negative, or using slope from (0, 2)"
+ },
+ "DAY167/math-m1-06": {
+  "topic": "Thinning of air with each kilometer climbed",
+  "task": "D(h) = 1.2(0.9)^h kilograms per cubic meter at h kilometers. Find D(5)/D(4) = 0.9.",
+  "trap": "5/4, 1.2, 0.1, or 1.08"
+ },
+ "DAY167/math-m1-11": {
+  "topic": "Two meshing clock wheels with different tooth counts",
+  "task": "A 60-tooth wheel turns 12 times an hour and drives a wheel with t teeth; teeth passing per hour match. Choose turns per hour: 720/t.",
+  "trap": "12t/60, 5t, or 60/(12t)"
+ },
+ "DAY167/math-m1-19": {
+  "topic": "Ant colony count over one warm season",
+  "task": "A(t) = 200(2)^(t/3), t in weeks. How many ants are added between week 3 and week 9? 1600 - 400 = 1200.",
+  "trap": "Giving 1600, or A(6) = 800 from subtracting times"
+ },
+ "DAY167/math-m1-21": {
+  "topic": "pure math",
+  "task": "f(x) = x(2)^x. Find f(5) = 160.",
+  "trap": "(2x)^x, or 5 times 10 = 50"
+ },
+ "DAY167/math-m2-07": {
+  "topic": "pure math",
+  "task": "How many x-intercepts does the graph of y = x^2 - 10x + 25 have? Perfect square gives 1.",
+  "trap": "Answering 2 by default for a quadratic, or giving 5"
+ },
+ "DAY167/math-m2-11": {
+  "topic": "pure math",
+  "task": "f(x) = 3x - 2 and g(x) = x^2. For positive a, g(f(a)) = 100. Find a = 4.",
+  "trap": "Reversing composition, 3a^2 - 2 = 100, or stopping at 10"
+ },
+ "DAY167/math-m2-15": {
+  "topic": "Second fountain jet identical in shape to the first",
+  "task": "First jet follows y = -0.5(x - 4)^2 + 8. The second follows the same curve moved 3 feet right and 2 feet up. Choose its equation: -0.5(x - 7)^2 + 10.",
+  "trap": "x - 1 from a wrong shift, or changing -0.5"
+ },
+ "DAY168/math-m1-07": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - kx and f(k + 2) = 18. Factor as (k + 2)(2) = 18, so k = 7.",
+  "trap": "Answering 9, or expanding with a lost term"
+ },
+ "DAY168/math-m1-10": {
+  "topic": "Brightness of a pulsing star projected on a dome",
+  "task": "Graph: brightness against days, a wave-like curve with a gridline at level 3. How many times in the interval does brightness equal 3? Four.",
+  "trap": "Counting peaks, or missing one crossing"
+ },
+ "DAY168/math-m1-14": {
+  "topic": "pure math",
+  "task": "f(x) = 12/(x^2 + 3). Find the greatest value of f: denominator is smallest at x = 0, giving 4.",
+  "trap": "12, no greatest value, or 3"
+ },
+ "DAY168/math-m1-21": {
+  "topic": "Grains placed on chessboard squares in the old doubling puzzle",
+  "task": "G(n) = 2^(n - 1) grains go on square n. Find G(6) = 32.",
+  "trap": "64 from ignoring minus 1, 10 from multiplying, or 63 as a running total"
+ },
+ "DAY168/math-m2-06": {
+  "topic": "pure math",
+  "task": "f(x) = x(x - a), a positive, has minimum value -16. Vertex at a/2 gives -a^2/4 = -16, so a = 8.",
+  "trap": "Answering 4, 16, or 64"
+ },
+ "DAY168/math-m2-11": {
+  "topic": "pure math",
+  "task": "f(x) = 1/(x - 2) + 3. Choose the number that is never an output of f: 3.",
+  "trap": "2, the excluded input, 0, or 1"
+ },
+ "DAY168/math-m2-18": {
+  "topic": "Outside surface of a cubic ice block",
+  "task": "An ice cube has edge s centimeters. Choose the function for total surface area: 6s^2.",
+  "trap": "s^3, 4s^2, or 6s"
+ },
+ "DAY168/math-m2-20": {
+  "topic": "pure math",
+  "task": "Graph of cubic f shows zeros -4, 1, 5. How many distinct zeros has f(x) times f(x - 4)? Shifted zeros 0, 5, 9; union has 5.",
+  "trap": "Answering 6 by double-counting 5, or shifting left"
+ },
+ "DAY169/math-m1-07": {
+  "topic": "Paper label around a can of fixed capacity",
+  "task": "Can holds 300 cubic centimeters, radius r. Height is 300/(pi r^2); label area is 2 pi r h. Choose area as a function of r: 600/r.",
+  "trap": "600 pi/r, 300/r, or 600r"
+ },
+ "DAY169/math-m1-09": {
+  "topic": "pure math",
+  "task": "f(x) = abs(x + 2). Choose all x with f(x) = 9: 7 and -11.",
+  "trap": "Only 7, or -7 and 11"
+ },
+ "DAY169/math-m1-21": {
+  "topic": "pure math",
+  "task": "f(x) = a(b)^x, b positive, has y-intercept 54 and f(2) = 6. Find b = 1/3, then f(4) = 2/3.",
+  "trap": "Linear drop of 48 to -42, or using 1/9 per single step to get 54/6561"
+ },
+ "DAY169/math-m2-12": {
+  "topic": "pure math",
+  "task": "f(x) = (x - 5)^2. On which interval is f decreasing? x less than 5.",
+  "trap": "x greater than 5, x less than -5, or x less than 0"
+ },
+ "DAY169/math-m2-16": {
+  "topic": "pure math",
+  "task": "f(x) = x(x - 3)(x + 2). Which listed x makes f(x) positive? -1, against -3, 1, and 2; use signs of factors.",
+  "trap": "Assuming negative inputs always give negative outputs"
+ },
+ "DAY169/math-m2-20": {
+  "topic": "pure math",
+  "task": "f(x) = 2x^2 + kx + 3 and g(x) = f(x) - f(-x). If g(1) = 10, find k: g(x) = 2kx, so 5.",
+  "trap": "Assuming the result is k, giving 10, or canceling every term"
+ },
+ "DAY170/math-m1-04": {
+  "topic": "pure math",
+  "task": "f(x) = 2x^2 - 1. Find f(f(2)) = 97.",
+  "trap": "Squaring f(2) as 49, doubling f(2) to 14, or multiplying 2 by x before squaring"
+ },
+ "DAY170/math-m1-06": {
+  "topic": "pure math",
+  "task": "f(x) = 2x^3 + 4 and f(a) = 58. Find a = 3.",
+  "trap": "Stopping at 27, or dividing 27 by 3 to get 9"
+ },
+ "DAY170/math-m1-08": {
+  "topic": "Water level at a tide pool gauge through one high tide",
+  "task": "Table: hours 0, 2, 4, 6, 8; depth 1, 7, 9, 7, 1 feet, modeled by a quadratic. Choose the vertex of its graph: (4, 9).",
+  "trap": "(9, 4), (2, 7), or (8, 1)"
+ },
+ "DAY170/math-m1-10": {
+  "topic": "pure math",
+  "task": "f(x) = 9^x. Find f(1/2) = 3.",
+  "trap": "4.5, 81, or 1/9"
+ },
+ "DAY170/math-m2-04": {
+  "topic": "pure math",
+  "task": "Choose the point lying on the graph of y = x^3 - 2x^2: (3, 9).",
+  "trap": "(3, -9), (2, 8) dropping a term, or treating powers as products"
+ },
+ "DAY170/math-m2-07": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - 2, g(x) = x + k, and f(g(x)) = x^2 + 10x + 23. Match the middle term: k = 5.",
+  "trap": "k = 10, or k = 25 from the constant"
+ },
+ "DAY170/math-m2-13": {
+  "topic": "Weekend hat-making workshop choosing a selling price",
+  "task": "Each hat costs 12 dollars; at price x, k - 2x hats sell. Profit is greatest at price 21. Zeros 12 and k/2 average to 21, so k = 60; hats sold are 18.",
+  "trap": "Reporting k, or maximizing revenue instead of profit"
+ },
+ "DAY170/math-m2-21": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - 10x + k. For how many integers k are there two distinct x-intercepts, both positive? k from 1 to 24: 24.",
+  "trap": "Including 0 or 25, or ignoring positivity"
+ },
+ "DAY171/math-m1-03": {
+  "topic": "pure math",
+  "task": "Which value is a zero of f(x) = (2x - 7)(x + 3)? 7/2.",
+  "trap": "7, 3, or -7/2"
+ },
+ "DAY171/math-m1-11": {
+  "topic": "Seconds between clicks of a metronome",
+  "task": "I(b) = 60/b seconds between clicks at b beats per minute. Find I(80) = 0.75.",
+  "trap": "80/60, 20 from subtracting, or 1.25"
+ },
+ "DAY171/math-m1-18": {
+  "topic": "Dropped sample falling beside a rover on the Moon",
+  "task": "Table: seconds 1, 2, 3; meters fallen 0.8, 3.2, 7.2. Choose the equation: d = 0.8t^2.",
+  "trap": "0.8t fits only the first row, 1.6t only the second, 0.8(4)^(t - 1) fits two"
+ },
+ "DAY171/math-m1-21": {
+  "topic": "pure math",
+  "task": "f(x) = 2^x and f(a) = 5. Find f(2a + 1) = 50 using exponent rules.",
+  "trap": "11 from 2(5) + 1, 26, 20, or 25"
+ },
+ "DAY171/math-m2-08": {
+  "topic": "Model rocket's climb recorded second by second",
+  "task": "Table: seconds 0, 1, 2, 3; height 0, 35, 60, 75 meters. Find the average rate of climb from second 1 to second 3: 20 meters per second.",
+  "trap": "25 from dividing 75 by 3, or 40 without dividing"
+ },
+ "DAY171/math-m2-12": {
+  "topic": "Chance that a random sample contains no faulty bulb",
+  "task": "Graph: dots fall from sample size 1, passing 0.53 at 6 and 0.48 at 7. What is the smallest sample size with chance under 0.5? 7.",
+  "trap": "Choosing 6, or reading the vertical axis"
+ },
+ "DAY171/math-m2-14": {
+  "topic": "pure math",
+  "task": "The graph of a quadratic function opens downward and has y-intercept (0, 6). How many x-intercepts must it have? Exactly two.",
+  "trap": "Cannot be determined, one, or none"
+ },
+ "DAY171/math-m2-21": {
+  "topic": "Two collectible tokens, one gaining and one losing value",
+  "task": "Token A is worth 100 and doubles every 5 years; Token B is worth 3,200 and halves every 5 years. When are they equal? 2^(2t/5) = 32, so 12.5 years.",
+  "trap": "25 from ignoring one change, or 5 periods misread as years"
+ },
+ "DAY172/math-m1-04": {
+  "topic": "pure math",
+  "task": "Choose the equation whose graph has its vertex at the origin: y = 7x^2, against y = x^2 + 7, (x - 7)^2, and x^2 - 7x.",
+  "trap": "Thinking zero y-intercept alone is enough"
+ },
+ "DAY172/math-m1-12": {
+  "topic": "pure math",
+  "task": "f(x) = 2x^2. Choose the expression equal to f(3x): 18x^2.",
+  "trap": "6x^2, 12x^2, or 36x^2"
+ },
+ "DAY172/math-m1-16": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 + bx + c has minimum -9, y-intercept 16, and a vertex with positive x-coordinate. h^2 = 25; choose the axis x = 5.",
+  "trap": "x = 4 from the root of 16, x = -5, or x = 25"
+ },
+ "DAY172/math-m2-01": {
+  "topic": "Canal lock chamber emptying through its sluices",
+  "task": "d(t) = 0.04(10 - t)^2 meters above the lower canal, t in minutes, 0 to 10. Interpret 10: minutes until levels match.",
+  "trap": "Starting depth, rate of emptying, or final depth"
+ },
+ "DAY172/math-m2-03": {
+  "topic": "Pitch rising octave by octave on a piano",
+  "task": "F(n) = 110(2)^n hertz gives the pitch n octaves above a certain note. Find the pitch three octaves above: 880.",
+  "trap": "660 from multiplying by 6, 440, or 330"
+ },
+ "DAY172/math-m2-10": {
+  "topic": "Tracer sample with an eight-day half-life",
+  "task": "A sample starts at 80 milligrams and half remains after every 8 days. Choose the amount after t days: 80(1/2)^(t/8).",
+  "trap": "Exponent 8t, exponent t, or dividing 80 by 2t"
+ },
+ "DAY172/math-m2-18": {
+  "topic": "Two printing presses losing value in different ways",
+  "task": "Table: at years 0 and 2 both presses are 48,000 and 27,000; one falls linearly, one exponentially. Choose the correct comparison: at year 1 linear is higher, at year 4 exponential is higher.",
+  "trap": "Assuming equal always, or reversing the order"
+ },
+ "DAY173/math-m1-01": {
+  "topic": "pure math",
+  "task": "Find the least value of f(x) = sqrt(x) + 3 over its domain: 3.",
+  "trap": "0, 4 from using x = 1, or no least value"
+ },
+ "DAY173/math-m1-05": {
+  "topic": "Money owed on a family loan with yearly interest and no payments",
+  "task": "B(t) = 500(1.06)^t dollars owed after t years. How much interest is added in the first year? 30.",
+  "trap": "530 the balance, 6, or 60"
+ },
+ "DAY173/math-m1-08": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - 12x + 40 and g(x) = f(x - 3). For what x is g least? Vertex moves from 6 to 9.",
+  "trap": "3 from shifting left, 6 unchanged, or giving the minimum value 4"
+ },
+ "DAY173/math-m1-11": {
+  "topic": "Chance that every item in a tested batch passes",
+  "task": "Each item independently passes with probability 0.98. Choose the function for the chance that all n pass: 0.98^n.",
+  "trap": "0.98n, 1 - 0.02n, or 0.02^n"
+ },
+ "DAY173/math-m2-07": {
+  "topic": "Growth of a market town between ten-year counts",
+  "task": "Graph: curve through (0, 2), (10, 4), (20, 8), years and thousands. How long does the population take to double? 10 years.",
+  "trap": "2, 4, or 20"
+ },
+ "DAY173/math-m2-12": {
+  "topic": "House of cards built several stories high",
+  "task": "C(n) = n(3n + 1)/2 gives cards needed for n stories. Find C(4) = 26.",
+  "trap": "Forgetting to halve gives 52, or 3n without the 1 gives 24"
+ },
+ "DAY173/math-m2-15": {
+  "topic": "pure math",
+  "task": "f(x) = 2^x and g(x) = x^2. For which listed x is g(x) greater than f(x)? 3, against 1, 4, and 5.",
+  "trap": "Assuming an exponential is always larger, or accepting the tie at 4"
+ },
+ "DAY173/math-m2-21": {
+  "topic": "pure math",
+  "task": "f(x) = x^2 - x. Table gives g(2) = 4, g(5) = 20, g(7) = -4, g(9) = 0. For which x is f(g(x)) = 20? Need g(x) = 5 or -4, so 7.",
+  "trap": "Choosing 5 where g(x) = 20, or 2 by losing the sign"
+ },
+ "DAY174/math-m1-04": {
+  "topic": "pure math",
+  "task": "Choose where the graph of y = -(3)^x crosses the y-axis: (0, -1).",
+  "trap": "(0, 1), (0, -3), or (0, 0)"
+ },
+ "DAY174/math-m1-10": {
+  "topic": "pure math",
+  "task": "Table: x = 2, 4, 8; y = 40, 20, 10. Choose the equation: y = 80/x.",
+  "trap": "40(1/2)^x, 40 - 10x type linear rule, or 20x"
+ },
+ "DAY174/math-m1-21": {
+  "topic": "pure math",
+  "task": "f(x) = 2^x + 2^(-x) and f(a) = 5. Square the sum to find f(2a) = 23.",
+  "trap": "25 by forgetting the cross term, 10 by doubling, or 27"
+ },
+ "DAY174/math-m2-08": {
+  "topic": "pure math",
+  "task": "f(x) = a sqrt(x) + b, f(4) = 11, f(9) = 14. Find a = 3, b = 5, then f(25) = 20.",
+  "trap": "Linear extension to 23.6, or using x instead of its root"
+ },
+ "DAY174/math-m2-13": {
+  "topic": "pure math",
+  "task": "Graph of a downward parabola has vertex (2, 9). For what constant k does y = f(x) + k have exactly one x-intercept? -9.",
+  "trap": "9, -2, or 0"
+ },
+ "DAY174/math-m2-15": {
+  "topic": "Power a battery pack delivers to a device of varying resistance",
+  "task": "P(r) = 36r/(r + 2)^2 watts. The power at r = 1 equals the power at one other resistance; find it: 4.",
+  "trap": "Mirroring about r = 2 to get 3, or reporting power"
+ },
+ "DAY174/math-m2-22": {
+  "topic": "pure math",
+  "task": "f(x) = abs(2x - 10) and f(a) = f(a + 4). The inputs are symmetric about 5, so a = 3.",
+  "trap": "Giving 5 or 7, or setting insides equal and finding no solution"
+ },
+ "DAY175/math-m1-05": {
+  "topic": "pure math",
+  "task": "Which number cannot be a value of f(x) = x^2 + 2 for real x? 1, against 2, 3, and 11.",
+  "trap": "Rejecting 3 because it seems not a square, or rejecting 2"
+ },
+ "DAY175/math-m1-11": {
+  "topic": "Resale value of a workshop lathe over its first years",
+  "task": "Graph: decreasing curve from (0, 24) through (3, 12), thousands of dollars. After how many years is the value half the original? 3.",
+  "trap": "Reading value 3, or half the time shown"
+ },
+ "DAY175/math-m1-14": {
+  "topic": "pure math",
+  "task": "Find the distance between the two x-intercepts of y = x^2 - 49: 14.",
+  "trap": "7, 49, or 0"
+ },
+ "DAY175/math-m1-21": {
+  "topic": "Height of one bucket on a turning water wheel",
+  "task": "Graph: smooth repeating curve between lowest height 1 meter and highest 7 meters. Choose the radius of the bucket's circle: 3 meters.",
+  "trap": "Diameter 6, greatest height 7, or midline height 4"
+ },
+ "DAY175/math-m2-01": {
+  "topic": "pure math",
+  "task": "f(x) = (x - 1)^2 for x from -3 to 2 inclusive. Choose the greatest value of f: 16 at x = -3.",
+  "trap": "1 from the right end, 4, or 0 at the vertex"
+ },
+ "DAY175/math-m2-05": {
+  "topic": "Two neighboring towns whose growth curves match except for a delay",
+  "task": "Graph, t in decades, thousands: exponential A through (0, 4), (2, 9); B is A shifted right one decade. B is what fraction of A at every time? 2/3.",
+  "trap": "4/9 from two decades, 3/2 inverted, or assuming a constant difference"
+ },
+ "DAY175/math-m2-14": {
+  "topic": "pure math",
+  "task": "f(x) = (x - 4)^2 + (x - 10)^2. For what x is f least? Expand or use symmetry: 7.",
+  "trap": "4 or 10 making one square zero, or the minimum value 18"
+ }
+}

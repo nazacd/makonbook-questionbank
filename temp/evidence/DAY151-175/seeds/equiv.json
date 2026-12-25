@@ -1,0 +1,392 @@
+{
+ "DAY151/math-m1-07": {
+  "topic": "Doubled round score in a two-round family dice game",
+  "task": "Round one scores 3n + 5 and is doubled; round two scores n - 4. Expand 2(3n + 5) + (n - 4) and combine to 7n + 6.",
+  "trap": "Doubling only the first term; adding 4 instead of subtracting; doubling both rounds"
+ },
+ "DAY151/math-m2-01": {
+  "topic": "pure math",
+  "task": "Multiply a monomial by a trinomial: 3x(x^2 - 5x + 2) = 3x^3 - 15x^2 + 6x.",
+  "trap": "Multiplying only the first term; adding exponents wrongly; losing the negative sign"
+ },
+ "DAY151/math-m2-05": {
+  "topic": "Circular area swept by a turbine rotor whose radius is given as a multiple of k",
+  "task": "Rotor radius is 5k meters. Substitute into pi r^2 and square the whole product to get 25 pi k^2.",
+  "trap": "Squaring only k; doubling 5 instead of squaring; using circumference"
+ },
+ "DAY152/math-m1-18": {
+  "topic": "pure math",
+  "task": "Divide (2x^2 + 7x + 9) by (x + 2), x > 0, and choose the quotient-plus-remainder form 2x + 3 + 3/(x + 2).",
+  "trap": "Remainder with wrong sign; writing remainder without divisor; sign error in subtracting during division"
+ },
+ "DAY152/math-m2-01": {
+  "topic": "Total time of a training run with a faster first part and slower second part",
+  "task": "Runner covers 4 miles at p minutes per mile, then 3 miles at p + 2 minutes per mile. Write total minutes as one simplified expression, 7p + 6.",
+  "trap": "Adding 2 only once; dividing by pace; multiplying all miles by 2"
+ },
+ "DAY152/math-m2-18": {
+  "topic": "Fahrenheit temperature above a town when air cools steadily with height",
+  "task": "Ground is T degrees Celsius; air cools 6.5 degrees Celsius per kilometer. Given F = 1.8C + 32, substitute C = T - 6.5k and expand to 1.8T - 11.7k + 32.",
+  "trap": "Not scaling the 6.5; scaling 32 too; sign reversal on cooling"
+ },
+ "DAY153/math-m1-18": {
+  "topic": "pure math",
+  "task": "Simplify the product [(x^2 - 16)/(x^2 + 2x)] times [x/(x - 4)], x > 4: factor both quadratics, cancel common factors, get (x + 4)/(x + 2).",
+  "trap": "Cancelling terms rather than factors; keeping x - 4 instead of x + 4; leaving an extra x"
+ },
+ "DAY153/math-m2-07": {
+  "topic": "Launch-to-landing time built into a model rocket's height formula",
+  "task": "Height -16t^2 + 96t is rewritten as -16t(t - k). Factor out -16t and give k = 6.",
+  "trap": "Answering 96 or -6; dividing by 16 without tracking the sign"
+ },
+ "DAY154/math-m1-08": {
+  "topic": "Page count of a hand-sewn book made of folded sheets plus extra endpaper sheets",
+  "task": "Each folded sheet makes 4 pages. The book has n sections of s sheets plus 2 extra folded sheets. Total pages 4(ns + 2) = 4ns + 8.",
+  "trap": "Not multiplying the extra sheets by 4; adding n and s; multiplying each factor by 4"
+ },
+ "DAY154/math-m2-02": {
+  "topic": "Two carpet pieces cut for a hallway and a closet",
+  "task": "Pieces measure 8 by (x + 5) feet and 3 by x feet. Their combined area is written ax + 40; expand and combine to find a = 11.",
+  "trap": "Multiplying 8 and 3 for 24, or using only 8 from the first piece"
+ },
+ "DAY154/math-m2-16": {
+  "topic": "Quiz with points for right answers, penalties for wrong ones, and blanks",
+  "task": "Of 40 questions, c are correct, b blank, the rest wrong. Correct earns 5, wrong loses 2, blank 0. Express wrong count, simplify 5c - 2(40 - b - c) to 7c + 2b - 80.",
+  "trap": "Failing to distribute -2 to all terms; penalizing blanks; treating all noncorrect as wrong"
+ },
+ "DAY155/math-m2-08": {
+  "topic": "Outside surface of an open paper cup modeled as a cylinder with a base but no lid",
+  "task": "Surface is pi r^2 + 2 pi r h. Choose the equivalent factored form pi r(r + 2h).",
+  "trap": "Leaving r^2 inside after factoring; dropping the 2; factoring r from only one term"
+ },
+ "DAY155/math-m2-18": {
+  "topic": "pure math",
+  "task": "Add 5/(x^2 - 9) + 1/(x + 3), x > 3: see that x + 3 divides x^2 - 9, rewrite the second fraction, get (x + 2)/(x^2 - 9).",
+  "trap": "Adding numerators and denominators directly; numerator x + 8 from using the wrong factor"
+ },
+ "DAY156/math-m1-03": {
+  "topic": "pure math",
+  "task": "Multiply two monomials (-3x^2 y)(4x y^3): multiply coefficients, add exponents of like bases, get -12x^3 y^4.",
+  "trap": "Multiplying exponents; ignoring the exponent 1; adding coefficients"
+ },
+ "DAY156/math-m2-04": {
+  "topic": "pure math",
+  "task": "Identify a quadratic factor of x^4 + 64 with integer coefficients: add and subtract 16x^2, giving (x^2 + 8)^2 - (4x)^2, so x^2 + 4x + 8 is a factor.",
+  "trap": "Thinking x^2 + 8 or x^2 - 8 divides it; middle coefficient 8 instead of 4"
+ },
+ "DAY157/math-m1-08": {
+  "topic": "pure math",
+  "task": "Factor x^2 - 3x - 28 into two binomials by finding numbers with product -28 and sum -3: (x - 7)(x + 4).",
+  "trap": "Swapped signs giving +3x; pairs with product 28 only; sum and product reversed"
+ },
+ "DAY157/math-m1-18": {
+  "topic": "Distance a slow lunar rover covers at a steady speed",
+  "task": "Rover travels at 2x - 1 kilometers per hour for x + 3 hours, x > 1. Multiply speed by time and expand to 2x^2 + 5x - 3.",
+  "trap": "Multiplying only first and last terms; adding speed and time; sign error in middle term"
+ },
+ "DAY157/math-m2-10": {
+  "topic": "Share of a tea blend left after two named ingredients are measured",
+  "task": "A t-gram blend is 1/4 mint and 2/5 green tea; the rest is black tea. Combine t - t/4 - 2t/5 with a common denominator to 7t/20.",
+  "trap": "Giving the used part 13t/20; adding denominators; subtracting only one ingredient"
+ },
+ "DAY158/math-m1-04": {
+  "topic": "Monthly bill of a phone plan that charges only for minutes beyond an allowance",
+  "task": "Bill is 12 + 0.10(m - 200) dollars for m > 200 minutes. Distribute and combine constants to get 0.10m - 8.",
+  "trap": "Not distributing 0.10; adding 20 instead of subtracting; combining 12 and 0.10"
+ },
+ "DAY158/math-m1-09": {
+  "topic": "Morning and afternoon rental receipts for canoes and kayaks with one refund",
+  "task": "Canoe costs c, kayak k dollars. Morning 3 canoes and 5 kayaks; afternoon 4 canoes and 2 kayaks; one kayak refunded. Combine like terms: 7c + 6k.",
+  "trap": "Adding the refund; combining unlike terms into 13ck; subtracting the refund from canoes"
+ },
+ "DAY158/math-m2-12": {
+  "topic": "Water level in a tide pool that drains and then refills",
+  "task": "Level starts at L centimeters, falls 2x + 3, then rises 5x - 1. Simplify L - (2x + 3) + (5x - 1) to L + 3x - 4.",
+  "trap": "Not distributing the subtraction to 3, giving +2; adding both changes; reversing directions"
+ },
+ "DAY158/math-m2-16": {
+  "topic": "Colored border left around the text panel of an exhibit banner",
+  "task": "Banner is 2x + 10 by x + 6 inches; its text panel is 2x by x. Border area is ax + 60. Subtract areas and find a = 22.",
+  "trap": "Adding dimension differences to 16; forgetting one cross product and giving 10 or 12"
+ },
+ "DAY159/math-m1-09": {
+  "topic": "pure math",
+  "task": "Factor a negative common factor from -6x^2 + 18x to match a completely factored form, -6x(x - 3).",
+  "trap": "Keeping x + 3 after removing a negative; dividing out x from one term only"
+ },
+ "DAY159/math-m1-18": {
+  "topic": "pure math",
+  "task": "Simplify (x^2 - 25)/(x - 5), x not 5, by factoring the numerator as a difference of squares and cancelling to x + 5.",
+  "trap": "Cancelling x with x^2 and 25 with 5 termwise; choosing x - 5"
+ },
+ "DAY159/math-m2-02": {
+  "topic": "Seats on a train whose cars mix wide rows and narrow rows",
+  "task": "Each of c cars has a rows of 4 seats and b rows of 3 seats. Choose the expanded form of c(4a + 3b): 4ac + 3bc.",
+  "trap": "Distributing c to one term only; multiplying a and b; using 7ab"
+ },
+ "DAY159/math-m2-14": {
+  "topic": "Combined garage charge for two cars parked for related lengths of time",
+  "task": "First hour costs $5, each additional hour $3. One car stays h hours, another 2h + 1 hours (whole numbers). Build both charges, subtracting the first hour, and simplify to 9h + 7.",
+  "trap": "Charging $3 for the first hour also; using 2h + 1 as additional hours; one entry fee only"
+ },
+ "DAY160/math-m2-05": {
+  "topic": "Unpaid loan balance that grows by the same factor every month",
+  "task": "With no payments, a balance after n months is P(1.02)^n. It then grows two more months. Choose the single-power form P(1.02)^(n + 2).",
+  "trap": "Multiplying exponents to 2n; doubling the balance; multiplying the bases"
+ },
+ "DAY160/math-m2-15": {
+  "topic": "pure math",
+  "task": "(x^2 + ax + 3)(x^2 - 2x + b) has x^3 coefficient 5 and x coefficient 22. Match coefficients: a = 7, b = 4. Then ask the x^2 coefficient, -7.",
+  "trap": "Omitting one of three x^2 products; sign error on -2a; stopping at a or b"
+ },
+ "DAY161/math-m1-02": {
+  "topic": "pure math",
+  "task": "Recognize 9x^2 + 12x + 4 as a perfect square trinomial and choose (3x + 2)^2.",
+  "trap": "Choosing (9x + 2)^2, (3x + 4)^2, or (3x + 2)(3x - 2)"
+ },
+ "DAY161/math-m1-04": {
+  "topic": "pure math",
+  "task": "Simplify sqrt(12) + sqrt(27): pull square factors out of each radical, then combine like radicals to 5 sqrt(3).",
+  "trap": "Adding radicands to sqrt(39); adding to 5 sqrt(6); pulling out 4 and 9 unsquared"
+ },
+ "DAY161/math-m2-02": {
+  "topic": "Six equal ropes cut from two joined lengths for a climbing net",
+  "task": "Total rope is 12a + 18b meters. Choose the form showing 6 equal ropes and the length of each: 6(2a + 3b).",
+  "trap": "Factoring only one term; common factor 3 or 2 that does not show six ropes"
+ },
+ "DAY161/math-m2-09": {
+  "topic": "pure math",
+  "task": "Simplify (x^5 / x^2)^4, x > 0: subtract exponents inside, then multiply by the outer power, giving x^12.",
+  "trap": "Dividing exponents; adding 4 to get x^7; applying the outer power only to the numerator"
+ },
+ "DAY162/math-m1-03": {
+  "topic": "pure math",
+  "task": "Simplify (x + 9)(x - 9) + 81: the product is a difference of squares and the constants cancel, leaving x^2.",
+  "trap": "Expecting a leftover 18x term; giving x^2 + 162 from a sign error"
+ },
+ "DAY162/math-m1-22": {
+  "topic": "pure math",
+  "task": "27^(2x) times 9^(x + 1) equals 3^(ax + b) for all x. Convert to base 3, add exponents 6x and 2x + 2, and report a + b = 10.",
+  "trap": "Not doubling the 1 in x + 1, giving 9; adding bases"
+ },
+ "DAY162/math-m2-02": {
+  "topic": "pure math",
+  "task": "For x > 1, rewrite sqrt(x + 2 sqrt(x - 1)) without a nested radical: split x as (x - 1) + 1, see a perfect square, get sqrt(x - 1) + 1.",
+  "trap": "Taking the root of each term; using sqrt(x) + 1; dropping the constant 1"
+ },
+ "DAY162/math-m2-18": {
+  "topic": "Splitting all campers into equal cabin groups when both counts depend on x",
+  "task": "2x^2 + kx + 21 campers split into x + 7 equal groups, with a linear expression for group size for all x. Match the other factor 2x + 3 to find k = 17.",
+  "trap": "Giving 3, the group constant; forgetting the factor 2 in 14x, giving k = 10"
+ },
+ "DAY163/math-m1-04": {
+  "topic": "pure math",
+  "task": "(x^(1/4))^20 equals x^n for all positive x. Multiply the exponents to find n = 5.",
+  "trap": "Adding exponents to get 20.25; dividing the wrong way for 80"
+ },
+ "DAY163/math-m1-09": {
+  "topic": "Volume of insulation between the inner tank and outer shell of a cylindrical water heater",
+  "task": "Insulation volume is pi R^2 h - pi r^2 h. Factor the common part and choose the equivalent form pi h(R^2 - r^2).",
+  "trap": "Writing pi h(R - r)^2; factoring out h^2; losing pi or h from the common factor"
+ },
+ "DAY163/math-m2-04": {
+  "topic": "pure math",
+  "task": "For x > 0, 3/x + 5/(2x) = k/(2x). Use the common denominator 2x and give k = 11.",
+  "trap": "Adding numerators directly for 8; doubling both numerators for 16"
+ },
+ "DAY163/math-m2-19": {
+  "topic": "Straight-line depreciation of a machine from purchase price to resale value",
+  "task": "Price C falls evenly to S over 10 years; value after n years is C - (C - S)n/10. Regroup as C(1 - n/10) + S(n/10).",
+  "trap": "Sign error on the S term; swapping the weights of C and S; treating decline as C n/10"
+ },
+ "DAY164/math-m1-04": {
+  "topic": "pure math",
+  "task": "Expand (x - 2)(x^2 + 2x + 4) and combine; the middle terms cancel, leaving x^3 - 8.",
+  "trap": "Leaving uncancelled x^2 or x terms through sign errors; giving x^3 + 8"
+ },
+ "DAY164/math-m1-20": {
+  "topic": "pure math",
+  "task": "Given x^4 - 81, decide which listed expression is NOT a factor: apply difference of squares twice, so x^2 + 9, x + 3, x - 3 are factors but x^2 + 3 is not.",
+  "trap": "Stopping after one step and rejecting x - 3; assuming sums of squares cannot be factors"
+ },
+ "DAY164/math-m2-02": {
+  "topic": "pure math",
+  "task": "Factor x^2 y^2 - 36 by treating xy as one quantity: (xy + 6)(xy - 6).",
+  "trap": "Using (xy - 6)^2; splitting as (x + 6)(y - 6); using 18 for half of 36"
+ },
+ "DAY164/math-m2-18": {
+  "topic": "How one new household changes a town's average household size",
+  "task": "A town has p people in h households; one household of n people arrives. Subtract old mean from new, (p + n)/(h + 1) - p/h, and simplify to (hn - p)/(h(h + 1)).",
+  "trap": "Subtracting numerators and denominators; sign reversal; ignoring the added household in the total"
+ },
+ "DAY165/math-m1-09": {
+  "topic": "Vine totals in two vineyard plots with equal row lengths",
+  "task": "Every row has v vines. One plot has r rows, the other r + 3. Write rv + (r + 3)v as the single product v(2r + 3).",
+  "trap": "Adding 3 without multiplying by v; factoring to v^2; writing v(r + 3)"
+ },
+ "DAY165/math-m1-18": {
+  "topic": "Window pane with one right-triangular corner cut away",
+  "task": "A (2x + 6) by (x + 4) inch pane loses a right-triangle corner with legs x and 4 inches. Expand, subtract half of 4x, get 2x^2 + 12x + 24.",
+  "trap": "Forgetting the one-half; adding the triangle; omitting a cross term"
+ },
+ "DAY165/math-m2-01": {
+  "topic": "Raising a string's frequency by semitone steps in equal temperament",
+  "task": "Each semitone multiplies frequency by 2^(1/12). Frequency f is raised 3 semitones, then 4 more. Combine the powers of 2 to get f times 2^(7/12).",
+  "trap": "Multiplying 3 and 4 to get 2^1; adding factors; raising f to a power"
+ },
+ "DAY165/math-m2-19": {
+  "topic": "pure math",
+  "task": "(15x^3)(2x^2)/(6x^4) equals kx for x > 0. Multiply, divide coefficients, and give k = 5.",
+  "trap": "Adding 15 and 2; reporting the unreduced 30"
+ },
+ "DAY166/math-m1-09": {
+  "topic": "pure math",
+  "task": "Expand the square of a binomial with a squared term: (x^2 + 3)^2 = x^4 + 6x^2 + 9.",
+  "trap": "Omitting the middle term; middle term 3x^2; writing 6x or x^2 for wrong powers"
+ },
+ "DAY166/math-m2-04": {
+  "topic": "pure math",
+  "task": "(x + 8)^2 - x^2 equals 16x + k for all x. Expand, cancel x^2, and give k = 64.",
+  "trap": "Using 8 or 16 by doubling rather than squaring the constant"
+ },
+ "DAY166/math-m2-18": {
+  "topic": "Average speed of a funicular that climbs slower than it descends the same track",
+  "task": "Track of length d is climbed at speed u and descended at speed v. Average speed is 2d/(d/u + d/v); simplify the complex fraction to 2uv/(u + v).",
+  "trap": "Averaging speeds as (u + v)/2; leaving d; inverting the final fraction; losing the 2"
+ },
+ "DAY167/math-m1-12": {
+  "topic": "Beads left in a square tray after some are removed",
+  "task": "A tray has n + 2 rows of n + 2 beads; 3n beads are taken out. Expand (n + 2)^2 - 3n and combine to n^2 + n + 4.",
+  "trap": "Squaring terms separately, giving n^2 - 3n + 4; adding 3n"
+ },
+ "DAY167/math-m2-01": {
+  "topic": "pure math",
+  "task": "Simplify -2x(3x - 4) + 5x: distribute the negative monomial and combine only like terms, giving -6x^2 + 13x.",
+  "trap": "Getting -8x and so -3x; combining x^2 with x terms"
+ },
+ "DAY167/math-m2-08": {
+  "topic": "Cone-shaped sculpture enlarged from a small studio model",
+  "task": "The enlarged cone has radius 3r and height 4h. Its volume, by (1/3) pi (radius)^2 (height), equals k pi r^2 h; find k = 12.",
+  "trap": "Not squaring 3, giving 4; forgetting one-third, giving 36"
+ },
+ "DAY168/math-m1-04": {
+  "topic": "pure math",
+  "task": "Divide (x^2/6) by (x/3), x > 0: multiply by the reciprocal and reduce to x/2.",
+  "trap": "Multiplying without inverting, x^3/18; inverting the first fraction, 2/x; dropping x"
+ },
+ "DAY168/math-m1-18": {
+  "topic": "Extra distance gained by walking on a moving escalator instead of standing",
+  "task": "In t seconds a walker covers t(w + e) feet and a stander te feet. Find the simplified difference, tw.",
+  "trap": "Distributing t to only one term; adding distances; subtracting speeds without time"
+ },
+ "DAY168/math-m2-14": {
+  "topic": "When a water jet launched from a raised nozzle returns to pool level",
+  "task": "Height above the pool is -5t^2 + 15t + 20. Which equivalent form shows the landing time as a constant? Factor: -5(t + 1)(t - 4).",
+  "trap": "Choosing correct vertex or partly factored forms that do not show 4; or factors with reversed signs"
+ },
+ "DAY169/math-m1-03": {
+  "topic": "Mailing invitations when half of the envelopes need a second stamp",
+  "task": "Each of n envelopes costs e and each stamp s; every envelope gets one stamp, half get another. Combine ne + ns + (n/2)s to n(e + 1.5s).",
+  "trap": "Counting second stamps for all; applying the half to envelopes; using 0.5s only"
+ },
+ "DAY169/math-m2-03": {
+  "topic": "pure math",
+  "task": "Factor 2x^2 + 14x + 24 completely: take out 2 first, then factor the trinomial to 2(x + 3)(x + 4).",
+  "trap": "Pairs summing to 14 rather than 7; losing the 2; using 2 and 6"
+ },
+ "DAY169/math-m2-08": {
+  "topic": "pure math",
+  "task": "Rewrite (a^(-3) b^2)^2, a and b positive, with positive exponents only: b^4/a^6.",
+  "trap": "Adding the outer exponent; treating the negative exponent as a negative coefficient; inverting b"
+ },
+ "DAY170/math-m1-11": {
+  "topic": "Expected score of the opponent in a rating formula for a chess club",
+  "task": "One player's expected score is 1/(1 + q), q > 0; the two scores add to 1. Simplify 1 - 1/(1 + q) to q/(1 + q).",
+  "trap": "Subtracting numerators only to get 0; giving 1/q or -q/(1 + q); keeping an extra 2 in numerator"
+ },
+ "DAY170/math-m2-02": {
+  "topic": "pure math",
+  "task": "Simplify (1/2)(6x - 10) - (1/3)(9x + 12): distribute both fractions; the x terms cancel, leaving the constant -9.",
+  "trap": "Not distributing the minus to 4, giving -1; keeping a 6x term"
+ },
+ "DAY170/math-m2-08": {
+  "topic": "Medicine amount written with a quarter-factor and with a half-factor",
+  "task": "After n days the amount is D(1/4)^n. Choose the equal expression with base 1/2: rewrite 1/4 as (1/2)^2 to get D(1/2)^(2n).",
+  "trap": "Halving the exponent; doubling D; adding 2 to the exponent"
+ },
+ "DAY171/math-m1-04": {
+  "topic": "pure math",
+  "task": "Simplify (5x^3 - 2x) + (x^2 + 6x) - x^3, matching degrees though some are absent in each group: 4x^3 + x^2 + 4x.",
+  "trap": "Combining terms of different degree; making 5x^3 - x^3 equal 5; sign error on -2x"
+ },
+ "DAY171/math-m2-15": {
+  "topic": "Extra singers needed when a choir's widening rows are doubled in number",
+  "task": "Front row has f singers, each later row 2 more; n rows hold n(f + n - 1). Find the added singers when rows become 2n: n(f + 3n - 1).",
+  "trap": "Assuming the total doubles; replacing n once only; subtracting inside parentheses without multiplying"
+ },
+ "DAY171/math-m2-22": {
+  "topic": "Volume lost when a cube of ice shrinks evenly on every edge",
+  "task": "Edge x centimeters shrinks to x - 2, x > 2. Volume lost is 6(x - h)^2 + k. Expand x^3 - (x - 2)^3 to 6x^2 - 12x + 8, complete the square, report h + k = 3.",
+  "trap": "Leaving k = 8 or subtracting 1 instead of 6 when completing the square"
+ },
+ "DAY172/math-m1-05": {
+  "topic": "Combined surface of a long fish pond and a small square pond",
+  "task": "Ponds measure 5x by 2x + 3 and x by x feet. Add the areas and simplify to 11x^2 + 15x.",
+  "trap": "Not distributing to 3; adding exponents to x^4; omitting the small pond's coefficient 1"
+ },
+ "DAY172/math-m1-21": {
+  "topic": "pure math",
+  "task": "Factor the greatest common factor from 12x^3 - 8x^2 + 4x: 4x(3x^2 - 2x + 1).",
+  "trap": "Dropping the final 1; writing 0 or x in its place; sign error on middle term"
+ },
+ "DAY172/math-m2-08": {
+  "topic": "pure math",
+  "task": "(x + 4)(x + 5) - (x^2 + 20) equals kx for all x. Expand, cancel, and give k = 9.",
+  "trap": "Multiplying 4 and 5 for 20; using only one cross term"
+ },
+ "DAY173/math-m1-10": {
+  "topic": "Sail area of a kite found from its two crossed sticks",
+  "task": "A kite's area is half the product of its perpendicular diagonals, 2x + 6 and 3x - 4 inches, x > 2. Halve one factor first, then expand to 3x^2 + 5x - 12.",
+  "trap": "Omitting the half; halving both factors; sign error in the cross terms"
+ },
+ "DAY173/math-m2-05": {
+  "topic": "Three legs of an orienteering course described relative to one another",
+  "task": "First leg is d hundred meters; second is 3 more than twice the first; third is 5 less than the second. Total: 5d + 1.",
+  "trap": "Third leg taken as 5 less than the first; adding 5; miscounting d terms"
+ },
+ "DAY173/math-m2-16": {
+  "topic": "Combined horizon range of two radio towers of different heights",
+  "task": "Range of a tower of height H is c sqrt(H). Towers of heights 8h and 18h have total range c sqrt(nh). Combine like radicals, 5 sqrt(2h), and find n = 50.",
+  "trap": "Adding radicands for 26; moving 5 inside without squaring, giving 10"
+ },
+ "DAY174/math-m1-08": {
+  "topic": "Flowers shared equally among bouquets when both counts are expressions",
+  "task": "x^2 + 7x + 12 flowers are divided equally into x + 3 bouquets. Factor the total and give x + 4 flowers per bouquet.",
+  "trap": "Dividing termwise; choosing the bouquet count; using x + 9 by subtracting constants"
+ },
+ "DAY174/math-m1-12": {
+  "topic": "Outer ring of an archery target surrounding a colored center",
+  "task": "Center circle has radius r inches; the ring reaches radius r + 2. Expand pi(r + 2)^2 - pi r^2 to pi(4r + 4).",
+  "trap": "Squaring the width only, 4 pi; middle term 2r; giving the full target area"
+ },
+ "DAY174/math-m2-02": {
+  "topic": "Club members who answered a poll but did not pick the most popular choice",
+  "task": "Of m members, 3/5 answered; 1/4 of those chose option A. Members who answered but did not choose A: (3/5)(3/4)m = 9m/20.",
+  "trap": "Giving those who chose A; subtracting 1/4 of all members; including nonrespondents"
+ },
+ "DAY174/math-m2-18": {
+  "topic": "pure math",
+  "task": "Factor 4x^2 - y^2 + 6y - 9: group the last three terms as -(y - 3)^2, then use difference of squares: (2x + y - 3)(2x - y + 3).",
+  "trap": "Grouping without changing signs; sign slip in the second factor; pairing only 4x^2 - y^2"
+ },
+ "DAY175/math-m1-04": {
+  "topic": "pure math",
+  "task": "Write 2/x - 1/x^2, x > 0, as one fraction with denominator x^2: (2x - 1)/x^2.",
+  "trap": "Subtracting numerators directly to get 1/x^2; multiplying the wrong numerator by x"
+ },
+ "DAY175/math-m2-02": {
+  "topic": "Printable area of a yearbook page inside equal margins",
+  "task": "A w by h inch page has 1-inch margins on all four sides. Expand (w - 2)(h - 2) to wh - 2w - 2h + 4.",
+  "trap": "Removing one margin per direction; sign of final 4 wrong; omitting cross terms"
+ }
+}

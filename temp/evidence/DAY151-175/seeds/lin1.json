@@ -1,0 +1,432 @@
+{
+ "DAY151/math-m1-03": {
+  "topic": "pure math",
+  "task": "Give four short equations with x on both sides. Ask which has no solution: match x-coefficients and look for unequal constants, e.g. 5x + 2 = 5x + 8.",
+  "trap": "Choosing the identity, the equation with solution 0, or one with a negative solution."
+ },
+ "DAY151/math-m1-15": {
+  "topic": "Mailing 20 club invitations, each needing one 12-cent envelope and one stamp",
+  "task": "All 20 letters cost $15.40 for envelopes and stamps together. Find one stamp's price from 20(s + 0.12) = 15.40.",
+  "trap": "Subtracting only one envelope's cost, giving the per-letter total, or adding 0.12."
+ },
+ "DAY151/math-m2-04": {
+  "topic": "pure math",
+  "task": "Given 2x + 7 = 15, find 2x - 7 without needing x: get 2x = 8, then subtract 7.",
+  "trap": "Giving x, giving 2x, or simply negating 15."
+ },
+ "DAY151/math-m2-08": {
+  "topic": "Scanning old letters: how many still wait after some minutes",
+  "task": "300 letters are to be scanned at 12 per minute; after m minutes 84 are still unscanned. Choose the equation modeling this: 300 - 12m = 84.",
+  "trap": "Treating 84 as the number scanned, adding instead of subtracting, or swapping rate and total."
+ },
+ "DAY152/math-m1-10": {
+  "topic": "Four curved choir rows, each with two more seats than the row in front",
+  "task": "Four rows hold 52 seats altogether, each row having 2 more than the one before. Find the front row's seats: 4f + 12 = 52, f = 10.",
+  "trap": "Adding only 2 or 6 extra seats, or dividing 52 by 4."
+ },
+ "DAY152/math-m2-02": {
+  "topic": "A coin collector's share of foreign coins rising after a gift",
+  "task": "25% of a collection is foreign. Adding 20 foreign coins makes it 40% foreign. Find how many coins are not foreign: 0.25n + 20 = 0.4(n + 20), n = 80, so 60.",
+  "trap": "Taking 40% of the old total; answering with the original total, final total, or foreign count."
+ },
+ "DAY152/math-m2-05": {
+  "topic": "Milk set aside for drinking before a dairy fills cheese vats",
+  "task": "The equation 6 + 8w = 70 models liters of milk, with 6 set aside and w equal cheese wheels made. Ask what the term 8w represents.",
+  "trap": "Reading 8w as milk per wheel, number of wheels, or all the milk."
+ },
+ "DAY153/math-m1-03": {
+  "topic": "A trivia team losing one point for each wrong answer",
+  "task": "A team gains 3 points per right answer and loses 1 per wrong one. With 18 right and a score of 47, find the number wrong: 3(18) - w = 47, w = 7.",
+  "trap": "Adding the penalties, subtracting from 18, or giving points earned from right answers."
+ },
+ "DAY153/math-m1-05": {
+  "topic": "Paying back an interest-free loan from a grandparent",
+  "task": "The equation 540 - 45m = 0 models an interest-free loan repaid monthly. Ask what its solution, m = 12, means in context.",
+  "trap": "Confusing the solution with the monthly payment, the amount still owed, or the original loan."
+ },
+ "DAY153/math-m2-02": {
+  "topic": "pure math",
+  "task": "Solve -x/4 = 6 by multiplying both sides by -4, giving x = -24.",
+  "trap": "Losing the negative sign, or dividing 6 by 4 instead of multiplying."
+ },
+ "DAY154/math-m1-05": {
+  "topic": "Six roses priced the same as four roses with a vase",
+  "task": "At one shop, 6 roses cost the same as 4 identical roses plus a $7 vase. Find the price of one rose: 6r = 4r + 7, r = 3.50.",
+  "trap": "Dividing 7 by 6 or 10, or reporting 7 for the two extra roses."
+ },
+ "DAY154/math-m1-21": {
+  "topic": "pure math",
+  "task": "Solve 14 + 3x - 5 = 30 by combining separated constants first: 3x + 9 = 30, x = 7.",
+  "trap": "Adding 5 instead of subtracting it, or ignoring one constant."
+ },
+ "DAY154/math-m2-07": {
+  "topic": "When a railcard pays for itself on a commuter line",
+  "task": "Without a card each ride costs $4. A $48 card lowers each ride to $1. Find how many rides make the total costs equal: 48 + r = 4r, r = 16.",
+  "trap": "Dividing 48 by 4 or by 5, ignoring the $1 still paid."
+ },
+ "DAY155/math-m1-08": {
+  "topic": "pure math",
+  "task": "Given 3(x + 4) + 5(x + 4) = 56, find x + 4 by treating it as one unit: 8(x + 4) = 56, value 7.",
+  "trap": "Giving x, multiplying 3 by 5, or counting the binomial twice."
+ },
+ "DAY155/math-m1-19": {
+  "topic": "pure math",
+  "task": "In 3(x - a) = x + 5a, a is a nonzero constant. Solve for x in terms of a and report x/a: 2x = 8a, ratio 4.",
+  "trap": "Not distributing 3 to a, subtracting 3a instead of adding, or inverting the ratio."
+ },
+ "DAY155/math-m2-19": {
+  "topic": "pure math",
+  "task": "For k(x - 3) = 2x + n, with constants k and n, no solution exists. Ask which statement must be true: k = 2 and n is not -6.",
+  "trap": "Overlooking the distributed -3k, using n not -3 or n not 6, or stating the infinitely-many condition."
+ },
+ "DAY155/math-m2-22": {
+  "topic": "Sealed battery packs balanced against loose cells in two drawers",
+  "task": "One drawer has 5 full packs and 4 loose batteries; another has 3 identical packs and 20 loose. Both hold equal numbers. Find the number in one drawer: p = 8, total 44.",
+  "trap": "Stopping at the 8 batteries per pack, or adding both drawers."
+ },
+ "DAY156/math-m1-01": {
+  "topic": "pure math",
+  "task": "Solve x - 3/4 = 5/8 and enter a fraction: write 3/4 as 6/8, so x = 11/8.",
+  "trap": "Adding numerators and denominators to get 8/12, or subtracting to get -1/8."
+ },
+ "DAY156/math-m1-22": {
+  "topic": "A shop's carpet roll shrinking over two sales",
+  "task": "One customer buys one third of a full roll, the next buys 8 meters, and exactly half the roll remains. Find its original length: r - r/3 - 8 = r/2, r = 48.",
+  "trap": "Taking half of the remainder after the first sale, or giving the half left or the first piece."
+ },
+ "DAY156/math-m2-02": {
+  "topic": "Party cake portions left after a second round of servings",
+  "task": "Guests eat three fourths of a cake's equal portions, then 5 more, leaving 4. Find the portions cut originally: p/4 - 5 = 4, p = 36.",
+  "trap": "Using three fourths as the fraction left, subtracting 5 from 4, or giving portions eaten."
+ },
+ "DAY156/math-m2-11": {
+  "topic": "A rail crew that falls behind its planned daily pace",
+  "task": "A crew planned 150 meters of track daily but laid only 125 daily, finishing 4 days late. Find the track's length: 150d = 125(d + 4), d = 20, length 3,000 meters.",
+  "trap": "Subtracting 4 days on the wrong side, using actual days with planned rate, or multiplying a rate by 4."
+ },
+ "DAY157/math-m1-03": {
+  "topic": "A club chess player's rating before two tournaments",
+  "task": "A rating rises 45 points in one tournament, falls 18 in the next, and ends at 1,512. Find the starting rating: r + 45 - 18 = 1,512, r = 1,485.",
+  "trap": "Applying the changes forward from 1,512, or reversing only one of them."
+ },
+ "DAY157/math-m1-14": {
+  "topic": "pure math",
+  "task": "Show a four-line solution of 4(x - 3) = 2x + 6 whose second line reads 4x - 3 = 2x + 6. Ask which line first contains an error.",
+  "trap": "Blaming a later line that follows correctly from the wrong one, or the final division."
+ },
+ "DAY157/math-m2-07": {
+  "topic": "pure math",
+  "task": "For kx + 3 = 7x - 2, find the constant k that leaves no solution: equal x-coefficients, unequal constants, so k = 7.",
+  "trap": "Choosing -7, 0, or a value built from the constants 3 and -2."
+ },
+ "DAY157/math-m2-21": {
+  "topic": "Cutting a 30-meter rope into two unequal net lines",
+  "task": "A 30-meter rope is cut in two; the longer piece is 6 meters less than twice the shorter. Find the longer: 3s - 6 = 30, s = 12, longer 18.",
+  "trap": "Answering with the shorter piece, or adding 6 meters rather than subtracting."
+ },
+ "DAY158/math-m1-02": {
+  "topic": "pure math",
+  "task": "Translate words into an equation: 7 less than twice a number x is 9 more than the number. Choose 2x - 7 = x + 9.",
+  "trap": "Reversing the subtraction to 7 - 2x, placing 9 on the wrong side, or doubling the difference."
+ },
+ "DAY158/math-m2-01": {
+  "topic": "pure math",
+  "task": "Give x/3 + 5/4 = x/6. Ask which equation results from multiplying both sides by 12: 4x + 15 = 2x.",
+  "trap": "Leaving the constant unmultiplied, multiplying only one side, or dividing coefficients wrongly."
+ },
+ "DAY158/math-m2-21": {
+  "topic": "Planting vine cuttings with some left over or some spaces short",
+  "task": "With 18 vines per row, 12 are left over; with 20 per row in the same number of rows, 6 more are needed. Find the number of vines: 18r + 12 = 20r - 6, so 174.",
+  "trap": "Adding 6 rather than subtracting, answering with 9 rows, or ignoring leftovers."
+ },
+ "DAY159/math-m1-10": {
+  "topic": "Two hilltop transmitters whose circles of coverage just touch",
+  "task": "Two towers are 90 kilometers apart and their coverage circles meet at one point between them. One range is 10 kilometers greater. Find the smaller range: 2r + 10 = 90, r = 40.",
+  "trap": "Halving 90, giving the larger range, or adding 10 to 90."
+ },
+ "DAY159/math-m1-15": {
+  "topic": "pure math",
+  "task": "For ax + b = 5x + 2, choose the pair (a, b) that gives exactly one solution, and that solution is 0: a differs from 5, b equals 2.",
+  "trap": "Pairs giving no solution, infinitely many solutions, or a nonzero solution."
+ },
+ "DAY159/math-m2-04": {
+  "topic": "Choosing chain length for a harbor buoy from water depth",
+  "task": "A harbor's rule makes a buoy chain 2 meters longer than 3 times the water depth. A chain is 38 meters. Find the depth: 3d + 2 = 38, d = 12.",
+  "trap": "Adding 2 before dividing, computing 3(38) + 2, or dividing 38 by 3."
+ },
+ "DAY159/math-m2-11": {
+  "topic": "pure math",
+  "task": "In kx - 6 = 2x + 12, k is an integer. Count the values of k for which x is a positive integer: (k - 2)x = 18, so 6 values.",
+  "trap": "Counting negative divisors, forgetting k = 3 or k = 20, or using 6 instead of 18."
+ },
+ "DAY160/math-m1-01": {
+  "topic": "Museum audio guides handed out and returned during a morning",
+  "task": "A desk starts with 80 guides, lends n, gets 12 back, and then has 35 at the desk. Find n: 80 - n + 12 = 35, n = 57.",
+  "trap": "Subtracting the returns, giving guides still out, or ignoring the returns."
+ },
+ "DAY160/math-m1-21": {
+  "topic": "pure math",
+  "task": "A two-digit number's tens digit is 3 more than its units digit u; the number is 7 times its digit sum. Solve 10(u + 3) + u = 7(2u + 3); number 63.",
+  "trap": "Entering the units digit, reversing the digits, or omitting place value."
+ },
+ "DAY160/math-m2-04": {
+  "topic": "When yearbook sales first cover the printer's bill",
+  "task": "A printer charges a $600 setup fee plus $18 per yearbook. Each sells for $30, and all printed copies sell. Find the number at which income equals cost: 30n = 600 + 18n, n = 50.",
+  "trap": "Dividing 600 by 30, 18, or 48."
+ },
+ "DAY160/math-m2-10": {
+  "topic": "Passengers changing at two successive tram stops",
+  "task": "At one stop half the passengers leave and 6 board; at the next one third leave and none board, leaving 20. Find the original number: (2/3)(p/2 + 6) = 20, p = 48.",
+  "trap": "Taking one third as remaining, adding 6 when undoing, or stopping at 30."
+ },
+ "DAY161/math-m1-08": {
+  "topic": "Two counterbalanced funicular cars, one rising exactly as the other descends",
+  "task": "The stations differ in height by 320 meters. When one car is h meters above the bottom, the other is 320 - h. Find h when the other is 90 meters higher: h = 115.",
+  "trap": "Halving 320, giving the upper car's height, or simply subtracting 90 from 320."
+ },
+ "DAY161/math-m2-04": {
+  "topic": "Centering a gallery banner on a wide wall",
+  "task": "A 3-meter-wide banner hangs centered on a 10-meter-wide wall, with equal gaps left and right. Find one gap: 2g + 3 = 10, g = 3.5.",
+  "trap": "Counting one gap, giving 7, or halving 10 without removing the banner."
+ },
+ "DAY161/math-m2-10": {
+  "topic": "Canoe and kayak hire prices matching at one length of trip",
+  "task": "A canoe costs $24 for the first 2 hours, then $6 per extra hour; a kayak costs $9 per hour. For trips over 2 hours, find the equal cost: 24 + 6(h - 2) = 9h, $36.",
+  "trap": "Charging extra from hour zero, giving hours instead of dollars, or finding only extra hours."
+ },
+ "DAY162/math-m1-02": {
+  "topic": "A reloadable transit card's balance before topping up",
+  "task": "Someone adds $20 to a fare card, takes 6 rides at $2.25 each, and has $11.50 left. Find the balance before the top-up: b + 20 - 13.50 = 11.50, b = 5.",
+  "trap": "Ignoring the top-up, charging one ride only, or adding fares instead of subtracting them."
+ },
+ "DAY162/math-m1-06": {
+  "topic": "pure math",
+  "task": "For 6x + k = 2(3x + 5), find constant k that makes the equation true for all x: expand and match constants, k = 10.",
+  "trap": "Not distributing 2 (k = 5), using the x-coefficient, or changing the sign."
+ },
+ "DAY162/math-m2-08": {
+  "topic": "pure math",
+  "task": "Solve 20 = -(x + 5), with the variable on the right and a negated sum: x + 5 = -20, x = -25.",
+  "trap": "Negating only x, or dropping the negative to get 15."
+ },
+ "DAY163/math-m1-03": {
+  "topic": "The height of a nested stack of paper cups",
+  "task": "One cup is 9 centimeters tall, and each additional nested cup adds 0.8 centimeter. A stack is 17 centimeters tall. Find how many cups: 9 + 0.8(n - 1) = 17, n = 11.",
+  "trap": "Reporting the 10 additional cups, or dividing 17 by 0.8."
+ },
+ "DAY163/math-m1-06": {
+  "topic": "pure math",
+  "task": "Solve -2x + 15 = -5x, where only one side has a constant: 3x = -15, x = -5.",
+  "trap": "Combining to -7x, or losing the sign of 15."
+ },
+ "DAY163/math-m2-06": {
+  "topic": "Converting a greenhouse Fahrenheit reading to Celsius",
+  "task": "Given F = 1.8C + 32 and a reading of 77 degrees Fahrenheit, substitute and solve for C: 1.8C = 45, C = 25.",
+  "trap": "Substituting 77 for C, dividing before subtracting 32, or adding 32."
+ },
+ "DAY164/math-m1-18": {
+  "topic": "A straight stair where treads number one fewer than risers",
+  "task": "In one stair design, the number of treads is 1 less than the number of risers. Treads are 28 centimeters deep, totaling 336. Find the risers n: 28(n - 1) = 336, n = 13.",
+  "trap": "Giving the 12 treads, or subtracting 1 again to get 11."
+ },
+ "DAY164/math-m1-22": {
+  "topic": "Splitting campers into groups of eight or of ten",
+  "task": "All campers can be split evenly into groups of 8 or groups of 10; groups of 8 give 3 more groups. Find the number of campers: c/8 = c/10 + 3, c = 120.",
+  "trap": "Entering the number of groups, or adding 3 to the wrong side."
+ },
+ "DAY164/math-m2-06": {
+  "topic": "pure math",
+  "task": "Solve 0.2(x - 10) = 7 by dividing by 0.2 first: x - 10 = 35, x = 45.",
+  "trap": "Multiplying by 0.2, subtracting 10, or misplacing the decimal point."
+ },
+ "DAY165/math-m1-12": {
+  "topic": "Blank pages at the end of a sewn book",
+  "task": "A book is sewn from sections of 16 pages each. Its last 4 pages are blank and the other 156 are numbered. Find the number of sections: 16n - 4 = 156, n = 10.",
+  "trap": "Subtracting blanks again, dividing 156 by 16 and rounding down, or giving total pages."
+ },
+ "DAY165/math-m1-16": {
+  "topic": "A flight of four canal locks with a higher final lift",
+  "task": "Four locks raise a boat 13.5 meters. The first three lifts are equal; the last is 1.5 meters more than each of them. Find the last lift: 4x + 1.5 = 13.5, then 4.5.",
+  "trap": "Stopping at 3, or dividing the total equally among four locks."
+ },
+ "DAY165/math-m2-04": {
+  "topic": "pure math",
+  "task": "Solve nested grouping 2[3(x - 1) + 4] = 26 from the outside inward: 3(x - 1) + 4 = 13, x = 4.",
+  "trap": "Not doubling the 4, adding instead of subtracting it, or stopping at x - 1 = 3."
+ },
+ "DAY165/math-m2-10": {
+  "topic": "Two shearers working the same eight-hour day",
+  "task": "Two shearers each work 8 hours at constant rates and shear 176 sheep together. One shears 12 per hour. Find the other's hourly rate: 8(12 + r) = 176, r = 10.",
+  "trap": "Giving the combined rate 22, halving it, or giving the second shearer's daily total."
+ },
+ "DAY166/math-m1-16": {
+  "topic": "Tiles and grout gaps in one row of a mosaic",
+  "task": "A row has 12 equal square tiles with 0.5-centimeter gaps between neighbors and none at the ends, spanning 125.5 centimeters. Find the tile side: 12s + 11(0.5) = 125.5, s = 10.",
+  "trap": "Counting 12 or 13 gaps, or ignoring gaps."
+ },
+ "DAY166/math-m1-21": {
+  "topic": "pure math",
+  "task": "The equation 3(x - 2) + c = 3x + 4c has infinitely many solutions. Find constant c by equating what remains after the x-terms cancel: -6 + c = 4c, c = -2.",
+  "trap": "Using -2 undistributed, dividing by 5, losing the sign, or matching c with 4c alone."
+ },
+ "DAY166/math-m2-03": {
+  "topic": "pure math",
+  "task": "Four consecutive integers, the least being n, have sum 74. Choose the equation that represents this: 4n + 6 = 74.",
+  "trap": "Using 4n + 4, treating the integers as equal, or adding only the last increment 3."
+ },
+ "DAY167/math-m1-01": {
+  "topic": "The highest and lowest points swept by a turbine blade tip",
+  "task": "A turbine's hub is 75 meters above ground. A blade tip's greatest height is 4 times its least. Find blade length b: 75 + b = 4(75 - b), b = 45.",
+  "trap": "Not distributing 4 to b, giving the tip's least height, or dividing 75 by 4."
+ },
+ "DAY167/math-m1-04": {
+  "topic": "pure math",
+  "task": "For equation 3(x + 2) = 3x + 6, ask how many solutions exist, with choices zero, exactly one, exactly two, infinitely many: expanding gives an identity.",
+  "trap": "Reading 0 = 0 as no solution, or as the single solution x = 0."
+ },
+ "DAY167/math-m2-12": {
+  "topic": "pure math",
+  "task": "A one-step result is shown: 5x - 8 = 22 becomes 5x = 30. Ask which operation applied to both sides justifies the step: adding 8.",
+  "trap": "Subtracting 8, dividing by 5, or adding 8 to one side only."
+ },
+ "DAY167/math-m2-20": {
+  "topic": "pure math",
+  "task": "The solution to kx + 5 = 26 is half the solution to 3x - 4 = 14. Find constant k: first solution 6, so x = 3, k = 7.",
+  "trap": "Using 6 or its double 12 as the solution, or adding 5 rather than subtracting."
+ },
+ "DAY168/math-m1-15": {
+  "topic": "Air cooling above a mountain weather station",
+  "task": "The equation 18 - 6.5(h - 0.4) = 5 models temperature at altitude h kilometers above sea level, reading 18 degrees at a 0.4-kilometer-high station. Ask what h - 0.4 represents: height above the station.",
+  "trap": "Reading it as sea-level altitude, station altitude, or temperature drop."
+ },
+ "DAY168/math-m1-19": {
+  "topic": "pure math",
+  "task": "Solve 8x - 3 = 2x + 1, whose solution is not an integer: 6x = 4, enter 2/3.",
+  "trap": "Inverting to 3/2, or combining constants to -2."
+ },
+ "DAY168/math-m2-02": {
+  "topic": "A hiker's remaining distance on a marked trail",
+  "task": "After walking two thirds of a trail, a hiker needs 4 more kilometers to finish it. Find the trail's length: d = (2/3)d + 4, d = 12.",
+  "trap": "Dividing 4 by two thirds, giving the distance already walked, or adding fractions to kilometers."
+ },
+ "DAY168/math-m2-04": {
+  "topic": "pure math",
+  "task": "Given the equation 3x = -14, decide between which two consecutive integers its solution lies: -14/3 is between -5 and -4.",
+  "trap": "Choosing -4 and -3, the positive interval, or using -14 + 3 = -11."
+ },
+ "DAY169/math-m1-08": {
+  "topic": "pure math",
+  "task": "Solve the one-step decimal equation 0.06x = 1.8 by dividing: x = 30.",
+  "trap": "Misplacing the decimal point to enter 3, 0.3 or 300."
+ },
+ "DAY169/math-m1-10": {
+  "topic": "pure math",
+  "task": "For one value of x, the expressions 5x + 2 and 3x - 18 are opposites of each other. Set the sum equal to 0: 8x - 16 = 0, x = 2.",
+  "trap": "Setting them equal to get -10, or negating only one term."
+ },
+ "DAY169/math-m2-10": {
+  "topic": "Two town districts whose changes cancel between censuses",
+  "task": "A hypothetical town keeps 4,500 residents while its east district grows 10% and west shrinks 5%. Find the west's new population: 0.10e = 0.05(4,500 - e), e = 1,500, west 2,850.",
+  "trap": "Giving west's old population, assuming equal districts, or swapping districts."
+ },
+ "DAY169/math-m2-22": {
+  "topic": "Moving water between two rain barrels to change their ratio",
+  "task": "Barrel A holds 4 times as much as B. After 18 liters move from A to B, A holds twice B. Find the total: 4b - 18 = 2(b + 18), b = 27, total 135.",
+  "trap": "Forgetting B gains 18, or entering one barrel's amount."
+ },
+ "DAY170/math-m1-12": {
+  "topic": "A swimmer slowing down after the first third of a set",
+  "task": "A swimmer covers the first third of the lengths at 40 seconds each, the rest at 52, finishing 2 minutes later than if holding 40 throughout. Find total lengths: 12(2n/3) = 120, n = 15.",
+  "trap": "Reporting only the slower lengths, using one third for them, or dividing by full pace."
+ },
+ "DAY170/math-m1-22": {
+  "topic": "pure math",
+  "task": "Solve (1/2)(x + 6) - (1/3)(x - 9) = 10, distributing the subtracted fraction carefully: x/6 + 6 = 10, x = 24.",
+  "trap": "Writing -3 in place of +3 after distributing, giving 60."
+ },
+ "DAY170/math-m2-03": {
+  "topic": "Drying time bought with quarters at a laundromat",
+  "task": "A wash costs $3.50; the dryer runs 6 minutes per $0.25. One wash and drying cost $5.00. Find the drying minutes: 3.50 + 0.25q = 5.00, q = 6, 36 minutes.",
+  "trap": "Giving the number of quarters, ignoring the wash cost, or treating $0.25 as per minute."
+ },
+ "DAY171/math-m1-12": {
+  "topic": "Screws left over after building a bookcase",
+  "task": "A bookcase kit has 60 screws. The frame takes 12, each shelf takes 8, and 8 are left over. Find the number of shelves: 60 - 12 - 8s = 8, s = 5.",
+  "trap": "Ignoring leftovers or frame screws, giving 6 as an answer."
+ },
+ "DAY171/math-m1-17": {
+  "topic": "pure math",
+  "task": "Three numbers sum to 42; the second is twice the first and the third is three times the first. Find the greatest: 6n = 42, n = 7, greatest 21.",
+  "trap": "Stopping at 7, or taking the third as three times the second."
+ },
+ "DAY171/math-m2-04": {
+  "topic": "pure math",
+  "task": "How much greater is the solution of x - 8 = 3 than that of x + 8 = 3? Solve both: 11 - (-5) = 16.",
+  "trap": "Subtracting 5 to get 6, assuming the difference is 8, or giving one solution."
+ },
+ "DAY171/math-m2-06": {
+  "topic": "A five-mile training run with a slower finish",
+  "task": "A runner covers 3 miles at p minutes per mile, then 2 miles at a pace 1 minute per mile slower, taking 47 minutes. Find p: 3p + 2(p + 1) = 47, p = 9.",
+  "trap": "Subtracting 1 for slower, adding only one extra minute, or giving the slower pace."
+ },
+ "DAY172/math-m1-06": {
+  "topic": "Pricing one tea in a two-tea blend",
+  "task": "A blend uses 4 kilograms of one tea and 6 kilograms of another costing $15 per kilogram; together they cost $170. Find the first tea's price per kilogram: 4x + 90 = 170, x = 20.",
+  "trap": "Averaging over 10 kilograms, giving the first tea's total cost, or swapping weights."
+ },
+ "DAY172/math-m1-10": {
+  "topic": "A last jam jar only partly full",
+  "task": "Jam fills 7 identical jars with 250 milliliters left over, but is 150 milliliters short of filling 8. Find one jar's capacity: 7j + 250 = 8j - 150, j = 400.",
+  "trap": "Subtracting 150 from 250, or entering the total volume."
+ },
+ "DAY172/math-m2-02": {
+  "topic": "pure math",
+  "task": "For some x, the expression 4x - 1 is three times the expression x + 2. Write and solve 4x - 1 = 3(x + 2): x = 7.",
+  "trap": "Not distributing 3 to the 2, tripling the wrong expression, or giving x + 2."
+ },
+ "DAY172/math-m2-19": {
+  "topic": "pure math",
+  "task": "Solve the proportion x/12 = 15/20 by scaling: x = 9.",
+  "trap": "Adding the difference 5 or subtracting it to get 7, inverting to get 16, or misreducing."
+ },
+ "DAY173/math-m1-02": {
+  "topic": "Medicine building up over three equal hypothetical doses",
+  "task": "Equal doses d are taken at fixed intervals; one fourth of any amount remains after each interval. Right after dose three, 210 mg are present. Find mg just before dose three: 21d/16 = 210, d = 160, 50.",
+  "trap": "Entering the dose, treating three fourths as remaining, or forgetting the first dose's residue."
+ },
+ "DAY173/math-m1-16": {
+  "topic": "pure math",
+  "task": "The equation c(x + 6) = 20 has solution x = -2. Substitute to find the constant c: 4c = 20, c = 5.",
+  "trap": "Using x = 2, or multiplying only the first term by c."
+ },
+ "DAY173/math-m2-14": {
+  "topic": "Small and large wheels of an old bicycle rolling one route",
+  "task": "Over one route a wheel of circumference 1.4 meters turns 40 more times than one of 2.1 meters. Find the route's length: 1.4(n + 40) = 2.1n, n = 80, 168 meters.",
+  "trap": "Giving the larger wheel more turns, reporting turns, or ignoring the extra 40."
+ },
+ "DAY174/math-m1-05": {
+  "topic": "pure math",
+  "task": "If 4x = 7, find 12x + 1 by tripling both sides rather than finding x: 21 + 1 = 22.",
+  "trap": "Tripling only one side, or adding 1 before tripling to get 24."
+ },
+ "DAY174/math-m1-15": {
+  "topic": "A rover driving straight away from its lunar base",
+  "task": "A rover starts 2.5 kilometers from base and drives directly away at 8 kilometers per hour. Find the minutes until it is 14.5 kilometers away: 2.5 + 8t = 14.5, t = 1.5 hours, 90.",
+  "trap": "Entering 1.5 hours, or ignoring the starting distance."
+ },
+ "DAY174/math-m2-12": {
+  "topic": "pure math",
+  "task": "Solve 5(x - 8) = 0 using the zero product: x - 8 must equal 0, so x = 8.",
+  "trap": "Choosing 0, -8, or 40 by not dividing the constant."
+ },
+ "DAY175/math-m1-03": {
+  "topic": "pure math",
+  "task": "For k(x - 2) = 2x - 4, choose the statement true for every constant k: x = 2 is always a solution, and k = 2 makes every x a solution.",
+  "trap": "Claiming no solution at k = 2, only one solution always, or a solution depending on k."
+ },
+ "DAY175/math-m2-04": {
+  "topic": "A taper candle burned down to half its height",
+  "task": "A 24-centimeter candle burns down 1.5 centimeters per hour. Find the hours until its height is half the original: 24 - 1.5t = 12, t = 8.",
+  "trap": "Giving total burning time 16, giving the remaining height 12, or multiplying by the rate."
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "DAY151/math-m1-01": {
+  "topic": "Visits to garden bird feeders hung at different heights",
+  "task": "Scatterplot of feeder height and visits per hour, no line. Ask how many feeders had more than a stated number of visits: read points above that level.",
+  "trap": "Counting points on the level as above; counting by height; giving the total number of points"
+ },
+ "DAY151/math-m1-10": {
+  "topic": "pure math",
+  "task": "Five distinct values listed out of order. Ask which of four values, if added to the list, leaves the median unchanged: the current median itself.",
+  "trap": "Choosing the mean; choosing a value near the middle position of the unordered list"
+ },
+ "DAY151/math-m2-13": {
+  "topic": "Stem counts in bouquets a florist sold during May",
+  "task": "Florist randomly selects 60 bouquets from all sold in May at one shop and finds mean stem count. Ask the largest population to which the result can be generalized.",
+  "trap": "Only the 60 bouquets; bouquets sold all year; bouquets sold by every florist in town"
+ },
+ "DAY151/math-m2-19": {
+  "topic": "An arrow landing at random on a target of three concentric circles",
+  "task": "Inner radii 3 and 5 given, outer radius R unknown. Given the arrow misses the center circle, probability of the middle ring is 1/7. Find R using areas with reduced denominator.",
+  "trap": "Using the whole target's area as denominator; using radii instead of squared radii"
+ },
+ "DAY152/math-m1-09": {
+  "topic": "Mooring chain lengths in two small harbors",
+  "task": "Two lists of five lengths share the same middle value; one is evenly clustered, the other widely spread. Choose the true comparison of the means and of the standard deviations.",
+  "trap": "Thinking equal means force equal standard deviations; reversing which list is more spread"
+ },
+ "DAY152/math-m1-14": {
+  "topic": "Filling time and lift height for a set of canal locks",
+  "task": "Scatterplot with line of best fit. A filling time is given; ask for which lift height the line predicts it, reading from y-axis back to x-axis.",
+  "trap": "Reading the axes in the wrong direction; using a nearby data point rather than the line"
+ },
+ "DAY152/math-m2-06": {
+  "topic": "pure math",
+  "task": "Scatterplot with line of best fit shown, crossing readable grid points. Choose the equation of the line from its intercept and slope.",
+  "trap": "Swapping slope and intercept; wrong slope sign; inverting rise and run"
+ },
+ "DAY152/math-m2-08": {
+  "topic": "Forager ants counted leaving five nests in one minute",
+  "task": "Table lists five nests with counts, unordered. Find how much greater the largest count is than the median count.",
+  "trap": "Taking the middle row of the table as median; reporting the range"
+ },
+ "DAY153/math-m1-19": {
+  "topic": "Core temperatures of eight compost bins",
+  "task": "Mean for all eight bins is given, and the coolest bin's temperature is given; that bin is emptied. Find mean of remaining seven: total, subtract, divide by seven.",
+  "trap": "Dividing by eight; subtracting the temperature from the mean; assuming the mean stays the same"
+ },
+ "DAY153/math-m1-22": {
+  "topic": "Pearl farm workers who sort by sieve or by eye, whichever they prefer",
+  "task": "Random sample of all the farm's sorters; each already chose a method; sieve users are faster on average. Choose the conclusion: association generalizes to all the farm's sorters, but cause is not shown.",
+  "trap": "Claiming the sieve causes speed; limiting the result to the sample; extending it to sorters at all farms"
+ },
+ "DAY153/math-m2-11": {
+  "topic": "pure math",
+  "task": "Mean of a data set is given. Every value is multiplied by the same positive number to form a new set. Ask the new mean: multiply once.",
+  "trap": "Leaving the mean unchanged; adding the factor; multiplying also by the number of values"
+ },
+ "DAY153/math-m2-16": {
+  "topic": "Scale lengths of guitars built in one workshop",
+  "task": "Only the interval of plausible values for the population mean is given, symmetric about the sample mean. Ask which sample mean and margin of error produced it: midpoint and half the width.",
+  "trap": "Using full width as margin; using an endpoint as the mean"
+ },
+ "DAY154/math-m1-10": {
+  "topic": "Shell widths of limpets on a rocky shore's pools",
+  "task": "Random sample gives a mean width and margin of error. A guidebook claims a specific mean slightly outside the interval. Choose the best evaluation of the claim, with reason.",
+  "trap": "Treating any near value as plausible; judging by individual limpets; thinking a sample can never challenge a claim"
+ },
+ "DAY154/math-m2-01": {
+  "topic": "pure math",
+  "task": "Frequency table for values 1 to 5 has one unknown frequency k in the top row, value 5. Find the greatest integer k for which the median is still 3.",
+  "trap": "Balancing the frequencies of the end values only; allowing the median to become 3.5; ignoring odd or even totals"
+ },
+ "DAY155/math-m1-10": {
+  "topic": "Daily laps swum by a club's junior and senior squads",
+  "task": "Mean laps for each squad and mean for everyone combined are given, no squad sizes. Find the ratio of juniors to seniors from the balance of deviations.",
+  "trap": "Assuming equal sizes; reversing the ratio; using the ratio of the means"
+ },
+ "DAY155/math-m1-13": {
+  "topic": "Estimating the share of koi among fish in one large pond",
+  "task": "Four random samples of different sizes from the same pond gave nearly equal koi percentages. Ask which sample would have the smallest margin of error, all else equal: the largest.",
+  "trap": "Choosing smallest sample; choosing highest percentage; believing equal percentages mean equal margins"
+ },
+ "DAY155/math-m1-16": {
+  "topic": "Chipped bricks in a delivered pallet",
+  "task": "Number of chipped bricks and the probability that a randomly chosen brick is chipped are given. Find the total number of bricks: count divided by probability.",
+  "trap": "Multiplying instead of dividing; reporting the number of unchipped bricks"
+ },
+ "DAY155/math-m2-12": {
+  "topic": "Postage on seven letters, six domestic and one heavy overseas parcel",
+  "task": "Six amounts are close together and one is far larger. Choose the statement that explains why the mean exceeds the median.",
+  "trap": "Attributing the gap to an odd number of values; saying the median is pulled up; crediting the least value"
+ },
+ "DAY156/math-m1-16": {
+  "topic": "pure math",
+  "task": "An integer from 1 to 30, inclusive, is chosen at random. Find probability that it is a multiple of 7: list them, then simplify.",
+  "trap": "Using 7 over 30; using 1 over 7; counting 35 as a multiple in range"
+ },
+ "DAY156/math-m2-14": {
+  "topic": "Whether a lower hourly rate makes drivers stay longer at a town's 40 parking lots",
+  "task": "Officials want evidence that the rate itself changes length of stay. Choose which of four study designs supports cause and effect: randomly assigning lots to the two rates.",
+  "trap": "Random selection without assignment; letting lots pick their rate; comparing downtown lots with suburban lots"
+ },
+ "DAY157/math-m1-09": {
+  "topic": "pure math",
+  "task": "Scatterplot with line of best fit. At one named x-value, find how far the actual y-value lies below the value predicted by the line.",
+  "trap": "Giving the actual or the predicted value; reading the difference at a neighboring point"
+ },
+ "DAY157/math-m1-16": {
+  "topic": "Salted and unsalted ice blocks checked after one hour outdoors",
+  "task": "Two-way table: salted or plain, fully melted or not, with totals. A salted block is chosen at random; find probability that it fully melted, using the row total.",
+  "trap": "Dividing by all blocks; dividing by all melted blocks"
+ },
+ "DAY157/math-m2-06": {
+  "topic": "Scoring time for glass sheets of different thickness",
+  "task": "Scatterplot with line of best fit whose equation is stated. Choose the best interpretation of the slope: predicted extra seconds for each additional millimeter of thickness.",
+  "trap": "Interpreting it as time at zero thickness; as total time; swapping seconds and millimeters"
+ },
+ "DAY158/math-m1-10": {
+  "topic": "Lengths of 41 trout netted from a pond, all different",
+  "task": "Only the count of fish and their median length are given. Ask how many fish are longer than the median: half of the remaining 40.",
+  "trap": "Halving 41 and rounding up; including the median fish; claiming more data is needed"
+ },
+ "DAY158/math-m2-04": {
+  "topic": "Percent of lettuce seeds sprouting at different soil temperatures",
+  "task": "Scatterplot rises to a peak and then falls symmetrically. Choose the type of model that fits best: quadratic opening downward.",
+  "trap": "Choosing increasing linear from the left half; decreasing exponential from the right half; quadratic opening upward"
+ },
+ "DAY158/math-m2-19": {
+  "topic": "Workshop machines classed by age and by whether worth under half their purchase price",
+  "task": "Two-way table without totals. A machine is chosen at random from all; find probability it is worth under half its price, regardless of age.",
+  "trap": "Using one age group's cell alone; using only that column's or row's total as denominator"
+ },
+ "DAY159/math-m1-05": {
+  "topic": "pure math",
+  "task": "Scatterplot with line of best fit; one point is clearly farthest from the line vertically. Ask the x-coordinate of that point.",
+  "trap": "Giving its y-coordinate; choosing the highest or the last point"
+ },
+ "DAY159/math-m1-19": {
+  "topic": "An archer's round of ten arrows",
+  "task": "Stated in words: several arrows scored one value and the rest another. Find mean score per arrow using the counts as weights.",
+  "trap": "Averaging the two score values without weights; dividing by two; swapping the counts"
+ },
+ "DAY159/math-m2-12": {
+  "topic": "Finishing times of nine runners on a forest orienteering course",
+  "task": "Nine times are given unordered. The two slowest are disqualified for missing a control. Find by how much the median drops: compare fifth value with fourth value.",
+  "trap": "Moving the median two places; keeping the old median; using the change in mean"
+ },
+ "DAY160/math-m1-10": {
+  "topic": "pure math",
+  "task": "Table of five pairs whose y-values rise by nearly the same amount. Choose the linear equation that best models the data, though none fits every pair exactly.",
+  "trap": "Fitting only the first pair; using y's first value as slope; reversing x and y"
+ },
+ "DAY160/math-m2-06": {
+  "topic": "Steeping time and color strength for labeled tea samples",
+  "task": "Scatterplot with a clear increasing trend and one sample well off it. Four points are lettered; choose the letter that departs most from the trend.",
+  "trap": "Choosing the greatest or least value; choosing the point with the longest steeping time"
+ },
+ "DAY160/math-m2-13": {
+  "topic": "pure math",
+  "task": "Four short lists are given, one of which repeats a single value. Ask which list has a standard deviation of 0.",
+  "trap": "Picking a list with mean 0; picking a symmetric list; picking an evenly spaced list"
+ },
+ "DAY160/math-m2-22": {
+  "topic": "Waiting-time survey handed out at a laundromat only to customers already queuing over twenty minutes",
+  "task": "Owner uses this group to estimate mean wait for all customers. Choose the correct judgment: estimate is probably too high, because shorter waits were excluded.",
+  "trap": "Too low; accurate because the group is large; flawed only because the sample is small"
+ },
+ "DAY161/math-m1-06": {
+  "topic": "pure math",
+  "task": "Scatterplot without a drawn line, points close to a straight decreasing path. Choose the number closest to the slope of a line of best fit.",
+  "trap": "Positive sign; reciprocal slope; using the y-intercept as the slope"
+ },
+ "DAY161/math-m2-12": {
+  "topic": "Mean household size in a small town after new homes are filled",
+  "task": "Mean persons per household for 760 households given; 40 more households arrive with a larger given mean. Find the new overall mean by adding people and households.",
+  "trap": "Simple average of the two means; dividing total people by the old household count"
+ },
+ "DAY162/math-m2-06": {
+  "topic": "Diameter and mass of coins in a collector's tray",
+  "task": "Scatterplot with one point marked. Choose the best interpretation of the marked point's two coordinates in context: one coin with that diameter and mass.",
+  "trap": "Swapping the variables; reading it as a number of coins; treating it as an average of all coins"
+ },
+ "DAY163/math-m1-08": {
+  "topic": "Meters of rail laid daily by two crews",
+  "task": "Table gives five days for each crew. Decide which crew has the greater median and which the greater range, and choose the matching statement.",
+  "trap": "Reading Wednesday's entry as median; confusing greatest value with greatest range; swapping crews"
+ },
+ "DAY163/math-m1-10": {
+  "topic": "Rope length and descent time for cavers entering several vertical shafts",
+  "task": "Scatterplot with line of best fit. Ask for how many shafts the actual time exceeded the predicted time by more than 2 minutes: check gaps, not just points above.",
+  "trap": "Counting all points above the line; including points below by over 2; including a gap of exactly 2"
+ },
+ "DAY163/math-m2-02": {
+  "topic": "pure math",
+  "task": "The median of five consecutive integers is given. Ask for the sum of the five integers, using symmetry: mean equals median, so multiply by five.",
+  "trap": "Giving the median; multiplying by four; treating the median as the smallest integer"
+ },
+ "DAY163/math-m2-13": {
+  "topic": "Minutes museum visitors spend listening to a borrowed audio guide",
+  "task": "Sample mean and margin of error given for all borrowers. Ask the greatest value that is still a plausible population mean: add the margin once.",
+  "trap": "Subtracting the margin; adding it twice; giving the sample mean itself"
+ },
+ "DAY164/math-m1-01": {
+  "topic": "Hours that test batteries lasted on a factory bench",
+  "task": "The least of twelve recorded lifetimes was entered too high and is corrected downward by a known amount; it stays least. Ask the effect on the range: increases by that amount.",
+  "trap": "Range decreases; range changes by the amount divided by twelve; range unchanged"
+ },
+ "DAY164/math-m1-16": {
+  "topic": "pure math",
+  "task": "Two-way table of cards by shape and color, totals omitted. One card is chosen from all; find probability it has one stated shape and one stated color: a single cell over grand total.",
+  "trap": "Dividing by a row or column total; adding the whole row and column"
+ },
+ "DAY164/math-m2-11": {
+  "topic": "pure math",
+  "task": "Five positive integers, repeats allowed, have given mean and median. Find the greatest possible value of the largest integer by minimizing the other four.",
+  "trap": "Requiring distinct integers; letting numbers above the median fall below it; using 0 as an allowed value"
+ },
+ "DAY164/math-m2-19": {
+  "topic": "Oak and concrete ties under a stretch of railway",
+  "task": "Total ties and number of oak ties given; all others are concrete. Find probability that a randomly chosen tie is concrete, as a decimal or fraction.",
+  "trap": "Giving the oak probability; dividing concrete count by oak count"
+ },
+ "DAY165/math-m1-10": {
+  "topic": "pure math",
+  "task": "Two-way table shows proportions of a whole population, with grand total 1, for events A and B. Find the probability of B given A: cell divided by A's total.",
+  "trap": "Reading the joint proportion directly; dividing by B's total; multiplying the proportions"
+ },
+ "DAY166/math-m1-03": {
+  "topic": "Height above the lower floor while walking down a staircase",
+  "task": "Table gives steps descended and height, falling by the same amount for each equal increase. Choose the relationship: decreasing linear.",
+  "trap": "Decreasing exponential; increasing linear by reading step numbers; confusing equal differences with equal ratios"
+ },
+ "DAY166/math-m1-10": {
+  "topic": "Fleece weights shorn from two flocks",
+  "task": "Lightest and heaviest fleece of each flock are stated. Ask by how much the range for one flock exceeds the range for the other.",
+  "trap": "Comparing heaviest fleeces only; adding the two ranges; comparing lightest fleeces only"
+ },
+ "DAY166/math-m2-12": {
+  "topic": "pure math",
+  "task": "Mean of x and y is given; mean of x, y, and z is given. Find z by comparing sums, without finding x or y.",
+  "trap": "Doubling or subtracting the means directly; averaging the means; using the wrong count for a sum"
+ },
+ "DAY167/math-m1-09": {
+  "topic": "pure math",
+  "task": "Seven ordered values include the median repeated three times. Ask how many of the values are strictly greater than the median.",
+  "trap": "Assuming exactly three lie above; counting values equal to the median; counting values above the mean"
+ },
+ "DAY167/math-m1-10": {
+  "topic": "Diameter and breaking load of sample ropes from one net maker",
+  "task": "Table of four diameters and loads; doubling diameter roughly quadruples load. Choose which of four equations (linear, quadratic, exponential) is the best model by testing more than one row.",
+  "trap": "Trusting a linear equation matching the first row; choosing exponential because growth accelerates"
+ },
+ "DAY167/math-m1-16": {
+  "topic": "Vine rows of four grape varieties",
+  "task": "Table gives counts for two varieties and the vineyard's total; two counts are blank. The probability of choosing one blank variety is stated. Find its count: probability times total.",
+  "trap": "Dividing total by four; giving the count of the other varieties; multiplying the probability by the listed rows only"
+ },
+ "DAY167/math-m2-06": {
+  "topic": "A small town's population at six ten-year counts",
+  "task": "Scatterplot of population by year, no line. Ask between which two consecutive counts the population increased most, by comparing vertical changes.",
+  "trap": "Choosing the years with highest population; choosing the largest decrease; choosing the final interval"
+ },
+ "DAY168/math-m1-16": {
+  "topic": "Spice jars on four market shelves, some holding cinnamon",
+  "task": "Table lists total jars and cinnamon jars for each shelf. One jar is drawn at random from one shelf; choose the shelf giving the greatest probability of cinnamon by comparing fractions.",
+  "trap": "Picking most cinnamon jars; picking fewest total jars; picking most total jars"
+ },
+ "DAY168/math-m2-07": {
+  "topic": "pure math",
+  "task": "Five simple fractions with different denominators are listed unordered. Find the median by comparing sizes.",
+  "trap": "Taking the middle fraction as listed; ordering by numerator or by denominator alone"
+ },
+ "DAY168/math-m2-16": {
+  "topic": "Chess club members choosing between Tuesday and Friday meetings",
+  "task": "Club size, random sample size, and number in sample preferring Tuesday given; everyone chose one day. Estimate how many members in the whole club prefer Friday: complement, then scale.",
+  "trap": "Scaling the Tuesday count; reporting only the sample's Friday count; subtracting sample count from club size"
+ },
+ "DAY169/math-m1-13": {
+  "topic": "Chipped scallop shells in a craft supplier's crate of 1,500",
+  "task": "A random sample contained 18 chipped shells; scaling it gave an estimate of 225 chipped in the crate. Work backward to find the sample size: 18 over n equals 225 over 1,500.",
+  "trap": "Inverting the proportion; dividing 225 by 18 and stopping at the scale factor"
+ },
+ "DAY169/math-m1-16": {
+  "topic": "A phone log of incoming, outgoing, and missed calls",
+  "task": "Total calls and missed calls given; incoming calls are three times outgoing calls. Find the probability that a randomly chosen logged call was incoming.",
+  "trap": "Ignoring missed calls in the total; using three-fourths directly; giving the outgoing probability"
+ },
+ "DAY169/math-m1-22": {
+  "topic": "pure math",
+  "task": "Table with x from 0 to 4 and y-values that are roughly halved each time. Choose the function that best models the data: exponential with base one-half and matching initial value.",
+  "trap": "Linear using first drop; growth base 2; initial value taken from x = 1"
+ },
+ "DAY169/math-m2-06": {
+  "topic": "A runner's times for training runs of five distances",
+  "task": "Table gives distance and actual time; a linear model for predicted time is stated. Ask for which listed distance the model predicts the actual time exactly.",
+  "trap": "Checking only the constant term; choosing a distance where prediction is one minute off; using the slope alone"
+ },
+ "DAY169/math-m2-15": {
+  "topic": "pure math",
+  "task": "A four-value list is given. Choose which other list has the same standard deviation: one made by subtracting each value from a constant, so the gaps are preserved in reverse.",
+  "trap": "Choosing same mean; choosing same range with different interior gaps; choosing a doubled list"
+ },
+ "DAY170/math-m1-09": {
+  "topic": "pure math",
+  "task": "Four lists of three ordered numbers are given. Choose the one whose mean equals its median by checking that the middle number is equally far from the ends.",
+  "trap": "Assuming mean equals median in every ordered list; matching range with median"
+ },
+ "DAY170/math-m2-11": {
+  "topic": "Riser heights measured on an old staircase",
+  "task": "Table gives three riser heights and how many steps have each, one count shown as n. The mean height is stated. Solve the weighted-mean equation for n.",
+  "trap": "Averaging the heights unweighted; leaving n out of the total number of steps"
+ },
+ "DAY171/math-m1-05": {
+  "topic": "Misprinted decks found by two inspectors at a playing-card printer",
+  "task": "Two independent random samples of unequal sizes from one large run have different misprint rates. Pool the counts and the sizes, then estimate total misprinted decks in the run.",
+  "trap": "Averaging the two rates equally; using only one sample; adding the two rates"
+ },
+ "DAY171/math-m2-01": {
+  "topic": "pure math",
+  "task": "Two unordered lists of unequal length are merged into one data set. Find the median of the merged set, after reordering everything.",
+  "trap": "Averaging the two separate medians; joining the lists without reordering; taking the median of the longer list"
+ },
+ "DAY171/math-m2-16": {
+  "topic": "Two students measuring thickness of mosaic tiles from the same large box",
+  "task": "Each correctly measures a separate random sample of 30 tiles, and their means differ slightly. Ask the best explanation: random samples from one population naturally vary.",
+  "trap": "Concluding a measuring error; concluding the box's true mean changed; claiming one sample was not random"
+ },
+ "DAY172/math-m1-08": {
+  "topic": "Daily energy from ten turbines, one stopped for repairs",
+  "task": "Nine turbines produced similar positive amounts and one produced 0. Ask what happens to the mean and the range when the stopped turbine is left out.",
+  "trap": "Mean decreases because fewer values; range unaffected; both increase"
+ },
+ "DAY172/math-m1-09": {
+  "topic": "Wrong answers and final score in a quiz league with penalties",
+  "task": "Table shows five players' wrong answers and scores, falling about evenly. Ask the approximate points lost per additional wrong answer, using the first and last rows.",
+  "trap": "Dividing score by wrong answers; using total score drop; inverting the rate"
+ },
+ "DAY172/math-m1-13": {
+  "topic": "Greenhouse temperature estimate converted from Celsius to Fahrenheit",
+  "task": "Sample mean and margin of error given in Celsius, with F = 1.8C + 32. Find the interval of plausible means in Fahrenheit: convert endpoints, or scale margin by 1.8 only.",
+  "trap": "Adding 32 to the margin; leaving the margin unscaled; converting only the center"
+ },
+ "DAY172/math-m2-12": {
+  "topic": "A tour group's rail tickets, some already bought and more at a cheaper fare",
+  "task": "Six tickets have mean price $14. Additional tickets cost $9 each. Find how many must be bought so the mean of all tickets is $11.",
+  "trap": "Averaging 14 and 9; forgetting the new tickets in the total count"
+ },
+ "DAY173/math-m1-04": {
+  "topic": "Load mass and drying time for dryers at a laundromat",
+  "task": "Scatterplot with line of best fit covering a limited range of masses. Ask which prediction would require extending the line beyond the observed data.",
+  "trap": "Choosing a mass with no point but inside the range; choosing the smallest observed mass"
+ },
+ "DAY173/math-m1-13": {
+  "topic": "A random sample of scores on a district's geography quiz",
+  "task": "Mean score and margin of error given for a random sample. Choose the correct interpretation: the mean for all quiz takers plausibly lies within the interval.",
+  "trap": "Every score lies in the interval; most scores do; the population mean equals the sample mean exactly"
+ },
+ "DAY174/math-m1-09": {
+  "topic": "pure math",
+  "task": "Scatterplot with line of best fit; exactly one plotted point lies on the line. Ask at which x-value the actual and predicted y-values are equal.",
+  "trap": "Choosing the closest near miss; giving the y-value; choosing where the line meets an axis"
+ },
+ "DAY174/math-m2-06": {
+  "topic": "Water level in a cistern while a garden tap runs",
+  "task": "Table gives level at several hours, drops slightly uneven. Use the average rate from hour 2 to hour 6 to predict the level at hour 9.",
+  "trap": "Using the first interval's rate; continuing from the wrong hour; subtracting the rate only once"
+ },
+ "DAY174/math-m2-14": {
+  "topic": "pure math",
+  "task": "Mean of p, q, and r is m. Find, in terms of m, the mean of 2p + 1, 2q + 5, and 2r + 3.",
+  "trap": "Adding all three constants without dividing; doubling the constant too; forgetting to double m"
+ },
+ "DAY175/math-m1-02": {
+  "topic": "pure math",
+  "task": "Table shows how often each of four letters appears in a list. One entry is chosen at random; find probability that it is neither of two named letters.",
+  "trap": "Giving probability of the named letters; excluding only one letter; counting letters equally likely"
+ },
+ "DAY175/math-m2-15": {
+  "topic": "Tooth counts on rear cogs at two bicycle repair shops",
+  "task": "Table gives number of cogs, mean, median, least, and greatest for each shop. Decide which combined statistics (mean, median, range) can be determined: mean and range, not median.",
+  "trap": "Averaging medians; thinking range needs all values; thinking unequal group sizes block the mean"
+ }
+}
