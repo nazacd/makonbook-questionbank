@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  5
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "2*2**(x/10)",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    2
+   ]
+  },
+  {
+   "at": [
+    10,
+    4
+   ]
+  },
+  {
+   "at": [
+    20,
+    8
+   ]
+  }
+ ],
+ "xlabel": "Years since first census",
+ "ylabel": "Population (thousands)"
+}

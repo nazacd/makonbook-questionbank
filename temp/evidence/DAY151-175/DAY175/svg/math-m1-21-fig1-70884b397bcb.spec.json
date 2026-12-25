@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  5
+ ],
+ "y": [
+  0,
+  8,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "4-3*cos(pi*x/10)",
+   "domain": [
+    0,
+    40
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Height (meters)"
+}

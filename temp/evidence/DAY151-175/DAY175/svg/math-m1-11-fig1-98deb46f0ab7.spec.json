@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  28,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "24*0.5**(x/3)",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "xlabel": "Time since purchase (years)",
+ "ylabel": "Resale value (thousands of dollars)"
+}

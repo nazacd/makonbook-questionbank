@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Drying Time of Salt Water by Container",
+ "categories": [
+  "Wide tray",
+  "Soup bowl",
+  "Mug",
+  "Narrow bottle"
+ ],
+ "y": [
+  0,
+  45,
+  5
+ ],
+ "ylabel": "Days until dry",
+ "xlabel": "Container",
+ "series": [
+  {
+   "name": "Days",
+   "values": [
+    5,
+    10,
+    20,
+    40
+   ]
+  }
+ ]
+}

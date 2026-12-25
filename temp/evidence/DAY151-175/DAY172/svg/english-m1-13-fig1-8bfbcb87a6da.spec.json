@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Simulated Diners Who Stayed 30 Minutes After Eating",
+ "categories": [
+  "Counters",
+  "Small tables",
+  "Long benches",
+  "Shaded benches"
+ ],
+ "y": [
+  0,
+  70,
+  5
+ ],
+ "ylabel": "Percent of diners",
+ "xlabel": "Eating area",
+ "series": [
+  {
+   "name": "Diners",
+   "values": [
+    20,
+    35,
+    50,
+    65
+   ]
+  }
+ ]
+}

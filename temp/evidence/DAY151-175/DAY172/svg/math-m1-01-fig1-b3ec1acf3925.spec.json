@@ -1,0 +1,45 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     50
+    ],
+    [
+     10,
+     30
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    50
+   ]
+  },
+  {
+   "at": [
+    10,
+    30
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Water left (liters)"
+}

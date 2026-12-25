@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Frogs Counted in Four Stream Sections",
+ "categories": [
+  "Active pond",
+  "Old pond",
+  "Below dam",
+  "No dam"
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "ylabel": "Frogs per 100 meters",
+ "xlabel": "Stream section",
+ "series": [
+  {
+   "name": "Frogs",
+   "values": [
+    45,
+    30,
+    15,
+    5
+   ]
+  }
+ ]
+}

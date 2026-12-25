@@ -1,0 +1,43 @@
+{
+ "type": "line",
+ "title": "Simulated Attic Temperatures on a Summer Day",
+ "categories": [
+  "8 a.m.",
+  "10 a.m.",
+  "12 p.m.",
+  "2 p.m.",
+  "4 p.m.",
+  "6 p.m."
+ ],
+ "y": [
+  20,
+  50,
+  2
+ ],
+ "ylabel": "Temperature (°C)",
+ "xlabel": "Time of day",
+ "series": [
+  {
+   "name": "Sealed attic",
+   "values": [
+    24,
+    34,
+    42,
+    48,
+    42,
+    32
+   ]
+  },
+  {
+   "name": "Vented attic",
+   "values": [
+    24,
+    30,
+    34,
+    38,
+    34,
+    28
+   ]
+  }
+ ]
+}

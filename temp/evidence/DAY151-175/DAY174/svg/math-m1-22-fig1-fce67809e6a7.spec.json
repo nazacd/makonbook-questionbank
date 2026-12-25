@@ -1,0 +1,87 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  24,
+  4
+ ],
+ "y": [
+  0,
+  6,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     20,
+     5
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     1
+    ],
+    [
+     20,
+     4
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    0
+   ]
+  },
+  {
+   "at": [
+    20,
+    5
+   ]
+  },
+  {
+   "at": [
+    0,
+    1
+   ]
+  },
+  {
+   "at": [
+    20,
+    4
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    21,
+    5.2
+   ],
+   "text": "A",
+   "italic": false
+  },
+  {
+   "at": [
+    21,
+    4.2
+   ],
+   "text": "B",
+   "italic": false
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Distance from bridge (kilometers)"
+}

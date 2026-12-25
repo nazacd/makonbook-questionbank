@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Flags Drawn Correctly from Memory",
+ "categories": [
+  "2 colors, 1 shape",
+  "3 colors, 1 shape",
+  "3 colors, 2 shapes",
+  "4 colors plus seal"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Drawings correct (percent)",
+ "xlabel": "Type of design",
+ "series": [
+  {
+   "name": "Percent correct",
+   "values": [
+    90,
+    70,
+    50,
+    20
+   ]
+  }
+ ]
+}
