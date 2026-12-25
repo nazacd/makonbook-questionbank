@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  24,
+  2
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "24/x",
+   "domain": [
+    2,
+    24
+   ]
+  }
+ ],
+ "xlabel": "Number of washes",
+ "ylabel": "Cost per wash (dollars)"
+}

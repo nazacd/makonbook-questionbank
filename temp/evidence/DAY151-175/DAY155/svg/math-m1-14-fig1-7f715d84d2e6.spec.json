@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "x**2",
+   "domain": [
+    0,
+    4.4
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    2,
+    4
+   ],
+   "label": "(2, 4)",
+   "offset": [
+    10,
+    14
+   ]
+  },
+  {
+   "at": [
+    4,
+    16
+   ],
+   "label": "(4, 16)",
+   "offset": [
+    -12,
+    -6
+   ]
+  }
+ ],
+ "xlabel": "Side length (feet)",
+ "ylabel": "Area (square feet)"
+}

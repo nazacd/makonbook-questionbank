@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Water Held by Dry Materials (Simulated)",
+ "categories": [
+  "Sphagnum\nmoss",
+  "Cotton\nballs",
+  "Kitchen\nsponge",
+  "Paper\ntowel",
+  "Garden\nsoil"
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "ylabel": "Water held (grams per gram)",
+ "xlabel": "Material",
+ "series": [
+  {
+   "name": "Water held",
+   "values": [
+    18,
+    12,
+    10,
+    6,
+    2
+   ]
+  }
+ ]
+}

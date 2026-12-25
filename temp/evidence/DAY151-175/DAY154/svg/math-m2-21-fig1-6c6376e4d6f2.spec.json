@@ -1,0 +1,51 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  6,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "5-(x-3)**2/3",
+   "domain": [
+    0,
+    3
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    2
+   ],
+   "label": "(0, 2)",
+   "offset": [
+    12,
+    14
+   ]
+  },
+  {
+   "at": [
+    3,
+    5
+   ],
+   "label": "(3, 5)",
+   "offset": [
+    10,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Horizontal distance (feet)",
+ "ylabel": "Height (feet)",
+ "equal": false
+}

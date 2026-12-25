@@ -1,0 +1,65 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  4,
+  1
+ ],
+ "y": [
+  0,
+  140,
+  20
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "40+80*(1/4)**(x/3)",
+   "domain": [
+    0,
+    4
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     40
+    ],
+    [
+     4,
+     40
+    ]
+   ],
+   "dashed": true
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    120
+   ],
+   "label": "(0, 120)",
+   "offset": [
+    12,
+    -10
+   ]
+  },
+  {
+   "at": [
+    3,
+    60
+   ],
+   "label": "(3, 60)",
+   "offset": [
+    10,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Time (weeks)",
+ "ylabel": "Mass (kilograms)"
+}

@@ -1,0 +1,70 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  4,
+  1
+ ],
+ "y": [
+  0,
+  1000,
+  100
+ ],
+ "xnum": 1,
+ "ynum": 200,
+ "curves": [
+  {
+   "expr": "400*1.5**(x-2)",
+   "domain": [
+    0,
+    4
+   ]
+  },
+  {
+   "expr": "400*1.5**(2-x)",
+   "domain": [
+    0,
+    4
+   ],
+   "dashed": true
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    2,
+    400
+   ],
+   "label": "",
+   "offset": [
+    0,
+    0
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    2,
+    315
+   ],
+   "text": "(2, 400)"
+  },
+  {
+   "at": [
+    3.1,
+    750
+   ],
+   "text": "Bluegill"
+  },
+  {
+   "at": [
+    0.95,
+    750
+   ],
+   "text": "Perch"
+  }
+ ],
+ "xlabel": "Time (years)",
+ "ylabel": "Estimated number of fish"
+}

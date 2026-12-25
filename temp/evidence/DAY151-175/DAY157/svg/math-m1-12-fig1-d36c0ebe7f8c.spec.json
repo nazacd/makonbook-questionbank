@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  102,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 12,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     90
+    ],
+    [
+     4,
+     66
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    90
+   ],
+   "label": "(0, 90)",
+   "offset": [
+    14,
+    -12
+   ]
+  },
+  {
+   "at": [
+    4,
+    66
+   ],
+   "label": "(4, 66)",
+   "offset": [
+    14,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Time since parachute opened (seconds)",
+ "ylabel": "Height above ground (feet)"
+}

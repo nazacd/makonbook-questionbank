@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Survey Takers Still Answering (Simulated Data)",
+ "categories": [
+  "0",
+  "5",
+  "10",
+  "15",
+  "20"
+ ],
+ "y": [
+  40,
+  100,
+  4
+ ],
+ "ylabel": "Percent still answering",
+ "xlabel": "Questions completed",
+ "series": [
+  {
+   "name": "With progress bar",
+   "values": [
+    100,
+    96,
+    92,
+    88,
+    84
+   ]
+  },
+  {
+   "name": "Without progress bar",
+   "values": [
+    100,
+    92,
+    84,
+    68,
+    56
+   ]
+  }
+ ]
+}

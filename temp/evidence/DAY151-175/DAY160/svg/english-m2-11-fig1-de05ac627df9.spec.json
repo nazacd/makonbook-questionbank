@@ -1,0 +1,42 @@
+{
+ "type": "bar",
+ "title": "Main Activity of Commuters by Length of Train Ride",
+ "categories": [
+  "Under 20",
+  "20 to 45",
+  "Over 45"
+ ],
+ "y": [
+  0,
+  80,
+  5
+ ],
+ "ylabel": "Percentage of commuters",
+ "xlabel": "Length of ride (minutes)",
+ "series": [
+  {
+   "name": "Napping",
+   "values": [
+    5,
+    15,
+    35
+   ]
+  },
+  {
+   "name": "Reading",
+   "values": [
+    10,
+    20,
+    25
+   ]
+  },
+  {
+   "name": "Using a phone",
+   "values": [
+    70,
+    50,
+    30
+   ]
+  }
+ ]
+}

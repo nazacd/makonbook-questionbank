@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Sound Joints Made by Novices (Simulated Data)",
+ "categories": [
+  "Watching only",
+  "Practicing only",
+  "Watching, then\npracticing"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Percent of joints that were sound",
+ "xlabel": "Training method",
+ "series": [
+  {
+   "name": "Right after training",
+   "values": [
+    60,
+    66,
+    80
+   ]
+  },
+  {
+   "name": "One week later",
+   "values": [
+    32,
+    58,
+    74
+   ]
+  }
+ ]
+}

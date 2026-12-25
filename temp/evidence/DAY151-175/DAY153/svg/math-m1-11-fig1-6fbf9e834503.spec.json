@@ -1,0 +1,73 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  300,
+  20
+ ],
+ "xnum": 1,
+ "ynum": 100,
+ "curves": [
+  {
+   "expr": "50*x",
+   "domain": [
+    0,
+    6
+   ]
+  },
+  {
+   "expr": "30*x+80",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    80
+   ],
+   "label": "(0, 80)",
+   "offset": [
+    14,
+    22
+   ]
+  },
+  {
+   "at": [
+    4,
+    200
+   ],
+   "label": "(4, 200)",
+   "offset": [
+    12,
+    16
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    2,
+    55
+   ],
+   "text": "Rosa"
+  },
+  {
+   "at": [
+    1.6,
+    160
+   ],
+   "text": "Kenji"
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Distance from dock (meters)"
+}

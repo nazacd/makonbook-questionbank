@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Simulated Ant Tunnels After Three Days",
+ "categories": [
+  "0",
+  "5",
+  "10",
+  "15",
+  "20"
+ ],
+ "y": [
+  0,
+  35,
+  5
+ ],
+ "ylabel": "Tunnel length (centimeters)",
+ "xlabel": "Water in sand (percent)",
+ "series": [
+  {
+   "name": "Tunnel length",
+   "values": [
+    5,
+    20,
+    30,
+    25,
+    10
+   ]
+  }
+ ]
+}

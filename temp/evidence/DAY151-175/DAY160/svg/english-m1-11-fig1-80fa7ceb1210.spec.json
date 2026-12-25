@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Snails in Perpetua’s Garden",
+ "categories": [
+  "Lettuce",
+  "Mint",
+  "Marigold"
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "ylabel": "Average number of snails per night",
+ "xlabel": "Garden bed",
+ "series": [
+  {
+   "name": "Dry nights",
+   "values": [
+    10,
+    5,
+    10
+   ]
+  },
+  {
+   "name": "Rainy nights",
+   "values": [
+    45,
+    5,
+    25
+   ]
+  }
+ ]
+}

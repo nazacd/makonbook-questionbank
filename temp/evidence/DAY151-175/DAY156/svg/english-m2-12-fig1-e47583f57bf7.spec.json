@@ -1,0 +1,40 @@
+{
+ "type": "bar",
+ "title": "Waistbands of Trousers Labeled the Same Size",
+ "categories": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "y": [
+  0,
+  100,
+  5
+ ],
+ "ylabel": "Waistband (centimeters)",
+ "xlabel": "Brand",
+ "series": [
+  {
+   "name": "Men’s",
+   "values": [
+    90,
+    90,
+    85,
+    90,
+    90
+   ]
+  },
+  {
+   "name": "Women’s",
+   "values": [
+    70,
+    75,
+    80,
+    65,
+    85
+   ]
+  }
+ ]
+}
