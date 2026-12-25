@@ -1,6 +1,6 @@
 # DAY101-125: original MakonBook practice tests
 
-Built 2026-12-25 02:37 UTC
+Built 2026-12-25 02:38 UTC
 
 ## Counts
 
@@ -14,6 +14,7 @@ Built 2026-12-25 02:37 UTC
 
 - 2751 item versions were solved blind by Opus and by Sonnet, in separate runs that saw only the question. opus differs from key: 0, sonnet differs from key: 0, a solver below high confidence: 1, computation differs from key: 0, adjudicated: 1.
 - A separate adversarial editor pass (Opus, with keys) read all 2,450 items. It flagged 25 that both blind solvers had passed (factual slips, a second defensible answer, unclear wording); they were fixed, re-solved and read again.
+- The transcripts of all blind solver and computation runs were audited: none opened a file that could hold a key (`evidence/blind-audit.log`).
 - The solvers are language models of one family, so agreement between them is weaker evidence than agreement with an outside expert. A teacher's look is still advisable.
 - Difficulty tags are estimates, not a psychometric calibration. A classifier that did not see the plan agreed with it on 1918 of 2450 items, rated 414 easier and 118 harder.
 - "bank_key" in the records is the author's intended key. There is no partner key, PDF page or scan.
@@ -27,7 +28,7 @@ Built 2026-12-25 02:37 UTC
 
 ## Source
 
-- Base: main at d66bc8531b8979188f0f7058d71010df1c679d59. Local branch claude/nifty-wright-3c3b02 at d1d0918246cec6b11ca9d040b9e171322a8d6c4d. Nothing was pushed, merged, uploaded or imported.
+- Base: main at d66bc8531b8979188f0f7058d71010df1c679d59. Local branch claude/nifty-wright-3c3b02 at 12063885ccb54c19669309b8441bf16677c7ecd9. Nothing was pushed, merged, uploaded or imported.
 
 ## Tests
 
