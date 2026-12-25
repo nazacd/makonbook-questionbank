@@ -1,0 +1,56 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [],
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     12
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    2,
+    9
+   ],
+   "label": "(2, 9)",
+   "offset": [
+    12,
+    -10
+   ]
+  },
+  {
+   "at": [
+    6,
+    3
+   ],
+   "label": "(6, 3)",
+   "offset": [
+    12,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Time pump A runs, x (hours)",
+ "ylabel": "Time pump B runs, y (hours)"
+}

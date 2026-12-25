@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  25,
+  5
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "xnum": 5,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "2*x+10",
+   "domain": [
+    0,
+    25
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    10,
+    30
+   ]
+  },
+  {
+   "at": [
+    20,
+    50
+   ]
+  }
+ ],
+ "xlabel": "Number of floors",
+ "ylabel": "Time (seconds)"
+}

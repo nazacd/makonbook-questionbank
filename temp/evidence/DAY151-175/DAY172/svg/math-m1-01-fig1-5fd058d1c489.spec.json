@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  100,
+  10
+ ],
+ "y": [
+  0,
+  600,
+  60
+ ],
+ "xnum": 20,
+ "ynum": 120,
+ "curves": [
+  {
+   "expr": "6*x",
+   "domain": [
+    0,
+    100
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    20,
+    120
+   ]
+  },
+  {
+   "at": [
+    80,
+    480
+   ]
+  }
+ ],
+ "xlabel": "Depth of water (centimeters)",
+ "ylabel": "Volume of water (liters)"
+}
