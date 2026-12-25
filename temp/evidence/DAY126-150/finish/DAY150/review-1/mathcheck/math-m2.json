@@ -1,0 +1,234 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "solve dimensions from face areas, compare surface area"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "search j+f=120 with j:f=3:5"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "240",
+  "choice_results": null,
+  "all_answers": [
+   "240"
+  ],
+  "method": "evaluate d(7)"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "13",
+  "choice_results": null,
+  "all_answers": [
+   "13"
+  ],
+  "method": "sympy polynomial remainder"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "slope product -1 with q"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "triangle angle sum then vertical angles (values read from figure)"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "slope from two points"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "margin of error proportional to 1/sqrt(n)"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "scale both dimensions and subtract"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "compare each situation's cost equation with 45+12x=141"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "29",
+  "choice_results": null,
+  "all_answers": [
+   "29"
+  ],
+  "method": "scan new score with range 58, take least (solutions 29, 100)"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "solve both absolute value branches; true = no solution"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "vertex form through (25,40) read from figure, evaluate at 33"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "compare function values for t=0..11"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "40% of 75% of total equals 90"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "substitute x=60h"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "70",
+  "choice_results": null,
+  "all_answers": [
+   "70"
+  ],
+  "method": "solve W(110-2W)=1400 with L>2W"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "area of triangle for each k"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "test each pair against 5x<=y<=10x (from figure)"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "15",
+  "choice_results": null,
+  "all_answers": [
+   "15"
+  ],
+  "method": "solve circle equations, center above x-axis"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "cos A=1/k, test tan B numerically for several k"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "solve a,b from roots 5 and 12, test original equation"
+ }
+]

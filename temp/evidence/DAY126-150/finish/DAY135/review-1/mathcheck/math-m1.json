@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Constant of proportionality is 45 meals per crate and only m = 45c fits both deliveries.",
+  "code": "k=Fraction(540,12); assert k==Fraction(900,20)\nc=symbols('c'); data=[(12,540),(20,900)]\nf={'A':lambda c,m:m==c+528,'B':lambda c,m:c==45*m,'C':lambda c,m:m==360*c,'D':lambda c,m:m==45*c}\ncorrect=[L for L,g in f.items() if all(g(c,m) for c,m in data)]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The only zero in the domain is t = 6.",
+  "code": "t=symbols('t'); z=[s for s in solve(-8*(t+1)*(t-6),t) if 0<=s<=6]\ncorrect=[L for L,v in dict(A=1,B=6,C=8,D=48).items() if v in z]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A 3% daily decrease multiplies by 0.97 each day.",
+  "code": "d=symbols('d'); true=[2400*Rational(97,100)**k for k in range(6)]\nf={'A':2400*Rational(3,100)**d,'B':2400*Rational(103,100)**d,'C':2400*Rational(97,100)**d,'D':2400-72*d}\ncorrect=[L for L,e in f.items() if all(e.subs(d,k)==true[k] for k in range(6))]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "40",
+  "choice_results": null,
+  "all_answers": [
+   "40"
+  ],
+  "method": "computation reproduced: Solving 1800/r = 45 gives r = 40.",
+  "code": "r=symbols('r'); s=solve(Eq(1800/r,45),r); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "840",
+  "choice_results": null,
+  "all_answers": [
+   "840"
+  ],
+  "method": "computation reproduced: Total is 24(a+b) = 840.",
+  "code": "vals={24*a+24*(35-a) for a in range(36)}; assert len(vals)==1; value=vals.pop()"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Total is 27 times 8 = 216.",
+  "code": "v=12*8+15*8; correct=[L for L,x in dict(A=27,B=120,C=180,D=216).items() if x==v]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Slope is -2 and intercept 6.",
+  "code": "f={'A':lambda h:-Rational(2,5)*h+6,'B':lambda h:2*h+6,'C':lambda h:-2*h+6,'D':lambda h:6*h-2}\ncorrect=[L for L,g in f.items() if g(0)==6 and g(5)==-4]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The inscribed angle is half the central angle on the same arc.",
+  "code": "def ang(x):\n    P=lambda t:(sp.cos(t),sp.sin(t)); A=P(0); B=P(x*sp.pi/180); C=P(x*sp.pi/360+sp.pi)\n    u=(A[0]-C[0],A[1]-C[1]); v=(B[0]-C[0],B[1]-C[1])\n    return float(sp.N(sp.acos((u[0]*v[0]+u[1]*v[1])/sp.sqrt((u[0]**2+u[1]**2)*(v[0]**2+v[1]**2))),30)*180/sp.N(sp.pi,30))\nf=dict(A=lambda x:x,B=lambda x:2*x,C=lambda x:180-x,D=lambda x:x/2)\ncorrect=[L for L,g in f.items() if all(abs(ang(x)-g(x))<1e-9 for x in (30,80,150))]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 15% of 40% of n is 0.06n.",
+  "code": "v=Rational(40,100)*Rational(15,100)\ncorrect=[L for L,x in dict(A=6,B=15,C=25,D=55).items() if Rational(x,100)==v]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Slope 150 kg per meter (matching the graphed line from (0,100) to (5,850)) times 2 m is 300.",
+  "code": "v=150*2; correct=[L for L,x in dict(A=75,B=150,C=300,D=400).items() if x==v]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 2n + 21 = 29 gives n = 4.",
+  "code": "n=symbols('n'); s=solve(2*n+3*7-29,n)\ncorrect=[L for L,x in dict(A=4,B=5,C=8,D=25).items() if x in s]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The graph's highest point is (120, 90), so the greatest number of crates is 90.",
+  "code": "t=symbols('t')\na=Rational(50-90,120**2); f=a*(t-120)**2+90\nassert f.subs(t,0)==50 and f.subs(t,300)<=0+Rational(1,1) and f.subs(t,240)==50\nm=max(f.subs(t,v) for v in [0,120,300])\ncorrect=[k for k,v in {'A':50,'B':90,'C':120,'D':300}.items() if v==m]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Subtracting the equations gives y = 4.",
+  "code": "x,y=symbols('x y')\ns=solve([x/2+3*y/4-9,x/2-y/4-5],[x,y])\ncorrect=[k for k,v in {'A':4,'B':8,'C':12,'D':14}.items() if v==s[y]]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: r = 10 - 8 = 2.",
+  "code": "r=10+(-4)*(5-3)\ncorrect=[k for k,v in {'A':2,'B':6,'C':8,'D':18}.items() if v==r]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Equal heights are lobby plus n times floor height for each building.",
+  "code": "n=symbols('n')\nt=(6+Rational(35,10)*n)-(Rational(42,10)+Rational(38,10)*n)\nc={'A':6*n+Rational(35,10)-(Rational(42,10)*n+Rational(38,10)),\n'B':6+Rational(35,10)*n-(Rational(42,10)+Rational(38,10)*n),\n'C':6+Rational(42,10)-(Rational(35,10)*n+Rational(38,10)*n),\n'D':(6+Rational(35,10))*n-(Rational(42,10)+Rational(38,10))*n}\ncorrect=[k for k,e in c.items() if simplify(e-t)==0 or simplify(e+t)==0]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "117",
+  "choice_results": null,
+  "all_answers": [
+   "117"
+  ],
+  "method": "computation reproduced: 360 - 108 - 135 = 117 degrees.",
+  "code": "interior=lambda n: Fraction((n-2)*180,n)\nvalue=360-interior(5)-interior(8)"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving V = pi h (R^2 - r^2) for positive r gives choice D.",
+  "code": "V,h,R,r=symbols('V h R r',positive=True)\nch={'A':sqrt(V/(sp.pi*h)-R**2),'B':R-sqrt(V/(sp.pi*h)),'C':sqrt(R**2+V/(sp.pi*h)),'D':sqrt(R**2-V/(sp.pi*h))}\nv0=sp.pi*2*(25-9)\ncorrect=[k for k,e in ch.items() if e.subs({V:v0,h:2,R:5})==3]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: r^3 = 216, so r = 6 and the diameter is 12.",
+  "code": "r=symbols('r',positive=True)\nd=2*solve(Eq(Rational(4,3)*sp.pi*r**3,288*sp.pi),r)[0]\nch={'A':6,'B':2*sp.cbrt(36),'C':12,'D':12*sqrt(6)}\ncorrect=[k for k,v in ch.items() if simplify(v-d)==0]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The vertex (8, 70) is the maximum score of 70 at 8 hours per week.",
+  "code": "h=symbols('h')\nS=-Rational(1,2)*(h-8)**2+70\nhv=solve(S.diff(h),h)[0]; sv=S.subs(h,hv)\ntruth={'A':hv==70 and sv==8,'B':hv==8 and sv==70,'C':S.subs(h,0)==70,'D':sv-S.subs(h,0)==70}\ncorrect=[k for k,v in truth.items() if v]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "67",
+  "choice_results": null,
+  "all_answers": [
+   "67"
+  ],
+  "method": "computation reproduced: r^2 = 34 - c/2 > 0 requires c < 68, so the greatest integer is 67.",
+  "code": "c=symbols('c')\nbound=solve(Eq(3**2+5**2-c/2,0),c)[0]\nvalue=sp.ceiling(bound)-1"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "120",
+  "choice_results": null,
+  "all_answers": [
+   "120"
+  ],
+  "method": "computation reproduced: 4.5m = 540 gives m = 120.",
+  "code": "m=symbols('m')\ns=solve(Eq(360+14*m,900+Rational(19,2)*m),m); assert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "computation reproduced: k = 11, line q has slope 2/3, and its y-intercept is 7.",
+  "code": "k,x=symbols('k x')\ns=solve(Eq((k-6-2)/Rational(2)*6+2,k),k); assert len(s)==1\nk0=s[0]; m=(17-k0)/Rational(15-6)\nvalue=k0-6*m"
+ }
+]

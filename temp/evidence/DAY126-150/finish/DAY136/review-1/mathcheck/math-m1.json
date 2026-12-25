@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The slope through (4,6) and (20,14) is 1/2 second per wedge mark.",
+  "code": "s=Rational(14-6,20-4)\nch={'A':Rational(1,2),'B':2,'C':4,'D':8}\nd={k:abs(v-s) for k,v in ch.items()}\ncorrect=[k for k in ch if d[k]==min(d.values())]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "14",
+  "choice_results": null,
+  "all_answers": [
+   "14"
+  ],
+  "method": "computation reproduced: The linear equation has the single solution 14.",
+  "code": "x=symbols('x')\ns=solve(Eq(47-3*x,x-9),x)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: From the graph, y=-(x-3)^2+4 and y=-2x+11 are tangent at (4,3), giving exactly one solution.",
+  "code": "x=symbols('x')\ns=set(solve(-(x-3)**2+4-(-2*x+11),x))\nn=len(s)\nch={'A':None,'B':3,'C':2,'D':1}\ncorrect=[k for k,v in ch.items() if v==n]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only y=|x+5|+2 matches the vertex (-5,2) and the other graph points.",
+  "code": "pts=[(-12,9),(-5,2),(0,7),(3,10),(-10,7)]\nch={'A':lambda x:abs(x+2)+5,'B':lambda x:abs(x+5)+2,'C':lambda x:abs(x+5)-2,'D':lambda x:abs(x-5)+2}\ncorrect=[k for k,f in ch.items() if all(f(x)==y for x,y in pts)]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: a+48=3a gives a=24.",
+  "code": "ch={'A':12,'B':16,'C':24,'D':72}\ncorrect=[k for k,a in ch.items() if a+48==3*a]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 40% of 4500 is 1800.",
+  "code": "n=4500*(1-Fraction(60,100))\nch={'A':1800,'B':2700,'C':4440,'D':4460}\ncorrect=[k for k,v in ch.items() if v==n]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: b^2=64 with b positive gives 8.",
+  "code": "ch={'A':6,'B':8,'C':32,'D':64}\ncorrect=[k for k,b in ch.items() if b**2==64]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: 240 is A(0), the area already photographed when the second flight started.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Seven intervals of 15 degrees give 105 degrees.",
+  "code": "a=(10-3)*Rational(360,24)\nch={'A':15,'B':Rational(105,2),'C':105,'D':120}\ncorrect=[k for k,v in ch.items() if v==a]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "12/25",
+  "choice_results": null,
+  "all_answers": [
+   "12/25"
+  ],
+  "method": "computation reproduced: cos Q equals sin P, so sin P is 0.48.",
+  "code": "s=symbols('s')\n# in a right triangle with right angle at R, cos Q = sin P\nsol=solve(Eq(2*s,Rational(96,100)),s)\nvalue=sol[0]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "107/100",
+  "choice_results": null,
+  "all_answers": [
+   "107/100"
+  ],
+  "method": "computation reproduced: May is 1.07 times April.",
+  "code": "value=1+Rational(7,100)"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The open circle at 60 excludes 60, so the greatest whole number is 59.",
+  "code": "# figure: closed dot at 0, open dot at 60\ng=max(n for n in range(0,200) if 0<=n<60)\ncorrect=[k for k,v in dict(A=59,B=60,C=61,D=80).items() if v==g]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "computation reproduced: Distance to the center is 15 and the radius is 8, giving 7.",
+  "code": "value=sqrt((5+4)**2+(15-3)**2)-sqrt(64)"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 4.43 g/cm^3 equals 4430 kg/m^3.",
+  "code": "r=Fraction('4.43')*100**3/1000\ncorrect=[k for k,v in dict(A='0.00443',B='0.443',C='44.3',D='4430').items() if Fraction(v)==r]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only (4, 0) is on the graph with y = 0.",
+  "code": "pts=dict(A=(-4,0),B=(0,4),C=(4,0),D=(9,0))\ncorrect=[k for k,(x,y) in pts.items() if y==0 and (x-4)*(x+9)==0]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only choice C fits all four data points.",
+  "code": "ch=dict(A=((40,480),(30,530)),B=((80,320),(60,410)),C=((40,400),(30,470)),D=((400,40),(470,30)))\ndata=(((2,480),(4,560)),((2,530),(4,590)))\ncorrect=[k for k,v in ch.items() if all(m*n+b==t for (m,b),pts in zip(v,data) for n,t in pts)]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The angles are 45, 63 and 72 degrees, so the difference is 27.",
+  "code": "x=Fraction(180,5+7+8)\nd=(8-5)*x\ncorrect=[k for k,v in dict(A=9,B=27,C=45,D=72).items() if v==d]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The rate is 2 kWh per hour, so n = 27.",
+  "code": "m=Fraction(15-9,5-2)\nn=9+m*(11-2)\ncorrect=[k for k,v in dict(A=21,B=27,C=33,D=37).items() if v==n]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The difference is 18 - 0.2t.",
+  "code": "t=symbols('t')\nD=(90-Rational(1,2)*t)-(72-Rational(3,10)*t)\nch=dict(A=162-Rational(8,10)*t,B=18-Rational(8,10)*t,C=18+Rational(2,10)*t,D=18-Rational(2,10)*t)\ncorrect=[k for k,v in ch.items() if expand(v-D)==0]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "-3/4",
+  "choice_results": null,
+  "all_answers": [
+   "-3/4"
+  ],
+  "method": "computation reproduced: Roots -2, 1, 4 and y-intercept -6 give a = -3/4.",
+  "code": "a,x=symbols('a x')\nsol=solve(Eq((a*(x+2)*(x-1)*(x-4)).subs(x,0),-6),a)\nassert len(sol)==1\nvalue=sol[0]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "-16",
+  "choice_results": null,
+  "all_answers": [
+   "-16"
+  ],
+  "method": "computation reproduced: The sum of coefficients is the value at x = 1, which is -16.",
+  "code": "x=symbols('x')\nvalue=sum(sp.Poly(expand((3*x-5)*(2*x**2-x+7)),x).all_coeffs())"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The product of the roots is -1, so one is positive and one negative.",
+  "code": "p,q,x=symbols('p q x',real=True)\nr=solve(p*x**2+q*x-p,x)\nassert simplify(r[0]*r[1])==-1  # product -1: opposite signs for all p!=0, q\nA=True\nB=False\nC=len(set(solve((p*x**2+q*x-p).subs(q,2*p),x)))==1\nD=len([s for s in solve(x**2-1,x) if s.is_real])==0  # q=0 gives p(x^2-1)=0\ncorrect=[k for k,v in dict(A=A,B=B,C=C,D=D).items() if v]"
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "qid": "english-m2-14",
+  "kind": "fact",
+  "detail": "The passage reports an invented study (\"a team of researchers tested the members of one national squad ...\") as if it were real, with a specific result; other invented studies in this test are labelled hypothetical, this one is not.",
+  "fix": "Change \"Yet when a team of researchers tested the members of one national squad, reaction time\" to \"Yet when researchers in a hypothetical study tested the members of one national squad, reaction time\"."
+ },
+ {
+  "qid": "english-m2-20",
+  "kind": "ambiguous",
+  "detail": "\"So far\" normally calls for the present perfect (\"has revealed\"), so the keyed simple present \"reveals\" reads unidiomatically, and the only present-perfect choice, B (\"have revealed\"), fits the time cue better than the key even though its number is wrong. The student is made to weigh a tense cue against the agreement rule being tested.",
+  "fix": "Delete the time cue: change \"So far, however, neither the maker’s marks\" to \"However, neither the maker’s marks\"."
+ }
+]

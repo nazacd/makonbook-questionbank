@@ -1,0 +1,82 @@
+[
+ {
+  "qid": "english-m1-01",
+  "passage": "Some cave walls are coated with a white mineral deposit known as moonmilk. Stalactites are hard enough to snap, but moonmilk is soft, moist, and easily smeared. To anyone who touches it, the deposit ______ cream cheese, even though it is made mostly of tiny mineral crystals and water and has nothing to do with milk.",
+  "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+  "choices": {
+   "A": "contains",
+   "B": "dissolves",
+   "C": "resembles",
+   "D": "replaces"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The text describes how moonmilk feels: soft, moist, and easy to smear. \"Even though\" then says that it is really made mostly of mineral crystals and water. So the blank needs a word for being like cream cheese without being cream cheese. \"Resembles\" means \"is similar to.\"\n\n- A: The deposit is made mostly of mineral crystals and water, so it can't have cream cheese in it.\n- B: The deposit is moist, but nothing in the text says that it breaks down cream cheese.\n- D: The text compares how two things feel; it doesn't say that one takes the place of the other.\n\n**Answer:** C",
+  "distractors": {
+   "A": "The deposit is made mostly of mineral crystals and water, so it can't have cream cheese in it.",
+   "B": "The deposit is moist, but nothing in the text says that it breaks down cream cheese.",
+   "D": "The text compares how two things feel; it doesn't say that one takes the place of the other."
+  },
+  "skill": "Words in Context",
+  "domain": "Craft and Structure",
+  "difficulty": "easy",
+  "peer_unit": "DAY146.english-m1-a",
+  "day": "DAY146",
+  "action": "edit",
+  "note": "\"Entirely\" was false and clashed with \"moist\"; corrected the passage and the explanations."
+ },
+ {
+  "day": "DAY146",
+  "qid": "english-m1-21",
+  "passage": "In a tip-of-the-tongue state, a person feels certain of knowing a word but cannot produce it. The search is rarely a complete blank. Curious about such partial successes, a team of psychologists asked ______ To find out, the team gave volunteers definitions of rare words and recorded what they could report about each word that escaped them.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "how often people can recall a missing word’s first letter.",
+   "B": "how often people can recall a missing word’s first letter?",
+   "C": "how often can people recall a missing word’s first letter.",
+   "D": "how often can people recall a missing word’s first letter?"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The sentence is a statement that reports what the team asked. The words after \"asked\" form an indirect question.\n\nAn indirect question uses statement word order (\"people can\") and the sentence ends with a period.\n\n- B: The word order is right, but the whole sentence is a statement, so it cannot end with a question mark.\n- C: The period is right, but \"can people\" is the word order of a direct question.\n- D: Both the word order and the question mark belong to a direct question, but this sentence only reports one.\n\n**Answer:** A",
+  "distractors": {
+   "B": "The word order is right, but the whole sentence is a statement, so it cannot end with a question mark.",
+   "C": "The period is right, but \"can people\" is the word order of a direct question.",
+   "D": "Both the word order and the question mark belong to a direct question, but this sentence only reports one."
+  },
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "peer_unit": "DAY146.english-m1-b",
+  "action": "edit",
+  "note": "The method described could not answer a \"why\" question; the indirect question now asks \"how often.\""
+ },
+ {
+  "day": "DAY146",
+  "qid": "english-m2-17",
+  "action": "rewrite",
+  "passage": "Many satellites carry a magnetometer, a sensor that measures magnetic fields. The electric currents in a satellite’s own equipment produce such fields too, and these can spoil the sensor’s readings. Mounted at the end of a long boom that extends from the spacecraft, ______",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "this unwanted interference affects a magnetometer far less.",
+   "B": "there is far less of this unwanted interference for a magnetometer.",
+   "C": "the effect of this unwanted interference on a magnetometer is far smaller.",
+   "D": "a magnetometer is far less affected by this unwanted interference."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The opening phrase \"Mounted at the end of a long boom\" must describe the subject that comes right after the comma. The thing mounted on the boom is the magnetometer, so \"a magnetometer\" must come first.\n\n- A: This makes the interference, not the sensor, the thing mounted on the boom.\n- B: \"There is\" gives the opening phrase nothing suitable to describe.\n- C: This says that the effect is mounted on the boom.\n\n**Answer:** D",
+  "distractors": {
+   "A": "This makes the interference, not the sensor, the thing mounted on the boom.",
+   "B": "\"There is\" gives the opening phrase nothing suitable to describe.",
+   "C": "This says that the effect is mounted on the boom."
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "note": "Same frame and choices as another item of the same test; replaced with a modifier-placement item about a satellite magnetometer."
+ }
+]

@@ -1,0 +1,234 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "fit line, point with y=0 on line"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "search integer a,b with (ax+b)^2 matching"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "perimeter of constructed right triangle, short leg 14"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "coordinate model of angles over several transversal slopes (labels read from figure)"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "slope from graph points (0,10),(8,50) times 3"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "evaluate h(1)"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "unit conversion"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "search wet+dry=30, dry=2 wet"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "evaluate L(1.5)"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "5",
+  "choice_results": null,
+  "all_answers": [
+   "5"
+  ],
+  "method": "mode minus median from dot plot counts"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "capture-recapture proportion 60/N=8/40"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "6",
+  "choice_results": null,
+  "all_answers": [
+   "6"
+  ],
+  "method": "coincident lines; graph passes (-4,0),(0,6)"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "grid search maximum on [0,40]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "9/2",
+  "choice_results": null,
+  "all_answers": [
+   "9/2"
+  ],
+  "method": "solve D(h)=D(0)/2"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "method": "topsoil depth equals D(0)"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "78",
+  "choice_results": null,
+  "all_answers": [
+   "78"
+  ],
+  "method": "search day count with equal cost"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "reasoned: sample drawn only from pedestrians on one downtown street is not representative of all residents (B 640 is adequate; C population size and D undecided share do not bias)"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "solve each, test two distinct real irrational roots"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "method": "test 86-m=2(22+m)"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "method": "test g(x)=f(x+2)=k f(x)"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "7/2",
+  "choice_results": null,
+  "all_answers": [
+   "7/2"
+  ],
+  "method": "400-4*pi*r^2=400-49*pi; 2x2 packing fits in side 20"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "method": "similar triangles: (AD/AB)^2=1/2"
+ }
+]

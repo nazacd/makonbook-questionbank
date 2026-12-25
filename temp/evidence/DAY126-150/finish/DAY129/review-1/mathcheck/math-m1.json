@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The opposite side is 35 times 4/5, which is 28.",
+  "code": "o=35*Rational(4,5)\ncorrect=[k for k,v in dict(A=7,B=21,C=28,D=Rational(175,4)).items() if v==o]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The center moves to (8, 6) with the radius unchanged.",
+  "code": "x,y=symbols('x y')\nt=expand((x-8)**2+(y-6)**2-16)\nch=dict(A=(x+2)**2+(y-10)**2-16,B=(x-8)**2+(y-8)**2-16,C=(x-8)**2+(y-6)**2-16,D=(x-3)**2+(y-8)**2-23)\nnew=expand((x-5-3)**2+(y+2-8)**2-16)\ncorrect=[k for k,v in ch.items() if expand(v-new)==0]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f(3x) equals 9x^2 + 7.",
+  "code": "x=symbols('x')\nf=lambda a:a**2+7\nch=dict(A=3*x**2+7,B=3*x**2+21,C=9*x**2+63,D=9*x**2+7)\ncorrect=[k for k,v in ch.items() if expand(v-f(3*x))==0]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Substituting u for x - 6 gives u^2 + 5u - 14 = 0.",
+  "code": "u=symbols('u')\nx=u+6\norig=(x-6)**2+5*(x-6)-14\nch=dict(A=(u-6)**2+5*u-14,B=u**2+5*(u-6)-14,C=u**2+5*u-14,D=u**2+30*u-14)\ncorrect=[k for k,v in ch.items() if expand(v-orig)==0]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The volume 5 minutes after time t is V(t + 5).",
+  "code": "t=symbols('t')\nV=lambda a:18*a+240\nch=dict(A=V(t)+5,B=V(t+5),C=5*V(t),D=V(5*t))\ncorrect=[k for k,v in ch.items() if expand(v-V(t+5))==0]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving 2n - 14 = 38 gives n = 26.",
+  "code": "n=symbols('n')\ns=solve(Eq(2*n-14,38),n)\ncorrect=[k for k,v in dict(A=26,B=33,C=52,D=76).items() if v in s]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "2/3",
+  "choice_results": null,
+  "all_answers": [
+   "2/3"
+  ],
+  "method": "computation reproduced: The line passes through (-4, 2) and (2, 6), so the parallel line has slope 2/3.",
+  "code": "value=Fraction(6-2,2-(-4))"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "computation reproduced: The expression expands to 4t + 7.",
+  "code": "t=symbols('t')\nvalue=expand(4*(t-3)+19).subs(t,0)"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 15 floors total 57 m, while 16 floors total 60.8 m.",
+  "code": "m=max(n for n in range(0,200) if n*Rational(38,10)<=60)\ncorrect=[k for k,v in dict(A=14,B=15,C=16,D=56).items() if v==m]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The exterior angle equals the sum of the remote interior angles, 76 degrees.",
+  "code": "x=41+35\ncorrect=[k for k,v in dict(A=76,B=104,C=139,D=145).items() if v==x]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The fifth booklet has 280 - 200 = 80 pages.",
+  "code": "p=symbols('p')\ns=solve(Eq(36+48+52+64+p,5*56),p)\ncorrect=[k for k,v in dict(A=24,B=50,C=56,D=80).items() if v in s]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Decrease of 50 out of 250 is 20%.",
+  "code": "p=Fraction(250-200,250)*100\ncorrect=[l for l,v in dict(A=20,B=25,C=50,D=80).items() if v==p]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "3/2",
+  "choice_results": null,
+  "all_answers": [
+   "3/2"
+  ],
+  "method": "computation reproduced: -12k = -18 gives k = 3/2.",
+  "code": "x,k=symbols('x k')\nf=lambda t:-12*t+7\ns=solve(expand(f(x+k)-f(x)+18),k); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "63",
+  "choice_results": null,
+  "all_answers": [
+   "63"
+  ],
+  "method": "computation reproduced: Depths are 29 and 63, so the deeper is 63.",
+  "code": "d=symbols('d',real=True)\nvalue=max(sp.solveset(Eq(sp.Abs(d-46),17),d,sp.S.Reals))"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Daily use is 44 doses (308 per week) and initial stock is 1,860, so only B matches both data points.",
+  "code": "r=Fraction(1640-1200,10)\nS=1640+5*r\nch={\"A\":(1860,44),\"B\":(1860,308),\"C\":(1640,44),\"D\":(1640,308)}\ncorrect=[k for k,(a,b) in ch.items() if a-b*Fraction(5,7)==1640 and a-b*Fraction(15,7)==1200]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: North is 2 and South is 2.5 objects per square meter.",
+  "code": "n,s=Fraction(320,160),Fraction(200,80)\nch=dict(A=('N',120),B=('S',80),C=('N',Fraction(1,2)),D=('S',Fraction(1,2)))\ncorrect=[l for l,(g,v) in ch.items() if (n-s if g=='N' else s-n)==v]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "33",
+  "choice_results": null,
+  "all_answers": [
+   "33"
+  ],
+  "method": "computation reproduced: Unique solution of the linear equation.",
+  "code": "x=symbols('x')\ns=solve(Eq((x-9)/4,10-(x-9)/6),x); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Graph points (4,160) and (8,240) give 20 mL per hour.",
+  "code": "r=Fraction(240-160,8-4)\ncorrect=[l for l,v in dict(A=Fraction(1,20),B=20,C=30,D=80).items() if v==r]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Composition P(d(t)) is 95(1.00012)^(2t+15).",
+  "code": "t=symbols('t')\nb=Rational('1.00012')\ntruth=95*b**(2*t+15)\nch=dict(A=95*(2*t+15)*b**t,B=95*(b*(2*t+15))**t,C=190*b**t+15,D=95*b**(2*t+15))\ncorrect=[l for l,e in ch.items() if all(sp.N(e.subs(t,v)-truth.subs(t,v),50)==0 or abs(sp.N(e.subs(t,v)-truth.subs(t,v),50))<1e-30 for v in (0,1,2,5))]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The system gives 420 maps and 240 letters.",
+  "code": "m,l=symbols('m l')\ns=solve([m+l-660,m/3+l/4-185],[m,l])\ncorrect=[c for c,v in dict(A=105,B=240,C=420,D=475).items() if v==s[l]]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 12x^2+11x-15 = (3x+5)(4x-3).",
+  "code": "x=symbols('x')\np=12*x**2+11*x-15\nch=dict(A=3*x+5,B=3*x-5,C=5*x+3,D=6*x+5)\ncorrect=[l for l,e in ch.items() if sp.rem(p,e,x)==0]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "13",
+  "choice_results": null,
+  "all_answers": [
+   "13"
+  ],
+  "method": "computation reproduced: k = 4, so the y-intercept of line p is 13.",
+  "code": "k=symbols('k')\ns=solve((k-2)*(-4)+(3*k+1)-5,k); assert len(s)==1; value=3*s[0]+1"
+ }
+]

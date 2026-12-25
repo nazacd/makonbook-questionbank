@@ -1,0 +1,267 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: c = 9 makes the equation an identity, so c cannot be 9.",
+  "code": "x=symbols('x')\n# no solution iff difference is a nonzero constant\ncorrect=[k for k,c in {'A':-9,'B':-6,'C':9,'D':15}.items() if not (simplify((c-6*x)-(9-6*x))!=0)]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 8 + 5 = 13 interviews lie in intervals starting at 20 or more.",
+  "code": "h={(0,10):9,(10,20):14,(20,30):8,(30,40):5}\nn=sum(v for (a,b),v in h.items() if a>=20)\ncorrect=[k for k,v in {'A':8,'B':13,'C':23,'D':36}.items() if v==n]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "35",
+  "choice_results": null,
+  "all_answers": [
+   "35"
+  ],
+  "method": "computation reproduced: f(5) = 35.",
+  "code": "f=lambda x:7*x\nvalue=Fraction(f(2+3))"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Tripling the height triples the volume to 3.6.",
+  "code": "V=Fraction('1.2')*3\ncorrect=[k for k,v in {'A':'3.6','B':'4.2','C':'10.8','D':'32.4'}.items() if Fraction(v)==V]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Both triangles have angles 50, 60, 70, so they are similar by AA; they are of different sizes and not isosceles.",
+  "code": "T1=(50,60,180-110); T2=(50,60,180-110)\nsimilar=T1==T2\niso=len(set(T1))<3\n# sizes differ (stated) so not congruent\ntruth={'A':False,'B':iso,'C':not similar,'D':similar}\ncorrect=[k for k,v in truth.items() if v]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The constant of proportionality is 60/4 = 15.",
+  "code": "t=symbols('t',positive=True)\nk=Rational(60,4)\nch={'A':t/15,'B':15*t,'C':t+56,'D':240/t}\ncorrect=[n for n,e in ch.items() if simplify(e-k*t)==0]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Each day the count is multiplied by 0.9.",
+  "code": "d=symbols('d',integer=True,nonnegative=True)\nCf=lambda d:120*Rational(9,10)**d\nr=[Cf(i) for i in range(6)]\nA=all(r[i+1]==Rational(9,10)*r[i] for i in range(5))\nB=all(r[i]-r[i+1]==Rational(9,10)*r[i] for i in range(5))\nf=[r[i]-r[i+1] for i in range(5)]\nCc=all(f[i]-f[i+1]==Rational(9,10) for i in range(4))\nD=all(r[i]==Rational(9,10)*120 for i in range(1,6))\ncorrect=[k for k,v in zip('ABCD',[A,B,Cc,D]) if v]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Sector area is half the radius times the arc length, 60 pi.",
+  "code": "r=10; theta=sp.pi*12/r\narea=theta*r**2/2\ncorrect=[k for k,v in zip('ABCD',[30,36,40,60]) if simplify(v*sp.pi-area)==0]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: -4x = -20 gives x = 5.",
+  "code": "correct=[k for k,v in zip('ABCD',[-20,-16,5,80]) if Rational(7)**(-4*v)==Rational(7)**-20]\nx=symbols('x',real=True); assert solve(Eq(-4*x,-20),x)==[5]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only 9 satisfies the original equation; -4 is extraneous.",
+  "code": "x=symbols('x')\ncands=solve(Eq(5*x+36,x**2),x)\nsols={s for s in cands if sqrt(5*s+36)==s}\nch={'A':{-9,4},'B':{-4},'C':{-4,9},'D':{9}}\ncorrect=[k for k,v in ch.items() if v==sols]"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "66",
+  "choice_results": null,
+  "all_answers": [
+   "66"
+  ],
+  "method": "computation reproduced: Angle ABC is 67, so angle C is 180 - 47 - 67 = 66.",
+  "code": "A,ABD,DBC=47,38,29\nvalue=Fraction(180-A-(ABD+DBC))"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Each pair was tested against both strict inequalities.",
+  "code": "ch={'A':(2,3),'B':(4,2),'C':(5,-3),'D':(-3,5)}\ncorrect=[k for k,(x,y) in ch.items() if x+y<6 and x>2]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: g takes values 16, 7, 3, 1, -2, so only on 7<x<9 does the sign change and the Intermediate Value Theorem force a crossing.",
+  "code": "t={1:12,3:3,5:-1,7:-3,9:-6}\ng={x:v+4 for x,v in t.items()}\niv={\"A\":(1,3),\"B\":(3,5),\"C\":(5,7),\"D\":(7,9)}\ncorrect=[k for k,(a,b) in iv.items() if g[a]*g[b]<0]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "24",
+  "choice_results": null,
+  "all_answers": [
+   "24"
+  ],
+  "method": "computation reproduced: The linear equation has one solution.",
+  "code": "n=symbols('n')\nC=lambda m:18*m+95\ns=solve(Eq(C(2*n)-C(n),432),n)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "27",
+  "choice_results": null,
+  "all_answers": [
+   "27"
+  ],
+  "method": "computation reproduced: Weighted average of the two groups.",
+  "code": "value=(Rational(35,100)*Rational(40,100)+Rational(65,100)*Rational(20,100))*100"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The change in P is 1.5 times the added apartments.",
+  "code": "d=symbols('d')\nv=solve(Eq(Rational(3,2)*d,48),d)[0]\ncorrect=[k for k,c in {'A':20,'B':30,'C':32,'D':48}.items() if c==v]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "code gives None Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\n    s=: Coefficients were matched.",
+  "code": "A,B,x=symbols('A B x')\ns=solve(Poly(A*(x+4)+B*(x-2)-8*x-2,x).coeffs(),[A,B])\ncorrect=[k for k,c in {'A':-7,'B':3,'C':5,'D':8}.items() if c==s[A]]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solved for total length, then took one fourth.",
+  "code": "L=symbols('L')\nl=solve(Eq(L/3+L/4+150,L),L)[0]\ncorrect=[k for k,c in {'A':90,'B':120,'C':210,'D':360}.items() if c==l/4]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "8",
+  "choice_results": null,
+  "all_answers": [
+   "8"
+  ],
+  "method": "computation reproduced: The vertex is midway between the intercepts, which fixes the leading coefficient.",
+  "code": "x,c,a=symbols('x c a')\nh=c+6\nav=solve(Eq(a*(c-h)**2+18,0),a)[0]\nr=solve(Eq(av*(x-h)**2+18,10),x)\nassert len(r)==2\nvalue=abs(simplify(r[0]-r[1]))"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "13",
+  "choice_results": null,
+  "all_answers": [
+   "13"
+  ],
+  "method": "computation reproduced: Slope of m is the negative reciprocal of 3/5.",
+  "code": "k=symbols('k')\ns=solve(Eq(Rational(-8-7,1)/(k-4),Rational(-5,3)),k)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "220",
+  "choice_results": null,
+  "all_answers": [
+   "220"
+  ],
+  "method": "code gives None Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\n    s: Matching coefficients determines a and b uniquely.",
+  "code": "a,b,x=symbols('a b x')\nf=lambda t:a*t**2+b*t\ns=solve(Poly(f(x+2)-f(x)-12*x+4,x).coeffs(),[a,b],dict=True)\nassert len(s)==1\nvalue=f(10).subs(s[0])"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "code gives None Traceback (most recent call last):\n  File \"<string>\", line 13, in <module>\n    e: A choice must equal E and have exponent increasing by 1 every one third of a year.",
+  "code": "t=symbols('t',real=True)\nE=240*Rational(1331,1000)**t\nch={'A':(Rational(11,10),t/3),'B':(Rational(11,10),3*t),'C':(Rational(121,100),3*t/2),'D':(1+Rational(331,3000),3*t)}\ncorrect=[]\nfor k,(base,e) in ch.items():\n    equal=all(simplify(expand_log(log(240*base**e)-log(E),force=True).subs(t,v))==0 for v in [1,2,3])\n    every4=simplify(e.subs(t,Rational(1,3))-e.subs(t,0))==1\n    if equal and every4: correct.append(k)"
+ }
+]

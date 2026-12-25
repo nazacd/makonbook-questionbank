@@ -1,0 +1,81 @@
+[
+ {
+  "day": "DAY149",
+  "qid": "english-m2-19",
+  "action": "rewrite",
+  "passage": "A zoetrope is an open drum with narrow slots cut into its side and a strip of pictures placed around the inside. When the drum spins, a person looking through the slots sees the pictures blend into motion. The slots, ______ the viewer only a brief glimpse of each picture as they pass, keep the images from smearing into a blur.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "give",
+   "B": "gave",
+   "C": "have given",
+   "D": "giving"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The sentence already has a main verb, \"keep,\" whose subject is \"The slots.\" The words between the commas only add a description, so they need the participle \"giving,\" not another main verb.\n\n- A: \"Give\" agrees with \"slots,\" but it is a second main verb that is not joined to \"keep.\"\n- B: \"Gave\" is a second main verb that is not joined to \"keep,\" and it also shifts to the past.\n- C: \"Have given\" is a second main verb that is not joined to \"keep.\"\n\n**Answer:** D",
+  "distractors": {
+   "A": "\"Give\" agrees with \"slots,\" but it is a second main verb that is not joined to \"keep.\"",
+   "B": "\"Gave\" is a second main verb that is not joined to \"keep,\" and it also shifts to the past.",
+   "C": "\"Have given\" is a second main verb that is not joined to \"keep.\""
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "note": "Contact-sheet scenario and “carries” choice set were repeats; replaced with a verb-form item about the zoetrope."
+ },
+ {
+  "day": "DAY149",
+  "qid": "english-m2-21",
+  "action": "rewrite",
+  "passage": "Bird’s nest fungi look like tiny cups holding a few eggs. The “eggs” are packets filled with spores, and a raindrop that lands in a cup can fling them out. The spores of these fungi are therefore scattered by splashing water rather than by moving air, unlike ______",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "most gilled mushrooms.",
+   "B": "those of most gilled mushrooms.",
+   "C": "that of most gilled mushrooms.",
+   "D": "most gilled mushrooms are."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "A comparison must set like things side by side. The subject is \"The spores of these fungi,\" so it must be compared with the spores of other mushrooms. The plural \"those\" stands for \"spores.\"\n\n- A: This compares spores with whole mushrooms.\n- C: \"That\" is singular, but \"spores\" is plural.\n- D: \"Unlike\" cannot introduce a clause with its own verb, and the clause also compares spores with whole mushrooms.\n\n**Answer:** B",
+  "distractors": {
+   "A": "This compares spores with whole mushrooms.",
+   "C": "\"That\" is singular, but \"spores\" is plural.",
+   "D": "\"Unlike\" cannot introduce a clause with its own verb, and the clause also compares spores with whole mushrooms."
+  },
+  "skill": "Form, Structure, and Sense",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "note": "Inverted “sit/sits” frame was a repeat; replaced with a logical-comparison item about bird’s nest fungi."
+ },
+ {
+  "day": "DAY149",
+  "qid": "math-m1-10",
+  "passage": null,
+  "stem": "The dial of a kitchen timer makes one full turn for every 60 minutes that are set. Starting from 0, a baker turns the dial through an angle of \\(\\frac{3\\pi}{5}\\) radians, in the direction that adds time. For how many minutes does the baker set the timer?",
+  "choices": {
+   "A": "9",
+   "B": "18",
+   "C": "36",
+   "D": "108"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "A full turn measures \\(2\\pi\\) radians and stands for 60 minutes.\n\nThe angle is \\(\\frac{3\\pi}{5} \\div 2\\pi = \\frac{3}{10}\\) of a full turn.\n\nThe timer is set for \\(\\frac{3}{10} \\cdot 60 = 18\\) minutes.\n\n- A: This halves the correct result, as if a full turn measured \\(4\\pi\\) radians.\n- C: This treats \\(\\pi\\) radians, which is only half a turn, as a full turn.\n- D: This is the measure of the angle in degrees, not the number of minutes.\n\n**Answer:** B",
+  "distractors": {
+   "A": "This halves the correct result, as if a full turn measured \\(4\\pi\\) radians.",
+   "C": "This treats \\(\\pi\\) radians, which is only half a turn, as a full turn.",
+   "D": "This is the measure of the angle in degrees, not the number of minutes."
+  },
+  "skill": "Circles",
+  "domain": "Geometry and Trigonometry",
+  "difficulty": "easy",
+  "peer_unit": "DAY149.math-m1-a",
+  "action": "rewrite",
+  "note": "The sliced-pie question matched an older one; replaced with a timer dial, turning a radian measure into minutes."
+ }
+]

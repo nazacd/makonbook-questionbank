@@ -1,0 +1,273 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The x-intercept has y=0, giving x=3.",
+  "code": "ch={'A':(3,0),'B':(-3,0),'C':(0,3),'D':(0,-18)}\ncorrect=[k for k,(a,b) in ch.items() if b==0 and 6*a-18==b]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: cos 56 equals sin 34 by the cofunction identity.",
+  "code": "d=lambda a: a*sp.pi/180\nch={'A':sp.cos(d(34)),'B':sp.cos(d(56)),'C':sp.sin(d(56)),'D':sp.cos(d(146))}\ncorrect=[k for k,v in ch.items() if abs(sp.N(v-sp.sin(d(34)),50))<1e-40]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only (5, 12) gives 100.",
+  "code": "ch={'A':(8,12),'B':(9,5),'C':(12,5),'D':(5,12)}\ncorrect=[k for k,(x,y) in ch.items() if 8*x+5*y==100]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f(6)=10.",
+  "code": "t={2:4,6:10,10:16,14:22}\nch={'A':2,'B':6,'C':10,'D':16}\nx=sp.Symbol('x'); f=sp.interpolate(list(t.items()),x)\nassert sp.degree(f,x)==1\ncorrect=[k for k,v in ch.items() if f.subs(x,v)==10]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 50/0.08 = 625.",
+  "code": "ch={'A':4,'B':575,'C':625,'D':6250}\ncorrect=[k for k,n in ch.items() if Fraction(50,n)==Fraction(8,100)]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: In 85h+140=820, 140 is the constant not depending on hours, so it is the fixed consultation fee.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: The point (14, 0) means zero sheets remain 14 minutes after the job began.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "210",
+  "choice_results": null,
+  "all_answers": [
+   "210"
+  ],
+  "method": "computation reproduced: k = 168 + 42 = 210.",
+  "code": "k=sp.Symbol('k')\ns=sp.solve(sp.Eq(k-3*14,168),k); assert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Scale factor 3 gives EF=27.",
+  "code": "ch={'A':3,'B':9,'C':27,'D':33}\ncorrect=[k for k,v in ch.items() if Fraction(v,9)==Fraction(36,12)]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: t = 9 - 14 = -5.",
+  "code": "ch={'A':-5,'B':5,'C':9,'D':23}\ncorrect=[k for k,v in ch.items() if v==(-3)**2-14]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The graphed line is y = 60 - 7.5x, and only choice C's three pairs all satisfy it.",
+  "code": "from fractions import Fraction\n# line read from the graph: passes through (0,60),(2,45),(4,30)\nm=Fraction(45-60,2); f=lambda x:60+m*x\nassert f(4)==30 and f(6)==15\nch={\"A\":[(60,0),(45,2),(30,4)],\"B\":[(0,60),(2,75),(4,90)],\"C\":[(0,60),(2,45),(4,30)],\"D\":[(0,60),(2,50),(4,40)]}\ncorrect=[k for k,v in ch.items() if all(f(x)==y for x,y in v)]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 36/0.8 = 45.",
+  "code": "x=symbols('x');s=solve(Eq(Rational(80,100)*x,36),x)[0]\ncorrect=[k for k,v in dict(A=9,B=Rational(288,10),C=45,D=Rational(648,10)).items() if v==s]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Smallest plausible value is 6.2 - 0.4 = 5.8.",
+  "code": "lo=Fraction('6.2')-Fraction('0.4')\ncorrect=[k for k,v in dict(A='5.8',B='6.0',C='6.2',D='6.6').items() if Fraction(v)==lo]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: By the factor theorem p(9)=0 forces x-9.",
+  "code": "x=symbols('x')\n# generic polynomial with root 9 and no other forced roots\ntests=[x-9,(x-9)*(x**2+1)]\ncorrect=[k for k,f in dict(A=x+9,B=x-9,C=x,D=9*x).items() if all(sp.rem(p,f,x)==0 for p in tests)]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Subtracting the $15 fee from each total gives 390 and 360.",
+  "code": "c,h=symbols('c h')\ntruth={6*c+10*h+15-405,4*c+15*h+15-375}\nch=dict(A=(405,375),B=(420,390),C=(390,375),D=(390,360))\ncorrect=[k for k,(a,b) in ch.items() if {6*c+10*h-a,4*c+15*h-b}==truth]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving the system gives x = 4.",
+  "code": "x,y=symbols('x y');s=solve([Eq(x/4,y/6-2),Eq(x/2+y/3,8)],[x,y])\ncorrect=[k for k,v in dict(A=4,B=6,C=12,D=18).items() if v==s[x]]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "63",
+  "choice_results": null,
+  "all_answers": [
+   "63"
+  ],
+  "method": "computation reproduced: g(0)=f(-2)=63.",
+  "code": "f=lambda x:7*Rational(1,3)**x\nvalue=f(0-2)"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "392",
+  "choice_results": null,
+  "all_answers": [
+   "392"
+  ],
+  "method": "computation reproduced: One cut adds two faces of area 49: 294+98=392.",
+  "code": "s=sp.sqrt(Rational(294,6))\nvalue=6*s**2+2*s**2"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "12",
+  "choice_results": null,
+  "all_answers": [
+   "12"
+  ],
+  "method": "computation reproduced: The times are 2 and 14 seconds.",
+  "code": "t=symbols('t',real=True)\nr=[v for e in (27,-27) for v in solve(36-Rational(9,2)*t-e,t) if 0<=v<=16]\nassert len(r)==2\nvalue=max(r)-min(r)"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "69",
+  "choice_results": null,
+  "all_answers": [
+   "69"
+  ],
+  "method": "computation reproduced: 1.3^2 = 1.69, so k = 69.",
+  "code": "t=symbols('t')\nV=lambda t:8000*Rational(13,10)**t\nvalue=simplify((V(t+2)/V(t)-1)*100)"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Zeros are -3, 0, 8, summing to 5.",
+  "code": "x=symbols('x');s=sum(set(solve(x**3-5*x**2-24*x,x)))\ncorrect=[k for k,v in dict(A=-24,B=-5,C=-3,D=5).items() if v==s]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only the center (25, 60) with radius 65 passes all conditions.",
+  "code": "x,y=symbols('x y')\nch=dict(A=(-25,-60,4225),B=(25,-60,4225),C=(25,60,4225),D=(50,120,16900))\ncorrect=[]\nfor k,(a,b,r2) in ch.items():\n    F=(x-a)**2+(y-b)**2-r2\n    ok=2*sp.pi*sp.sqrt(r2)==130*sp.pi and F.subs({x:0,y:0})==0 and F.subs({x:50,y:0})==0 and any(v>0 for v in solve(F.subs(x,0),y))\n    if ok: correct.append(k)"
+ }
+]

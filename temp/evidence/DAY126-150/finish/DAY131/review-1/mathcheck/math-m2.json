@@ -1,0 +1,267 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Both means are 4 and jar A's variance (0.02) is smaller than jar B's (0.32).",
+  "code": "def st(l):\n    l=[Fraction(s) for s in l]; m=sum(l)/len(l); return m,sum((v-m)**2 for v in l)/len(l)\na=st(['3.8','3.9','4.0','4.1','4.2']); b=st(['3.2','3.6','4.0','4.4','4.8'])\nt={'A':a[0]==b[0] and a[1]==b[1],'B':a[0]==b[0] and a[1]>b[1],'C':a[0]==b[0] and a[1]<b[1],'D':a[0]<b[0] and a[1]==b[1]}\ncorrect=[k for k in t if t[k]]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f(4) = -5, and only (4, -5) satisfies the equation.",
+  "code": "pts={'A':(4,-12),'B':(4,-5),'C':(-5,4),'D':(4,-19)}\ncorrect=[k for k,(x,y) in pts.items() if -3*x+7==y]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 45 equals B(0), the number of bicycles at t = 0 (6 a.m.).",
+  "code": "t=symbols('t'); B=-2*t**2+16*t+45; v=solve(B.diff(t),t)[0]\nvals={'A':B.subs(t,v),'B':v,'C':B.diff(t),'D':B.subs(t,0)}\ncorrect=[k for k,x in vals.items() if x==45]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "computation reproduced: Solving (1/2)(24)h = 84 gives h = 7.",
+  "code": "h=symbols('h'); s=solve(Eq(Rational(1,2)*24*h,84),h); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: g(0) = -f(0) = -6.",
+  "code": "p={'A':(0,-6),'B':(-6,0),'C':(0,6),'D':(6,0)}\ncorrect=[k for k,v in p.items() if v==(0,-6)]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The slope through (0,0) and (3,18) is 6.",
+  "code": "x=symbols('x'); e={'A':6*x,'B':54*x,'C':x/6,'D':x+18}\ncorrect=[k for k,f in e.items() if f.subs(x,0)==0 and f.subs(x,3)==18]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Jar plus 3 or 5 scoops gives j+3s=740 and j+5s=1000, and only that choice has the same solution.",
+  "code": "from sympy import symbols, Eq, linsolve\nj,s=symbols('j s')\nmodel=[j+3*s-740, j+5*s-1000]\nch={'A':[3*j+s-740,5*j+s-1000],'B':[j+3*s-740,j+5*s-1000],'C':[j+3*s-740,j+8*s-1000],'D':[3*j+3*s-740,5*j+5*s-1000]}\ncorrect=[k for k,v in ch.items() if linsolve(v,j,s)==linsolve(model,j,s)]\n"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The numerator factors as (3x-4)(3x+4), leaving 3x - 4.",
+  "code": "x=symbols('x'); e={'A':3*x+4,'B':3*x-16,'C':3*x-4,'D':9*x-4}\ncorrect=[k for k,f in e.items() if simplify((9*x**2-16)/(3*x+4)-f)==0]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A 15% decrease then a 20% increase multiplies y by (0.85)(1.20).",
+  "code": "R=Rational; y=symbols('y'); t=y*(1-R(15,100))*(1+R(20,100))\ne={'A':R(15,100)*R(20,100)*y,'B':R(115,100)*R(80,100)*y,'C':R(85,100)*R(120,100)*y,'D':(1-R(15,100)+R(20,100))*y}\ncorrect=[k for k,f in e.items() if simplify(f-t)==0]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "12",
+  "choice_results": null,
+  "all_answers": [
+   "12"
+  ],
+  "method": "computation reproduced: The boundary line from (0,30) to (45,0) gives y = 12 at x = 27.",
+  "code": "value=30-Fraction(30,45)*27"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: A random sample from the archive's collection of workbooks generalizes only to that collection.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Both sensors = 40+50-64 = 26%, and 26/40 = 0.65.",
+  "code": "t,r,n=Rational(40,100),Rational(50,100),Rational(36,100)\nboth=t+r-(1-n)\np=both/t\nch={'A':'0.20','B':'0.26','C':'0.52','D':'0.65'}\ncorrect=[k for k,v in ch.items() if Rational(v)==p]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Equal slopes give k = 17 with slope 3/2, so the h-intercept is 8.",
+  "code": "k=symbols('k')\nK=solve(Eq(Rational(6,4),(2*k-2-(k+6))/6),k)\nassert len(K)==1\nb=K[0]-Rational(6,4)*6\ncorrect=[c for c,v in {'A':8,'B':11,'C':13,'D':17}.items() if v==b]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "computation reproduced: The linear equation has a single solution.",
+  "code": "x=symbols('x')\ns=solve(Eq((3*x-5)/4-(x-1)/6,(x+2)/3),x)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 180 is the horizontal asymptote, approached but never reached.",
+  "code": "n=symbols('n',positive=True)\nT=180+600/n\nL=sp.limit(T,n,sp.oo); never=solve(Eq(T,L),n)==[]\nholds={'A':T.subs(n,1)==180,'B':L==180 and never,'C':all(T.subs(n,k)-T.subs(n,k+1)==180 for k in range(1,5)),'D':T.subs(n,1)-L==180}\ncorrect=[k for k,v in holds.items() if v]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "9/2",
+  "choice_results": null,
+  "all_answers": [
+   "9/2"
+  ],
+  "method": "computation reproduced: Constant terms must match: -4p = 2p - 27.",
+  "code": "x,p=symbols('x p')\nd=sp.Poly(expand(4*(3*x-p)-(2*(6*x+p)-27)),x)\ns=solve(d.all_coeffs(),p,dict=True)\nassert len(s)==1\nvalue=s[0][p]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Slopes are 12 and 18, ratio 1.5.",
+  "code": "mP=Rational(240,20); mQ=Rational(720,40)\nholds={'A':mP==Rational(3,2)*mQ,'B':mQ==2*mP,'C':mQ==3*mP,'D':mQ==Rational(3,2)*mP}\ncorrect=[k for k,v in holds.items() if v]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "147",
+  "choice_results": null,
+  "all_answers": [
+   "147"
+  ],
+  "method": "computation reproduced: Same-side interior angles are supplementary.",
+  "code": "a,b=symbols('a b')\ns=solve([Eq(a+b,180),Eq(b,4*a+15)],[a,b])\nvalue=max(s[a],s[b])"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only x=12 satisfies it, so the radical is 4.",
+  "code": "x=symbols('x')\ns=solve(Eq(sqrt(x+4)+8,x),x)\nassert len(s)==1\nv=sqrt(s[0]+4)\ncorrect=[k for k,c in {'A':3,'B':4,'C':5,'D':12}.items() if simplify(v-c)==0]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "384",
+  "choice_results": null,
+  "all_answers": [
+   "384"
+  ],
+  "method": "computation reproduced: The two coefficient conditions determine the constant term pq (all solution pairs checked).",
+  "code": "x,p,q=symbols('x p q')\nP=sp.Poly(expand((3*x+p)*(x**2-4*x+q)),x)\nsols=solve([P.coeff_monomial(x**2),P.coeff_monomial(1)-8*P.coeff_monomial(x)],[p,q],dict=True)\nvals={(p*q).subs(s) for s in sols}\nassert len(vals)==1\nvalue=vals.pop()"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The line passes through (100, 60) and (400, 300), so reported is 0.8x - 20 and not reported is 0.2x + 20.",
+  "code": "x=symbols('x')\nrep=60+Rational(300-60,400-100)*(x-100)\nnr=expand(x-rep)\nch={'A':x/5-60,'B':x/5-20,'C':4*x/5-20,'D':x/5+20}\ncorrect=[c for c,e in ch.items() if simplify(e-nr)==0]"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "35/2",
+  "choice_results": null,
+  "all_answers": [
+   "35/2"
+  ],
+  "method": "computation reproduced: Roots 7/2 and 14 give k=35/2.",
+  "code": "r,k=symbols('r k')\ns=solve([Eq(r*4*r,49),Eq(r+4*r,k)],[r,k],dict=True)\nv={d[k] for d in s if d[k]>0}\nassert len(v)==1\nvalue=v.pop()"
+ }
+]

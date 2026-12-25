@@ -1,0 +1,273 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 90/0.15 = 600.",
+  "code": "x=symbols('x'); s=solve(Eq(Rational(15,100)*x,90),x); ch={'A':510,'B':600,'C':1350,'D':6000}; correct=[k for k,v in ch.items() if [v]==s]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Sphere volume is (4/3)pi r^3 with r = 5.",
+  "code": "V=Rational(4,3)*sp.pi*5**3; ch={'A':sp.pi*5**3/3,'B':Rational(4,3)*sp.pi*5**2,'C':4*sp.pi*5**2,'D':Rational(4,3)*sp.pi*5**3}; correct=[k for k,v in ch.items() if simplify(v-V)==0]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "5",
+  "choice_results": null,
+  "all_answers": [
+   "5"
+  ],
+  "method": "computation reproduced: 12a = 60.",
+  "code": "a=symbols('a'); s=solve(Eq(a*(8+4),60),a); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Slopes 3 and -2 differ, so there is exactly one solution for every k.",
+  "code": "x,y,k=symbols('x y k'); s=solve([y-3*x-5,y+2*x-k],[x,y],dict=True); uniq=sp.Matrix([[-3,1],[2,1]]).det()!=0 and len(s)==1; truth={'A':not uniq,'B':uniq,'C':False if uniq else None,'D':not uniq}; correct=[c for c,v in truth.items() if v]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f(x-2) = 5x - 1.",
+  "code": "x=symbols('x'); g=5*(x-2)+9; ch={'A':3*x+9,'B':5*x+19,'C':5*x+7,'D':5*x-1}; correct=[k for k,v in ch.items() if expand(v-g)==0]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The line y = (2/3)x - 4 never enters Quadrant II.",
+  "code": "x=symbols('x',real=True); y=Rational(2,3)*x-4; assert y.subs(x,6)==0 and y.subs(x,0)==-4; q={'A':(1,-1),'B':(-1,-1),'C':(-1,1),'D':(1,1)}\nfrom sympy import S, Interval\ncorrect=[]\nfor k,(sx,sy) in q.items():\n    dx=Interval.open(0,sp.oo) if sx>0 else Interval.open(-sp.oo,0)\n    dy=sp.solveset(sy*y>0,x,S.Reals)\n    if dx.intersect(dy)==S.EmptySet: correct.append(k)"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "14",
+  "choice_results": null,
+  "all_answers": [
+   "14"
+  ],
+  "method": "computation reproduced: Corresponding legs give x/8 = 42/24.",
+  "code": "x=symbols('x'); s=solve(Eq(x/8,Rational(42,24)),x); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "23",
+  "choice_results": null,
+  "all_answers": [
+   "23"
+  ],
+  "method": "computation reproduced: The x terms cancel, leaving 23.",
+  "code": "x=symbols('x'); value=expand((7*x+15)-(7*x-8)); assert value.is_number"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "285",
+  "choice_results": null,
+  "all_answers": [
+   "285"
+  ],
+  "method": "computation reproduced: The greatest difference is 765 - 480.",
+  "code": "value=765-480"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: x - 17 is the negative of 17 - x.",
+  "code": "x=symbols('x'); r=solve(Eq(17-x,5),x)[0]-17; ch={'A':-5,'B':5,'C':12,'D':22}; correct=[k for k,v in ch.items() if v==r]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: Only a random sample from the list of all members supports generalizing to the whole club.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "350",
+  "choice_results": null,
+  "all_answers": [
+   "350"
+  ],
+  "method": "computation reproduced: 413/1.18 equals 350 exactly.",
+  "code": "value=Fraction(413)/(1+Fraction(18,100))"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only x = 11 satisfies the radical equation.",
+  "code": "x=symbols('x')\ncorrect=[k for k,v in {'A':2,'B':7,'C':11,'D':36}.items() if simplify(sqrt(3*v+3)-(v-5))==0]\nassert solve(Eq(sqrt(3*x+3),x-5),x)==[11]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A square with diagonal 26 has side 13*sqrt(2).",
+  "code": "s=symbols('s',positive=True)\nsol=solve(Eq(2*s**2,26**2),s)[0]\nch={'A':13*sqrt(2),'B':13*sqrt(3),'C':26*sqrt(2),'D':13}\ncorrect=[k for k,v in ch.items() if simplify(v-sol)==0]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The vertex is (3, -2), so r - s = 5.",
+  "code": "x=symbols('x',real=True)\nf=lambda t:abs(t+2)+7\ny=f(x-5)-9\nr=solve(x-5+2,x)[0]\ns=y.subs(x,r)\nassert all(y.subs(x,r+d)>s for d in (-1,1))\ncorrect=[k for k,v in {'A':-23,'B':-13,'C':-5,'D':5}.items() if v==r-s]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only choice B has the same solution as the given system.",
+  "code": "x,y=symbols('x y')\nbase=solve([Rational(5,6)*x-y/4-3,x/2+Rational(2,7)*y-5],[x,y])\nch={'A':[10*x-3*y-3,7*x+4*y-5],'B':[10*x-3*y-36,7*x+4*y-70],'C':[10*x-3*y-18,7*x+4*y-10],'D':[10*x+3*y-36,7*x+4*y-70]}\ncorrect=[k for k,v in ch.items() if solve(v,[x,y])==base]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only choice A matches all four table values.",
+  "code": "T={1:4,7:4,9:10,10:13}\nch={'A':lambda x:3*abs(x-4)-5,'B':lambda x:abs(x-4)+1,'C':lambda x:3*abs(x-4)+4,'D':lambda x:3*abs(x+4)-5}\ncorrect=[k for k,f in ch.items() if all(f(a)==b for a,b in T.items())]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A zero discriminant gives b = 49a^2.",
+  "code": "a=symbols('a',positive=True); x,b=symbols('x b')\nsol=solve(sp.discriminant(x**2-14*a*x+b,x),b)[0]\nch={'A':49*a,'B':7*a**2,'C':196*a**2,'D':49*a**2}\ncorrect=[k for k,v in ch.items() if simplify(v-sol)==0]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Distance is 3*1852*m/60 meters.",
+  "code": "m=symbols('m')\nd=3*1852*m/60\nch={'A':Rational(3*1852,60)*m,'B':3*1852*m,'C':3*1852*60*m,'D':3*m/(60*1852)}\ncorrect=[k for k,v in ch.items() if simplify(v-d)==0]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: W(h) = 1.8(T(h+6) - 5) + 32 = 1.8T(h+6) + 23.",
+  "code": "h=symbols('h'); T=sp.Function('T')\nW=Rational(18,10)*(T(h+6)-5)+32\nch={'A':Rational(9,5)*T(h-6)+23,'B':Rational(9,5)*T(h+6)+23,'C':Rational(9,5)*T(h-6)+27,'D':Rational(9,5)*T(h+6)+27}\ncorrect=[k for k,v in ch.items() if expand(v-W)==0]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The domain of g is x <= 7.",
+  "code": "x=symbols('x',real=True)\ndom=sp.solveset(24-3*(2*x-6)>=0,x,sp.S.Reals)\ncorrect=[k for k,v in {'A':1,'B':4,'C':7,'D':10}.items() if v==dom.sup]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Slopes a/10 and 5/2 multiply to -1, giving a = -4.",
+  "code": "a=symbols('a')\nsol=solve(Eq((a/10)*Rational(5,2),-1),a)[0]\ncorrect=[k for k,v in {'A':-25,'B':-4,'C':4,'D':25}.items() if v==sol]"
+ }
+]

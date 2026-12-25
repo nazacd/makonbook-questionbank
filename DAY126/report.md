@@ -1,36 +1,43 @@
 # DAY126 report
 
-98 original questions written by AI for this slot range (27 + 27 Reading and Writing, 22 + 22 Math). There is no partner source: no PDF, no partner key, no transcription. Every answer is AI-derived and was checked as described below. Nothing here has been imported, published or approved by a person.
+98 of 98 slots: original questions written by AI for this test (27 + 27 Reading and Writing, 22 + 22 Math). There is no partner source, no printed key and no scan. `original.jsonl` holds the first authored wording; `bank_key` in the records is the author's intended key.
 
 | | green | yellow | red |
 |---|---:|---:|---:|
 | Final | 98 | 0 | 0 |
 
-## How it was checked
+Bulk eligible: 98 of 98. Nothing here has been imported or approved.
 
-- Two blind solves (Opus and Sonnet roles) of every final question, without key, explanation or tags.
-- A separate Sonnet role checked the explanation, wrote the Math explanations and assigned skill and difficulty.
-- Math: another Sonnet role derived every answer in code from the blind input and tested every choice; the code was run again by the adapter.
-- An Opus adjudicator decided every flagged item. Any item with a wrong solve, an upheld content issue or a requested change was rewritten and reviewed again from the start.
-- Rewritten after review: 13 (english-m1-17, english-m1-18, english-m2-01, english-m2-02, english-m2-03, english-m2-04, english-m2-07, english-m2-17, english-m2-20, english-m2-21, math-m1-05, math-m1-22, math-m2-15). First versions are in `original.jsonl`; reasons in `audit.csv`.
-- Every yellow item carries a completed `fix` with no pending change.
+## Review
 
-## Make-up
+- Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet); adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.
+- The questions were written and first reviewed in a parallel session (its saved state: `temp/evidence/DAY126-150/checkpoint/`); that session also ran the blind solves, explanations, computations and a critic pass, which were taken over for unchanged items after the computations had been run again.
+- A separate adversarial editor or critic pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).
+- Revised after review or similarity inspection: 1. Adjudicated in their final version: 0.
+- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier's level only when the two are more than one level apart. The classifier, which saw no plan, agreed on 77 of 98 and rated 12 items easier and 9 harder (see audit.csv).
 
-| Module | Domains | Difficulty (estimate) |
-|---|---|---|
-| english-m1 | Craft and Structure 8, Information and Ideas 7, Standard English Conventions 6, Expression of Ideas 6 | easy 15, medium 11, hard 1 |
-| english-m2 | Information and Ideas 8, Craft and Structure 7, Standard English Conventions 6, Expression of Ideas 6 | medium 13, easy 11, hard 3 |
-| math-m1 | Algebra 9, Advanced Math 6, Geometry and Trigonometry 4, Problem-Solving and Data Analysis 3 | easy 14, medium 7, hard 1 |
-| math-m2 | Algebra 8, Advanced Math 7, Geometry and Trigonometry 4, Problem-Solving and Data Analysis 3 | easy 10, medium 9, hard 3 |
+## Unresolved
 
-Difficulty is an estimate by the review role, not a psychometric calibration.
+None.
 
-Figures: 7 (editable SVG in `temp/evidence/DAY126/svg/`). Grid-ins: 11.
+## Revisions
 
-## Similarity
+- english-m2-02 (similarity): Tapered railway wheels matched an older item; replaced them with water troughs and a new target word.
 
-`overlap.csv` lists the closest items of every slot in the comparison corpus and in this batch, with the decision for each flagged pair. See the batch summary for the ranges that could not be compared.
+## Known similarities, kept
+
+7 items share a subject or a standard question format with another test (or got a neighboring skill tag from the classifier). They are correct and usable; see `temp/evidence/DAY126-150/finish/similar-items-kept.csv`.
+
+## Blueprint
+
+- Reading and Writing M1: Craft and Structure 8, Information and Ideas 7, Standard English Conventions 6, Expression of Ideas 6; easy 14 / medium 12 / hard 1; key letters A6 B7 C7 D7; figures 0
+- Reading and Writing M2: Information and Ideas 8, Craft and Structure 7, Standard English Conventions 6, Expression of Ideas 6; easy 9 / medium 14 / hard 4; key letters A6 B7 C7 D7; figures 0
+- Math M1: Algebra 9, Advanced Math 6, Geometry and Trigonometry 4, Problem-Solving and Data Analysis 3; easy 15 / medium 6 / hard 1; key letters A4 B4 C5 D4; grid-ins 5; figures 4
+- Math M2: Algebra 8, Advanced Math 7, Geometry and Trigonometry 4, Problem-Solving and Data Analysis 3; easy 9 / medium 11 / hard 2; key letters A4 B4 C4 D4; grid-ins 6; figures 3
+
+## Figures (7)
+
+Editable SVG and data specs: `temp/evidence/DAY126-150/finish/DAY126/svg/`.
 
 ## Checks
 
@@ -40,19 +47,14 @@ $ python3 tools/review.py check DAY126
 check: ok (DAY126/questions.jsonl)
 exit 0
 
-makonbook-api a66f709bb91615b6fc89175926762980001f67e1 (disposable checkout, no database), bulk_test.go.txt as internal/practice/partner_offline_test.go
-$ REVIEW_JSONL=DAY126/questions.jsonl go test ./internal/practice -run '^TestPartnerOffline$' -v
+makonbook-api a66f709bb91615b6fc89175926762980001f67e1, bulk_test.go.txt as internal/practice/partner_offline_test.go
+$ REVIEW_JSONL=DAY126/questions.jsonl go test -count=1 ./internal/practice -run '^TestPartnerOffline$' -v
 === RUN   TestPartnerOffline
     partner_offline_test.go:24: DAY126 98 items, 0 yellow
---- PASS: TestPartnerOffline (0.01s)
+--- PASS: TestPartnerOffline (0.02s)
 PASS
-ok  	github.com/nazacd/makonbook-api/internal/practice	0.027s
+ok  	github.com/nazacd/makonbook-api/internal/practice	0.037s
 exit 0
 
-slots, ids, figures and bulk eligibility: ok
+structure: {'english module_1': 27, 'english module_2': 27, 'math module_1': 22, 'math module_2': 22}, unique ids 98, figures 7, missing or mismatched assets [] -> ok
 ```
-
-## Fixes
-
-Every question that isn't green, corrected for students; teachers approve or deny each fix.
-

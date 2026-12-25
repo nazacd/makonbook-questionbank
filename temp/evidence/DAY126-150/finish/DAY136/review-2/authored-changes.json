@@ -1,0 +1,54 @@
+[
+ {
+  "day": "DAY136",
+  "qid": "english-m2-25",
+  "action": "rewrite",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- The Amargosa Opera House is in Death Valley Junction, California.\n- Marta Becket, a dancer from New York, began performing there in 1968.\n- Few people lived nearby, and some shows had almost no audience.\n- Becket painted a crowd of spectators on the walls.\n- The painted figures meant that she would always have an audience.",
+  "stem": "The student wants to describe what Becket painted on the walls and explain why. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "Marta Becket, a dancer from New York, began performing at the Amargosa Opera House in California in 1968.",
+   "B": "Becket painted a crowd of spectators on the walls so that she would have an audience at every show.",
+   "C": "Few people lived near the Amargosa Opera House, so Becket performed some shows for almost no one.",
+   "D": "The walls of the Amargosa Opera House, in Death Valley Junction, are covered with figures painted by Becket."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The goal asks for the subject of the painting and the reason for it. Choice B gives both: a crowd of spectators, painted so that Becket would always have an audience.\n\n- A: It introduces Becket and the theater but does not mention the painting.\n- C: It describes the small audiences but never says that Becket painted anything.\n- D: It mentions painted figures but does not say whom they show or why she painted them.\n\n**Answer:** B",
+  "distractors": {
+   "A": "It introduces Becket and the theater but does not mention the painting.",
+   "C": "It describes the small audiences but never says that Becket painted anything.",
+   "D": "It mentions painted figures but does not say whom they show or why she painted them."
+  },
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "note": "Drottningholm was already used; replaced with the Amargosa Opera House and a what-and-why goal."
+ },
+ {
+  "day": "DAY136",
+  "qid": "math-m1-15",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "The function \\(T(s) = \\frac{60}{s}\\) gives the time \\(T(s)\\), in hours, that a canoeist needs to travel a 60-kilometer stretch of river at an average speed of \\(s\\) kilometers per hour. How many fewer hours does the trip take at an average speed of 6 kilometers per hour than at an average speed of 4 kilometers per hour?",
+  "choices": {
+   "A": "30",
+   "B": "10",
+   "C": "5",
+   "D": "2"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "rationale": "At 4 kilometers per hour, the time is \\(T(4) = \\frac{60}{4} = 15\\) hours. At 6 kilometers per hour, it is \\(T(6) = \\frac{60}{6} = 10\\) hours. The difference is \\(15 - 10 = 5\\) hours.\n\n- A: This is \\(\\frac{60}{6 - 4}\\), which divides by the difference of the speeds.\n- B: This is the time at 6 kilometers per hour, not the difference.\n- D: This is the difference between the two speeds.\n\n**Answer:** C",
+  "distractors": {
+   "A": "This is \\(\\frac{60}{6 - 4}\\), which divides by the difference of the speeds.",
+   "B": "This is the time at 6 kilometers per hour, not the difference.",
+   "D": "This is the difference between the two speeds."
+  },
+  "skill": "Nonlinear functions",
+  "domain": "Advanced Math",
+  "difficulty": "easy",
+  "note": "Equation and ask were identical to another item’s; replaced with a new travel-time item on a rational function."
+ }
+]

@@ -1,0 +1,267 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Substituting y=6 gives 20x=320, so x=16.",
+  "code": "correct=[k for k,v in {'A':10,'B':16,'C':31,'D':320}.items() if 20*v+50*6==620]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only R(2,3) is on or above both boundary lines y=-2x+1 and y=x-2.",
+  "code": "pts={'A':(-4,2),'B':(1,-4),'C':(2,3),'D':(5,-1)}\n# lines read from graph: y=-2x+1 and y=x-2, region above both\ncorrect=[k for k,(x,y) in pts.items() if y>=-2*x+1 and y>=x-2]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The points fall steadily along a line with correlation near -1.",
+  "code": "X=[sp.Rational(s) for s in '0.5 1 1.2 1.7 2 2.4 2.7 3.1 3.5 3.9 4.3 4.7'.split()]\nY=[sp.Rational(s) for s in '5.4 5.2 4.6 4.7 4.1 4 3.4 3.3 2.6 2.6 1.9 1.7'.split()]\nn=len(X); sx=sum(X); sy=sum(Y)\nsxy=n*sum([a*b for a,b in zip(X,Y)])-sx*sy\nsxx=n*sum([a*a for a in X])-sx**2\nsyy=n*sum([b*b for b in Y])-sy**2\nr=float(sxy/sp.sqrt(sxx*syy))\ncorrect=['D'] if r<-0.9 else (['A'] if r>0.9 else (['C'] if abs(r)<0.3 else []))"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "3/4",
+  "choice_results": null,
+  "all_answers": [
+   "3/4"
+  ],
+  "method": "computation reproduced: The slope is (15-9)/(12-4)=3/4.",
+  "code": "m,b=symbols('m b'); value=solve([Eq(4*m+b,9),Eq(12*m+b,15)],[m,b])[m]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The angle sum 108+3x=180 gives x=24.",
+  "code": "correct=[k for k,v in {'A':12,'B':18,'C':24,'D':48}.items() if 108+v+2*v==180]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "5/2",
+  "choice_results": null,
+  "all_answers": [
+   "5/2"
+  ],
+  "method": "computation reproduced: The line y=(5/2)x gives y=5/2 at x=1.",
+  "code": "value=Rational(35,14)*1"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Expanding shows the identity holds only for k=8.",
+  "code": "x,k=symbols('x k'); correct=[c for c,v in {'A':-24,'B':-21,'C':-8,'D':8}.items() if expand(v*x*(5-3*x)-(40*x-24*x**2))==0]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "29",
+  "choice_results": null,
+  "all_answers": [
+   "29"
+  ],
+  "method": "computation reproduced: The hypotenuse of legs 20 and 21 is 29.",
+  "code": "value=sp.sqrt(20**2+21**2)"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Two ninths of 126 is 28.",
+  "code": "correct=[k for k,v in {'A':28,'B':36,'C':63,'D':98}.items() if Fraction(v,126)==Fraction(2,9)]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "13",
+  "choice_results": null,
+  "all_answers": [
+   "13"
+  ],
+  "method": "computation reproduced: No solution requires parallel lines, so k=13.",
+  "code": "x,y,k=symbols('x y k')\n# parallel lines with different intercepts: slopes equal\nvalue=solve(Eq(k-13,0),k)[0]\nassert solve([y-13*x-8,y-value*x+5],[x,y])==[]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 320-18t=140+12t gives t=6.",
+  "code": "correct=[k for k,v in {'A':6,'B':10,'C':30,'D':212}.items() if 320-18*v==140+12*v]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: Purely verbal: (3, 48) means x=3 hours after opening and y=48 crates left, which is only choice C.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "312",
+  "choice_results": null,
+  "all_answers": [
+   "312"
+  ],
+  "method": "computation reproduced: A constant rate of 26 strokes per minute over 12 minutes.",
+  "code": "value=Fraction(78,3)*12"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The graphed line through (-3, 4) and (3, 0) has slope -2/3 and intercept 2, so parallel and distinct requires a = 4.",
+  "code": "a=symbols('a'); m=Fraction(0-4,3-(-3)); b=4-m*(-3)\ncorrect=[k for k,v in {'A':-4,'B':Rational(-2,3),'C':4,'D':9}.items() if Rational(-v,6)==Rational(m.numerator,m.denominator) and Rational(5,6)!=Rational(b.numerator,b.denominator)]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "31",
+  "choice_results": null,
+  "all_answers": [
+   "31"
+  ],
+  "method": "computation reproduced: The vertex at x=7 lies in the interval and gives the minimum.",
+  "code": "x=symbols('x'); E=x**2-14*x+80\nvalue=min(E.subs(x,c) for c in [0,12]+[r for r in solve(E.diff(x),x) if 0<=r<=12])"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: Purely verbal: random sampling was from the 640 sections of this canyon's exposed sandstone layer, so results generalize to that layer.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Expanding each choice shows only D matches.",
+  "code": "m,n=symbols('m n'); t=12*m*n-20*m-21*n+35\ncorrect=[k for k,v in {'A':(3*m-7)*(4*n-5),'B':(4*m-5)*(3*n-7),'C':(4*m+7)*(3*n-5),'D':(4*m-7)*(3*n-5)}.items() if expand(v-t)==0]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The tangent is perpendicular to the radius, so r^2+24^2=(r+16)^2 and r=10.",
+  "code": "r=symbols('r',positive=True); s=solve(Eq(r**2+24**2,(r+16)**2),r)\ncorrect=[k for k,v in {'A':8,'B':10,'C':20,'D':26}.items() if v in s]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "60",
+  "choice_results": null,
+  "all_answers": [
+   "60"
+  ],
+  "method": "computation reproduced: Cylinder volume divided by cone volume is 60.",
+  "code": "r,h=symbols('r h',positive=True); value=simplify(sp.pi*(2*r)**2*(5*h)/(sp.pi*r**2*h/3))"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Equal heights place the axis of symmetry midway at x=12, which is the minimum of an upward parabola.",
+  "code": "x=symbols('x'); a,k=symbols('a k'); h=symbols('h')\ns=solve(Eq((5-h)**2,(19-h)**2),h)\ncorrect=[c for c,v in {'A':12,'B':14,'C':18,'D':24}.items() if v in s]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving for w gives 2A/d - b.",
+  "code": "A,d,b,w=symbols('A d b w',positive=True); s=solve(Eq(A,d*(b+w)/2),w)[0]\ncorrect=[k for k,v in {'A':(2*A-b)/d,'B':2*A/d-b,'C':A/(2*d)-b,'D':2*A/d+b}.items() if simplify(v-s)==0]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only n=16 matches the total of 832 kg.",
+  "code": "T=lambda n:n*(64-2*(n-10)); s=[n for n in range(1,41) if n!=26 and T(n)==T(26)]\ncorrect=[k for k,v in {'A':5,'B':16,'C':21,'D':32}.items() if v in s]"
+ }
+]

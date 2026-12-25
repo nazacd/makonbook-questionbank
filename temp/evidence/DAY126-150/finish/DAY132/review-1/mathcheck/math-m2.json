@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f(3)=12.",
+  "code": "x=symbols('x'); v=Rational(60,3+2); correct=[k for k,c in dict(A=5,B=10,C=12,D=20).items() if c==v]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: 52 is the upper bound on 2n+4s, the total minutes of announcements and songs.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: sqrt(64p^12)=8p^6.",
+  "code": "p=symbols('p',positive=True); g=sqrt(64*p**12); correct=[k for k,c in dict(A=8*p**10,B=8*p**12,C=32*p**6,D=8*p**6).items() if simplify(g-c)==0]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: 1.5 is the slope: predicted height increases 1.5 cm per day.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The fourth angle is 111 degrees.",
+  "code": "v=360-(64+82+103); correct=[k for k,c in dict(A=34,B=69,C=83,D=111).items() if c==v]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The only solution is x=13.",
+  "code": "x=symbols('x'); s=sp.solve(Eq(9*(x-13),4*(x-13)),x); correct=[k for k,c in dict(A=13,B=0,C=-13).items() if s==[c]]+(['D'] if not s else [])"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 900-120k=540 gives k=3.",
+  "code": "k=symbols('k'); s=sp.solve(Eq(900-k*120,540),k); correct=[l for l,c in dict(A=-3,B=3,C=Rational(9,2),D=360).items() if s==[c]]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "201",
+  "choice_results": null,
+  "all_answers": [
+   "201"
+  ],
+  "method": "computation reproduced: T=8(12)+15(7)=201.",
+  "code": "value=8*12+15*7"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "27",
+  "choice_results": null,
+  "all_answers": [
+   "27"
+  ],
+  "method": "computation reproduced: Constant rate of 27 cm per hour.",
+  "code": "h=[1,3,5]; d=[140,194,248]; r={Fraction(d[i+1]-d[i],h[i+1]-h[i]) for i in range(2)}; value=r.pop() if len(r)==1 else None"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Angles are 52 or 128 degrees.",
+  "code": "angles={52,180-52}; correct=[k for k,c in dict(A=38,B=90,C=104,D=128).items() if c in angles]"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Roots are -5 plus or minus sqrt(39).",
+  "code": "x=symbols('x'); e=x**2-5-(9-10*x); correct=[k for k,c in dict(A=-5+sqrt(21),B=-5+sqrt(39),C=-5+sqrt(156),D=5+sqrt(39)).items() if expand(e.subs(x,c))==0]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "14",
+  "choice_results": null,
+  "all_answers": [
+   "14"
+  ],
+  "method": "computation reproduced: The graph gives vertex (8,1) and point (10,4), so a=3/2 and y=10 at x=2 or 14.",
+  "code": "x=sp.symbols('x',real=True)\na=Rational(4-1,abs(10-8))\ns=sp.solveset(a*sp.Abs(x-8)+1-10,x,sp.S.Reals)\nvalue=max(s)"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only x = 9 satisfies the original equation (x = 2 gives 3 on the left and -3 on the right), matching the graph's single intersection.",
+  "code": "x=symbols('x',real=True)\nsols=solve(Eq(sqrt(x+7),x-5),x)\nholds={v: bool(sqrt(v+7)==v-5) for v in (2,9)}\ns=set(k for k,h in holds.items() if h)\nassert s==set(sols)\nopts={'A':{9},'B':{2},'C':{2,9},'D':set()}\ncorrect=[k for k,v in opts.items() if v==s]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The radius squared is 41 and only (0,4) has a greater squared distance (45).",
+  "code": "r2=(7-3)**2+(3+2)**2\npts={'A':(-2,2),'B':(0,4),'C':(2,-8),'D':(9,0)}\ncorrect=[k for k,(x,y) in pts.items() if (x-3)**2+(y+2)**2>r2]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The expression simplifies to 3p^2 q^(5/3).",
+  "code": "p,q=symbols('p q',positive=True)\ne=(27*p**4*q**5)**Rational(1,3)*p**Rational(2,3)\nch={'A':27*p**2*q**Rational(5,3),'B':9*p**2*q**Rational(5,3),'C':3*p**2*q**Rational(5,3),'D':3*p**Rational(13,3)*q**Rational(14,3)}\ncorrect=[k for k,v in ch.items() if simplify(e/v)==1]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: There is exactly one solution precisely when k-4 differs from 3, so k is not 7.",
+  "code": "k,x=symbols('k x')\nbad=solve((k-4)-3,k)\ntests=range(-20,21)\ndef one(v): return (v-4)-3!=0\nch={'A':lambda v:v==7,'B':lambda v:v!=4,'C':lambda v:v!=7,'D':lambda v:v!=3}\ncorrect=[c for c,f in ch.items() if all(f(v)==one(v) for v in tests)]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "49",
+  "choice_results": null,
+  "all_answers": [
+   "49"
+  ],
+  "method": "computation reproduced: The weighted mean equation gives 49 trees.",
+  "code": "n=symbols('n')\ns=solve(Eq(28*Rational(43,2)+16*n,18*(28+n)),n)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "480",
+  "choice_results": null,
+  "all_answers": [
+   "480"
+  ],
+  "method": "computation reproduced: The semicircle of radius 8 has area 32pi, giving 480pi dollars.",
+  "code": "rent=12*30*16+15*sp.pi*8**2/2\nvalue=expand(rent).coeff(sp.pi)"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: North this month is 384 and south is 936, giving a difference of 552 and a 10% combined increase.",
+  "code": "n,s=symbols('n s')\n# n,s = last month's visitors\nsol=solve([Eq(Rational(8,10)*n+Rational(13,10)*s,Rational(11,10)*(n+s)),Eq(Rational(13,10)*s-Rational(8,10)*n,552)],[n,s],dict=True)\nassert len(sol)==1\nt=Rational(8,10)*sol[0][n]\ncorrect=[k for k,v in {'A':384,'B':480,'C':720,'D':936}.items() if v==t]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "648",
+  "choice_results": null,
+  "all_answers": [
+   "648"
+  ],
+  "method": "computation reproduced: With 2L+4W=144 the area is maximized at W=18, L=36.",
+  "code": "W=symbols('W')\nL=(144-4*W)/2\nA=L*W\nw=solve(A.diff(W),W)[0]\nvalue=A.subs(W,w)"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f has domain x>=-3, so 4-x>=-3 gives x<=7.",
+  "code": "x=symbols('x',real=True)\nd=sp.solveset(4-x>=-3,x,sp.S.Reals)\nch={'A':x>=1,'B':x>=7,'C':x<=7,'D':x<=3}\ncorrect=[k for k,c in ch.items() if sp.solveset(c,x,sp.S.Reals)==d]"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Strategy games are 20% of the collection and supply 12% of games with missing pieces.",
+  "code": "s=symbols('s')\nt=solve(Rational(3,10)*s+Rational(55,100)*(1-s)-Rational(1,2),s)[0]\nv=Rational(3,10)*t/Rational(1,2)*100\ncorrect=[k for k,c in {'A':12,'B':20,'C':30,'D':80}.items() if c==v]"
+ }
+]

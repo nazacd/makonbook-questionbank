@@ -37,7 +37,7 @@ def finalize(day):
         if flagged and q not in g['adjudicate']: lack.append('adjudicate')
         if lack: pend.append((q,lack));continue
         x=rv.build_record(T,q,*(g[st][q] for st in STEPS[:4]),g['adjudicate'].get(q))
-        cls=dict(x['tags']);x['source']['images']={}
+        from takeover import curly;x['explanation']['text']=curly(x['explanation']['text']);cls=dict(x['tags']);x['source']['images']={}
         x['transcription']=dict(confidence='high',by='opus',notes=GEN,fixed_by_adjudicator=[])
         order=('easy','medium','hard')
         if x['tags']['skill']!=s['skill']: x['tags'].update(domain=s['domain'],skill=s['skill'])
@@ -101,12 +101,15 @@ def finalize(day):
     O=[f'# {day} report','',f'98 of 98 slots: original questions written by AI for this test (27 + 27 Reading and Writing, 22 + 22 Math). There is no partner source, no printed key and no scan. `original.jsonl` holds the first authored wording; `bank_key` in the records is the author\'s intended key.','',
       '| | green | yellow | red |','|---|---:|---:|---:|',f"| Final | {R['green']} | {R['yellow']} | {R['red']} |",'',f"Bulk eligible: {sum(z['bulk_eligible']=='yes' for z in audit)} of 98. Nothing here has been imported or approved.",'',
       '## Review','',f"- Every question: two independent blind solves (Opus, Sonnet), a separate explanation and classification pass (Sonnet)"+'; adjudication (Opus) of every flag; for Math also an independent exact computation that tested every choice.',
-      '- A separate adversarial editor pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).',
+      '- The questions were written and first reviewed in a parallel session (its saved state: `temp/evidence/DAY126-150/checkpoint/`); '+('that session also ran the blind solves, explanations, computations and a critic pass, which were taken over for unchanged items after the computations had been run again.' if int(day[3:])<=141 else 'that session also ran the blind solves and explanations, which were taken over for unchanged items.' if int(day[3:])<=144 else 'the review of this test was done in this session.'),
+      '- A separate adversarial editor or critic pass (Opus) then checked every item, with its key, for false or invented real-world claims, a second defensible answer, unclear wording and figure mismatches; its findings were fixed and re-solved (`evidence/editor-check/`).',
       f"- Revised after review or similarity inspection: {nr}. Adjudicated in their final version: {sum(1 for x in recs if x['adjudication'])}.",'- Difficulty is an estimate, not a psychometric calibration. The tag is the planned level; it is replaced by the independent classifier\'s level only when the two are more than one level apart. The classifier, which saw no plan, agreed on '+str(sum(z['planned_difficulty']==z['classifier_difficulty'] for z in audit))+' of 98 and rated '+str(sum(['easy','medium','hard'].index(z['classifier_difficulty'])<['easy','medium','hard'].index(z['planned_difficulty']) for z in audit))+' items easier and '+str(sum(['easy','medium','hard'].index(z['classifier_difficulty'])>['easy','medium','hard'].index(z['planned_difficulty']) for z in audit))+' harder (see audit.csv).','']
     O+=['## Unresolved','']+([f'- {q}: {"; ".join(l)}' for q,l in pend] or ['None.'])
     if nr: O+=['','## Revisions','']+[f"- {z['qid']} ({z['revision_kinds']}): {z['revision_note']}" for z in audit if z['revisions']]
     yl=[x for x in recs if x['risk']=='yellow']
     if yl: O+=['','## Yellow items','']+[f"- {x['qid']}: {'; '.join(x['risk_reasons'])}. {(x.get('adjudication') or {}).get('reason','')}" for x in yl]
+    sk=[r for r in csv.DictReader(open(EV/'similar-items-kept.csv',encoding='utf-8')) if r['item'].startswith(day+'/')]
+    if sk: O+=['','## Known similarities, kept','',f"{len({r['item'] for r in sk})} items share a subject or a standard question format with another test (or got a neighboring skill tag from the classifier). They are correct and usable; see `temp/evidence/DAY126-150/finish/similar-items-kept.csv`."]
     O+=['','## Blueprint','']
     for sj,m in(('english','1'),('english','2'),('math','1'),('math','2')):
         X=[x for x in recs if x['source']['subject']==sj and x['source']['module'][-1]==m];O.append(f"- {'Reading and Writing' if sj=='english' else 'Math'} M{m}: "+', '.join(f'{k} {v}' for k,v in Counter(x['tags']['domain'] for x in X).most_common())+'; '+' / '.join(f"{d} {sum(x['tags']['difficulty']==d for x in X)}" for d in('easy','medium','hard'))+'; key letters '+' '.join(f"{l}{sum(x['key']==l for x in X)}" for l in 'ABCD')+(f"; grid-ins {sum(x['type']=='grid_in' for x in X)}" if sj=='math' else '')+f"; figures {sum(len(x['figures']) for x in X)}")

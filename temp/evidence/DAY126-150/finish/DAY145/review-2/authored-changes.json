@@ -1,0 +1,90 @@
+[
+ {
+  "day": "DAY145",
+  "qid": "english-m1-08",
+  "passage": "A solid steel rod and a wire rope may support the same load, yet they behave differently in use. A wire rope is made of many thin wires twisted into strands, which are wound in turn around a central core. As the rope passes over a pulley, the wires slide slightly against one another, so it bends where a rod of equal thickness would resist. The twisting brings a second benefit. If one wire snaps, the wires around it grip it so firmly that, a short distance from the break, friction has it carrying its share of the load again. A crack in a solid rod, by contrast, can keep spreading until the rod fails. Even so, a rope with many broken wires must be replaced.",
+  "stem": "According to the text, what is true of a wire rope in which a single wire has broken?",
+  "choices": {
+   "A": "The wires around the broken one must carry its full share along the entire rope.",
+   "B": "The broken wire still helps to support the load at points away from the break.",
+   "C": "The rope can no longer bend easily when it passes over a pulley.",
+   "D": "The break tends to spread to nearby wires until the whole rope fails."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The text says that the surrounding wires grip a snapped wire so firmly that, \"a short distance from the break,\" it is \"carrying its share of the load again.\" So the broken wire still does its work away from the break.\n\n- A: The other wires make up for the broken one only near the break. Farther along, it carries its own share again.\n- C: The text explains bending by the sliding of the wires and does not say that one break ends it.\n- D: This is what the text says about a crack in a solid rod, which it contrasts with a wire rope.\n\n**Answer:** B",
+  "distractors": {
+   "A": "The other wires make up for the broken one only near the break. Farther along, it carries its own share again.",
+   "C": "The text explains bending by the sliding of the wires and does not say that one break ends it.",
+   "D": "This is what the text says about a crack in a solid rod, which it contrasts with a wire rope."
+  },
+  "skill": "Central Ideas and Details",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "peer_unit": "DAY145.english-m1-a",
+  "action": "rewrite",
+  "note": "Prince Rupert’s drops and a very similar glass item exist elsewhere; replaced with a new passage on wire rope."
+ },
+ {
+  "qid": "english-m1-23",
+  "passage": "Cree syllabics is a writing system used in parts of Canada. Most of its basic characters stand for a consonant followed by a vowel. When the vowel in such a pair changes but the consonant stays the same, a writer does not choose a character with a new shape. ______ the writer turns the same shape to face a different direction.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "In addition,",
+   "B": "For example,",
+   "C": "Similarly,",
+   "D": "Instead,"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The sentence before the blank says what a writer does not do: choose a new shape. The next sentence says what the writer does in its place: turn the same shape. \"Instead\" signals this replacement.\n\n- A: Turning the shape is not an extra step added to choosing a new one; it takes the place of that step.\n- B: Turning the shape is not an example of choosing, or of not choosing, a new shape; it is the method actually used.\n- C: The two sentences contrast a rejected method with the real one, so they do not describe similar things.\n\n**Answer:** D",
+  "distractors": {
+   "A": "treats turning as an extra feature",
+   "B": "treats the real method as an illustration",
+   "C": "treats the contrast as a likeness"
+  },
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "peer_unit": "DAY145.english-m1-b",
+  "day": "DAY145",
+  "action": "edit",
+  "note": "\"Each\" was false because some characters stand for vowels alone; changed it to \"Most\" and tied the next sentence to the consonant-vowel pairs."
+ },
+ {
+  "day": "DAY145",
+  "qid": "english-m2-09",
+  "passage": "The wood of the Osage orange tree yields a yellow dye. In a hypothetical experiment, a student placed samples of wool, silk, and cotton in the same dye bath for the same length of time. She then scored the strength of the color on each sample from 0 (no color) to 10 (very strong color). The student claims that the dye works equally well on all three fibers.\n\n![Bar graph of color strength by fiber](new:fig1)",
+  "stem": "Which choice best describes data from the graph that weaken the student’s claim?",
+  "choices": {
+   "A": "Cotton had a score of 3, while wool had a score of 9.",
+   "B": "Wool and silk both had scores that were greater than 7.",
+   "C": "Cotton had a score of 9, while wool had a score of 3.",
+   "D": "All three fibers had scores that were greater than 0."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "graph",
+    "alt": "Bar graph titled Color Strength After Dyeing. The horizontal axis shows fiber, and the vertical axis shows color strength score from 0 to 10 in steps of 1. The bar for wool reaches 9, the bar for silk reaches 8, and the bar for cotton reaches 3.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 400\" width=\"520\" height=\"400\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"400\" fill=\"#ffffff\"/><text x=\"260\" y=\"22\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Color Strength After Dyeing</text><line x1=\"82\" y1=\"330\" x2=\"500\" y2=\"330\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"335\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">0</text><line x1=\"82\" y1=\"300.4\" x2=\"500\" y2=\"300.4\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"305.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">1</text><line x1=\"82\" y1=\"270.8\" x2=\"500\" y2=\"270.8\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"275.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">2</text><line x1=\"82\" y1=\"241.2\" x2=\"500\" y2=\"241.2\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"246.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">3</text><line x1=\"82\" y1=\"211.6\" x2=\"500\" y2=\"211.6\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"216.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">4</text><line x1=\"82\" y1=\"182\" x2=\"500\" y2=\"182\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"187\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">5</text><line x1=\"82\" y1=\"152.4\" x2=\"500\" y2=\"152.4\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"157.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">6</text><line x1=\"82\" y1=\"122.8\" x2=\"500\" y2=\"122.8\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"127.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">7</text><line x1=\"82\" y1=\"93.2\" x2=\"500\" y2=\"93.2\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"98.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">8</text><line x1=\"82\" y1=\"63.6\" x2=\"500\" y2=\"63.6\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"68.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">9</text><line x1=\"82\" y1=\"34\" x2=\"500\" y2=\"34\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"39\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">10</text><rect x=\"119.67\" y=\"63.6\" width=\"64\" height=\"266.4\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"259\" y=\"93.2\" width=\"64\" height=\"236.8\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"398.33\" y=\"241.2\" width=\"64\" height=\"88.8\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"34\" x2=\"82\" y2=\"330\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"82\" y1=\"330\" x2=\"500\" y2=\"330\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"151.67\" y=\"350\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Wool</text><text x=\"291\" y=\"350\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Silk</text><text x=\"430.33\" y=\"350\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Cotton</text><text x=\"291\" y=\"390\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Fiber</text><text x=\"22\" y=\"182\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 22 182)\">Color strength score</text></svg>"
+   }
+  ],
+  "rationale": "To weaken the claim that the dye works equally well on all three fibers, find data showing that the fibers took the dye differently.\n\nThe graph shows 9 for wool but only 3 for cotton, so the dye colored cotton much less strongly.\n\n- B: This is accurate, but it says only that two fibers both scored high. It shows no difference in how well the dye worked.\n- C: This switches the two scores. The bar for wool reaches 9, and the bar for cotton reaches 3.\n- D: This is accurate, but it shows only that the dye had some effect on each fiber, not that the effects differed.\n\n**Answer:** A",
+  "distractors": {
+   "B": "This is accurate, but it says only that two fibers both scored high. It shows no difference in how well the dye worked.",
+   "C": "This switches the two scores. The bar for wool reaches 9, and the bar for cotton reaches 3.",
+   "D": "This is accurate, but it shows only that the dye had some effect on each fiber, not that the effects differed."
+  },
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "easy",
+  "peer_unit": "DAY145.english-m2-a",
+  "action": "edit",
+  "note": "Choice B also showed unequal scores and so could weaken the claim; it now states an accurate fact that shows no difference."
+ }
+]

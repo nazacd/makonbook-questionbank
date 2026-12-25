@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "math-m1-21",
+  "verdict": "unsolvable",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "missing_info",
+    "severity": "content",
+    "source": "question",
+    "detail": "The stem gives only the uncovered area, “\\(400 - 49\\pi\\) square centimeters,” and never the plate's side length or area, so the radius is not uniquely determined; 7/2 requires assuming that the plate's area is 400."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "A square instrument plate on a satellite holds four identical circular sensors that lie flat on the plate and do not overlap. The area of the plate is 400 square centimeters, and the area of the part of the plate that is not covered by the sensors is \\(400 - 49\\pi\\) square centimeters. What is the radius, in centimeters, of one sensor?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The plate's size is never given, so s² − 4πr² = 400 − 49π has many valid solutions (for example, r = 1 with s ≈ 16.1 also fits four non-overlapping sensors); the key 7/2 follows only if the plate's area is assumed to be 400, and stating that area makes the key correct."
+ }
+]

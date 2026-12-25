@@ -1,0 +1,267 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "78",
+  "choice_results": null,
+  "all_answers": [
+   "78"
+  ],
+  "method": "computation reproduced: Substituting x=4 gives p=78.",
+  "code": "x=symbols('x')\nvalue=(12*x+30).subs(x,4)"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only b=20 fits all three table rows.",
+  "code": "b=symbols('b')\ntab={0:20,5:0,8:-12}\nsols=solve([-4*k+b-v for k,v in tab.items()],b,dict=True)\ncorrect=[l for l,c in zip('ABCD',[-20,-12,5,20]) if all(-4*k+c==v for k,v in tab.items())]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Closing c satisfies c+(c-46)=430, giving 238.",
+  "code": "correct=[l for l,c in zip('ABCD',[192,238,261,384]) if c+(c-46)==430]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only 7x+5 expands back to the original.",
+  "code": "x=symbols('x')\ncorrect=[l for l,e in zip('ABCD',[7*x**2+5,7*x+5,7*x+20,24*x+16]) if expand(4*x**2*e-(28*x**3+20*x**2))==0]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "30",
+  "choice_results": null,
+  "all_answers": [
+   "30"
+  ],
+  "method": "computation reproduced: The temperatures are 65 and 95, differing by 30.",
+  "code": "t=symbols('t',real=True)\ns=[v for v in solve(Eq(92-Rational(8,5)*sp.Abs(t-80),68),t) if 60<=v<=100]\nassert len(s)==2\nvalue=max(s)-min(s)"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only x=10 makes the expressions equal.",
+  "code": "correct=[l for l,c in zip('ABCD',[2,4,5,10]) if 7*c-10==3*c+30]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Intercept 150 and slope 12 match only A.",
+  "code": "x=symbols('x')\ncorrect=[l for l,e in zip('ABCD',[12*x+150,150*x+12,-12*x+150,-150*x+12]) if e.subs(x,0)==150 and sp.diff(e,x)==12]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "9",
+  "choice_results": null,
+  "all_answers": [
+   "9"
+  ],
+  "method": "computation reproduced: Combined x^2 coefficient is 9.",
+  "code": "x=symbols('x')\nvalue=sp.Poly(expand((6*x**2+5*x)+(3*x**2-8*x)),x).coeff_monomial(x**2)"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only D has solution set {118, 126}.",
+  "code": "L=symbols('L',real=True)\nF=[(L-4,122),(L+122,4),(L-122,8),(L-122,4)]\ncorrect=[l for l,(e,r) in zip('ABCD',F) if set(solve(e-r,L)+solve(e+r,L))=={118,126}]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 800*0.45*0.20=72.",
+  "code": "n=800*Fraction(45,100)*Fraction(20,100)\ncorrect=[l for l,c in zip('ABCD',[72,160,360,520]) if c==n]"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The solutions are -7 plus or minus sqrt(65), summing to -14.",
+  "code": "x=symbols('x')\ns=sum(solve(3*(x+7)**2-195,x))\ncorrect=[l for l,c in zip('ABCD',[-16,-14,-7,14]) if simplify(s-c)==0]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only this choice passes through the labeled points (0, 480), (2, 240), and (4, 120).",
+  "code": "x=symbols('x')\npts=[(0,480),(2,240),(4,120)]\nh=Rational(1,2)\nch={'A':480*h**(2*x),'B':480*h**x,'C':480*h**(x/2),'D':480*2**(x/2)}\ncorrect=[k for k,f in ch.items() if all(simplify(f.subs(x,a)-b)==0 for a,b in pts)]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The point (8, 30) gives k = 5, so t = -5.",
+  "code": "k,t=symbols('k t')\ns=solve([Eq(k*(8-3)+k,30),Eq(k*(1-3)+k,t)],[k,t],dict=True)\nassert len(s)==1\ncorrect=[L for L,v in {'A':-12,'B':-10,'C':-5,'D':5}.items() if s[0][t]==v]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The height is 240/pi, about 76.4 cm.",
+  "code": "h=Rational(800*500)*Rational(3,2)/(sp.pi*50**2)\nch={'A':Rational(3,2),'B':19,'C':60,'D':76}\nd={L:abs(h-v) for L,v in ch.items()}\nm=min(d.values(),key=lambda e:e.evalf(50))\ncorrect=[L for L in ch if d[L]==m]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "27/10",
+  "choice_results": null,
+  "all_answers": [
+   "27/10"
+  ],
+  "method": "computation reproduced: Conserving 360 g of sugar gives a final volume of 7.2 L, so 2.7 L of water was added.",
+  "code": "w=symbols('w')\ns=solve(Eq(Rational(9,2)*80,50*(Rational(9,2)+w)),w)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only y=4x+13 makes the intersection equation equal x^2-6x-8=0.",
+  "code": "from sympy import *\nx=symbols('x')\ntarget=Poly(x**2-6*x-8,x)\nlines={'A':4*x+13,'B':4*x-3,'C':-4*x-13,'D':-8*x-3}\ncorrect=[k for k,L in lines.items() if Poly(x**2-2*x+5-L,x)==target]\nprint(correct)"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "225",
+  "choice_results": null,
+  "all_answers": [
+   "225"
+  ],
+  "method": "computation reproduced: The vertex is at p = 8, giving a maximum of 225.",
+  "code": "p=symbols('p',real=True)\nf=-5*p**2+80*p-95\nc=solve(sp.diff(f,p),p)\nassert len(c)==1\nvalue=f.subs(p,c[0])"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "48",
+  "choice_results": null,
+  "all_answers": [
+   "48"
+  ],
+  "method": "computation reproduced: The points are (7, 24) and (7, -24).",
+  "code": "y=symbols('y',real=True)\ns=solve(Eq(49+y**2,625),y)\nassert len(s)==2\nvalue=abs(s[0]-s[1])"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The rate is 0.8 kg per household, so 25 more households need 20 kg more.",
+  "code": "extra=Fraction(48,60)*(60+25)-48\ncorrect=[L for L,v in {'A':20,'B':25,'C':48,'D':68}.items() if extra==v]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "3/4",
+  "choice_results": null,
+  "all_answers": [
+   "3/4"
+  ],
+  "method": "computation reproduced: The vertex is (3, -8), so 36a - 8 = 19 and a = 3/4.",
+  "code": "a,h,k=symbols('a h k')\ns=solve([Eq(a*(-3-h)**2+k,19),Eq(a*(9-h)**2+k,19),Eq(k,-8)],[a,h,k],dict=True)\nvals={d[a] for d in s if d[a]>0}\nassert len(vals)==1\nvalue=vals.pop()"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving the two conditions gives tray A = (3k+1)n/(k-1).",
+  "code": "from sympy import *\nn,k,a,b=symbols('n k a b')\ns=solve([Eq(a-n,b+n),Eq(a+n,k*(b-n))],[a,b],dict=True)[0]\nch={'A':(k+3)*n/(k-1),'B':(2*k+2)*n/(k-1),'C':(3*k+1)*n/(k-1),'D':4*k*n/(k-1)}\ncorrect=[l for l,e in ch.items() if simplify(e-s[a])==0]\nprint(correct)"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: PS/PR = PT/PQ with shared angle P (SAS) is equivalent to PS*PQ = PT*PR.",
+  "code": "# PST ~ PRQ (P-P, S-R, T-Q) with shared angle P iff PS/PR == PT/PQ.\n# A condition is sufficient only if every configuration satisfying it has this ratio; test exact samples.\nimport itertools\nPQ,PR=Fraction(10),Fraction(14)\nfr=[Fraction(i,12) for i in range(1,12)]\ndef sim(PS,PT): return PS/PR==PT/PQ\nch={}\n# A: PS*PR=PT*PQ, C: PS*PQ=PT*PR, D: PS*SQ=PT*TR\nch['A']=[(PS,PS*PR/PQ) for PS in (f*PQ for f in fr) if PS*PR/PQ<PR]\nch['C']=[(PS,PS*PQ/PR) for PS in (f*PQ for f in fr)]\nD=[]\nfor f in fr:\n    PS=f*PQ; c=PS*(PQ-PS)\n    for t in solve(Eq(symbols('t')*(14-symbols('t')),Rational(c.numerator,c.denominator)),symbols('t')):\n        D.append((PS,t))\nok={L:all(sim(a,b) for a,b in v) for L,v in ch.items()}\nok['D']=all(simplify(Rational(a.numerator,a.denominator)/14-b/10)==0 for a,b in D)\n# B: PS*QR=ST*PR is a side ratio PS/ST=PR/RQ with non-included angle (SSA); find a counterexample.\ncosP=Rational(4,5); QR=sqrt(10**2+14**2-2*10*14*cosP)\nt=symbols('t'); PS=Rational(5)\nroots=solve(Eq((PS*QR)**2,(PS**2+t**2-2*PS*t*cosP)*14**2),t)\nok['B']=all(simplify(PS/14-r/10)==0 for r in roots if 0<r<14)\ncorrect=[L for L in 'ABCD' if ok[L]]"
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "qid": "english-m1-16",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The subject of the sentence is \"The openings near the tops of these towers,\" and its verb is \"catch.\"\n\nNo punctuation should separate a subject from its verb, so \"towers catch\" is correct.\n\n- A is wrong because the comma separates the subject from its verb.\n- C is wrong because a semicolon splits the sentence into two parts that cannot stand alone.\n- D is wrong because a colon cannot come between a subject and its verb.\n\n**Answer:** B",
+  "explanation_source": "drafted",
+  "answer_stated": "B",
+  "key_concern": null,
+  "domain": "Standard English Conventions",
+  "skill": "Boundaries",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-05",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "Read two points from the graph: \\((0, 10)\\) and \\((2, 20)\\).\n\nThe slope is the increase in mass for each meter of chain:\n\n\\[ \\frac{20 - 10}{2 - 0} = 5 \\]\n\nFor 3 additional meters, the mass increases by \\(3(5) = 15\\) kilograms.\n\n**Answer:** D",
+  "explanation_source": "drafted",
+  "answer_stated": "D",
+  "key_concern": null,
+  "domain": "Algebra",
+  "skill": "Linear functions",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "qid": "math-m1-21",
+  "bank_status": "missing",
+  "disputed_quote": null,
+  "explanation": "The area of the square plate is \\(20^2 = 400\\) square centimeters.\n\nThe uncovered area is \\(400 - 49\\pi\\), so the four sensors together cover \\(49\\pi\\) square centimeters.\n\nIf \\(r\\) is the radius of one sensor, then \\(4\\pi r^2 = 49\\pi\\).\n\nDivide by \\(4\\pi\\): \\(r^2 = \\frac{49}{4}\\). The radius is positive, so \\(r = \\frac{7}{2}\\), or 3.5.\n\n**Answer:** 7/2",
+  "explanation_source": "drafted",
+  "answer_stated": "7/2",
+  "key_concern": null,
+  "domain": "Geometry and Trigonometry",
+  "skill": "Area and volume",
+  "difficulty": "medium",
+  "issues": []
+ }
+]

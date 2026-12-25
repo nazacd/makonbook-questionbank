@@ -1,0 +1,273 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: tan is opposite 13 over adjacent 84.",
+  "code": "assert 84**2+13**2==85**2\nv=Rational(13,84)\nch={'A':Rational(84,13),'B':Rational(84,85),'C':Rational(13,85),'D':Rational(13,84)}\ncorrect=[k for k,c in ch.items() if c==v]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: With t = 12y the exponent becomes 2y.",
+  "code": "y=symbols('y',positive=True)\nP=50*2**(12*y/6)\nch={'A':50*2**(12*y),'B':50*2**(2*y),'C':50*2**(y/2),'D':50*2**(y/6)}\ncorrect=[k for k,c in ch.items() if all(simplify((P-c).subs(y,v))==0 for v in [1,2,Rational(1,3),5])]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Total length 45 + x + 45 is at most 210.",
+  "code": "ch={'A':lambda x:x+90<=210,'B':lambda x:x+90>=210,'C':lambda x:x+45<=210,'D':lambda x:2*x+45<=210}\ncorrect=[k for k,f in ch.items() if all(f(x)==(45+x+45<=210) for x in range(0,400))]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Alternate interior angles formed with parallel lines are congruent.",
+  "code": "v=64\ncorrect=[k for k,c in {'A':26,'B':32,'C':64,'D':116}.items() if c==v]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 7(x + 6) = 168 gives x = 18.",
+  "code": "x=symbols('x')\ns=solve(Eq((4+3)*(x+6),168),x)\ncorrect=[k for k,c in {'A':8,'B':12,'C':18,'D':24}.items() if [c]==s]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 420 markers over 10 square kilometers is 42.",
+  "code": "v=Fraction(420,5*2)\ncorrect=[k for k,c in {'A':30,'B':42,'C':84,'D':4200}.items() if c==v]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Studio R is y = 10x + 60, which equals 14x + 24 at x = 9.",
+  "code": "x=symbols('x')\nm=Rational(110-80,5-2); R=80+m*(x-2)\ns=solve(Eq(R,14*x+24),x)\ncorrect=[k for k,c in {'A':6,'B':9,'C':14,'D':150}.items() if [c]==s]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Isosceles right triangle with legs 40 has hypotenuse 40 sqrt(2).",
+  "code": "p=40+40+sqrt(40**2+40**2)\nch={'A':80+40*sqrt(2),'B':80+40*sqrt(3),'C':80,'D':120}\ncorrect=[k for k,c in ch.items() if simplify(c-p)==0]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "14",
+  "choice_results": null,
+  "all_answers": [
+   "14"
+  ],
+  "method": "computation reproduced: Equal y-values at x = -4 and x = 11 give k = 14.",
+  "code": "x,k=symbols('x k')\nf=2*x**2-k*x+5\ns=solve(Eq(f.subs(x,-4),f.subs(x,11)),k)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Slope 0.1 and intercept 0.6 fit both data points.",
+  "code": "ch={'A':lambda s:s/10,'B':lambda s:s/10+Fraction(106,10),'C':lambda s:Fraction(6,10)*s+Fraction(1,10),'D':lambda s:s/10+Fraction(6,10)}\ncorrect=[k for k,f in ch.items() if f(Fraction(100))==Fraction(106,10) and f(Fraction(250))==Fraction(256,10)]"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: Verbal interpretation: A(0) = 3250 is the number of scanned letters when the collection opened; the other choices describe different quantities.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Two successive 15% increases give 400(1.15)^2.",
+  "code": "F=Fraction\nv=400*F(115,100)*F(115,100)\no={'A':400*F('1.15')**2,'B':400*F('1.15'),'C':400*F('1.30'),'D':400*F('1.15')**2-400}\ncorrect=[k for k,x in o.items() if x==v]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The complement of 0.35 is 0.65.",
+  "code": "v=1-Fraction('0.20')-Fraction('0.15')\ncorrect=[k for k,x in dict(A='0.03',B='0.05',C='0.35',D='0.65').items() if Fraction(x)==v]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: (196-100)/400 = 0.24.",
+  "code": "v=Fraction(14**2-10**2,20**2)\ncorrect=[k for k,x in dict(A='0.04',B='0.20',C='0.24',D='0.49').items() if Fraction(x)==v]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "6",
+  "choice_results": null,
+  "all_answers": [
+   "6"
+  ],
+  "method": "computation reproduced: Solving for y gives y = 6x + 7, so the slope is 6.",
+  "code": "x,y=symbols('x y')\ns=solve(Eq(5*(y-2*x),2*y+8*x+21),y)[0]\nvalue=s.coeff(x)"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: (r+18)^2 = 2.25r^2 has the single positive root r = 36.",
+  "code": "r=symbols('r',positive=True)\ns=solve(Eq((r+18)**2,Rational(9,4)*r**2),r)\ncorrect=[k for k,x in dict(A=12,B=Rational(72,5),C=36,D=54).items() if s==[x]]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The inequalities give k > -5 and k <= 8.",
+  "code": "k=symbols('k',real=True)\nS=sp.Intersection(sp.Interval.open(4*(-2)+3,sp.oo),sp.Interval(-sp.oo,Rational(6-5*(-2),2)))\nI=sp.Interval\no=dict(A=I(-5,8,False,True),B=I(-5,-2,True,False),C=I(-sp.oo,8),D=I(-5,8,True,False))\ncorrect=[a for a,v in o.items() if v==S]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The roots 4/3 and -5 differ by 19/3.",
+  "code": "x=symbols('x')\na,b=solve(3*x**2+11*x-20,x)\nd=abs(a-b)\ncorrect=[k for k,v in dict(A=Rational(19,3),B=9,C=Rational(38,3),D=19).items() if v==d]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "79",
+  "choice_results": null,
+  "all_answers": [
+   "79"
+  ],
+  "method": "computation reproduced: Weekly gain is 23, so the starting count is 79.",
+  "code": "b,m=symbols('b m')\nvalue=solve([b+4*m-171,b+9*m-286],[b,m])[b]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "55",
+  "choice_results": null,
+  "all_answers": [
+   "55"
+  ],
+  "method": "computation reproduced: Total volume 67500pi minus the hemisphere 18000pi gives cylinder height 55.",
+  "code": "h=symbols('h')\nvalue=solve(Eq(Rational(1,5)*(sp.pi*900*h+Rational(2,3)*sp.pi*30**3),13500*sp.pi),h)[0]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "-420",
+  "choice_results": null,
+  "all_answers": [
+   "-420"
+  ],
+  "method": "computation reproduced: The zero remainder forces sn = 35 and t = -12n, so st = -420.",
+  "code": "x,s,t=symbols('x s t')\nn=symbols('n',positive=True)\nrem=sp.rem(s*x**3-12*x**2+35*x+t,x**2+n,x)\nsols=solve(sp.Poly(rem,x).coeffs(),[s,t],dict=True)\nvals={sp.simplify(d[s]*d[t]) for d in sols}\nassert len(vals)==1\nvalue=vals.pop()"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Since the launch point is above ground, the only positive root is a + sqrt(k/5).",
+  "code": "a,k=symbols('a k',positive=True)\nt=symbols('t')\nroots=solve(-5*(t-a)**2+k,t)\n# launch above ground: h(0)=k-5a^2>0, so test with such values\nsub={a:1,k:20}\nland=[r for r in roots if r.subs(sub)>0]\nassert len(land)==1\no=dict(A=a+sqrt(k/5),B=a-sqrt(k/5),C=a+k/5,D=2*a)\ncorrect=[n for n,e in o.items() if sp.simplify(e-land[0])==0]"
+ }
+]

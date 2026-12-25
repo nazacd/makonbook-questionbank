@@ -1,0 +1,1699 @@
+[
+ {
+  "day": "DAY142",
+  "qid": "math-m1-21",
+  "round": "b2",
+  "action": "edit",
+  "note": "The plate size was missing, so the radius was not determined; the side length of 20 centimeters is now given.",
+  "problems": [
+   {
+    "kind": "review",
+    "verdict": "unsolvable",
+    "reason": "The plate's size is never given, so s² − 4πr² = 400 − 49π has many valid solutions (for example, r = 1 with s ≈ 16.1 also fits four non-overlapping sensors); the key 7/2 follows only if the plate's area is assumed to be 400, and stating that area makes the key correct.",
+    "proof": null,
+    "issues": [
+     {
+      "kind": "missing_info",
+      "severity": "content",
+      "source": "question",
+      "detail": "The stem gives only the uncovered area, “\\(400 - 49\\pi\\) square centimeters,” and never the plate's side length or area, so the radius is not uniquely determined; 7/2 requires assuming that the plate's area is 400."
+     }
+    ],
+    "proposed_fix": {
+     "stem": "A square instrument plate on a satellite holds four identical circular sensors that lie flat on the plate and do not overlap. The area of the plate is 400 square centimeters, and the area of the part of the plate that is not covered by the sensors is \\(400 - 49\\pi\\) square centimeters. What is the radius, in centimeters, of one sensor?"
+    },
+    "proposed_key": null,
+    "solvers": [
+     {
+      "qid": "math-m1-21",
+      "answer": "3.5",
+      "confidence": "medium",
+      "reasoning": "Matching the plate area to 400 and the four sensors to 49pi gives 4*pi*r^2 = 49pi, so r = 3.5. Strictly, the plate's side length is not given, so this relies on reading 400 as the plate's area; other side lengths could give the same uncovered area."
+     },
+     {
+      "qid": "math-m1-21",
+      "answer": "7/2",
+      "confidence": "high",
+      "reasoning": "The plate area is 400, so 4*pi*r^2 = 49*pi and r = 7/2."
+     }
+    ],
+    "flags": [
+     "solver not sure: solver 1 medium"
+    ]
+   },
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The stem never gives the side length of the plate, so the radius is not determined. The uncovered area gives only s^2 - 4*pi*r^2 = 400 - 49*pi, and other pairs work: for example, s^2 = 500 gives r = sqrt((100 + 49*pi)/(4*pi)), about 4.51, and four such circles fit on that plate (side about 22.4). The key 7/2 needs s = 20, which a student can only guess by matching terms.",
+    "suggested": "State the side length: 'A square instrument plate on a satellite has a side length of 20 centimeters and holds four identical circular sensors that lie flat on the plate and do not overlap.' The key 7/2 then follows and four circles of diameter 7 fit."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-21",
+   "passage": null,
+   "stem": "A square instrument plate on a satellite holds four identical circular sensors that lie flat on the plate and do not overlap. The area of the part of the plate that is not covered by the sensors is \\(400 - 49\\pi\\) square centimeters. What is the radius, in centimeters, of one sensor?",
+   "choices": null,
+   "key": "7/2",
+   "accepted": [
+    "7/2",
+    "3.5"
+   ],
+   "figures": [],
+   "rationale": "The uncovered area is the area of the square plate minus the total area of the four sensors.\n\nIf each sensor has radius \\(r\\) centimeters, the four sensors cover \\(4\\pi r^2\\) square centimeters.\n\nIn \\(400 - 49\\pi\\), the plate's area is 400 and the area covered by the four sensors is \\(49\\pi\\). So \\(4\\pi r^2 = 49\\pi\\).\n\nThen \\(r^2 = \\frac{49}{4}\\), so \\(r = \\frac{7}{2} = 3.5\\).\n\n**Answer:** 3.5",
+   "distractors": {
+    "7": "treated 49 pi as the area of one sensor, or gave the diameter",
+    "12.25": "gave the square of the radius"
+   },
+   "skill": "Area and volume",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium",
+   "peer_unit": "DAY142.math-m1-b"
+  }
+ },
+ {
+  "day": "DAY134",
+  "qid": "english-m2-19",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The Hovenring is used elsewhere; replaced with a new item on the zigzag of a tram wire that tests closing an interrupting clause.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY171/english-m1-27",
+    "reason": "Both passages describe the same specific subject with the same facts (Hovenring ring bridge hung from a central pylon above a junction near Eindhoven), and the new text gives away how it is held up, which the other question asks; the skills differ."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-19",
+   "passage": "The Hovenring is a circular cycle bridge suspended from a tall central pylon above a road junction near Eindhoven, the Netherlands. The ring carries cyclists well clear of the ______ motor vehicles pass through the junction without having to stop for bicycles.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "traffic; beneath it,",
+    "B": "traffic, beneath it,",
+    "C": "traffic beneath it,",
+    "D": "traffic, beneath it"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "\"The ring carries cyclists well clear of the traffic\" is an independent clause. \"Beneath it, motor vehicles pass through the junction …\" is another one; it simply opens with a prepositional phrase.\n\nA semicolon can join two independent clauses, and the comma after \"beneath it\" sets off the opening phrase.\n\n- B: Only commas stand between the two independent clauses, which makes a comma splice.\n- C: Here \"beneath it\" seems to belong to the first clause, but then only a comma joins the two independent clauses.\n- D: A comma alone cannot join two independent clauses, wherever \"beneath it\" belongs.\n\n**Answer:** A",
+   "distractors": {
+    "B": "Only commas stand between the two independent clauses, which makes a comma splice.",
+    "C": "Here \"beneath it\" seems to belong to the first clause, but then only a comma joins the two independent clauses.",
+    "D": "A comma alone cannot join two independent clauses, wherever \"beneath it\" belongs."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "peer_unit": "DAY134.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY139",
+  "qid": "english-m1-17",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The sentence frame and choices matched an older item; replaced with a new subject (lens hoods) and a different point, joining two clauses with a comma and \"and.\"",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY109/english-m1-20",
+    "reason": "Same distinctive frame ('one [modifier] thing: a [adjective] [noun]') with the identical 'thing: a' choice set and key; only the topic is changed."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-17",
+   "passage": "Before enlarging any pictures, a photographer working with film may place strips of negatives directly on light-sensitive paper to make a page of small prints. This page, called a contact sheet, gives the photographer one valuable ______ quick view of every frame on the roll.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "thing; a",
+    "B": "thing. A",
+    "C": "thing a",
+    "D": "thing: a"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The words before the blank form a complete clause that promises \"one valuable thing.\" The words after it name that thing. A colon correctly introduces this kind of explanation.\n\n- A: A semicolon here would need a complete clause after it, but \"a quick view of every frame on the roll\" has no verb.\n- B: A period would leave \"A quick view of every frame on the roll\" as a sentence fragment.\n- C: With no punctuation, the noun phrase runs straight into \"thing\" and the sentence cannot be read correctly.\n\n**Answer:** D",
+   "distractors": {
+    "A": "uses a semicolon before a phrase",
+    "B": "creates a fragment",
+    "C": "omits the needed punctuation"
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "peer_unit": "DAY139.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY142",
+  "qid": "english-m1-16",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "La Rance is used in two older items; replaced with a new subject (wind catchers) and a different point, no punctuation between subject and verb.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY108/english-m1-25",
+    "reason": "Same specific scenario and facts: La Rance tidal station, Brittany, opened 1966, large tides in the Rance estuary, turbines in a long barrage."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY65/english-m2-21",
+    "reason": "Same specific subject and facts with the same 'Opened in 1966 ... in Brittany, France' sentence about the Rance tidal station generating electricity, both in conventions items."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-16",
+   "passage": "Opened in 1966, the La Rance tidal power station in Brittany, France, generates electricity from the movement of seawater. Because the tides in the Rance estuary rise and fall so ______ judged the site ideal for the project. Water passing through the long barrage turns turbines set inside it.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "dramatically; engineers",
+    "B": "dramatically, engineers",
+    "C": "dramatically. Engineers",
+    "D": "dramatically, so engineers"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The words from “Because” to “dramatically” form a dependent clause, which can't stand alone. A comma joins this opening clause to the main clause, “engineers judged the site ideal for the project.”\n\n- A: A semicolon used this way needs an independent clause before it, but the “Because” clause is dependent.\n- C: The period leaves the “Because” clause standing alone as a sentence fragment.\n- D: With “Because” already opening the first clause, adding “so” leaves the sentence with no independent clause.\n\n**Answer:** B",
+   "distractors": {
+    "A": "A semicolon used this way needs an independent clause before it, but the “Because” clause is dependent.",
+    "C": "The period leaves the “Because” clause standing alone as a sentence fragment.",
+    "D": "With “Because” already opening the first clause, adding “so” leaves the sentence with no independent clause."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "peer_unit": "DAY142.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY143",
+  "qid": "english-m2-17",
+  "round": "b2",
+  "action": "edit",
+  "note": "One solver defended the colon before \"because\"; choice D is now \"street because,\", which clearly breaks a rule.",
+  "problems": [
+   {
+    "kind": "solver split",
+    "reason": "A blind solver reached another answer; sharpen the question so that only the key can be defended. The key B is right: “because they simply reach …” is a dependent clause giving the reason, so it follows the main clause with no punctuation; solver 2 chose D by wrongly treating the “because” clause as independent.",
+    "solvers": [
+     {
+      "qid": "english-m2-17",
+      "answer": "B",
+      "confidence": "high",
+      "reasoning": "\"Because\" introduces an essential dependent clause, so no punctuation is needed; a semicolon, period or colon is wrong or creates a fragment."
+     },
+     {
+      "qid": "english-m2-17",
+      "answer": "D",
+      "confidence": "high",
+      "reasoning": "Two independent clauses need proper punctuation; a colon correctly introduces the explanation, while C leaves a fragment."
+     }
+    ]
+   }
+  ],
+  "before": {
+   "qid": "english-m2-17",
+   "passage": "On some city streets, traffic lights are timed so that a vehicle moving at a certain steady speed meets one green light after another. Planners call this pattern a green wave. Drivers gain little by speeding on such a ______ they simply reach the next light too early and have to wait for it to change.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "street; because",
+    "B": "street because",
+    "C": "street. Because",
+    "D": "street: because"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The words from \"because\" to the end form a dependent clause: they give the reason for the main clause and cannot stand alone. When an essential \"because\" clause follows the main clause, it is joined with no punctuation.\n\n- A: A semicolon must be followed here by an independent clause, but \"because they simply reach …\" is dependent.\n- C: The period leaves \"Because they simply reach …\" as a sentence fragment.\n- D: A colon wrongly cuts off the \"because\" clause; \"because\" already links the reason directly to the main clause.\n\n**Answer:** B",
+   "distractors": {
+    "A": "A semicolon must be followed here by an independent clause, but \"because they simply reach …\" is dependent.",
+    "C": "The period leaves \"Because they simply reach …\" as a sentence fragment.",
+    "D": "A colon wrongly cuts off the \"because\" clause; \"because\" already links the reason directly to the main clause."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "peer_unit": "DAY143.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY146",
+  "qid": "english-m1-21",
+  "round": "b2",
+  "action": "edit",
+  "note": "The method described could not answer a \"why\" question; the indirect question now asks \"how often.\"",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The method does not fit the question. The team asks WHY people can often recall a first letter, but \"To find out,\" it only records what volunteers can report about missing words, which shows how often or how much they recall, not why. The set-up is also recognizably the classic tip-of-the-tongue study, which asked what people can recall about the missing word, so \"why\" misstates its aim.",
+    "suggested": "Replace \"why\" with \"how often\" and drop \"often\" in all four choices: A \"how often people can recall a missing word’s first letter.\"; B the same with \"?\"; C \"how often can people recall a missing word’s first letter.\"; D the same as C with \"?\". Key stays A."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-21",
+   "passage": "In a tip-of-the-tongue state, a person feels certain of knowing a word but cannot produce it. The search is rarely a complete blank. Curious about such partial successes, a team of psychologists asked ______ To find out, the team gave volunteers definitions of rare words and recorded what they could report about each word that escaped them.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "why people can often recall a missing word’s first letter.",
+    "B": "why people can often recall a missing word’s first letter?",
+    "C": "why can people often recall a missing word’s first letter.",
+    "D": "why can people often recall a missing word’s first letter?"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The sentence is a statement that reports what the team asked. The words after \"asked\" form an indirect question.\n\nAn indirect question uses statement word order (\"people can\") and the sentence ends with a period.\n\n- B: The word order is right, but the whole sentence is a statement, so it cannot end with a question mark.\n- C: The period is right, but \"can people\" is the word order of a direct question.\n- D: Both the word order and the question mark belong to a direct question, but this sentence only reports one.\n\n**Answer:** A",
+   "distractors": {
+    "B": "The word order is right, but the whole sentence is a statement, so it cannot end with a question mark.",
+    "C": "The period is right, but \"can people\" is the word order of a direct question.",
+    "D": "Both the word order and the question mark belong to a direct question, but this sentence only reports one."
+   },
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "peer_unit": "DAY146.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY137",
+  "qid": "english-m2-08",
+  "round": "b2",
+  "action": "edit",
+  "note": "\"Pixian district\" was inexact; it now reads \"Pixian area,\" and the stock question line was reworded.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: “the Pixian district of China’s Sichuan province” is outdated/inexact: Pixian (Pi County) was a county, and since its 2016 conversion to an urban district of Chengdu it has been named Pidu District. There is no “Pixian district.” The paste is still called Pixian doubanjiang after the old name.",
+    "suggested": "Change “the Pixian district of China’s Sichuan province” to “the Pixian area of China’s Sichuan province.”"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "Shoppers often credit chilies alone for the character of doubanjiang, a chili bean paste associated with the Pixian district of China’s Sichuan province, but broad beans shape it just as much. What joins the chopped, salted chilies in the crock is not a fresh bean: by then, mold grown on the beans has already been at work on their starches and proteins. The combined paste ages for months or even years. Makers stir it regularly, uncovering the crocks in sunshine and covering them when rain threatens. Over time, the bright red paste turns a deep reddish brown. The darker paste generally tastes richer, though a cook who wants a vivid red sauce may have reason to choose a younger one.",
+   "stem": "According to the text, what is true about doubanjiang?",
+   "choices": {
+    "A": "Its beans have started to break down before they are mixed with the chilies.",
+    "B": "Its character comes mainly from the chilies, with the beans playing a smaller part.",
+    "C": "Its crocks are left uncovered so that both sun and rain can act on the aging paste.",
+    "D": "Its older form suits cooks who want a sauce that is both rich in flavor and vivid red."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text says that what joins the chilies \"is not a fresh bean.\" By that point, mold \"has already been at work on their starches and proteins.\" In other words, the beans have started to break down before the two ingredients are mixed.\n\n- B: This is the view the text attributes to shoppers and then corrects: the beans shape the paste \"just as much\" as the chilies do.\n- C: The crocks are uncovered in sunshine, but they are covered \"when rain threatens,\" so rain is kept out of the paste.\n- D: The older paste is generally richer, but it is reddish brown. A cook who wants a vivid red may choose a younger paste.\n\n**Answer:** A",
+   "distractors": {
+    "B": "This is the view the text attributes to shoppers and then corrects: the beans shape the paste \"just as much\" as the chilies do.",
+    "C": "The crocks are uncovered in sunshine, but they are covered \"when rain threatens,\" so rain is kept out of the paste.",
+    "D": "The older paste is generally richer, but it is reddish brown. A cook who wants a vivid red may choose a younger paste."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "peer_unit": "DAY137.english-m2-a.r1"
+  }
+ },
+ {
+  "day": "DAY141",
+  "qid": "english-m2-08",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Tally sticks are used in an older item; replaced with a new passage on Chinese counting rods.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY114/english-m2-20",
+    "reason": "Same tally-stick scenario: notched debt stick split lengthwise, with a secretly added notch exposed by matching the halves, though the skill differs."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "In medieval England, a debt could be recorded on a stick of wood called a tally. Notches cut across the stick showed the sum: a wide one might stand for a hundred pounds, a narrow one for a single pound. The stick was then split lengthwise through the notches, so that each half carried all of them. The lender kept the half called the stock, which was left longer than the borrower’s half, the foil, so that nobody could confuse the two. A notch that one party secretly added later might look genuine on its own half. When the debt came due and the halves were laid together, however, it would stop short at the split.",
+   "stem": "According to the text, what is true about the two halves of a tally?",
+   "choices": {
+    "A": "Either half could show the sum by itself, but the two had to be joined to expose a false notch.",
+    "B": "The difference in their lengths made it possible to tell whether a notch had been added to one of them.",
+    "C": "Each half was notched on its own after the split so that the two records could later be compared.",
+    "D": "Neither half could show the sum by itself, because splitting the stick divided the notches between them."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Two details must be combined. The split ran through the notches, so \"each half carried all of them\": either half showed the whole sum. A notch added later \"might look genuine on its own half\" and would be seen to stop short only when the halves were laid together.\n\n- B: The lengths did differ, but the text says this kept people from confusing the lender's half with the borrower's. A false notch was exposed by joining the halves.\n- C: The halves were compared later, but the notches were cut first, across the whole stick, and the split came afterward.\n- D: The split did pass through the notches, but it left part of every notch on both halves. It did not give some notches to one half and the rest to the other.\n\n**Answer:** A",
+   "distractors": {
+    "B": "gives the unequal lengths the job done by joining the halves",
+    "C": "reverses the order of notching and splitting",
+    "D": "misreads splitting through the notches as sharing them out"
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "peer_unit": "DAY141.english-m2-a.r1"
+  }
+ },
+ {
+  "day": "DAY145",
+  "qid": "english-m1-08",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Prince Rupert’s drops and a very similar glass item exist elsewhere; replaced with a new passage on wire rope.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY104/english-m1-25",
+    "reason": "Same content on Prince Rupert's drops, with a shared sentence and the same tested contrast of hammer-proof bulb and fragile tail."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY140/english-m2-13",
+    "reason": "Same scenario and point: fast-cooled glass with a squeezed surface survives a hammer blow but shatters when damaged in one particular place."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-08",
+   "passage": "Prince Rupert’s drops are made by letting molten glass drip into cold water. Each drop has a rounded bulb and a long, thin tail. The outside of the glass hardens almost at once. The inside cools more slowly, and as it shrinks it pulls inward on the solid surface, squeezing the surface tightly together. This squeezing makes the bulb so tough that it can survive the blow of a hammer. The same process, however, leaves a great deal of stress locked inside the glass. If someone snaps the slender tail, that stress is released, and the entire drop, bulb included, bursts into powder.",
+   "stem": "According to the text, what is true about Prince Rupert’s drops?",
+   "choices": {
+    "A": "Their bulbs become less resistant to blows as the glass inside them cools.",
+    "B": "Their ability to withstand force depends on where the force is applied.",
+    "C": "Their tails can be broken without causing any damage to their bulbs.",
+    "D": "Their surfaces are the last part of the glass to become hard."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text contrasts two cases. The bulb can survive a hammer blow, but snapping the thin tail destroys the whole drop. So whether a drop withstands force depends on where the force is applied.\n\n- A: This reverses the text. As the inside cools, it squeezes the surface together, and that is what makes the bulb tough.\n- C: The text says that when the tail snaps, the entire drop bursts, \"bulb included.\"\n- D: The outside hardens \"almost at once,\" and the inside cools more slowly.\n\n**Answer:** B",
+   "distractors": {
+    "A": "This reverses the text. As the inside cools, it squeezes the surface together, and that is what makes the bulb tough.",
+    "C": "The text says that when the tail snaps, the entire drop bursts, \"bulb included.\"",
+    "D": "The outside hardens \"almost at once,\" and the inside cools more slowly."
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "peer_unit": "DAY145.english-m1-a"
+  }
+ },
+ {
+  "day": "DAY147",
+  "qid": "english-m1-09",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The tomato flower and buzzing bumblebee are used in an older item; replaced with a new passage on how wild arum traps and releases flies.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY101/english-m2-07",
+    "reason": "Both passages explain tomato pollen enclosed behind a tip opening and a bumblebee gripping and vibrating flight muscles to release it."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-09",
+   "passage": "Many flowers leave their pollen where any visiting insect can brush against it. A tomato flower does not. Its pollen is held inside tube-shaped parts that open only through tiny gaps at the tip, so a light touch releases very little. Bumblebees have a way around this. A bee grips the flower tightly and, keeping its wings almost still, rapidly vibrates the muscles it normally uses for flight. The shaking passes into the flower, and pollen bursts out through the gaps and onto the bee’s body. The bee collects much of this pollen as food and carries some of it to other flowers.",
+   "stem": "According to the text, why does a bumblebee vibrate its muscles while gripping a tomato flower?",
+   "choices": {
+    "A": "To warn other bees to stay away from the flower",
+    "B": "To shake loose pollen that is held inside the flower",
+    "C": "To cool its body after a long flight",
+    "D": "To widen the gaps at the tip of the flower"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text says that tomato pollen is held inside tube-shaped parts and that the bee's shaking \"passes into the flower, and pollen bursts out.\" The bee vibrates to get the pollen out.\n\n- A: The text does not mention any signal to other bees.\n- C: The muscles are the ones used for flight, but nothing is said about the bee being hot or needing to cool down.\n- D: The pollen comes out through the gaps, but the text does not say that the gaps become any larger.\n\n**Answer:** B",
+   "distractors": {
+    "A": "assumes buzzing is a signal",
+    "C": "misuses the mention of flight",
+    "D": "misreads how the pollen gets through the gaps"
+   },
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "easy",
+   "peer_unit": "DAY147.english-m1-a"
+  }
+ },
+ {
+  "day": "DAY149",
+  "qid": "math-m1-10",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The sliced-pie question matched an older one; replaced with a timer dial, turning a radian measure into minutes.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY114/math-m2-05",
+    "reason": "Same scenario, same number of slices (10), same ask and same answer (pi/5): a baker cuts a round pie/tart and the central angle in radians is wanted."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-10",
+   "passage": null,
+   "stem": "A baker cuts a round pie into 10 equal slices, each in the shape of a sector of a circle. What is the measure, in radians, of the central angle of one slice?",
+   "choices": {
+    "A": "\\(\\frac{\\pi}{10}\\)",
+    "B": "\\(\\frac{\\pi}{5}\\)",
+    "C": "\\(\\frac{2\\pi}{5}\\)",
+    "D": "\\(\\frac{5}{\\pi}\\)"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "A full circle measures \\(2\\pi\\) radians.\n\nThe 10 slices are equal, so each central angle is \\(\\frac{2\\pi}{10}\\) radians.\n\nThis simplifies to \\(\\frac{\\pi}{5}\\) radians.\n\n**Answer:** B",
+   "distractors": {
+    "A": "divided pi, which is only half a circle, by 10",
+    "C": "found the angle of two slices together",
+    "D": "inverted the fraction, dividing 10 by 2 pi"
+   },
+   "skill": "Circles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "easy",
+   "peer_unit": "DAY149.math-m1-a"
+  }
+ },
+ {
+  "day": "DAY134",
+  "qid": "english-m1-11",
+  "round": "b2",
+  "action": "edit",
+  "note": "The bars started at 196 and exaggerated the differences; the graph now shows the average overstatement on an axis that starts at 0, and the choices match it.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: (coordinator, visual check) The bars start at 196, not at 0, which exaggerates the differences.",
+    "suggested": "Use a line graph or data that suit bars starting at 0."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-11",
+   "passage": "![Bar graph of average recorded length on four surfaces](new:fig1)\n\nA surveyor’s measuring wheel converts the turns of a rolling wheel into distance. In a class project, students used one to measure a path known to be exactly 200 meters long on each of four surfaces. On uneven ground, the wheel climbs over bumps and wobbles from side to side, so it rolls farther than the straight-line distance. As a result, rougher surfaces can inflate its readings more than smooth ones do. For instance, ______",
+   "stem": "Which choice most effectively uses data from the graph to complete the example?",
+   "choices": {
+    "A": "the average recorded length was 202 meters on smooth asphalt, which is very close to the path’s true length of 200 meters.",
+    "B": "the average recorded length was 202 meters on gravel, while it was 214 meters on the more uneven surface of tall grass.",
+    "C": "the wheel overstated the path’s length by an average of 214 meters on tall grass but by only 202 meters on smooth asphalt.",
+    "D": "the average recorded length was 214 meters on uneven tall grass but only 202 meters on smooth asphalt."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "chart",
+     "alt": "Bar graph of average recorded length, in meters, by surface. The vertical axis runs from 196 to 216 in steps of 2. Asphalt: 202. Gravel: 208. Mown grass: 206. Tall grass: 214.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 430\" width=\"640\" height=\"430\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"430\" fill=\"#ffffff\"/><line x1=\"82\" y1=\"360\" x2=\"620\" y2=\"360\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"365\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">196</text><line x1=\"82\" y1=\"325.4\" x2=\"620\" y2=\"325.4\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"330.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">198</text><line x1=\"82\" y1=\"290.8\" x2=\"620\" y2=\"290.8\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"295.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">200</text><line x1=\"82\" y1=\"256.2\" x2=\"620\" y2=\"256.2\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"261.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">202</text><line x1=\"82\" y1=\"221.6\" x2=\"620\" y2=\"221.6\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"226.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">204</text><line x1=\"82\" y1=\"187\" x2=\"620\" y2=\"187\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"192\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">206</text><line x1=\"82\" y1=\"152.4\" x2=\"620\" y2=\"152.4\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"157.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">208</text><line x1=\"82\" y1=\"117.8\" x2=\"620\" y2=\"117.8\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"122.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">210</text><line x1=\"82\" y1=\"83.2\" x2=\"620\" y2=\"83.2\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"88.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">212</text><line x1=\"82\" y1=\"48.6\" x2=\"620\" y2=\"48.6\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"53.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">214</text><line x1=\"82\" y1=\"14\" x2=\"620\" y2=\"14\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"19\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">216</text><rect x=\"117.25\" y=\"256.2\" width=\"64\" height=\"103.8\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"251.75\" y=\"152.4\" width=\"64\" height=\"207.6\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"386.25\" y=\"187\" width=\"64\" height=\"173\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"520.75\" y=\"48.6\" width=\"64\" height=\"311.4\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"14\" x2=\"82\" y2=\"360\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"82\" y1=\"360\" x2=\"620\" y2=\"360\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"149.25\" y=\"380\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Asphalt</text><text x=\"283.75\" y=\"380\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Gravel</text><text x=\"418.25\" y=\"380\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Mown grass</text><text x=\"552.75\" y=\"380\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Tall grass</text><text x=\"351\" y=\"420\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Surface</text><text x=\"22\" y=\"187\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 22 187)\">Average recorded length (meters)</text></svg>"
+    }
+   ],
+   "rationale": "The example must show that a rough surface inflates readings more than a smooth one does. The true length is 200 meters. The average reading was 214 meters on tall grass (14 too many) and 202 meters on asphalt (2 too many). This choice gives both values correctly and contrasts rough with smooth.\n\n- A: The value is correct, but it covers only the smooth surface, so it does not show that rough ground inflates readings more.\n- B: The average for gravel was 208 meters; 202 meters is the value for asphalt.\n- C: The numbers 214 and 202 are the recorded lengths, not the errors. The wheel overstated the length by 14 meters and 2 meters.\n\n**Answer:** D",
+   "distractors": {
+    "A": "accurate but gives only the smooth surface",
+    "B": "reads the wrong bar for gravel",
+    "C": "takes the recorded length for the size of the error"
+   },
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "peer_unit": "DAY134.english-m1-a"
+  }
+ },
+ {
+  "day": "DAY145",
+  "qid": "english-m2-09",
+  "round": "b2",
+  "action": "edit",
+  "note": "Choice B also showed unequal scores and so could weaken the claim; it now states an accurate fact that shows no difference.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The claim is that the dye works EQUALLY well on all three fibers. Choice B (silk 8, wool 9) is accurate to the graph and also shows unequal scores, so it too weakens the claim; key A wins only by the size of the gap, which the stem does not ask about.",
+    "suggested": "Replace choice B with an accurate statement that does not show a difference, e.g., \"Wool and silk both had scores that were greater than 7.\" Key stays A."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-09",
+   "passage": "The wood of the Osage orange tree yields a yellow dye. In a hypothetical experiment, a student placed samples of wool, silk, and cotton in the same dye bath for the same length of time. She then scored the strength of the color on each sample from 0 (no color) to 10 (very strong color). The student claims that the dye works equally well on all three fibers.\n\n![Bar graph of color strength by fiber](new:fig1)",
+   "stem": "Which choice best describes data from the graph that weaken the student’s claim?",
+   "choices": {
+    "A": "Cotton had a score of 3, while wool had a score of 9.",
+    "B": "Silk had a score of 8, while wool had a score of 9.",
+    "C": "Cotton had a score of 9, while wool had a score of 3.",
+    "D": "All three fibers had scores that were greater than 0."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "graph",
+     "alt": "Bar graph titled Color Strength After Dyeing. The horizontal axis shows fiber, and the vertical axis shows color strength score from 0 to 10 in steps of 1. The bar for wool reaches 9, the bar for silk reaches 8, and the bar for cotton reaches 3.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 400\" width=\"520\" height=\"400\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"400\" fill=\"#ffffff\"/><text x=\"260\" y=\"22\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Color Strength After Dyeing</text><line x1=\"82\" y1=\"330\" x2=\"500\" y2=\"330\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"335\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">0</text><line x1=\"82\" y1=\"300.4\" x2=\"500\" y2=\"300.4\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"305.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">1</text><line x1=\"82\" y1=\"270.8\" x2=\"500\" y2=\"270.8\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"275.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">2</text><line x1=\"82\" y1=\"241.2\" x2=\"500\" y2=\"241.2\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"246.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">3</text><line x1=\"82\" y1=\"211.6\" x2=\"500\" y2=\"211.6\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"216.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">4</text><line x1=\"82\" y1=\"182\" x2=\"500\" y2=\"182\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"187\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">5</text><line x1=\"82\" y1=\"152.4\" x2=\"500\" y2=\"152.4\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"157.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">6</text><line x1=\"82\" y1=\"122.8\" x2=\"500\" y2=\"122.8\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"127.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">7</text><line x1=\"82\" y1=\"93.2\" x2=\"500\" y2=\"93.2\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"98.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">8</text><line x1=\"82\" y1=\"63.6\" x2=\"500\" y2=\"63.6\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"68.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">9</text><line x1=\"82\" y1=\"34\" x2=\"500\" y2=\"34\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><text x=\"74\" y=\"39\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">10</text><rect x=\"119.67\" y=\"63.6\" width=\"64\" height=\"266.4\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"259\" y=\"93.2\" width=\"64\" height=\"236.8\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><rect x=\"398.33\" y=\"241.2\" width=\"64\" height=\"88.8\" fill=\"#4d4d4d\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"34\" x2=\"82\" y2=\"330\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"82\" y1=\"330\" x2=\"500\" y2=\"330\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"151.67\" y=\"350\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Wool</text><text x=\"291\" y=\"350\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Silk</text><text x=\"430.33\" y=\"350\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Cotton</text><text x=\"291\" y=\"390\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Fiber</text><text x=\"22\" y=\"182\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 22 182)\">Color strength score</text></svg>"
+    }
+   ],
+   "rationale": "To weaken the claim that the dye works equally well on all fibers, find a large difference between fibers.\n\nThe graph shows 9 for wool but only 3 for cotton, so the dye colored cotton much less strongly.\n\n- B: This is accurate, but the two scores are nearly equal, so they do little to challenge the claim.\n- C: This switches the two scores. The bar for wool reaches 9, and the bar for cotton reaches 3.\n- D: This is accurate, but it shows only that the dye had some effect on each fiber, not that the effects differed.\n\n**Answer:** A",
+   "distractors": {
+    "B": "This is accurate, but the two scores are nearly equal, so they do little to challenge the claim.",
+    "C": "This switches the two scores. The bar for wool reaches 9, and the bar for cotton reaches 3.",
+    "D": "This is accurate, but it shows only that the dye had some effect on each fiber, not that the effects differed."
+   },
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy",
+   "peer_unit": "DAY145.english-m2-a"
+  }
+ },
+ {
+  "day": "DAY132",
+  "qid": "english-m1-12",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The story title and frame matched another item; replaced with a hypothetical case about noises from a cooling steel railway bridge.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY168/english-m2-08",
+    "reason": "Near-identical story title (\"The 6:40 ...\") with the same frame: a student's claim about a man at a station and a quotation to illustrate it."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-12",
+   "passage": "“The 6:40 at Harrow Fold” is an original short story about Emeka, the stationmaster at a small country halt where trains now rarely stop. A student claims that Emeka keeps up his daily routine out of respect for what the station is meant to be, not because anyone requires it of him.",
+   "stem": "Which quotation from “The 6:40 at Harrow Fold” most effectively illustrates the claim?",
+   "choices": {
+    "A": "“He polished the brass bell every Monday without fail, for the district inspector was known to arrive unannounced, and a dull bell would certainly be written down in the report.”",
+    "B": "“He could still picture the summers when hikers filled the platform from end to end and he had to call out three times before they would step back for the 6:40.”",
+    "C": "“Nobody had sent him an order in years, and on most evenings he sat by the office stove with his boots off, listening to the wind and to nothing else in particular.”",
+    "D": "“The 6:40 would go straight through; it always did now. He swept the platform and lit the lamp even so, because a train, he felt, ought to pass a proper station.”"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The claim has two parts: Emeka keeps up his routine, and he does so out of respect for the station's purpose and not because he must.\n\nIn choice D, he sweeps and lights the lamp for a train that will not stop. His reason is that a train \"ought to pass a proper station,\" which is his own sense of what the place should be.\n\n- A: He keeps up a routine here, but he does it because an inspector might report him.\n- B: This shows fond memories of a busy station, not a routine that he keeps up now.\n- C: This shows that no one gives him orders, but he is resting, not carrying out his duties.\n\n**Answer:** D",
+   "distractors": {
+    "A": "He keeps up a routine here, but he does it because an inspector might report him.",
+    "B": "This shows fond memories of a busy station, not a routine that he keeps up now.",
+    "C": "This shows that no one gives him orders, but he is resting, not carrying out his duties."
+   },
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "peer_unit": "DAY132.english-m1-a"
+  }
+ },
+ {
+  "day": "DAY138",
+  "qid": "english-m1-13",
+  "round": "b2",
+  "action": "edit",
+  "note": "An unnamed historian’s study was presented as real; it is now openly hypothetical.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage is set in real history and presents as real an unnamed historian’s study and its finding that wealthy visitors paid extra for elaborately painted bathing machines that were no more private or comfortable. I know of no such study or documented finding, and nothing marks it as hypothetical (compare english-m2-12, which says “In a hypothetical case”). The key itself is sound.",
+    "suggested": "Change “A historian studying several resorts, however, notes that” to “In a hypothetical study of several resorts, however, a historian notes that”."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-13",
+   "passage": "At British seaside resorts in the eighteenth and nineteenth centuries, many bathers entered the sea from a bathing machine, a wheeled hut in which they could change clothes and be carried into the water largely unseen. The machines are usually explained by the period’s concern with modesty. A historian studying several resorts, however, notes that some wealthy visitors paid extra for elaborately painted machines, although these were no more private or comfortable than plain ones. She argues that <u>these visitors chose the painted machines mainly in order to be noticed by others, not because they enjoyed the decoration for its own sake</u>.",
+   "stem": "Which finding, if true, would most directly support the underlined claim?",
+   "choices": {
+    "A": "When the same visitors bathed at secluded beaches, they usually hired plain machines, even where painted ones were available at a similar extra cost.",
+    "B": "When the same visitors bathed at secluded beaches, they usually hired painted machines, even where the extra cost was higher than at crowded beaches.",
+    "C": "In their private diaries, the same visitors often described the painted machines in detail and praised the skill of the artists who had decorated them.",
+    "D": "At crowded beaches, the owners of the machines usually placed the painted ones closest to the promenade, where the largest number of people would see them."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The claim is about motive: the visitors wanted to be noticed and were not simply fond of the decoration. To separate these two motives, look for a situation in which the decoration is still available but the audience is missing.\n\nA secluded beach is such a situation. If the visitors had enjoyed the painting for its own sake, they should have kept paying for it there. Choice A says that they usually stopped, although painted machines were available at a similar extra cost. Their preference depended on having people around to see them, just as the claim predicts.\n\n- B: This shows that these visitors valued painted machines enough to pay more for them even with few people around to notice. That fits enjoyment of the decoration better than a wish to be noticed, so it weakens the claim.\n- C: This suggests that the visitors enjoyed the painting itself, which is the very explanation the historian rejects.\n- D: This shows that the owners of the machines wanted them to be seen. It does not reveal why visitors chose them; people drawn in by the display might simply have liked the decoration.\n\n**Answer:** A",
+   "distractors": {
+    "B": "This shows that these visitors valued painted machines enough to pay more for them even with few people around to notice. That fits enjoyment of the decoration better than a wish to be noticed, so it weakens the claim.",
+    "C": "This suggests that the visitors enjoyed the painting itself, which is the very explanation the historian rejects.",
+    "D": "This shows that the owners of the machines wanted them to be seen. It does not reveal why visitors chose them; people drawn in by the display might simply have liked the decoration."
+   },
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "peer_unit": "DAY138.english-m1-a.r1"
+  }
+ },
+ {
+  "day": "DAY140",
+  "qid": "english-m2-18",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The lava tube passage repeated an older one; replaced with a new subject (cave pearls) and a plain agreement point.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY104/english-m2-18",
+    "reason": "Both passages describe the same lava tube formation (surface cools and hardens, molten rock drains, long hollow left) in near-identical wording, though the grammar point differs."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "When the surface of a lava flow cools and hardens, molten rock may continue to move beneath it. Once that rock drains away, a long, hollow cave called a lava tube is left behind. Many lava tubes have smooth, rounded walls, and hikers with a good flashlight can explore ______ safely.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "it",
+    "B": "they",
+    "C": "them",
+    "D": "this"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "1. Ask what the hikers explore: the \"lava tubes,\" which is plural.\n2. The pronoun is the object of the verb \"explore,\" so it must be in the object form.\n3. The plural object pronoun is \"them.\"\n\n- A: \"It\" is singular, but \"lava tubes\" is plural.\n- B: \"They\" is a subject pronoun and cannot be the object of \"explore.\"\n- D: \"This\" is singular and does not agree with \"lava tubes.\"\n\n**Answer:** C",
+   "distractors": {
+    "A": "agrees with the nearer noun \"flashlight\"",
+    "B": "uses the subject form after a verb",
+    "D": "uses a singular demonstrative"
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "peer_unit": "DAY140.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY143",
+  "qid": "english-m2-20",
+  "round": "b2",
+  "action": "edit",
+  "note": "“So far” called for a present perfect verb that no correct choice offered; the time cue was removed, and the verb was changed because another item had the same choice set.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: \"So far\" normally calls for the present perfect (\"has revealed\"), so the keyed simple present \"reveals\" reads unidiomatically, and the only present-perfect choice, B (\"have revealed\"), fits the time cue better than the key even though its number is wrong. The student is made to weigh a tense cue against the agreement rule being tested.",
+    "suggested": "Delete the time cue: change \"So far, however, neither the maker’s marks\" to \"However, neither the maker’s marks\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-20",
+   "passage": "A small museum of sewing tools has a silver thimble that arrived without a label. Its curator hoped that the decoration would help date the piece. So far, however, neither the maker’s marks stamped inside the rim nor the engraved border of vines and flowers ______ when the thimble was made.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "reveal",
+    "B": "have revealed",
+    "C": "are revealing",
+    "D": "reveals"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "With \"neither … nor,\" the verb agrees with the nearer subject. That subject is \"border,\" not \"vines and flowers,\" which belong to the phrase beginning with \"of.\" Since \"border\" is singular, the verb must be \"reveals.\"\n\n- A: \"Reveal\" is plural; it matches \"marks\" or \"vines and flowers,\" not the nearer subject, \"border.\"\n- B: \"Have revealed\" fits \"So far\" in time, but it is plural and does not agree with \"border.\"\n- C: \"Are revealing\" is plural and does not agree with \"border.\"\n\n**Answer:** D",
+   "distractors": {
+    "A": "\"Reveal\" is plural; it matches \"marks\" or \"vines and flowers,\" not the nearer subject, \"border.\"",
+    "B": "\"Have revealed\" fits \"So far\" in time, but it is plural and does not agree with \"border.\"",
+    "C": "\"Are revealing\" is plural and does not agree with \"border.\""
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "peer_unit": "DAY143.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY146",
+  "qid": "english-m2-17",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Same frame and choices as another item of the same test; replaced with a modifier-placement item about a satellite magnetometer.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY146/english-m1-22",
+    "reason": "Same 'each of the [plural noun] ... ___ [noun]' agreement frame with the identical choice set and key, in the same test."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-17",
+   "passage": "To point an antenna or a camera accurately, a spacecraft must know its own orientation. One hypothetical satellite relies on two star trackers, small cameras mounted on opposite sides of its body. Working independently, each of the star trackers compares the patterns of stars in view with a catalog stored in ______ own memory and then reports a direction to the main computer.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "their",
+    "B": "one’s",
+    "C": "your",
+    "D": "its"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Find the word the pronoun refers to. The subject is \"each,\" not \"trackers,\" which is only part of the phrase \"of the star trackers.\"\n\n\"Each\" is singular, as the verbs \"compares\" and \"reports\" confirm, so the singular \"its\" is needed.\n\n- A: \"Their\" is plural. It is attracted by the nearby plurals \"trackers\" and \"stars,\" but the subject is the singular \"each.\"\n- B: \"One's\" refers to people in general, not to the specific device named in the sentence.\n- C: \"Your\" shifts to addressing the reader, although the memory belongs to the tracker.\n\n**Answer:** D",
+   "distractors": {
+    "A": "\"Their\" is plural. It is attracted by the nearby plurals \"trackers\" and \"stars,\" but the subject is the singular \"each.\"",
+    "B": "\"One's\" refers to people in general, not to the specific device named in the sentence.",
+    "C": "\"Your\" shifts to addressing the reader, although the memory belongs to the tracker."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "peer_unit": "DAY146.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY149",
+  "qid": "english-m2-19",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Contact-sheet scenario and “carries” choice set were repeats; replaced with a verb-form item about the zoetrope.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY102/english-m2-17",
+    "reason": "Identical choice set with the same construction: 'Each/One of the [plural noun] ___ [handwritten marks]', testing 'carries' in the same sense."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY139/english-m1-17",
+    "reason": "Same contact-sheet scenario with a nearly identical opening sentence about a film photographer before enlarging."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-19",
+   "passage": "Before enlarging anything, a photographer who works with film may print all the negatives from a roll at actual size on one page, known as a contact sheet. The tiny images can then be compared side by side. One of the seventy-two frames on a studio’s two contact sheets ______ a red pencil mark, a sign that it was chosen for enlargement.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "carry",
+    "B": "have carried",
+    "C": "are carrying",
+    "D": "carries"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The subject is the singular pronoun \"One.\" The phrase \"of the seventy-two frames on a studio's two contact sheets\" comes between the subject and the verb but does not change the number. The singular verb \"carries\" is needed.\n\n- A: \"Carry\" is plural. It matches \"frames\" or \"sheets,\" not the subject \"One.\"\n- B: \"Have carried\" is plural and does not agree with \"One.\"\n- C: \"Are carrying\" is plural and does not agree with \"One.\"\n\n**Answer:** D",
+   "distractors": {
+    "A": "\"Carry\" is plural. It matches \"frames\" or \"sheets,\" not the subject \"One.\"",
+    "B": "\"Have carried\" is plural and does not agree with \"One.\"",
+    "C": "\"Are carrying\" is plural and does not agree with \"One.\""
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "peer_unit": "DAY149.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY149",
+  "qid": "english-m2-21",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Inverted “sit/sits” frame was a repeat; replaced with a logical-comparison item about bird’s nest fungi.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY128/english-m1-19",
+    "reason": "Same inverted frame (locative phrase ending in a plural noun, blank, singular subject) with the identical 'sit' choice set and the same key."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-21",
+   "passage": "Not every fungus releases its spores from the thin gills seen under a supermarket mushroom. Some species grow as tough shelves that jut from tree trunks. On the lower surface of these woody shelves ______ a layer of tiny pores, each one the mouth of a narrow tube from which spores drop into the air.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "sit",
+    "B": "sits",
+    "C": "have sat",
+    "D": "are sitting"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The sentence is inverted: the subject follows the verb. In normal order it reads, \"A layer of tiny pores sits on the lower surface of these woody shelves.\" The subject, \"layer,\" is singular, so the verb must be \"sits.\"\n\n- A: \"Sit\" is plural. It matches \"shelves\" or \"pores,\" but neither word is the subject.\n- C: \"Have sat\" is plural and does not agree with \"layer.\"\n- D: \"Are sitting\" is plural and does not agree with \"layer.\"\n\n**Answer:** B",
+   "distractors": {
+    "A": "\"Sit\" is plural. It matches \"shelves\" or \"pores,\" but neither word is the subject.",
+    "C": "\"Have sat\" is plural and does not agree with \"layer.\"",
+    "D": "\"Are sitting\" is plural and does not agree with \"layer.\""
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "peer_unit": "DAY149.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY150",
+  "qid": "english-m1-20",
+  "round": "b2",
+  "action": "edit",
+  "note": "“Its” could refer to the singular “sunlight”; that noun was replaced with the plural “the sun’s rays.”",
+  "problems": [
+   {
+    "kind": "review",
+    "verdict": "key_correct",
+    "reason": "The key B is right: the sentence explains what the fog droplets do because they are so small, so the pronoun must be the plural “their”; “its” could grammatically point to “sunlight” but does not fit that logic, so the issue is kept with a small rewording that removes the singular antecedent.",
+    "proof": null,
+    "issues": [
+     {
+      "kind": "ambiguous",
+      "severity": "content",
+      "source": "question",
+      "detail": "In “when sunlight passes through them, ______ main effect is to spread each color widely,” choice A “its” is grammatically possible with “sunlight” as antecedent, so only the logic of the passage rules it out."
+     }
+    ],
+    "proposed_fix": {
+     "passage": "A fogbow has the same arched shape as a rainbow, but it looks almost colorless. The difference lies in the size of the water droplets. Unlike raindrops, fog droplets are so small that when the sun’s rays pass through them, ______ main effect is to spread each color widely. The colors overlap, and the eye sees a pale white band."
+    },
+    "proposed_key": null,
+    "solvers": [
+     {
+      "qid": "english-m1-20",
+      "answer": "B",
+      "confidence": "high",
+      "reasoning": "The possessive refers to the plural \"droplets,\" so \"their\" is correct; \"whose\" would leave the clause incomplete."
+     },
+     {
+      "qid": "english-m1-20",
+      "answer": "B",
+      "confidence": "high",
+      "reasoning": "The plural possessive 'their' agrees with the plural antecedent 'droplets'."
+     }
+    ],
+    "flags": [
+     "content issue: ambiguous"
+    ]
+   },
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A (\"its\") has a grammatical singular antecedent, \"sunlight,\" in the adverbial clause directly before the blank: \"when sunlight passes through them, its main effect is to spread each color widely.\" The reading is loose in meaning but breaks no agreement rule, so \"their\" is not the only choice that conforms to the conventions.",
+    "suggested": "Remove the singular antecedent: change \"when sunlight passes through them\" to \"when the sun’s rays pass through them\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-20",
+   "passage": "A fogbow has the same arched shape as a rainbow, but it looks almost colorless. The difference lies in the size of the water droplets. Unlike raindrops, fog droplets are so small that when sunlight passes through them, ______ main effect is to spread each color widely. The colors overlap, and the eye sees a pale white band.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "its",
+    "B": "their",
+    "C": "they’re",
+    "D": "whose"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The blank needs a possessive word that refers to the plural noun \"droplets,\" which \"them\" also refers to. \"Their\" is the plural possessive form.\n\n- A: \"Its\" is singular. It may seem to refer to \"fog\" or \"sunlight,\" but the text is describing the effect of the droplets, which are plural.\n- C: \"They're\" means \"they are,\" which does not make sense before \"main effect.\"\n- D: \"Whose\" would begin a relative clause or a question, but \"so small that\" must be followed by an ordinary clause.\n\n**Answer:** B",
+   "distractors": {
+    "A": "\"Its\" is singular. It may seem to refer to \"fog\" or \"sunlight,\" but the text is describing the effect of the droplets, which are plural.",
+    "C": "\"They're\" means \"they are,\" which does not make sense before \"main effect.\"",
+    "D": "\"Whose\" would begin a relative clause or a question, but \"so small that\" must be followed by an ordinary clause."
+   },
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "peer_unit": "DAY150.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY143",
+  "qid": "english-m2-14",
+  "round": "b2",
+  "action": "edit",
+  "note": "The invented study read as real; it is now openly hypothetical.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage reports an invented study (\"a team of researchers tested the members of one national squad ...\") as if it were real, with a specific result; other invented studies in this test are labelled hypothetical, this one is not.",
+    "suggested": "Change \"Yet when a team of researchers tested the members of one national squad, reaction time\" to \"Yet when researchers in a hypothetical study tested the members of one national squad, reaction time\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-14",
+   "passage": "In fencing, an attack can land in a fraction of a second. Yet when a team of researchers tested the members of one national squad, reaction time barely predicted how the fencers ranked against one another. The researchers were tempted to call quick reactions unimportant in the sport. But the squad’s coaches had chosen its members partly for their quick reactions, and the fencers’ times were nearly identical. A trait that hardly varies within a group cannot do much to separate its members. The weak link that the researchers found is therefore ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "a sign that coaches should give reaction time less weight when they choose a squad.",
+    "B": "a sign that the slower members of the squad make up for their reactions with better technique.",
+    "C": "likely to be weaker still among fencers whose reaction times differ more widely.",
+    "D": "compatible with reaction time mattering a great deal among fencers in general."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Everyone on the squad was chosen partly for quick reactions, so reaction times hardly vary there and cannot separate the members. This would be so even if quick reactions were very important in the sport as a whole. The weak link thus does not rule out that importance.\n\n- A: this treats the result as proof that reaction time matters little, which is the very conclusion the text warns against.\n- B: the times were nearly identical, and nothing in the text mentions technique.\n- C: this reverses the reasoning: the link is weak because times hardly vary, so wider variation would, if anything, allow a stronger link.\n\n**Answer:** D",
+   "distractors": {
+    "A": "this treats the result as proof that reaction time matters little, which is the very conclusion the text warns against.",
+    "B": "the times were nearly identical, and nothing in the text mentions technique.",
+    "C": "this reverses the reasoning: the link is weak because times hardly vary, so wider variation would, if anything, allow a stronger link."
+   },
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "peer_unit": "DAY143.english-m2-a"
+  }
+ },
+ {
+  "day": "DAY131",
+  "qid": "math-m2-02",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Point-on-the-line template was a repeat; replaced with a new contest-prize item that works back to f(0).",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY106/math-m1-03",
+    "reason": "Same template and ask, which point lies on the graph of a linear function, with constants swapped and even the same keyed point (4, -5)."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-02",
+   "passage": null,
+   "stem": "The function \\(f\\) is defined by \\(f(x) = -3x + 7\\). Which of the following points lies on the graph of \\(y = f(x)\\) in the xy-plane?",
+   "choices": {
+    "A": "\\((4, -12)\\)",
+    "B": "\\((4, -5)\\)",
+    "C": "\\((-5, 4)\\)",
+    "D": "\\((4, -19)\\)"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "1. A point lies on the graph when its y-coordinate equals \\(f(x)\\) at its x-coordinate.\n2. For \\(x = 4\\): \\(f(4) = -3(4) + 7 = -12 + 7 = -5\\). So \\((4, -5)\\) is on the graph, and no other point with x-coordinate 4 is.\n3. For \\(x = -5\\): \\(f(-5) = 15 + 7 = 22\\), not 4, so \\((-5, 4)\\) is not on the graph.\n\n**Answer:** B",
+   "distractors": {
+    "A": "ignored the constant term 7",
+    "C": "swapped the x- and y-coordinates",
+    "D": "subtracted 7 instead of adding it"
+   },
+   "skill": "Linear functions",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "peer_unit": "DAY131.math-m2-a"
+  }
+ },
+ {
+  "day": "DAY139",
+  "qid": "math-m2-15",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Function was identical to another item’s; replaced with a new item that builds a linear function and asks for its inverse.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY135/math-m2-05",
+    "reason": "Both use the identical function 840 - 35d on 0 to 24 days for an amount left, so the data would be recognized."
+   }
+  ],
+  "before": {
+   "qid": "math-m2-15",
+   "passage": null,
+   "stem": "The function \\( B(d) = 840 - 35d \\) gives the number of crates of apples left at a food hub \\( d \\) days after a delivery, where \\( 0 \\le d \\le 24 \\). The function \\( W \\) is defined by \\( W(w) = B(7w) \\), where \\( w \\) is the number of weeks after the delivery. If \\( W(w) \\) is written in the form \\( 840 - kw \\), where \\( k \\) is a constant, which choice gives the value of \\( k \\) and its best interpretation?",
+   "choices": {
+    "A": "\\( k = 5 \\); the hub sends out 5 crates each week.",
+    "B": "\\( k = 35 \\); the hub sends out 35 crates each week.",
+    "C": "\\( k = 245 \\); the hub sends out 245 crates each day.",
+    "D": "\\( k = 245 \\); the hub sends out 245 crates each week."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Substitute \\( 7w \\) for \\( d \\): \\( W(w) = 840 - 35(7w) = 840 - 245w \\). So \\( k = 245 \\).\n\nIn \\( W(w) \\), the variable \\( w \\) counts weeks. Each time \\( w \\) goes up by 1, the number of crates left goes down by 245.\n\nSo the hub sends out 245 crates each week. This matches 35 crates per day for 7 days.\n\n**Answer:** D",
+   "distractors": {
+    "A": "divided 35 by 7 instead of multiplying",
+    "B": "kept the daily rate and only changed its unit to weeks",
+    "C": "found the right value but kept the unit of the original function B"
+   },
+   "skill": "Linear functions",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "peer_unit": "DAY139.math-m2-b"
+  }
+ },
+ {
+  "day": "DAY142",
+  "qid": "math-m1-05",
+  "round": "b2",
+  "action": "edit",
+  "note": "5 kilograms per meter is unrealistic for wire; the material is now heavy chain in the stem, figure and explanation.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The key (15) agrees with the graph, but the slope is 5 kilograms per meter, which is not physically sensible for wire wound by an artist: solid steel of that mass is a bar about 28 mm thick.",
+    "suggested": "Change 'wire' to 'heavy chain' in the stem ('by winding heavy chain onto a heavy base', 'the length of chain used', 'additional 3 meters of chain used') and in the figure's x-axis label and alt text ('Length of chain (meters)'). Chain of about 5 kg per meter is realistic; all numbers and the key stay the same."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-05",
+   "passage": null,
+   "stem": "![Line graph of total mass against length of wire](new:fig1)\n\nAn artist builds a sculpture by winding wire onto a heavy base. The graph shows the total mass, in kilograms, of the sculpture and its base as a function of the length of wire used, in meters. By how many kilograms does the total mass increase for every additional 3 meters of wire used?",
+   "choices": {
+    "A": "5",
+    "B": "8",
+    "C": "10",
+    "D": "15"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "graph",
+     "alt": "A coordinate grid with length of wire, in meters, from 0 to 8 on the horizontal axis and total mass, in kilograms, from 0 to 50 on the vertical axis. A straight line starts at (0, 10) and rises through (2, 20), (4, 30), and (6, 40) to (8, 50).",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 514 424\" width=\"514\" height=\"424\"><rect x=\"0\" y=\"0\" width=\"514\" height=\"424\" fill=\"#ffffff\"/><line x1=\"64\" y1=\"30\" x2=\"64\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"116.5\" y1=\"30\" x2=\"116.5\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"169\" y1=\"30\" x2=\"169\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"221.5\" y1=\"30\" x2=\"221.5\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"274\" y1=\"30\" x2=\"274\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"326.5\" y1=\"30\" x2=\"326.5\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"379\" y1=\"30\" x2=\"379\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"431.5\" y1=\"30\" x2=\"431.5\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"484\" y1=\"30\" x2=\"484\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"366\" x2=\"484\" y2=\"366\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"332.4\" x2=\"484\" y2=\"332.4\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"298.8\" x2=\"484\" y2=\"298.8\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"265.2\" x2=\"484\" y2=\"265.2\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"231.6\" x2=\"484\" y2=\"231.6\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"198\" x2=\"484\" y2=\"198\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"164.4\" x2=\"484\" y2=\"164.4\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"130.8\" x2=\"484\" y2=\"130.8\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"97.2\" x2=\"484\" y2=\"97.2\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"63.6\" x2=\"484\" y2=\"63.6\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"30\" x2=\"484\" y2=\"30\" stroke=\"#c4c4c4\" stroke-width=\"0.8\"/><line x1=\"60\" y1=\"366\" x2=\"496\" y2=\"366\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"370\" x2=\"64\" y2=\"18\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"502,366 492,361 492,371\" fill=\"#111\" fill-opacity=\"1\" stroke=\"#111\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"64,12 59,22 69,22\" fill=\"#111\" fill-opacity=\"1\" stroke=\"#111\" stroke-width=\"0\" stroke-linejoin=\"round\"/><text x=\"64\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">0</text><text x=\"116.5\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"169\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">2</text><text x=\"221.5\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">3</text><text x=\"274\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">4</text><text x=\"326.5\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">5</text><text x=\"379\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">6</text><text x=\"431.5\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">7</text><text x=\"484\" y=\"384\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">8</text><text x=\"57\" y=\"303.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">10</text><text x=\"57\" y=\"236.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">20</text><text x=\"57\" y=\"169.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">30</text><text x=\"57\" y=\"102.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">40</text><text x=\"57\" y=\"35\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#111\">50</text><text x=\"274\" y=\"412\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">Length of wire (meters)</text><text x=\"18\" y=\"198\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" transform=\"rotate(-90 18 198)\">Total mass (kilograms)</text><polyline points=\"64,298.8 64.7,298.35 65.4,297.9 66.1,297.46 66.8,297.01 67.5,296.56 68.2,296.11 68.9,295.66 69.6,295.22 70.3,294.77 71,294.32 71.7,293.87 72.4,293.42 73.1,292.98 73.8,292.53 74.5,292.08 75.2,291.63 75.9,291.18 76.6,290.74 77.3,290.29 78,289.84 78.7,289.39 79.4,288.94 80.1,288.5 80.8,288.05 81.5,287.6 82.2,287.15 82.9,286.7 83.6,286.26 84.3,285.81 85,285.36 85.7,284.91 86.4,284.46 87.1,284.02 87.8,283.57 88.5,283.12 89.2,282.67 89.9,282.22 90.6,281.78 91.3,281.33 92,280.88 92.7,280.43 93.4,279.98 94.1,279.54 94.8,279.09 95.5,278.64 96.2,278.19 96.9,277.74 97.6,277.3 98.3,276.85 99,276.4 99.7,275.95 100.4,275.5 101.1,275.06 101.8,274.61 102.5,274.16 103.2,273.71 103.9,273.26 104.6,272.82 105.3,272.37 106,271.92 106.7,271.47 107.4,271.02 108.1,270.58 108.8,270.13 109.5,269.68 110.2,269.23 110.9,268.78 111.6,268.34 112.3,267.89 113,267.44 113.7,266.99 114.4,266.54 115.1,266.1 115.8,265.65 116.5,265.2 117.2,264.75 117.9,264.3 118.6,263.86 119.3,263.41 120,262.96 120.7,262.51 121.4,262.06 122.1,261.62 122.8,261.17 123.5,260.72 124.2,260.27 124.9,259.82 125.6,259.38 126.3,258.93 127,258.48 127.7,258.03 128.4,257.58 129.1,257.14 129.8,256.69 130.5,256.24 131.2,255.79 131.9,255.34 132.6,254.9 133.3,254.45 134,254 134.7,253.55 135.4,253.1 136.1,252.66 136.8,252.21 137.5,251.76 138.2,251.31 138.9,250.86 139.6,250.42 140.3,249.97 141,249.52 141.7,249.07 142.4,248.62 143.1,248.18 143.8,247.73 144.5,247.28 145.2,246.83 145.9,246.38 146.6,245.94 147.3,245.49 148,245.04 148.7,244.59 149.4,244.14 150.1,243.7 150.8,243.25 151.5,242.8 152.2,242.35 152.9,241.9 153.6,241.46 154.3,241.01 155,240.56 155.7,240.11 156.4,239.66 157.1,239.22 157.8,238.77 158.5,238.32 159.2,237.87 159.9,237.42 160.6,236.98 161.3,236.53 162,236.08 162.7,235.63 163.4,235.18 164.1,234.74 164.8,234.29 165.5,233.84 166.2,233.39 166.9,232.94 167.6,232.5 168.3,232.05 169,231.6 169.7,231.15 170.4,230.7 171.1,230.26 171.8,229.81 172.5,229.36 173.2,228.91 173.9,228.46 174.6,228.02 175.3,227.57 176,227.12 176.7,226.67 177.4,226.22 178.1,225.78 178.8,225.33 179.5,224.88 180.2,224.43 180.9,223.98 181.6,223.54 182.3,223.09 183,222.64 183.7,222.19 184.4,221.74 185.1,221.3 185.8,220.85 186.5,220.4 187.2,219.95 187.9,219.5 188.6,219.06 189.3,218.61 190,218.16 190.7,217.71 191.4,217.26 192.1,216.82 192.8,216.37 193.5,215.92 194.2,215.47 194.9,215.02 195.6,214.58 196.3,214.13 197,213.68 197.7,213.23 198.4,212.78 199.1,212.34 199.8,211.89 200.5,211.44 201.2,210.99 201.9,210.54 202.6,210.1 203.3,209.65 204,209.2 204.7,208.75 205.4,208.3 206.1,207.86 206.8,207.41 207.5,206.96 208.2,206.51 208.9,206.06 209.6,205.62 210.3,205.17 211,204.72 211.7,204.27 212.4,203.82 213.1,203.38 213.8,202.93 214.5,202.48 215.2,202.03 215.9,201.58 216.6,201.14 217.3,200.69 218,200.24 218.7,199.79 219.4,199.34 220.1,198.9 220.8,198.45 221.5,198 222.2,197.55 222.9,197.1 223.6,196.66 224.3,196.21 225,195.76 225.7,195.31 226.4,194.86 227.1,194.42 227.8,193.97 228.5,193.52 229.2,193.07 229.9,192.62 230.6,192.18 231.3,191.73 232,191.28 232.7,190.83 233.4,190.38 234.1,189.94 234.8,189.49 235.5,189.04 236.2,188.59 236.9,188.14 237.6,187.7 238.3,187.25 239,186.8 239.7,186.35 240.4,185.9 241.1,185.46 241.8,185.01 242.5,184.56 243.2,184.11 243.9,183.66 244.6,183.22 245.3,182.77 246,182.32 246.7,181.87 247.4,181.42 248.1,180.98 248.8,180.53 249.5,180.08 250.2,179.63 250.9,179.18 251.6,178.74 252.3,178.29 253,177.84 253.7,177.39 254.4,176.94 255.1,176.5 255.8,176.05 256.5,175.6 257.2,175.15 257.9,174.7 258.6,174.26 259.3,173.81 260,173.36 260.7,172.91 261.4,172.46 262.1,172.02 262.8,171.57 263.5,171.12 264.2,170.67 264.9,170.22 265.6,169.78 266.3,169.33 267,168.88 267.7,168.43 268.4,167.98 269.1,167.54 269.8,167.09 270.5,166.64 271.2,166.19 271.9,165.74 272.6,165.3 273.3,164.85 274,164.4 274.7,163.95 275.4,163.5 276.1,163.06 276.8,162.61 277.5,162.16 278.2,161.71 278.9,161.26 279.6,160.82 280.3,160.37 281,159.92 281.7,159.47 282.4,159.02 283.1,158.58 283.8,158.13 284.5,157.68 285.2,157.23 285.9,156.78 286.6,156.34 287.3,155.89 288,155.44 288.7,154.99 289.4,154.54 290.1,154.1 290.8,153.65 291.5,153.2 292.2,152.75 292.9,152.3 293.6,151.86 294.3,151.41 295,150.96 295.7,150.51 296.4,150.06 297.1,149.62 297.8,149.17 298.5,148.72 299.2,148.27 299.9,147.82 300.6,147.38 301.3,146.93 302,146.48 302.7,146.03 303.4,145.58 304.1,145.14 304.8,144.69 305.5,144.24 306.2,143.79 306.9,143.34 307.6,142.9 308.3,142.45 309,142 309.7,141.55 310.4,141.1 311.1,140.66 311.8,140.21 312.5,139.76 313.2,139.31 313.9,138.86 314.6,138.42 315.3,137.97 316,137.52 316.7,137.07 317.4,136.62 318.1,136.18 318.8,135.73 319.5,135.28 320.2,134.83 320.9,134.38 321.6,133.94 322.3,133.49 323,133.04 323.7,132.59 324.4,132.14 325.1,131.7 325.8,131.25 326.5,130.8 327.2,130.35 327.9,129.9 328.6,129.46 329.3,129.01 330,128.56 330.7,128.11 331.4,127.66 332.1,127.22 332.8,126.77 333.5,126.32 334.2,125.87 334.9,125.42 335.6,124.98 336.3,124.53 337,124.08 337.7,123.63 338.4,123.18 339.1,122.74 339.8,122.29 340.5,121.84 341.2,121.39 341.9,120.94 342.6,120.5 343.3,120.05 344,119.6 344.7,119.15 345.4,118.7 346.1,118.26 346.8,117.81 347.5,117.36 348.2,116.91 348.9,116.46 349.6,116.02 350.3,115.57 351,115.12 351.7,114.67 352.4,114.22 353.1,113.78 353.8,113.33 354.5,112.88 355.2,112.43 355.9,111.98 356.6,111.54 357.3,111.09 358,110.64 358.7,110.19 359.4,109.74 360.1,109.3 360.8,108.85 361.5,108.4 362.2,107.95 362.9,107.5 363.6,107.06 364.3,106.61 365,106.16 365.7,105.71 366.4,105.26 367.1,104.82 367.8,104.37 368.5,103.92 369.2,103.47 369.9,103.02 370.6,102.58 371.3,102.13 372,101.68 372.7,101.23 373.4,100.78 374.1,100.34 374.8,99.89 375.5,99.44 376.2,98.99 376.9,98.54 377.6,98.1 378.3,97.65 379,97.2 379.7,96.75 380.4,96.3 381.1,95.86 381.8,95.41 382.5,94.96 383.2,94.51 383.9,94.06 384.6,93.62 385.3,93.17 386,92.72 386.7,92.27 387.4,91.82 388.1,91.38 388.8,90.93 389.5,90.48 390.2,90.03 390.9,89.58 391.6,89.14 392.3,88.69 393,88.24 393.7,87.79 394.4,87.34 395.1,86.9 395.8,86.45 396.5,86 397.2,85.55 397.9,85.1 398.6,84.66 399.3,84.21 400,83.76 400.7,83.31 401.4,82.86 402.1,82.42 402.8,81.97 403.5,81.52 404.2,81.07 404.9,80.62 405.6,80.18 406.3,79.73 407,79.28 407.7,78.83 408.4,78.38 409.1,77.94 409.8,77.49 410.5,77.04 411.2,76.59 411.9,76.14 412.6,75.7 413.3,75.25 414,74.8 414.7,74.35 415.4,73.9 416.1,73.46 416.8,73.01 417.5,72.56 418.2,72.11 418.9,71.66 419.6,71.22 420.3,70.77 421,70.32 421.7,69.87 422.4,69.42 423.1,68.98 423.8,68.53 424.5,68.08 425.2,67.63 425.9,67.18 426.6,66.74 427.3,66.29 428,65.84 428.7,65.39 429.4,64.94 430.1,64.5 430.8,64.05 431.5,63.6 432.2,63.15 432.9,62.7 433.6,62.26 434.3,61.81 435,61.36 435.7,60.91 436.4,60.46 437.1,60.02 437.8,59.57 438.5,59.12 439.2,58.67 439.9,58.22 440.6,57.78 441.3,57.33 442,56.88 442.7,56.43 443.4,55.98 444.1,55.54 444.8,55.09 445.5,54.64 446.2,54.19 446.9,53.74 447.6,53.3 448.3,52.85 449,52.4 449.7,51.95 450.4,51.5 451.1,51.06 451.8,50.61 452.5,50.16 453.2,49.71 453.9,49.26 454.6,48.82 455.3,48.37 456,47.92 456.7,47.47 457.4,47.02 458.1,46.58 458.8,46.13 459.5,45.68 460.2,45.23 460.9,44.78 461.6,44.34 462.3,43.89 463,43.44 463.7,42.99 464.4,42.54 465.1,42.1 465.8,41.65 466.5,41.2 467.2,40.75 467.9,40.3 468.6,39.86 469.3,39.41 470,38.96 470.7,38.51 471.4,38.06 472.1,37.62 472.8,37.17 473.5,36.72 474.2,36.27 474.9,35.82 475.6,35.38 476.3,34.93 477,34.48 477.7,34.03 478.4,33.58 479.1,33.14 479.8,32.69 480.5,32.24 481.2,31.79 481.9,31.34 482.6,30.9 483.3,30.45 484,30\" fill=\"none\" fill-opacity=\"1\" stroke=\"#111\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg>"
+    }
+   ],
+   "rationale": "Read two points on the line, such as \\((0, 10)\\) and \\((2, 20)\\).\n\nThe slope is \\(\\frac{20 - 10}{2 - 0} = 5\\), so each additional meter of wire adds 5 kilograms.\n\nFor 3 additional meters, the increase is \\(3(5) = 15\\) kilograms.\n\n**Answer:** D",
+   "distractors": {
+    "A": "gave the increase for only 1 meter",
+    "B": "added 3 to the slope instead of multiplying",
+    "C": "gave the mass of the base, the y-intercept"
+   },
+   "skill": "Linear functions",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "peer_unit": "DAY142.math-m1-a"
+  }
+ },
+ {
+  "day": "DAY136",
+  "qid": "math-m1-15",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Equation and ask were identical to another item’s; replaced with a new travel-time item on a rational function.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY131/math-m1-06",
+    "reason": "Identical equation y = (x - 4)(x + 9) and the same ask for an x-intercept; only the choices differ."
+   }
+  ],
+  "before": {
+   "qid": "math-m1-15",
+   "passage": null,
+   "stem": "The graph of \\(y = (x - 4)(x + 9)\\) in the xy-plane is a parabola. Which of the following points is an x-intercept of the graph?",
+   "choices": {
+    "A": "\\((-4, 0)\\)",
+    "B": "\\((0, 4)\\)",
+    "C": "\\((4, 0)\\)",
+    "D": "\\((9, 0)\\)"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "At an x-intercept, \\(y = 0\\), so \\((x - 4)(x + 9) = 0\\).\n\nThis gives \\(x - 4 = 0\\) or \\(x + 9 = 0\\), so \\(x = 4\\) or \\(x = -9\\).\n\nThe x-intercepts are \\((4, 0)\\) and \\((-9, 0)\\). Only \\((4, 0)\\) is among the choices.\n\n**Answer:** C",
+   "distractors": {
+    "A": "took the sign from the factor x - 4",
+    "B": "wrote the zero as a y-coordinate",
+    "D": "took the sign from the factor x + 9"
+   },
+   "skill": "Nonlinear functions",
+   "domain": "Advanced Math",
+   "difficulty": "easy",
+   "peer_unit": "DAY136.math-m1-b"
+  }
+ },
+ {
+  "day": "DAY129",
+  "qid": "english-m1-25",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The Reiniger film was already used; replaced with the Photomaton photo booth and a two-part goal.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY31/english-m1-04",
+    "reason": "Both are built on the same specific film and the same facts (Reiniger, 1926, cut-out silhouettes), so a student would recognize the subject even though the asks differ."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY31/english-m1-04#fix",
+    "reason": "Both are built on the same specific film and the same facts (Reiniger, 1926, cut-out silhouettes), so a student would recognize the subject even though the asks differ."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- *The Adventures of Prince Achmed* is a German animated film.\n- It was released in 1926.\n- Lotte Reiniger directed it.\n- Its characters are silhouettes cut from black cardboard.\n- The cutouts were moved slightly between one frame and the next.\n- It is the oldest animated feature film known to survive.",
+   "stem": "The student wants to introduce *The Adventures of Prince Achmed* to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Between one frame and the next, the cardboard silhouettes in Reiniger’s 1926 work were moved slightly.",
+    "B": "In the 1920s, some characters on screen were silhouettes that had been cut from black cardboard.",
+    "C": "Like its other characters, the prince in Reiniger’s work is a silhouette cut from cardboard.",
+    "D": "*The Adventures of Prince Achmed*, a 1926 German film, is the oldest surviving animated feature."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "An audience that does not know the work needs to learn what it is and why it matters. Choice D gives its title, says that it is a German film from 1926, and explains why it is notable.\n\n- A: It mentions \"Reiniger's 1926 work\" without giving the title or saying that it is a film.\n- B: It never names or identifies the film at all.\n- C: It refers to \"the prince\" and \"Reiniger's work\" without explaining what the work is.\n\n**Answer:** D",
+   "distractors": {
+    "A": "describes a technique as if readers already knew the work",
+    "B": "gives background but leaves out the work",
+    "C": "assumes that readers already know the work"
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "peer_unit": "DAY129.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY136",
+  "qid": "english-m2-25",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Drottningholm was already used; replaced with the Amargosa Opera House and a what-and-why goal.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY170/english-m1-16",
+    "reason": "Both present the same facts about the same theater: Drottningholm Palace Theatre near Stockholm, built in 1766, long unused, with original wooden stage machinery still working."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The Drottningholm Palace Theatre is located near Stockholm, Sweden.\n- It was built in 1766.\n- It fell out of use and was largely forgotten for more than a century.\n- It was rediscovered in 1921.\n- It reopened in 1922.\n- Its original wooden stage machinery still works.",
+   "stem": "The student wants to specify when the theater was built and when it reopened. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "The Drottningholm Palace Theatre, located near Stockholm, still has its original wooden stage machinery.",
+    "B": "Built in 1766, the Drottningholm Palace Theatre reopened in 1922 after a long period of disuse.",
+    "C": "The Drottningholm Palace Theatre in Sweden had been largely forgotten when it was rediscovered in 1921.",
+    "D": "The Drottningholm Palace Theatre was built in 1766 but fell out of use for more than a century."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The goal has two parts: the date the theater was built and the date it reopened. The notes give 1766 and 1922. Only choice B includes both dates and says what each one refers to.\n\n- A: It describes the location and the machinery but gives no dates.\n- C: It gives only 1921, the year of the rediscovery, not the building or reopening date.\n- D: It says when the theater was built but not when it reopened.\n\n**Answer:** B",
+   "distractors": {
+    "A": "It describes the location and the machinery but gives no dates.",
+    "C": "It gives only 1921, the year of the rediscovery, not the building or reopening date.",
+    "D": "It says when the theater was built but not when it reopened."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "peer_unit": "DAY136.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY147",
+  "qid": "english-m2-26",
+  "round": "b2",
+  "action": "keep",
+  "note": "The key is sound: only D gives the title, the subject and the author’s identity, and the split came from a solver writing the wrong letter.",
+  "problems": [
+   {
+    "kind": "solver split",
+    "reason": "A blind solver reached another answer; sharpen the question so that only the key can be defended. The key D is right: it alone gives the title, says what the book is, and identifies the author as a British hand weaver; solver 2 wrote C, but its reasoning (“names the title first … British hand weaver”) describes D, so the letter was a slip.",
+    "solvers": [
+     {
+      "qid": "english-m2-26",
+      "answer": "D",
+      "confidence": "high",
+      "reasoning": "It names the book, explains what it is, and identifies the author as a British hand weaver. A and C omit the title, and B does not identify Mairet."
+     },
+     {
+      "qid": "english-m2-26",
+      "answer": "C",
+      "confidence": "high",
+      "reasoning": "It names the title first, explains what the book is and identifies the author as a British hand weaver."
+     }
+    ]
+   }
+  ],
+  "before": {
+   "qid": "english-m2-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Ethel Mairet was a British hand weaver.\n- She ran a workshop called Gospels in Ditchling, England.\n- She wrote *A Book on Vegetable Dyes*.\n- The book was published in 1916.\n- It explains how to color wool and other fibers with dyes made from plants.",
+   "stem": "The student wants to introduce the book to an audience unfamiliar with both the book and its author. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Ethel Mairet, a British hand weaver whose book on dyes came out in 1916, ran a workshop called Gospels in Ditchling, England.",
+    "B": "Published in 1916, Mairet’s *A Book on Vegetable Dyes* explains how to color wool and other fibers with dyes made from plants.",
+    "C": "In 1916, Ethel Mairet of Ditchling, England, wrote a book that explains how wool and other fibers can be colored with plants.",
+    "D": "*A Book on Vegetable Dyes*, a 1916 guide to coloring fibers with plants, was written by the British hand weaver Ethel Mairet."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Readers who know neither the book nor its author need to learn the book's title, what it is about, and who wrote it. Choice D gives all three: the title, the subject (coloring fibers with plants), and the author's identity (a British hand weaver).\n\n- A: This identifies Mairet but focuses on her workshop; the book appears only in passing and without its title.\n- B: This introduces the book well but refers to \"Mairet\" as if the audience already knew who she was.\n- C: This never gives the book's title or says what Mairet did for a living.\n\n**Answer:** D",
+   "distractors": {
+    "A": "This identifies Mairet but focuses on her workshop; the book appears only in passing and without its title.",
+    "B": "This introduces the book well but refers to \"Mairet\" as if the audience already knew who she was.",
+    "C": "This never gives the book's title or says what Mairet did for a living."
+   },
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "peer_unit": "DAY147.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY130",
+  "qid": "english-m2-05",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Benesh notation was already used twice; replaced with the role of the caller in square dancing.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY115/english-m1-27",
+    "reason": "Both give the same Benesh facts, with staff lines standing for body levels from head to floor, and both turn on what the lines represent."
+   },
+   {
+    "kind": "similarity",
+    "with_": "DAY118/english-m1-09#0",
+    "reason": "Both passages describe Benesh notation with the same content: a music-like five-line staff whose lines stand for body levels, read left to right."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-05",
+   "passage": "Benesh notation is a way of writing down dance. Like music, it is written on a staff of five horizontal lines and read from left to right. In this system, however, the lines stand for heights on a dancer’s body instead of musical pitches. <u>The top line marks the top of the head, and the bottom line marks the floor.</u> The lines between them mark the shoulders, waist, and knees. Signs placed on the staff show where the hands and feet are.",
+   "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": {
+    "A": "It clarifies how the staff corresponds to a dancer’s body.",
+    "B": "It compares the staff with those used in rival dance systems.",
+    "C": "It explains why a method of writing down dance was needed.",
+    "D": "It points out a weakness in using a staff to record dance."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The sentence before the underlined one says that the lines \"stand for heights on a dancer's body.\"\n\nThe underlined sentence then gives details: one line is the top of the head and another is the floor. It makes clear how the staff matches the body.\n\n- B: The text compares the staff with a musical staff, not with other systems for recording dance.\n- C: The text describes how the notation works and never says why it was invented.\n- D: The underlined sentence simply explains two of the lines. It does not criticize the system.\n\n**Answer:** A",
+   "distractors": {
+    "B": "The text compares the staff with a musical staff, not with other systems for recording dance.",
+    "C": "The text describes how the notation works and never says why it was invented.",
+    "D": "The underlined sentence simply explains two of the lines. It does not criticize the system."
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "peer_unit": "DAY130.english-m2-a"
+  }
+ },
+ {
+  "day": "DAY133",
+  "qid": "english-m2-05",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Locomotive sanding matched an older item; replaced it with the single-track staff system and an overall-structure ask.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY121/english-m2-15",
+    "reason": "Both passages present the same scenario: steel locomotive wheels slip on slick steel rails, so sand carried aboard is released through pipes to restore grip."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-05",
+   "passage": "Steel wheels rolling on steel rails waste very little energy, but they also have very little grip. When rails are coated with ice or crushed wet leaves, a locomotive’s wheels may simply spin in place. Many locomotives therefore carry a supply of dry sand, which can be released through small pipes onto the rail just ahead of the wheels. <u>The method is much like scattering grit on an icy sidewalk so that people’s shoes can catch hold.</u> With the added friction, the wheels can pull the train forward again.",
+   "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": {
+    "A": "It identifies an additional use for the sand carried on trains.",
+    "B": "It points out a disadvantage of putting sand on rails.",
+    "C": "It explains why rails become slippery in certain conditions.",
+    "D": "It clarifies a railway technique by comparing it to a familiar one."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The sentence before the underlined one describes releasing sand ahead of the wheels. The underlined sentence says this is \"much like\" putting grit on an icy sidewalk, something most readers know. Its job is to make the technique easier to picture through a familiar comparison.\n\n- A: The sidewalk is only a comparison; the text does not say that sand from trains is used there.\n- B: Nothing negative about sanding is mentioned.\n- C: The cause of slippery rails, ice or wet leaves, is given earlier in the text.\n\n**Answer:** D",
+   "distractors": {
+    "A": "The sidewalk is only a comparison; the text does not say that sand from trains is used there.",
+    "B": "Nothing negative about sanding is mentioned.",
+    "C": "The cause of slippery rails, ice or wet leaves, is given earlier in the text."
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "peer_unit": "DAY133.english-m2-a"
+  }
+ },
+ {
+  "day": "DAY147",
+  "qid": "english-m1-06",
+  "round": "b2",
+  "action": "edit",
+  "note": "The claim that the rider is seated was doubtful; removed \"seated.\"",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: Doubtful detail about a real device: the text says a Trampe rider \"stays seated on the bicycle.\" Riders stay astride the bicycle with one foot on the pedal and the other on the plate, but the usual directions for the lift (from recall, not looked up) are to keep the plate leg straight, lean forward and put body weight on that foot, so being seated on the saddle is not a requirement and may be wrong. The key is not affected.",
+    "suggested": "Change \"A rider stays seated on the bicycle, keeps one foot on the pedal,\" to \"A rider stays on the bicycle, keeps one foot on the pedal,\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-06",
+   "passage": "In the Norwegian city of Trondheim, cyclists who reach the bottom of one steep street do not have to pedal up it. Since 1993, the street has had a bicycle lift called Trampe. A rider stays seated on the bicycle, keeps one foot on the pedal, and places the other foot on a small metal plate at the edge of the road. The plate, moved by a cable hidden beneath the surface, pushes against the foot and carries rider and bicycle slowly up the hill. At the top, the rider simply lifts the foot away and cycles on.",
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices": {
+    "A": "To compare the cycling policies of several European cities",
+    "B": "To introduce an unusual device and explain how it is used",
+    "C": "To argue that steep streets should be closed to cars",
+    "D": "To warn cyclists about the dangers of riding downhill"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text introduces Trampe, a bicycle lift in Trondheim, and then goes step by step through what a rider does and how the plate pushes the rider uphill. Its purpose is to present this unusual device and explain its use.\n\n- A: Only one city, Trondheim, is discussed, and no policies are compared.\n- C: The text never mentions cars or recommends closing any street.\n- D: The text is about getting up a hill, and it gives no warnings.\n\n**Answer:** B",
+   "distractors": {
+    "A": "broadens one city to several",
+    "C": "invents an argument from the steep street",
+    "D": "confuses going up with going down"
+   },
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "peer_unit": "DAY147.english-m1-a"
+  }
+ },
+ {
+  "day": "DAY138",
+  "qid": "english-m1-24",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Mermaid’s purses matched an older item; replaced them with sea foam and a concession.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY152/english-m1-21",
+    "reason": "Same subject and facts: mermaid's purses are skate and shark egg cases, horned at each corner, identified by shape on shore."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-24",
+   "passage": "The leathery pouches that beachgoers sometimes call mermaid’s purses are really the egg cases of skates and some sharks. By the time they wash ashore, most are empty, yet a case can still help a beachcomber tell which kind of fish laid it: the clue is its shape. ______ a skate’s case typically has a stiff horn at each corner, while the cases of many catsharks have long, curling tendrils.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "For example,",
+    "B": "However,",
+    "C": "Consequently,",
+    "D": "Similarly,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text first makes a general claim: the shape of a case is a clue to the fish that laid it. The next sentence describes two particular shapes, those of skate and catshark cases. Specific cases that illustrate a general claim call for \"For example.\"\n\n- B: The word \"while\" marks a contrast inside the last sentence, but that sentence as a whole supports the claim before it.\n- C: The horns and tendrils do not result from the fact that shape helps beachcombers.\n- D: The last sentence is an illustration of the claim, not a second, comparable claim.\n\n**Answer:** A",
+   "distractors": {
+    "B": "caught by the contrast inside the final sentence",
+    "C": "mistakes an illustration for a result",
+    "D": "sees two related sentences and assumes a comparison"
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "peer_unit": "DAY138.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY143",
+  "qid": "english-m2-21",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The octobass matched an older item; replaced it with a contrast between flutes and ocarinas.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY156/english-m2-25",
+    "reason": "Same octobass scenario and facts: three strings, hands cannot reach the upper strings, so levers and pedals press them."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-21",
+   "passage": "The octobass is a giant three-stringed relative of the double bass. Its neck is so tall that a player cannot press the strings near the top by hand, as other bass players do. ______ the player works a set of levers and pedals that press the strings mechanically.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Similarly,",
+    "B": "For example,",
+    "C": "Instead,",
+    "D": "Afterward,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text first names a method that is impossible on the octobass: pressing the strings by hand. The next sentence gives the method used in its place: levers and pedals. \"Instead\" signals this kind of substitution.\n\n- A: \"Similarly\" would present the levers as like the hand method, but the text says the hand method cannot be used.\n- B: Using levers is not an example of being unable to press the strings by hand; it is the replacement.\n- D: \"Afterward\" signals a later event, but the levers are used in place of the hand, not after it.\n\n**Answer:** C",
+   "distractors": {
+    "A": "\"Similarly\" would present the levers as like the hand method, but the text says the hand method cannot be used.",
+    "B": "Using levers is not an example of being unable to press the strings by hand; it is the replacement.",
+    "D": "\"Afterward\" signals a later event, but the levers are used in place of the hand, not after it."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "peer_unit": "DAY143.english-m2-b"
+  }
+ },
+ {
+  "day": "DAY144",
+  "qid": "english-m1-23",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Salted cabbage fermentation matched an older item; replaced it with poi and a consequence relationship.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY109/english-m1-20#0",
+    "reason": "Nearly the same passage content: salt draws water from cabbage and checks microbes, then bacteria turn its sugars into sour lactic acid."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-23",
+   "passage": "Kimchi makers salt cabbage before they season it. The salt draws out water and holds back many unwanted microbes, and because the cabbage later turns sour, many people assume that salt causes the sourness directly. It does not. ______ the sour taste comes from lactic acid, which is made by salt-tolerant bacteria as they feed on sugars in the cabbage.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Additionally,",
+    "B": "For instance,",
+    "C": "Rather,",
+    "D": "Even so,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text states a common assumption, that salt itself makes the cabbage sour, and rejects it with \"It does not.\" The next sentence gives the true source of the sourness. \"Rather\" introduces a correct account in place of a rejected one.\n\n- A: \"Additionally\" would make the bacteria a second cause beside salt, but the text has just said that salt is not a direct cause.\n- B: Acid made by bacteria is not an example of salt causing sourness, or of its failing to do so; it is the actual explanation.\n- D: \"Even so\" would signal that the sentence holds despite the previous one. The two agree: salt is not the direct cause, and something else is.\n\n**Answer:** C",
+   "distractors": {
+    "A": "treated bacteria as one more cause beside salt",
+    "B": "treated the sentence as an example of what salt does",
+    "D": "noticed a contrast but chose a concession"
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "peer_unit": "DAY144.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY145",
+  "qid": "english-m1-23",
+  "round": "b2",
+  "action": "edit",
+  "note": "\"Each\" was false because some characters stand for vowels alone; changed it to \"Most\" and tied the next sentence to the consonant-vowel pairs.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: \"Each of its basic characters stands for a consonant followed by a vowel\" is not true: the basic Cree chart also has a series of characters for vowels alone (the triangles ᐁ ᐃ ᐅ ᐊ), and small finals stand for consonants alone.",
+    "suggested": "Change \"Each of its basic characters stands for\" to \"Most of its basic characters stand for\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-23",
+   "passage": "Cree syllabics is a writing system used in parts of Canada. Each of its basic characters stands for a consonant followed by a vowel. When the vowel changes but the consonant stays the same, a writer does not choose a character with a new shape. ______ the writer turns the same shape to face a different direction.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "In addition,",
+    "B": "For example,",
+    "C": "Similarly,",
+    "D": "Instead,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The sentence before the blank says what a writer does not do: choose a new shape. The next sentence says what the writer does in its place: turn the same shape. \"Instead\" signals this replacement.\n\n- A: Turning the shape is not an extra step added to choosing a new one; it takes the place of that step.\n- B: Turning the shape is not an example of choosing, or of not choosing, a new shape; it is the method actually used.\n- C: The two sentences contrast a rejected method with the real one, so they do not describe similar things.\n\n**Answer:** D",
+   "distractors": {
+    "A": "treats turning as an extra feature",
+    "B": "treats the real method as an illustration",
+    "C": "treats the contrast as a likeness"
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "peer_unit": "DAY145.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY150",
+  "qid": "english-m1-22",
+  "round": "b2",
+  "action": "edit",
+  "note": "The present-tense claim that the lake is pink may be outdated; reworded it and the matching rationale.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage says in the present tense that Lake Hillier \"is bright pink.\" That appears to be outdated: heavy rainfall in 2022 was reported to have diluted the lake and faded its pink color, with recovery expected to take years. (From the editor's knowledge; not looked up.)",
+    "suggested": "Change \"is bright pink\" to \"became famous for its bright pink water\", and \"thrive in its very salty water\" to \"thrive in very salty conditions\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-22",
+   "passage": "Children tend to color lakes blue or green, but not every lake fits that picture. ______ Lake Hillier, on an island off the coast of Western Australia, is bright pink. Scientists usually credit the color to microorganisms that thrive in its very salty water.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Nevertheless,",
+    "B": "Next,",
+    "C": "For example,",
+    "D": "As a result,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The first sentence makes a general claim: some lakes are not blue or green. The next sentence names one such lake, which is pink. \"For example\" correctly introduces a specific case that supports a claim.\n\n- A: \"Nevertheless\" signals a contrast, but a pink lake agrees with the claim that not every lake is blue or green.\n- B: \"Next\" signals a later step or event, but the sentences do not describe a sequence.\n- D: \"As a result\" signals an effect, but the lake is not pink because other lakes differ from children's drawings.\n\n**Answer:** C",
+   "distractors": {
+    "A": "\"Nevertheless\" signals a contrast, but a pink lake agrees with the claim that not every lake is blue or green.",
+    "B": "\"Next\" signals a later step or event, but the sentences do not describe a sequence.",
+    "D": "\"As a result\" signals an effect, but the lake is not pink because other lakes differ from children's drawings."
+   },
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "peer_unit": "DAY150.english-m1-b"
+  }
+ },
+ {
+  "day": "DAY126",
+  "qid": "english-m2-02",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "Tapered railway wheels matched an older item; replaced them with water troughs and a new target word.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY159/english-m2-18#0",
+    "reason": "Both passages give the same explanation of tapered railway wheels on a fixed axle shifting sideways in a curve, with nearly identical wording."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-02",
+   "passage": "On a curve, a railway’s outer rail is longer than its inner one, yet the two wheels on an axle are fixed to it and must turn together. The solution lies in the wheels’ slightly conical shape. As the axle slides sideways, the outer wheel rolls on its wider part and the inner wheel on its narrower part. The rails themselves are just as unequal as before, but the wheels can now ______ that disparity.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "rectify",
+    "B": "minimize",
+    "C": "exploit",
+    "D": "accommodate"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The rails stay \"just as unequal as before,\" so the wheels do not change the disparity. By rolling on parts of different widths, they adjust to it and can still turn together. \"Accommodate\" means adapt to or allow for.\n\n- A: \"Rectify\" means put right. The wheels solve the problem of turning together, but the disparity between the rails is not corrected.\n- B: \"Minimize\" means make as small as possible. The text says the rails are just as unequal as before.\n- C: \"Exploit\" means take advantage of. The disparity is an obstacle that the wheels cope with, not something they benefit from.\n\n**Answer:** D",
+   "distractors": {
+    "A": "\"Rectify\" means put right. The wheels solve the problem of turning together, but the disparity between the rails is not corrected.",
+    "B": "\"Minimize\" means make as small as possible. The text says the rails are just as unequal as before.",
+    "C": "\"Exploit\" means take advantage of. The disparity is an obstacle that the wheels cope with, not something they benefit from."
+   },
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "peer_unit": "DAY126.english-m2-a.r1"
+  }
+ },
+ {
+  "day": "DAY138",
+  "qid": "english-m1-01",
+  "round": "b2",
+  "action": "rewrite",
+  "note": "The tallow-filled sounding lead matched an older item; replaced it with the paper strips used on globes.",
+  "problems": [
+   {
+    "kind": "similarity",
+    "with_": "DAY105/english-m1-27",
+    "reason": "Same scenario and facts: tallow in the hollow of a sounding lead picks up sand and shell to show the seabed."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-01",
+   "passage": "Before echo sounders existed, sailors measured the depth of the sea by lowering a lead weight on a marked line. The weight had a hollow in its base, which the crew filled with tallow, a sticky animal fat. When the lead touched bottom, sand or bits of shell would ______ to the tallow. The crew then hauled the lead up and saw what the seabed was made of, information that mapmakers could add to their charts.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "cling",
+    "B": "yield",
+    "C": "sink",
+    "D": "reply"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The tallow is described as sticky, and the sand and shell come back up with the lead. The missing word must therefore mean \"stick.\" \"Cling\" means exactly that.\n\n- B: \"Yield\" means \"give way.\" The tallow may be soft, but the sand does not give way to it; it sticks to it.\n- C: It is the lead that goes down through the water. The sand and shell are already on the seabed and are carried up.\n- D: \"Reply\" means \"answer,\" which makes no sense for sand touching sticky fat.\n\n**Answer:** A",
+   "distractors": {
+    "B": "\"Yield\" means \"give way.\" The tallow may be soft, but the sand does not give way to it; it sticks to it.",
+    "C": "It is the lead that goes down through the water. The sand and shell are already on the seabed and are carried up.",
+    "D": "\"Reply\" means \"answer,\" which makes no sense for sand touching sticky fat."
+   },
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "peer_unit": "DAY138.english-m1-a"
+  }
+ },
+ {
+  "day": "DAY144",
+  "qid": "english-m2-02",
+  "round": "b2",
+  "action": "edit",
+  "note": "The claim about geometric solids was too broad for the whole set; added \"largely\" and matched the rationale.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage says Man Ray's 1920s chess set tells the pieces apart by relying on basic geometric solids. That is true of the king (pyramid), queen (cone), rook (cube) and pawn (sphere-based), but not of every piece: the knight is based on the scroll of a violin and the bishop on a bottle or flagon shape. As written the claim covers the whole set and is overstated.",
+    "suggested": "Change \"By relying on basic geometric solids to tell the pieces apart, the design\" to \"By relying largely on basic geometric solids to tell the pieces apart, the design\". Key and choices stay the same."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-02",
+   "passage": "In many chess sets, the king wears a carved crown and the rook has the battlements of a small castle. The set that the artist Man Ray designed in the 1920s takes another path: its king is a plain pyramid, and its rook is a simple cube. By relying on basic geometric solids to tell the pieces apart, the design ______ the figurative ornament long associated with the game.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "eschews",
+    "B": "emulates",
+    "C": "accentuates",
+    "D": "commemorates"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "rationale": "Usual sets have carved crowns and battlements, but Man Ray's set \"takes another path\" and uses only plain solids. It therefore avoids figurative ornament. To \"eschew\" something is to deliberately avoid it.\n\n- B: To emulate ornament would be to imitate it, but the plain pyramid and cube do the opposite.\n- C: To accentuate ornament would be to make it stand out more. The set leaves it out.\n- D: To commemorate ornament would be to honor its memory. The text describes a departure from tradition, not a tribute to it.\n\n**Answer:** A",
+   "distractors": {
+    "B": "To emulate ornament would be to imitate it, but the plain pyramid and cube do the opposite.",
+    "C": "To accentuate ornament would be to make it stand out more. The set leaves it out.",
+    "D": "To commemorate ornament would be to honor its memory. The text describes a departure from tradition, not a tribute to it."
+   },
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "peer_unit": "DAY144.english-m2-a"
+  }
+ },
+ {
+  "day": "DAY146",
+  "qid": "english-m1-01",
+  "round": "b2",
+  "action": "edit",
+  "note": "\"Entirely\" was false and clashed with \"moist\"; corrected the passage and the explanations.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: \"It is made entirely of tiny mineral crystals\" is false: moonmilk is a wet mass of fine crystals holding a large share of water (and often some organic or microbial matter). It also clashes with the passage's own statement that the deposit is \"moist\".",
+    "suggested": "Change \"even though it is made entirely of tiny mineral crystals and has nothing to do with milk\" to \"even though it is made mostly of tiny mineral crystals and water and has nothing to do with milk\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-01",
+   "passage": "Some cave walls are coated with a white mineral deposit known as moonmilk. Stalactites are hard enough to snap, but moonmilk is soft, moist, and easily smeared. To anyone who touches it, the deposit ______ cream cheese, even though it is made entirely of tiny mineral crystals and has nothing to do with milk.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "contains",
+    "B": "dissolves",
+    "C": "resembles",
+    "D": "replaces"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "rationale": "The text describes how moonmilk feels: soft, moist, and easy to smear. \"Even though\" then says that it is really made of mineral crystals. So the blank needs a word for being like cream cheese without being cream cheese. \"Resembles\" means \"is similar to.\"\n\n- A: The deposit is made entirely of mineral crystals, so it can't have cream cheese in it.\n- B: The deposit is moist, but nothing in the text says that it breaks down cream cheese.\n- D: The text compares how two things feel; it doesn't say that one takes the place of the other.\n\n**Answer:** C",
+   "distractors": {
+    "A": "The deposit is made entirely of mineral crystals, so it can't have cream cheese in it.",
+    "B": "The deposit is moist, but nothing in the text says that it breaks down cream cheese.",
+    "D": "The text compares how two things feel; it doesn't say that one takes the place of the other."
+   },
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "peer_unit": "DAY146.english-m1-a"
+  }
+ }
+]

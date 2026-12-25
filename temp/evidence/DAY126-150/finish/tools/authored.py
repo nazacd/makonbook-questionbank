@@ -238,6 +238,7 @@ def problems(Ts,name):
                 r=screen.drafts().get(k) if not cur else cur.get(k)
                 if not cur: cur=screen.drafts();r=cur[k]
                 out.append(dict(day=day,qid=q,slot={**{z:MAN[k][z] for z in('module','skill','domain','difficulty','type','key_letter','visual')},'territory':MAN[k]['territory'],'topics_used':topics_used(MAN[k]['territory'])},current=r,problems=P))
+    out.sort(key=lambda o:(o['slot']['skill'],o['slot']['difficulty'],o['day'],o['qid']));(WK/'revise').mkdir(exist_ok=True);(WK/'revise'/'current').write_text(name)
     fs=[]
     for i in range(0,len(out),10): f=WK/'revise'/'in'/f'{name}-{i//10+1}.json';wj(f,out[i:i+10]);fs.append(f.name)
     print(len(out),'items to revise',fs,Counter(p['kind'] for o in out for p in o['problems']))

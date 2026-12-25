@@ -1,0 +1,27 @@
+{
+ "type": "bar",
+ "categories": [
+  "Asphalt",
+  "Gravel",
+  "Mown grass",
+  "Tall grass"
+ ],
+ "y": [
+  0,
+  16,
+  2
+ ],
+ "ylabel": "Average overstatement (meters)",
+ "xlabel": "Surface",
+ "series": [
+  {
+   "name": "Overstatement",
+   "values": [
+    2,
+    8,
+    6,
+    14
+   ]
+  }
+ ]
+}

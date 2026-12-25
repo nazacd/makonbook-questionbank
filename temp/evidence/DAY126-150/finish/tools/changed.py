@@ -11,7 +11,7 @@ for d in DAYS:
     wj(WK/'edit'/f'{d}-changed.json',o);(WK/'edit'/f'{d}-changed.out.json').unlink(missing_ok=True);ed.append(f'{d}-changed')
 g=[];c=[];n=0
 for T,k,_ in R:
-    if c and n+k>24: g.append(c);c=[];n=0
+    if c and n+k>45: g.append(c);c=[];n=0
     c.append(T);n+=k
 if c: g.append(c)
 print(json.dumps(dict(rounds=g,math=[T for T,_,m in R if m],editGroups=[ed[i:i+12] for i in range(0,len(ed),12)])))

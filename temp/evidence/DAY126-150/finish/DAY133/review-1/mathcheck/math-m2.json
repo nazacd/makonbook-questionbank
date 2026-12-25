@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: Only a random sample from the full list of registered members represents that population without selection bias.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f(4+2)=f(6)=11, so only (4,11) is forced.",
+  "code": "f=sp.Function('f')\ncorrect=[]\nfor L,(a,b) in {'A':(4,11),'B':(6,9),'C':(6,13),'D':(8,11)}.items():\n    if f(a+2).subs(f(6),11)==b:\n        correct.append(L)"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only (x+9)^2 expands to the given trinomial.",
+  "code": "x=symbols('x')\ncorrect=[]\nfor L,e in {'A':(x-9)**2,'B':(x+9)**2,'C':(x+18)**2,'D':(x+81)**2}.items():\n    if expand(e-(x**2+18*x+81))==0:\n        correct.append(L)"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only (9,6) satisfies both equations.",
+  "code": "correct=[]\nfor L,(x,y) in {'A':(3,2),'B':(6,9),'C':(9,6),'D':(10,5)}.items():\n    if y==Rational(2,3)*x and x+y==15:\n        correct.append(L)"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "325",
+  "choice_results": null,
+  "all_answers": [
+   "325"
+  ],
+  "method": "computation reproduced: k=8, so C(35)=325.",
+  "code": "k=symbols('k')\nk0=solve(Eq(20*k+45,205),k)[0]\nvalue=35*k0+45"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "231",
+  "choice_results": null,
+  "all_answers": [
+   "231"
+  ],
+  "method": "computation reproduced: Trapezoid area 33/2 times height 14 gives 231.",
+  "code": "value=Rational(4+7,2)*3*14"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 3a+150=960 gives a=270.",
+  "code": "correct=[]\nfor L,a in {'A':270,'B':320,'C':370,'D':420}.items():\n    if a+(a+150)+a==960:\n        correct.append(L)"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Region A lies below y=-x+3 and above y=x-1, satisfying both inequalities.",
+  "code": "# one sample point per region, read from the graph; lines y=-x+3 and y=x-1\ncorrect=[]\nfor L,(x,y) in {'A':(-2,1),'B':(2,4),'C':(5,1),'D':(2,-3)}.items():\n    if y<=-x+3 and x-y<=1:\n        correct.append(L)"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "18",
+  "choice_results": null,
+  "all_answers": [
+   "18"
+  ],
+  "method": "computation reproduced: The translated y-intercept is 32-14=18.",
+  "code": "x=symbols('x'); value=(5*x+32-14).subs(x,0)"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exactly one solution occurs only when |x-7|=0, i.e. k=4.",
+  "code": "x=symbols('x',real=True)\ncorrect=[]\nfor L,k in {'A':-4,'B':0,'C':4,'D':7}.items():\n    s=sp.solveset(Eq(sp.Abs(x-7)+4,k),x,sp.S.Reals)\n    if s!=sp.S.EmptySet and len(s)==1:\n        correct.append(L)"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: Random assignment supports a causal conclusion limited to this dough, and an average difference says nothing about every portion.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 0.88 times the list price equals 396 only for 450.",
+  "code": "P=sp.Symbol('P');v={'A':Rational('348.48'),'B':360,'C':440,'D':450}\ncorrect=[k for k,p in v.items() if p*Rational(8,10)*Rational(11,10)==396]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Scale 2/24 times 216 gives 18.",
+  "code": "v={'A':Rational(9,2),'B':9,'C':12,'D':18}\ncorrect=[k for k,h in v.items() if h==Rational(2,24)*216]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f(3x)-f(x) expands to -14x.",
+  "code": "x=sp.Symbol('x');f=lambda t:-7*t+5;g=f(3*x)-f(x)\nv={'A':-28*x,'B':-14*x,'C':-14*x+5,'D':-14*x+10}\ncorrect=[k for k,e in v.items() if expand(e-g)==0]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Both start at a; the second transmits 70% per pane, so blocks more.",
+  "code": "a=sp.Symbol('a',positive=True);r,s=Rational(8,10),Rational(7,10)\nsame=a*r**0==a*s**0\nv={'A':same and s>r,'B':same and (1-s)>(1-r),'C':(a*s**0<a*r**0) and r==s,'D':same and 1-r==r and 1-s==s}\ncorrect=[k for k,t in v.items() if t]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only choice C has vertex (4,-3) and passes through (8,5).",
+  "code": "x=sp.Symbol('x')\nv={'A':2*(x-4)**2-3,'B':(x-4)**2-3,'C':(x-4)**2/2-3,'D':(x+4)**2/2-3}\ndef vert(e):\n    h=solve(sp.diff(e,x),x)[0];return (h,e.subs(x,h))\ncorrect=[k for k,e in v.items() if vert(e)==(4,-3) and e.subs(x,8)==5]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "29",
+  "choice_results": null,
+  "all_answers": [
+   "29"
+  ],
+  "method": "computation reproduced: Center (6,9), radius squared 29.",
+  "code": "h,k=Rational(1+11,2),Rational(7+11,2)\nvalue=(1-h)**2+(7-k)**2\nassert value==(11-h)**2+(11-k)**2"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: AC=45 and AD=sqrt(45^2+28^2)=53.",
+  "code": "AD=sqrt(27**2+36**2+28**2)\nv={'A':45,'B':53,'C':73,'D':91}\ncorrect=[k for k,t in v.items() if t==AD]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "3740",
+  "choice_results": null,
+  "all_answers": [
+   "3740"
+  ],
+  "method": "computation reproduced: 190 m per trip, so 3740 m before the first trip.",
+  "code": "a,d=symbols('a d');value=solve([a+3*d-4310,a+7*d-5070],[a,d])[a]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Between p and q the sum of distances is q-p.",
+  "code": "x,p,q=Rational(0),None,None\nv={'A':lambda x,p,q:p-q,'B':lambda x,p,q:2*x-p-q,'C':lambda x,p,q:p+q-2*x,'D':lambda x,p,q:q-p}\nS=[(Rational(p)+Rational(q-p)*Rational(i,7),p,q) for p,q in [(-3,5),(1,2),(10,31)] for i in range(1,7)]\ncorrect=[k for k,g in v.items() if all(g(x,p,q)==abs(p-x)+abs(x-q) for x,p,q in S)]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 2^x is 1/2 or 8, so x=-1 and 3, sum 2.",
+  "code": "u=sp.Symbol('u');x=sp.Symbol('x',real=True)\nsols=[sp.log(r,2) for r in solve(2*u**2-17*u+8,u) if r>0]\nassert all(simplify(2**(2*s+1)-17*2**s+8)==0 for s in sols)\ntotal=simplify(sum(sp.expand_log(s,force=True) for s in sols))\nv={'A':2,'B':3,'C':4,'D':Rational(17,2)}\ncorrect=[k for k,t in v.items() if sp.N(total-t,50).__abs__()<1e-40]"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "22",
+  "choice_results": null,
+  "all_answers": [
+   "22"
+  ],
+  "method": "computation reproduced: All equal-angle cases checked for a valid triangle; the maximum x is taken.",
+  "code": "x=sp.Symbol('x');A,B=2*x+6,4*x-8\nC=[]\nfor third in [A,B]:\n    C+=solve(Eq(A+B+third,180),x)\nC+=solve(Eq(A,B),x)\nok=[]\nfor s in C:\n    a,b=A.subs(x,s),B.subs(x,s);c=180-a-b\n    if a>0 and b>0 and c>0 and len({a,b,c})<3: ok.append(s)\nvalue=max(ok)"
+ }
+]

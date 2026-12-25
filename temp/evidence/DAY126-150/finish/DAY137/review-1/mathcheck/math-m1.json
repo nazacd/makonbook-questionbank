@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only f(x)=x/4+6 passes through (4,7) and (16,10).",
+  "code": "x=symbols('x')\nch={'A':-x/4+8,'B':4*x-9,'C':x/4+6,'D':x/4+7}\ncorrect=[k for k,f in ch.items() if f.subs(x,4)==7 and f.subs(x,16)==10 and sp.diff(f,x,2)==0]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The graph gives 480*(1/2)^x, so the price at 3 years is 60.",
+  "code": "a,b=480,Rational(240,480)\nassert all(a*b**t==v for t,v in [(0,480),(1,240),(2,120)])\nv=a*b**3\ncorrect=[k for k,c in {'A':0,'B':30,'C':60,'D':120}.items() if c==v]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The difference of squares expands to 49x^2-16.",
+  "code": "x=symbols('x')\nt=(7*x+4)*(7*x-4)\nch={'A':49*x**2-16,'B':49*x**2+16,'C':7*x**2-16,'D':49*x**2-56*x+16}\ncorrect=[k for k,c in ch.items() if expand(t-c)==0]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Triangles ABD and CBD are congruent by SSS, so angle BAD equals angle BCD (checked on several configurations).",
+  "code": "ok={k:True for k in 'ABCD'}\nfor ax,ay,dx in [(3,2,8),(2,3,9),(5,2,6),(1,1,7)]:\n    A,B,C,D=sp.Point(ax,ay),sp.Point(0,0),sp.Point(ax,-ay),sp.Point(dx,0)\n    cos={k:(P-Q).dot(R-Q)/sqrt((P-Q).dot(P-Q)*(R-Q).dot(R-Q)) for k,(P,Q,R) in {'t':(B,A,D),'A':(A,B,C),'B':(A,B,D),'C':(B,C,D),'D':(A,D,B)}.items()}\n    for k in list(ok):\n        ok[k]=ok[k] and simplify(cos['t']-cos[k])==0\ncorrect=[k for k in ok if ok[k]]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The vertex is at x=h, so h=-2.",
+  "code": "x,h=symbols('x h')\nhs=solve(sp.diff((x-h)**2-7,x).subs(x,-2),h)\ncorrect=[k for k,c in {'A':-9,'B':-7,'C':-2,'D':2}.items() if c in hs]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: R(p)=0 gives p=150.",
+  "code": "p=symbols('p')\ns=solve(60-Rational(2,5)*p,p)\ncorrect=[k for k,c in {'A':Rational(2,5),'B':Rational(298,5),'C':60,'D':150}.items() if c in s]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Mussel sales 9x minus clam sales 14y equals 35.",
+  "code": "x,y=symbols('x y')\nt=9*x-14*y-35\nch={'A':9*x-14*y-35,'B':9*x+14*y-35,'C':14*x-9*y-35,'D':14*y-9*x-35}\ncorrect=[k for k,c in ch.items() if solve(c,x)==solve(t,x)]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Time gives x+y=50 and letter count gives 12x+7y=500.",
+  "code": "x,y=symbols('x y')\nwant={x+y-50,12*x+7*y-500}\nch={'A':[x+y-50,x/12+y/7-500],'B':[x+y-50,12*x+7*y-500],'C':[x+y-50,7*x+12*y-500],'D':[x+y-500,12*x+7*y-50]}\ncorrect=[k for k,c in ch.items() if set(c)==want]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 12 m divided by 15 cm is 0.8 m per cm.",
+  "code": "v=Rational(12,15)\ncorrect=[k for k,c in {'A':Rational(4,5),'B':Rational(5,4),'C':3,'D':180}.items() if c==v]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Adding a constant leaves the variance unchanged, so A, B and C are false.",
+  "code": "d=sp.symbols('d0:30',real=True)\ne=[a+Rational(2,5) for a in d]\nm=sum(d)/30\nn=sum(e)/30\ndiffv=expand(sum((a-n)**2 for a in e)/30-sum((a-m)**2 for a in d)/30)\ncorrect=['D'] if diffv==0 else []"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: x is vertical to the third angle on the line's upper side, 180-71-62=47.",
+  "code": "x=180-71-62\ncorrect=[k for k,c in {'A':47,'B':62,'C':71,'D':133}.items() if c==x]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "3",
+  "choice_results": null,
+  "all_answers": [
+   "3"
+  ],
+  "method": "computation reproduced: Factor theorem: p(-3)=0 gives k.",
+  "code": "x,k=symbols('x k')\nsols=solve((2*x**3+k*x**2-19*x-30).subs(x,-3),k)\nvalue=sols[0] if len(sols)==1 else sols"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "10",
+  "choice_results": null,
+  "all_answers": [
+   "10"
+  ],
+  "method": "computation reproduced: Substituting both points determines A and C.",
+  "code": "A,C=symbols('A C')\ns=solve([-3*A+16-C,5*A-8-C],[A,C])\nvalue=s[A]+s[C]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "81",
+  "choice_results": null,
+  "all_answers": [
+   "81"
+  ],
+  "method": "computation reproduced: With u=sqrt(x)>=0 only u=9 is valid.",
+  "code": "x=symbols('x')\nu=symbols('u',nonnegative=True)\nv=[r**2 for r in solve(u**2-4*u-45,u)]\nassert len(v)==1\nvalue=v[0]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving the system gives the buckle count.",
+  "code": "b,c=symbols('b c')\ns=solve([b+c-64,Rational(3,4)*b+Rational(9,4)*c-81],[b,c])\ncorrect=[L for L,v in zip('ABCD',[11,22,36,42]) if v==s[c]]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Sum of the y-values of the two real intersections.",
+  "code": "x,y=symbols('x y')\ns=solve([y-(x**2-4*x+14),y-3*x-4],[x,y],dict=True)\nassert len(s)==2 and all(d[x].is_real for d in s)\nt=sum(d[y] for d in s)\ncorrect=[L for L,v in zip('ABCD',[7,10,25,29]) if v==t]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The slope is 30/20 = 3/2 degrees per minute, so T(75) = 80 + 90 = 170.",
+  "code": "from fractions import Fraction\nT75 = 80 + Fraction(30,20)*(75-15)\ncorrect = [k for k,v in {'A':110,'B':140,'C':155,'D':170}.items() if v == T75]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "12",
+  "choice_results": null,
+  "all_answers": [
+   "12"
+  ],
+  "method": "code gives None Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\n    p=: All coefficients in x must vanish.",
+  "code": "x,n=symbols('x n')\np=Poly(48-5*x-(4*(n-2*x)+3*x),x)\ns=solve(p.coeffs(),n,dict=True)\nassert len(s)==1\nvalue=s[0][n]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "25",
+  "choice_results": null,
+  "all_answers": [
+   "25"
+  ],
+  "method": "computation reproduced: Weighted average of the pigment percentages.",
+  "code": "value=(12*Rational(15,100)+8*Rational(40,100))/20*100"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The area factor is 1.25 times 0.88.",
+  "code": "r=Rational(125,100)*Rational(88,100)-1\ncorrect=[L for L,v in zip('ABCD',[-3,10,13,110]) if Rational(v,100)==r]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "28/45",
+  "choice_results": null,
+  "all_answers": [
+   "28/45"
+  ],
+  "method": "computation reproduced: A is acute, so cosine is positive.",
+  "code": "s=Rational(28,53)\nvalue=s/sqrt(1-s**2)"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The median is forced into 40-50 only when both middle positions lie after the first 19 values, which first holds for n=8.",
+  "code": "def must(n):\n    iv=[]\n    for lo,c in zip([20,30,40,50,60],[6,13,n,9,3]): iv+=[lo]*c\n    N=len(iv); i,j=iv[(N-1)//2],iv[N//2]\n    lo=Fraction(i+j,2); hi=lo+10\n    # median ranges over [lo,hi)\n    return lo>=40 and hi<=50\ngood=[n for n in range(1,500) if must(n)]\nleast=min(good)\nassert good==list(range(least,500))\nprint(least,[n for n in range(1,25) if must(n)][:3])\ncorrect=[L for L,v in zip('ABCD',[7,8,14,19]) if v==least]"
+ }
+]

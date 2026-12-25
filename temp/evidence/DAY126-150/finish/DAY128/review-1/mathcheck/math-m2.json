@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: y = 90 - 3x falls from (0, 90) on the positive y-axis.",
+  "code": "x=symbols('x'); y=90-3*x\nslope=y.diff(x); y0=y.subs(x,0)\n# (direction, starts at origin)\nopts={'A':(1,True),'B':(1,False),'C':(-1,True),'D':(-1,False)}\ncorrect=[k for k,(s,o) in opts.items() if sp.sign(slope)==s and (y0==0)==o and (o or y0>0)]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 0.8 g/L times 4 L is 3.2 g.",
+  "code": "v=Rational(8,10)*4\ncorrect=[k for k,c in {'A':'2.4','B':'3.2','C':'4.8','D':'5'}.items() if Rational(c)==v]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: With equal standard deviations and the same method, the margin of error shrinks as sample size grows, so the sample of 250 has the smaller one.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A(0) - B(0) = 50 - 15 = 35.",
+  "code": "v=50*Rational(7,10)**0-15*Rational(6,10)**0\ncorrect=[k for k,c in {'A':'0.1','B':'15','C':'26','D':'35'}.items() if Rational(c)==v]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Remaining area is 60*45 - 30^2 = 1800 square centimeters.",
+  "code": "rem=60*45-30**2\ncorrect=[k for k,v in {'A':900,'B':1800,'C':2580,'D':3600}.items() if v==rem]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "8",
+  "choice_results": null,
+  "all_answers": [
+   "8"
+  ],
+  "method": "computation reproduced: The graph passes through the marked point (8, 12) and is decreasing, so only t = 8 gives 12 gallons.",
+  "code": "t=symbols('t')\npts=[(0,48),(4,27),(8,12),(12,3),(16,0)]\np=sp.interpolate(pts,t)\nsols=[s for s in solve(Eq(p,12),t) if 0<=s<=16]\nassert len(sols)==1\nvalue=sols[0]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The base is f - 80, so f + (f - 80) = 340.",
+  "code": "f=symbols('f'); target=f+(f-80)-340\nch={'A':f+(f-80)-340,'B':f+(f+80)-340,'C':f-80-340,'D':f+80*f-340}\ncorrect=[k for k,e in ch.items() if solve(e,f)==solve(target,f) and expand(e-target)==0]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Depth after h hours is 45 + 6h, which must exceed 120.",
+  "code": "h=symbols('h',real=True)\ntarget=(45+6*h>120).as_set()\nch={'A':6+45*h>120,'B':45-6*h>120,'C':45+6*h>120,'D':45+6*h<120}\ncorrect=[k for k,e in ch.items() if e.as_set()==target]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 8000 mg divided by 40 mg/L is 200 L.",
+  "code": "v=Rational(8000,40)\ncorrect=[k for k,c in {'A':'0.005','B':'200','C':'7960','D':'320000'}.items() if Rational(c)==v]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The rate is 0.5 m/s, giving f(x) = 600 - 0.5x.",
+  "code": "x=symbols('x')\nr=Rational(600-550,100); t=600-r*x\nch={'A':600-x/2,'B':600+x/2,'C':600-50*x,'D':600*x-Rational(1,2)}\ncorrect=[k for k,e in ch.items() if expand(e-t)==0]"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Parallel lines with different intercepts require k + 2 = 3k + 18, so k = -8.",
+  "code": "k=symbols('k')\nsols=[s for s in solve(Eq(k+2,3*k+18),k)]\ncorrect=[L for L,c in {'A':-8,'B':-6,'C':-5,'D':-2}.items() if [c]==sols]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Computed exactly from the givens. Every choice was tested.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nimport statistics as st\na=[11,6,14,11,8,11,12];b=a+[47]\nm=Fraction(sum(b),8)-Fraction(sum(a),7); d=st.median([Fraction(v) for v in b])-st.median([Fraction(v) for v in a])\ncorrect=[k for k,v in {'A':m>0 and d>0,'B':m==0 and d==0,'C':m>0 and d==0,'D':m==0 and d>0}.items() if v]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: P equals the difference plus Q, so P+Q = x^2 - 2x - 1.",
+  "code": "x=symbols('x')\nQ=2*x**2-5*x+3\nP=-3*x**2+8*x-7+Q\nS=expand(P+Q)\nch={'A':x**2-2*x-1,'B':-x**2+3*x-4,'C':-5*x**2+13*x-10,'D':7*x**2-18*x+13}\ncorrect=[k for k,v in ch.items() if expand(v-S)==0]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "15",
+  "choice_results": null,
+  "all_answers": [
+   "15"
+  ],
+  "method": "computation reproduced: Computed exactly from the givens.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nvalue=sp.prod(solve(Eq(4*x*(x-9),-60),x)); value=simplify(value)"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "19",
+  "choice_results": null,
+  "all_answers": [
+   "19"
+  ],
+  "method": "computation reproduced: Computed exactly from the givens.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nvalue=(Rational(140,100)*Rational(85,100)-1)*100"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: N=40 at t=2 and N=80 at t=8, a difference of 6 minutes.",
+  "code": "t=symbols('t')\nN=120*t/(t+4)\na=solve(Eq(N,40),t); b=solve(Eq(N,80),t)\nassert len(a)==1 and len(b)==1\nd=b[0]-a[0]\ncorrect=[k for k,v in {'A':2,'B':6,'C':8,'D':10}.items() if v==d]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Computed exactly from the givens. Every choice was tested.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nsol=solve(Eq(8*x+5*y,240),y)[0]\nch={'A':-8*x+48,'B':Rational(8,5)*x+48,'C':-Rational(5,8)*x+48,'D':-Rational(8,5)*x+48}\ncorrect=[k for k,v in ch.items() if simplify(v-sol)==0]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "6",
+  "choice_results": null,
+  "all_answers": [
+   "6"
+  ],
+  "method": "computation reproduced: Computed exactly from the givens.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nv=solve(Eq(450*n+600*2*n,9900),n); assert len(v)==1; value=v[0]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Computed exactly from the givens. Every choice was tested.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nch={'A':28,'B':50,'C':72,'D':130}\ncorrect=[k for k,a in ch.items() if (1490+a)%180==0 and 0<a<180]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "24",
+  "choice_results": null,
+  "all_answers": [
+   "24"
+  ],
+  "method": "computation reproduced: Computed exactly from the givens.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nv=[k for k in solve(Eq(840/s+5,840/(s-3)),s) if k>3]; assert len(v)==1; value=v[0]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "61",
+  "choice_results": null,
+  "all_answers": [
+   "61"
+  ],
+  "method": "computation reproduced: Computed exactly from the givens.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nr=symbols('r'); sols=solve([2*r+4*sqrt(5)-18, r*(r+4*sqrt(5))-c],[r,c],dict=True); assert len(sols)==1; value=expand(sols[0][c])"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Computed exactly from the givens. Every choice was tested.",
+  "code": "x,y,c,n,s=symbols('x y c n s')\nr,R,th=symbols('r R th',positive=True)\nsols=solve([th*r-10*sp.pi,th*R-16*sp.pi,R-r-9],[r,R,th],dict=True); assert len(sols)==1\nS=sols[0]; A=S[th]/2*(S[R]**2-S[r]**2)\ncorrect=[k for k,v in {'A':75,'B':90,'C':117,'D':234}.items() if simplify(A-v*sp.pi)==0]"
+ }
+]

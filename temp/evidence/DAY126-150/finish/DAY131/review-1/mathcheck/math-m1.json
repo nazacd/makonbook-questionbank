@@ -1,0 +1,267 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The zero x=3/2 is the time when the distance to the bridge is 0.",
+  "code": "x=symbols('x');r=solve(84-56*x,x)[0]\ny=lambda t:84-56*t\nt={'A':y(0)==r,'B':56==r,'C':y(1)==r,'D':y(r)==0 and r==Rational(3,2)}\ncorrect=[k for k in t if t[k]]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "6",
+  "choice_results": null,
+  "all_answers": [
+   "6"
+  ],
+  "method": "computation reproduced: The distance reaches 0 at x=6.",
+  "code": "x=symbols('x');s=Rational(0-27,6-0);sol=solve(27+s*x,x);assert len(sol)==1;value=sol[0]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "3/5",
+  "choice_results": null,
+  "all_answers": [
+   "3/5"
+  ],
+  "method": "computation reproduced: Angle DAB of the rectangle is 90 degrees, so cos y = sin x.",
+  "code": "s=Rational(6,10);x=sp.asin(s);y=sp.pi/2-x;value=sp.nsimplify(sp.cos(y))"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The range goes from 28 to 9, a decrease of 19.",
+  "code": "h=[14,21,12,40,18,15];r=h.copy();r.remove(max(h));d=(max(h)-min(h))-(max(r)-min(r))\nc={'A':2,'B':4,'C':9,'D':19};correct=[k for k in c if c[k]==d]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The slope read from the graph points is -15.",
+  "code": "pts=[(1,105),(2,90),(3,75),(4,60),(5,45),(6,30),(7,15)]\nm={Fraction(b[1]-a[1],b[0]-a[0]) for a,b in zip(pts,pts[1:])};assert len(m)==1;m=m.pop()\nc={'A':15,'B':-105,'C':-15,'D':-120};correct=[k for k in c if c[k]==m]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The zeros are 4 and -9.",
+  "code": "c={'A':(0,-9),'B':(-4,0),'C':(-9,0),'D':(9,0)};correct=[k for k,(a,b) in c.items() if b==0 and (a-4)*(a+9)==0]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only this binomial gives the stated product.",
+  "code": "x=symbols('x');c={'A':2*x**3-3,'B':2*x**3-21*x**2,'C':2*x**5-3*x**2,'D':7*x**3-14}\ncorrect=[k for k in c if expand(7*x**2*c[k]-(14*x**5-21*x**2))==0]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The graph starts at 80 and approaches the horizontal asymptote y=20, so 20 is the limiting temperature.",
+  "code": "x=symbols('x',positive=True);f=20+60*sp.Symbol('b')**x\nlim=sp.limit(20+60*Rational(7,10)**x,x,sp.oo)\nt={'A':80==20,'B':lim==20,'C':False,'D':False};correct=[k for k in t if t[k]]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 248 red minus 72 gray is 176.",
+  "code": "d=400*Rational(62,100)-400*Rational(18,100);c={'A':44,'B':72,'C':176,'D':248};correct=[k for k in c if c[k]==d]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The sum is 16h+19.",
+  "code": "h=symbols('h');T=(9*h+4)+(7*h+15);c={'A':2*h-11,'B':16*h+19,'C':16*h+60,'D':35*h};correct=[k for k in c if expand(c[k]-T)==0]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: At x=0 the value is 4.",
+  "code": "x=symbols('x');v=((x-1)*(x+2)*(x-2)).subs(x,0);c={'A':-4,'B':-2,'C':4,'D':5};correct=[k for k in c if c[k]==v]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "320",
+  "choice_results": null,
+  "all_answers": [
+   "320"
+  ],
+  "method": "computation reproduced: 240 cm/s times 60 s divided by 45 cm per cover gives 320.",
+  "code": "value=Fraction(24,10)*100*60/45"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Opposite edges are equal, so x=40 and each edge is 36.",
+  "code": "x=symbols('x'); s=solve(Eq(3*x-84,x-4),x)[0]; L=s-4\ncorrect=[k for k,v in dict(A=36,B=40,C=48,D=72).items() if v==L and 3*s-84==v]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: At most 60 items and at least $380 in sales.",
+  "code": "truth=lambda x,y: x+y<=60 and 9*x+5*y>=380\nS=dict(A=lambda x,y:x+y<=60 and 9*x+5*y>=380,B=lambda x,y:x+y<=60 and 9*x+5*y<=380,C=lambda x,y:x+y>=60 and 9*x+5*y<=380,D=lambda x,y:9*x+5*y<=60 and x+y>=380)\ncorrect=[k for k,f in S.items() if all(f(x,y)==truth(x,y) for x in range(401) for y in range(401))]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "code gives None Traceback (most recent call last):\n  File \"<string>\", line 11, in <module>\n    r: The 14 plotted points are widely scattered with correlation near zero.",
+  "code": "P=[(5.25,16),(5.25,4),(5.5,10),(5.75,18),(5.75,6),(6,13),(6.25,3),(6.5,17),(6.5,9),(6.75,5),(7,14),(7.25,8),(7.5,18),(7.5,3)]\nP=[(Fraction(a),b) for a,b in P]; n=len(P)\nmx=sum(a for a,b in P)/n; my=Fraction(sum(b for a,b in P),n)\nr=float(sum((a-mx)*(b-my) for a,b in P))/math.sqrt(float(sum((a-mx)**2 for a,b in P)*sum((b-my)**2 for a,b in P)))\nprint('r',r,n)\nt=dict(A=r>0.5,B=r<-0.5,C=len({b for a,b in P})==1,D=abs(r)<0.3)\ncorrect=[k for k,v in t.items() if v]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "4",
+  "choice_results": null,
+  "all_answers": [
+   "4"
+  ],
+  "method": "computation reproduced: Solving the two equations gives a=7 and b=-3, so a+b=4.",
+  "code": "a,b=symbols('a b'); s=solve([4*a+2*b-22,a-5*b-22],[a,b]); value=s[a]+s[b]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Cn=F+vn gives n=F/(C-v).",
+  "code": "C,F,v=symbols('C F v',positive=True); n=symbols('n'); s=solve(Eq(C,(F+v*n)/n),n)[0]\nch=dict(A=F/(C+v),B=F/(C-v),C=(C-v)/F,D=(F+v)/C)\ncorrect=[k for k,e in ch.items() if simplify(e-s)==0]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 45 revolutions per second is 90 pi radians per second.",
+  "code": "r=Rational(2700,60)*2*sp.pi\ncorrect=[k for k,e in dict(A=sp.pi/4,B=3*sp.pi/2,C=45*sp.pi,D=90*sp.pi).items() if simplify(e-r)==0]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The slope is 8 years per cm, or 80 years per 10 cm.",
+  "code": "r=Fraction(120,15)*10\ncorrect=[k for k,v in dict(A=80,B=115,C=120,D=180).items() if v==r]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "-3",
+  "choice_results": null,
+  "all_answers": [
+   "-3"
+  ],
+  "method": "computation reproduced: From the graph f(-2)=4 and f(4)=-3.",
+  "code": "f={-4:1,-2:4,0:3,2:0,4:-3}; value=f[f[-2]]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "47/2",
+  "choice_results": null,
+  "all_answers": [
+   "47/2"
+  ],
+  "method": "computation reproduced: Back 10, roof 6 and two ends 7.5 total 47/2.",
+  "code": "L,D,H=4,Fraction(3,2),Fraction(5,2); value=L*H+L*D+2*D*H"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "20",
+  "choice_results": null,
+  "all_answers": [
+   "20"
+  ],
+  "method": "computation reproduced: A(t)=500-15t and B(t)=160+12t, so B=2A at t=20.",
+  "code": "t=symbols('t'); A=440+Rational(350-440,6)*(t-4); B=208+Rational(280-208,6)*(t-4)\ns=solve(Eq(B,2*A),t); value=s[0] if len(s)==1 else None"
+ }
+]

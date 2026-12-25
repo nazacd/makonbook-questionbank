@@ -80,4 +80,11 @@ def drafts(exclude=None):
             p=WK/f'{d}r{n}'/'draft.json'
             if p.exists():
                 for r in rj(p): X[f"{d}/{r['qid']}"]=r
+    cur=WK/'revise'/'current'                    # rewrites of the running round that are finished but not yet staged
+    if cur.exists():
+        for p in sorted((WK/'revise'/'out').glob(cur.read_text().strip()+'-*.json')):
+            if exclude and p.resolve()==Path(exclude).resolve(): continue
+            try:
+                for r in rj(p): X[f"{r['day']}/{r['qid']}"]=r
+            except Exception: pass
     return X

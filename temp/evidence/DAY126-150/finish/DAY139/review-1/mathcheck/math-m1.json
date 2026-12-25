@@ -1,0 +1,273 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "14",
+  "choice_results": null,
+  "all_answers": [
+   "14"
+  ],
+  "method": "computation reproduced: Subtracting 9 lowers the maximum from 23 to 14.",
+  "code": "x=symbols('x',real=True)\nf=23-x**2\nvalue=sp.calculus.util.maximum(f-9,x)"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The coefficient of x is 5.",
+  "code": "x=symbols('x')\ns=sp.diff(-7+5*x,x)\ncorrect=[k for k,v in dict(A=-7,B=-5,C=Rational(-1,5),D=5).items() if v==s]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Expanding gives x^2+5x-24.",
+  "code": "x=symbols('x')\np=(x-3)*(x+8)\ncorrect=[k for k,v in dict(A=x**2+5*x-24,B=x**2-5*x-24,C=x**2+5*x+24,D=x**2-24).items() if expand(p-v)==0]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 7.5 cm at 3 cm per hour takes 2.5 hours.",
+  "code": "t=Rational(15,2)/Rational(6,2)\ncorrect=[k for k,v in dict(A=Rational(5,2),B=3,C=Rational(7,2),D=Rational(45,2)).items() if v==t]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: h(25)=5*17=85.",
+  "code": "h=sqrt(25)*(25-8)\ncorrect=[k for k,v in dict(A=-15,B=17,C=22,D=85).items() if v==h]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: At x=12 minutes each patch has 72 total visits.",
+  "code": "x,y=symbols('x y')\ns=solve([y-6*x,y-4*x-24],[x,y])\nt,n=s[x],s[y]\nc,l=6*t,4*t+24\nchk=dict(A=(c.subs(t,t)==12 and t==72),B=(t==12 and c==72 and l==72),C=(t==12 and 6==72 and 4==72),D=(t==12 and c+l==72))\ncorrect=[k for k,v in chk.items() if v]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Each year the value is multiplied by 0.94, a 6% decrease.",
+  "code": "t=symbols('t')\nr=simplify((100*Rational(94,100)**(t+1))/(100*Rational(94,100)**t))\nI=lambda u:100*Rational(94,100)**u\ndiffs=[I(u+1)-I(u) for u in range(3)]\nchk=dict(A=all(d==-Rational(94,100) for d in diffs),B=r==1-Rational(94,100),C=r==Rational(106,100),D=r==1-Rational(6,100))\ncorrect=[k for k,v in chk.items() if v]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 320-140=180.",
+  "code": "f=320-35*4\ncorrect=[k for k,v in dict(A=80,B=140,C=180,D=285).items() if v==f]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A line perpendicular to y=6 through (9,2) is x=9.",
+  "code": "x,y=symbols('x y')\nL=dict(A=sp.Line(sp.Point(0,2),sp.Point(1,2)),B=sp.Line(sp.Point(2,0),sp.Point(2,1)),C=sp.Line(sp.Point(9,0),sp.Point(9,1)),D=sp.Line(sp.Point(0,9),sp.Point(1,9)))\nw=sp.Line(sp.Point(0,6),sp.Point(1,6))\ncorrect=[k for k,l in L.items() if w.is_perpendicular(l) and l.contains(sp.Point(9,2))]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 75*pi/180=5pi/12.",
+  "code": "r=75*sp.pi/180\ncorrect=[k for k,v in dict(A=5*sp.pi/24,B=5*sp.pi/12,C=7*sp.pi/12,D=12*sp.pi/5).items() if simplify(v-r)==0]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "6",
+  "choice_results": null,
+  "all_answers": [
+   "6"
+  ],
+  "method": "computation reproduced: 3^5=243, so x=6.",
+  "code": "x=symbols('x',real=True)\ns=solve(Eq(3**(x-1),243),x)\nassert len(s)==1\nvalue=sp.nsimplify(simplify(s[0]))"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: h(x)=x+9, so h(4x)=4x+9.",
+  "code": "x=symbols(\"x\")\nh=lambda t:t+9\nch={\"A\":x+13,\"B\":x+36,\"C\":4*x+9,\"D\":4*x+36}\ncorrect=[k for k,v in ch.items() if expand(v-h(4*x))==0]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "21",
+  "choice_results": null,
+  "all_answers": [
+   "21"
+  ],
+  "method": "computation reproduced: 15 times 1.4 equals 21.",
+  "code": "value=15*(1+Fraction(40,100))"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A 5% decrease per wash gives a factor of 0.95.",
+  "code": "b=1-Fraction(5,100)\nch={\"A\":\"0.05\",\"B\":\"0.50\",\"C\":\"0.90\",\"D\":\"0.95\"}\ncorrect=[k for k,v in ch.items() if all(50*Fraction(v)**w==50*b**w for w in range(5))]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: -4(13)+60 = 8.",
+  "code": "y=-4*13+60\ncorrect=[k for k,v in {\"A\":8,\"B\":20,\"C\":52,\"D\":56}.items() if v==y]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Mean stays 12 and median stays 12, while the standard deviation increases.",
+  "code": "d=[10]*2+[11]*2+[12]*3+[13]*2+[14]*2\ndef st(a):\n    a=sorted(a);n=len(a);m=Fraction(sum(a),n)\n    med=a[n//2] if n%2 else Fraction(a[n//2-1]+a[n//2],2)\n    return m,med,sum((v-m)**2 for v in a)/n\nch=[i!=j for i,j in zip(st(d),st(d+[6,18]))]\nopts={\"A\":[1,0,0],\"B\":[0,0,1],\"C\":[1,0,1],\"D\":[1,1,1]}\ncorrect=[k for k,v in opts.items() if [bool(t) for t in v]==ch]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "6",
+  "choice_results": null,
+  "all_answers": [
+   "6"
+  ],
+  "method": "computation reproduced: The equation is 11(4x-13)=66, so 4x-13=6.",
+  "code": "x=symbols(\"x\")\nvals={4*s-13 for s in solve(Eq(8*(4*x-13)-3*(13-4*x),66),x)}\nassert len(vals)==1\nvalue=vals.pop()"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "45",
+  "choice_results": null,
+  "all_answers": [
+   "45"
+  ],
+  "method": "computation reproduced: Radius 28 and (h+8)^2 = h^2 + 28^2 give the unique value h = 45.",
+  "code": "h=symbols('h',positive=True)\ns=solve(Eq((h+8)**2,h**2+Rational(56,2)**2),h)\nvalue=s[0] if len(s)==1 else None\nprint(s,value)"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A rises at 3 m/min from -24, so B is y=(3/2)x-24.",
+  "code": "x=symbols(\"x\")\nm=Rational(0-(-24),8-0);yb=m/2*x-24\nch={\"A\":Rational(3,2)*x+24,\"B\":Rational(3,2)*x-12,\"C\":6*x-24,\"D\":Rational(3,2)*x-24}\ncorrect=[k for k,v in ch.items() if expand(v-yb)==0]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only minutes beyond 30 cost extra, with a total of at most 7.00.",
+  "code": "F=Fraction\nbase=lambda m:F(\"2.50\")+F(\"0.15\")*(m-30)<=7\nch={\"A\":lambda m:F(\"2.50\")+F(\"0.15\")*m<=7,\"B\":lambda m:F(\"2.50\")+F(\"0.15\")*(m-30)<=7,\"C\":lambda m:F(\"2.50\")+F(\"0.15\")*(m+30)<=7,\"D\":lambda m:F(\"2.50\")+F(\"0.15\")*(m-30)>=7}\nms=[F(i,10) for i in range(301,1500)]\ncorrect=[k for k,f in ch.items() if all(f(m)==base(m) for m in ms)]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Width 24 and length 45 satisfy the 51 cm diagonal.",
+  "code": "w=symbols(\"w\",positive=True)\ns=solve(Eq(w**2+(w+21)**2,51**2),w)\nassert len(s)==1\ncorrect=[k for k,v in {\"A\":24,\"B\":36,\"C\":45,\"D\":66}.items() if v==s[0]+21]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The second flock flies 10 hours, so 16v = 10(v+24), v = 40 and the distance is 640 km.",
+  "code": "v,d=symbols('v d',positive=True)\ns=solve([Eq(d,v*16),Eq(d,(v+24)*(16-4-2))],[v,d],dict=True)\nch={'A':640,'B':768,'C':1024,'D':1152}\ncorrect=[k for k,x in ch.items() if len(s)==1 and s[0][d]==x]\nprint(s,correct)"
+ }
+]

@@ -1,0 +1,89 @@
+[
+ {
+  "day": "DAY134",
+  "qid": "english-m1-11",
+  "passage": "![Bar graph of average overstatement of path length, in meters, by surface. The vertical axis runs from 0 to 16 in steps of 2. Asphalt: 2. Gravel: 8. Mown grass: 6. Tall grass: 14.](new:fig1)\n\nA surveyor’s measuring wheel converts the turns of a rolling wheel into distance. In a class project, students used one to measure a path known to be exactly 200 meters long on each of four surfaces. They then found how far the average reading for each surface exceeded the true length. On uneven ground, the wheel climbs over bumps and wobbles from side to side, so it rolls farther than the straight-line distance. As a result, rougher surfaces can inflate its readings more than smooth ones do. For instance, ______",
+  "stem": "Which choice most effectively uses data from the graph to complete the example?",
+  "choices": {
+   "A": "the wheel overstated the path’s length by an average of only 2 meters on smooth asphalt, so its readings there were nearly correct.",
+   "B": "the wheel overstated the path’s length by an average of 14 meters on uneven tall grass but by only 2 meters on gravel.",
+   "C": "the wheel recorded an average length of 14 meters on uneven tall grass but of only 2 meters on smooth asphalt.",
+   "D": "the wheel overstated the path’s length by an average of 14 meters on uneven tall grass but by only 2 meters on smooth asphalt."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar graph of average overstatement of path length, in meters, by surface. The vertical axis runs from 0 to 16 in steps of 2. Asphalt: 2. Gravel: 8. Mown grass: 6. Tall grass: 14.",
+    "spec": {
+     "type": "bar",
+     "categories": [
+      "Asphalt",
+      "Gravel",
+      "Mown grass",
+      "Tall grass"
+     ],
+     "y": [
+      0,
+      16,
+      2
+     ],
+     "ylabel": "Average overstatement (meters)",
+     "xlabel": "Surface",
+     "series": [
+      {
+       "name": "Overstatement",
+       "values": [
+        2,
+        8,
+        6,
+        14
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "rationale": "The example must show that a rough surface inflates readings more than a smooth one does. The graph shows an average overstatement of 14 meters on tall grass and 2 meters on asphalt. This choice gives both values correctly and contrasts rough with smooth.\n\n- A: The value is correct, but it covers only the smooth surface, so it does not show that rough ground inflates readings more.\n- B: The average overstatement on gravel was 8 meters; 2 meters is the value for asphalt.\n- C: The graph shows how far the readings exceeded 200 meters, not the recorded lengths themselves.\n\n**Answer:** D",
+  "distractors": {
+   "A": "The value is correct, but it covers only the smooth surface, so it does not show that rough ground inflates readings more.",
+   "B": "The average overstatement on gravel was 8 meters; 2 meters is the value for asphalt.",
+   "C": "The graph shows how far the readings exceeded 200 meters, not the recorded lengths themselves."
+  },
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "peer_unit": "DAY134.english-m1-a",
+  "action": "edit",
+  "note": "The bars started at 196 and exaggerated the differences; the graph now shows the average overstatement on an axis that starts at 0, and the choices match it."
+ },
+ {
+  "day": "DAY134",
+  "qid": "english-m2-19",
+  "passage": "Many trams draw electricity through a pantograph, a hinged frame on the roof that presses a flat strip against an overhead wire. The wire, though it may look perfectly straight to a passenger glancing up from the ______ in fact strung in a slight zigzag. As a tram moves along, the point of contact shifts from side to side, so no single spot on the strip wears away too quickly.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "platform, is",
+   "B": "platform is",
+   "C": "platform; is",
+   "D": "platform—is"
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "The clause \"though it may look perfectly straight to a passenger glancing up from the platform\" interrupts the main clause \"The wire … is in fact strung in a slight zigzag.\" A comma opens the interruption after \"wire,\" so a matching comma must close it.\n\n- B: The interruption opens with a comma but is never closed.\n- C: A semicolon cannot stand between the subject \"wire\" and its verb \"is.\"\n- D: A dash cannot close an interruption that was opened with a comma.\n\n**Answer:** A",
+  "distractors": {
+   "B": "The interruption opens with a comma but is never closed.",
+   "C": "A semicolon cannot stand between the subject \"wire\" and its verb \"is.\"",
+   "D": "A dash cannot close an interruption that was opened with a comma."
+  },
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "peer_unit": "DAY134.english-m2-b",
+  "action": "rewrite",
+  "note": "The Hovenring is used elsewhere; replaced with a new item on the zigzag of a tram wire that tests closing an interrupting clause."
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "qid": "math-m1-21",
+  "kind": "ambiguous",
+  "detail": "The stem never gives the side length of the plate, so the radius is not determined. The uncovered area gives only s^2 - 4*pi*r^2 = 400 - 49*pi, and other pairs work: for example, s^2 = 500 gives r = sqrt((100 + 49*pi)/(4*pi)), about 4.51, and four such circles fit on that plate (side about 22.4). The key 7/2 needs s = 20, which a student can only guess by matching terms.",
+  "fix": "State the side length: 'A square instrument plate on a satellite has a side length of 20 centimeters and holds four identical circular sensors that lie flat on the plate and do not overlap.' The key 7/2 then follows and four circles of diameter 7 fit."
+ },
+ {
+  "qid": "math-m1-05",
+  "kind": "fact",
+  "detail": "The key (15) agrees with the graph, but the slope is 5 kilograms per meter, which is not physically sensible for wire wound by an artist: solid steel of that mass is a bar about 28 mm thick.",
+  "fix": "Change 'wire' to 'heavy chain' in the stem ('by winding heavy chain onto a heavy base', 'the length of chain used', 'additional 3 meters of chain used') and in the figure's x-axis label and alt text ('Length of chain (meters)'). Chain of about 5 kg per meter is realistic; all numbers and the key stay the same."
+ }
+]

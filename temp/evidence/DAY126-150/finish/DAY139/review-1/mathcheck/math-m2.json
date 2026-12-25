@@ -1,0 +1,267 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The angle sum of 180 gives 180 - a - b.",
+  "code": "a,b=symbols('a b'); t=solve(Eq(a+b+symbols('c'),180),symbols('c'))[0]\ncorrect=[k for k,v in {'A':180-a+b,'B':a+b,'C':180-a-b,'D':90-a-b}.items() if simplify(v-t)==0]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Similarity gives width 9*48/12 = 36.",
+  "code": "w=Fraction(9*48,12); correct=[k for k,v in dict(A=36,B=45,C=48,D=64).items() if v==w]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving 500 + 0.01(T-20) = 500.6 gives T = 80.",
+  "code": "correct=[k for k,v in dict(A=60,B=80,C=600,D=620).items() if 500+Fraction(1,100)*(v-20)==Fraction(5006,10)]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Equal group sizes make the combined mean the average of 18 and 26, which is 22.",
+  "code": "m=Fraction(18+26,2); correct=[k for k,v in dict(A=4,B=8,C=18,D=22).items() if v==m]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "2",
+  "choice_results": null,
+  "all_answers": [
+   "2"
+  ],
+  "method": "computation reproduced: Consecutive plotted values have a constant ratio of 2.",
+  "code": "pts=[(0,3),(1,6),(2,12),(3,24),(4,48)]; r={Fraction(pts[i+1][1],pts[i][1]) for i in range(4)}; assert len(r)==1; value=r.pop(); assert all(3*value**x==y for x,y in pts)"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Translating right 4 replaces x with x - 4.",
+  "code": "x=symbols('x'); q=5*(x-4); correct=[k for k,v in dict(A=5*x+4,B=5*x-4,C=5*(x-4),D=5*(x+4)).items() if expand(v-q)==0]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The vertex form gives a minimum of -6.",
+  "code": "x=symbols('x',real=True); f=(x+11)**2-6; m=f.subs(x,solve(f.diff(x),x)[0]); correct=[k for k,v in dict(A=-17,B=-11,C=-6,D=6).items() if v==m]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The line is x + 3y = 24, so (12, 2) is strictly inside the affordable region and only B holds.",
+  "code": "cost=lambda x,y: Fraction(x,24)+Fraction(y,8)\nt={'A':cost(2,12)<=1,'B':cost(12,2)<=1,'C':cost(12,2)==1,'D':cost(12,2)>1}; correct=[k for k,v in t.items() if v]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "882",
+  "choice_results": null,
+  "all_answers": [
+   "882"
+  ],
+  "method": "computation reproduced: The area w(84 - 2w) is maximized at w = 21, giving 882.",
+  "code": "w=symbols('w'); A=w*(84-2*w); s=solve(A.diff(w),w)[0]; value=A.subs(w,s)"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "3/2",
+  "choice_results": null,
+  "all_answers": [
+   "3/2"
+  ],
+  "method": "computation reproduced: x = 135/2, so x/45 = 3/2.",
+  "code": "x=symbols('x'); s=solve(Eq(x/5+x/9,21),x); assert len(s)==1; value=s[0]/45"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The altitude is 7 sqrt(3), so the area is 49 sqrt(3).",
+  "code": "h=sqrt(14**2-7**2); A=Rational(1,2)*14*h; correct=[k for k,v in dict(A=49*sqrt(3),B=98,C=98*sqrt(3),D=196).items() if simplify(v-A)==0]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: y=7 is above the vertex of an upward parabola, giving two roots symmetric about x=-3.",
+  "code": "x,a=symbols('x a')\nS=solve(a*(x+3)**2+2-7,x)\nS=[s.subs(a,symbols('p',positive=True)) for s in S]\np=symbols('p',positive=True)\nleft=[s for s in S if (s+3).is_negative]; right=[s for s in S if (s+3).is_positive]\nev={'A':len(S)==2 and len(left)==1 and len(right)==1,'B':len(S)==1 and len(right)==1,'C':len(S)==1 and S[0]==-3,'D':len(S)==0}\ncorrect=[k for k,v in ev.items() if v]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The non-overlapping rectangles sum to 126+30=156.",
+  "code": "area=14*9+6*5\ncorrect=[k for k,v in zip('ABCD',[96,126,156,280]) if v==area]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "11",
+  "choice_results": null,
+  "all_answers": [
+   "11"
+  ],
+  "method": "computation reproduced: x=11/2, so 2x=11.",
+  "code": "x=symbols('x')\nS=solve(Eq(2*(4*x-7),4*x+8),x); assert len(S)==1\nvalue=2*S[0]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: W(w)=840-245w, so 245 crates leave per week.",
+  "code": "w,d=symbols('w d')\nB=lambda d:840-35*d\nk=-(expand(B(7*w))).coeff(w)\nper_week=B(0)-B(7); per_day=B(0)-B(1)\nev={'A':k==5 and per_week==5,'B':k==35 and per_week==35,'C':k==245 and per_day==245,'D':k==245 and per_week==245}\ncorrect=[c for c,v in ev.items() if v]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 1.1025n-1.10n=42 gives n=16800.",
+  "code": "n=symbols('n')\nS=solve(n*Rational(105,100)**2-n*Rational(110,100)-42,n)\ncorrect=[k for k,v in zip('ABCD',[1680,16800,18480,18522]) if [v]==S]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "5",
+  "choice_results": null,
+  "all_answers": [
+   "5"
+  ],
+  "method": "computation reproduced: Roots are 5 and -10.",
+  "code": "x=symbols('x')\nS=[s for s in solve((x-2)*(x+7)-36,x) if s>0]; assert len(S)==1\nvalue=S[0]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The fee is multiplied by 1+r/100 each month.",
+  "code": "r,n=symbols('r n',positive=True)\nF=lambda n:40*(1+r/100)**n\nd=F(n+1)-F(n)\nev={'A':simplify(d-40*r/100)==0,'B':simplify(d-F(n)*r/100)==0,'C':simplify(d-r)==0,'D':simplify(F(n)-40*(1+r/100))==0}\ncorrect=[c for c,v in ev.items() if v]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "20",
+  "choice_results": null,
+  "all_answers": [
+   "20"
+  ],
+  "method": "computation reproduced: Solving the mass and copper equations gives 20 kg of X.",
+  "code": "a,b=symbols('a b')\nS=solve([a+b-50,Rational(85,100)*a+Rational(60,100)*b-35],[a,b])\nvalue=S[a]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: b=3 and the tangent 3x+2y=24 has y-intercept 12.",
+  "code": "x,y,b=symbols('x y b')\nB=[v for v in solve((6-3)**2+(b-1)**2-13,b) if v>0]; assert len(B)==1\nb0=B[0]\nyi=solve((6-3)*(x-3)+(b0-1)*(y-1)-13,y)[0].subs(x,0)\ncorrect=[k for k,v in zip('ABCD',[-6,-1,7,12]) if v==yi]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: p(4)=7q(4)-5=-19.",
+  "code": "x,c=symbols('x c')\nq=(x-4)*c-2\np=(x+3)*q-5\nr=expand(p.subs(x,4))\ncorrect=[k for k,v in zip('ABCD',[-19,-14,-5,-2]) if v==r]"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "133",
+  "choice_results": null,
+  "all_answers": [
+   "133"
+  ],
+  "method": "computation reproduced: Cube roots are 2 and 5 (odd root, so all real solutions), giving 8+125=133.",
+  "code": "t,x=symbols('t x')\nts=solve(t**2-7*t+10,t)\nS=[v**3 for v in ts]\nfor s in S: assert sp.real_root(s,3)**2+10==7*sp.real_root(s,3)\nvalue=sum(S)"
+ }
+]

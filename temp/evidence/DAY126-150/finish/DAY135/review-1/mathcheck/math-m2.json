@@ -1,0 +1,273 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "x=symbols('x'); g=3*(x**2-5*x-4); q=g.subs(x,0); correct=[k for k,v in dict(A=-15,B=-12,C=-4,D=-1).items() if v==q]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "correct=[k for k,v in dict(A=12,B=15,C=20,D=30).items() if Rational(16+24,2)*v==240]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "correct=[k for k,v in dict(A=40,B=45,C=60,D=120).items() if 30+v+2*v==210]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "correct=[k for k,v in dict(A=40,B=70,C=75,D=105).items() if 35+v==140]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "16",
+  "choice_results": null,
+  "all_answers": [
+   "16"
+  ],
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "d=symbols('d'); s=[t for t in solve(840-35*d-280,d) if 0<=t<=24]; assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "h=14*sp.sin(sp.pi/3); correct=[k for k,v in dict(A=7*sqrt(3),B=14*sqrt(3),C=7*sqrt(2),D=sp.Integer(7)).items() if simplify(v-h)==0]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "x=symbols('x'); c=dict(A=(x+5)*(x+12),B=(x-5)*(x+12),C=(x-6)*(x-10),D=(x-5)*(x-12)); correct=[k for k,v in c.items() if expand(v-(x**2-17*x+60))==0]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "correct=[k for k,v in dict(A=Rational(4,100),B=25,C=432,D=8100).items() if 18*v==450]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "37800",
+  "choice_results": null,
+  "all_answers": [
+   "37800"
+  ],
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "value=45*840"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "x,c=symbols('x c'); y=x**2-12*x+c; m=y.subs(x,solve(sp.diff(y,x),x)[0]); cv=solve(m+7,c)[0]; correct=[k for k,v in dict(A=-43,B=-7,C=-1,D=29).items() if v==cv]"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "9",
+  "choice_results": null,
+  "all_answers": [
+   "9"
+  ],
+  "method": "computation reproduced: Exact computation gives a unique result.",
+  "code": "x,y=symbols('x y'); e=expand((x+6)**2+(y-9)**2-16); value=solve(sp.diff(e,y),y)[0]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Substituting both points and solving gives k=5 and c=9.",
+  "code": "k,c=symbols('k c')\ns=solve([5*k-2*(k+3)-c,5*(k+2)-2*(3*k-2)-c],[k,c],dict=True)\nassert len(s)==1\nv=s[0][c]\ncorrect=[l for l,x in zip('ABCD',[5,8,9,21]) if v==x]\n"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 10 petals: 5 flowers, 12 petals: 20; the 20th and 21st values give the median.",
+  "code": "t=symbols('t')\nn10=solve(4+11+t+4*t-40,t)[0]\nd=[9]*4+[10]*n10+[11]*11+[12]*(4*n10)\nassert len(d)==40\nm=Rational(d[19]+d[20],2)\ncorrect=[l for l,x in zip('ABCD',[10,Rational(21,2),Rational(23,2),12]) if m==x]\n"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Boundary through (-4,7),(4,1) is y=-3x/4+4, shaded below and strict, so k<-5.",
+  "code": "m=Rational(1-7,4-(-4)); b=1-m*4\ncorrect=[l for l,c in zip('ABCD',[-6,-5,-4,4]) if c<m*12+b]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 17q/10=119 gives 70.",
+  "code": "q=symbols('q')\nv=solve(Eq(q+q/2+q/5,119),q)[0]\ncorrect=[l for l,c in zip('ABCD',[49,70,105,170]) if c==v]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only x=3 satisfies the equation; -6 is extraneous.",
+  "code": "x=symbols('x',real=True)\ns={r for e in [x-12-3*x, -(x-12)-3*x] for r in solve(e,x) if abs(r-12)==3*r}\ncorrect=[l for l,c in zip('ABCD',[{3},{-6},{-6,3},{3,6}]) if c==s]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "36",
+  "choice_results": null,
+  "all_answers": [
+   "36"
+  ],
+  "method": "computation reproduced: 3t+3=4(t-2) gives t=11 and 36 students.",
+  "code": "t=symbols('t')\nn=symbols('n')\ns=solve([Eq(n,3*t+3),Eq(n,4*(t-2))],[n,t],dict=True)\nvalue=s[0][n]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Base 4k/a and height 2k give area 4k^2/a.",
+  "code": "a,h,k,x=symbols('a h k x',positive=True)\nr=[h+2*k/a,h-2*k/a]\nassert all(simplify(k-a*abs(v-h)+k)==0 for v in r)\nA=simplify(Rational(1,2)*(r[0]-r[1])*(k-(-k)))\ncorrect=[l for l,c in zip('ABCD',[2*k**2/a,4*k**2/a,8*k**2/a,4*a*k**2]) if simplify(c-A)==0]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: The x-intercept (15, 0) means zero energy is left 15 hours after the outage began.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: a=-8, squared roots are 4 and 11; extraneous is 4.",
+  "code": "x=symbols('x')\na=solve(Eq(sqrt(33+symbols('a')),5),symbols('a'))[0]\nroots=solve(Eq(3*x+a,(x-6)**2),x)\next=[r for r in roots if sqrt(3*r+a)!=r-6]\ncorrect=[l for l,c in zip('ABCD',[-8,-4,1,4]) if c in ext]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "64",
+  "choice_results": null,
+  "all_answers": [
+   "64"
+  ],
+  "method": "code gives None Traceback (most recent call last):\n  File \"<string>\", line 10, in <module>\n    p: The only solution is x=64, which checks in the original equation.",
+  "code": "x=symbols('x')\ns=solve(Eq(sqrt(2*x-7),sqrt(x)+3),x)\nprint(s,[N(sqrt(2*r-7)-sqrt(r)-3) for r in s])\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: (1-p/100)(1+r/100)=1 gives r=100p/(100-p).",
+  "code": "p,r=symbols('p r')\nv=solve(Eq((1-p/100)*(1+r/100),1),r)[0]\ncorrect=[l for l,c in zip('ABCD',[p,p/(100-p),100*p/(100-p),100*p/(100+p)]) if simplify(c-v)==0]"
+ }
+]

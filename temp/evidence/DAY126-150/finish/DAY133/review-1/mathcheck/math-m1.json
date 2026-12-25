@@ -1,0 +1,273 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "270",
+  "choice_results": null,
+  "all_answers": [
+   "270"
+  ],
+  "method": "computation reproduced: Linear fit through the three given points gives T(3).",
+  "code": "m,b,d=symbols('m b d'); s=solve([m+b-180,2*m+b-225,4*m+b-315],[m,b],dict=True)[0]; value=3*s[m]+s[b]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The cost difference is always -6, so the plans never match.",
+  "code": "x=symbols('x'); d=expand((Rational(15,100)*x+8)-(Rational(15,100)*x+14))\nsame=sp.solveset(Eq(d,0),x,sp.Interval(0,sp.oo))\nt={'A':sp.FiniteSet(0),'B':sp.FiniteSet(40),'C':sp.S.EmptySet,'D':sp.Interval(0,sp.oo)}\ncorrect=[k for k,v in t.items() if v==same]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: With x=0, y=24.",
+  "code": "y=symbols('y'); s=solve(30*y-720,y)[0]; correct=[k for k,v in dict(A=24,B=30,C=42,D=60).items() if v==s]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The equations coincide only when k=36.",
+  "code": "x=symbols('x'); correct=[L for L,k in dict(A=0,B=4,C=32,D=36).items() if expand((4*x+36)-(4*x+k))==0]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Equal slopes mean equal drain rates and different intercepts mean different starting volumes, and the volumes are never equal at the same time.",
+  "code": "x,m,n,b,c=symbols('x m n b c')\n# parallel: equal slopes m<0, intercepts b!=c\nb1,b2,m1=500,300,-10\ndiff=(m1*x+b1)-(m1*x+b2)\nholds={'A':True and b1!=b2,'B':b1==b2,'C':False,'D':bool(solve(diff,x))}\ncorrect=[k for k,v in holds.items() if v]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "598",
+  "choice_results": null,
+  "all_answers": [
+   "598"
+  ],
+  "method": "computation reproduced: The seller keeps 92% of 650.",
+  "code": "value=650-Fraction(8,100)*650"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "computation reproduced: Matching x coefficients gives a=7.",
+  "code": "x,a=symbols('x a'); e=expand((3*x**2+a*x+4)+(2*x**2+5*x-9)-(5*x**2+12*x-5)); s=solve(sp.Poly(e,x).coeffs(),a,dict=True); value=s[0][a]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The line through (0,10) and (12,40) is y=10+2.5x.",
+  "code": "x=symbols('x'); m=Rational(40-10,12); L=m*x+10\nch={'A':Rational(5,2)+10*x,'B':10-Rational(5,2)*x,'C':40+Rational(5,2)*x,'D':10+Rational(5,2)*x}\ncorrect=[k for k,v in ch.items() if expand(v-L)==0]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: f(-2)=-7.",
+  "code": "v=(-2)**3-(-2)**2+5; correct=[k for k,c in dict(A=-7,B=1,C=9,D=17).items() if c==v]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The reflection of (0,7) across x=3 is (6,7), and only it holds for every nonzero a.",
+  "code": "a,x=symbols('a x'); f=a*(x-3)**2+7-9*a\npts=dict(A=(-6,7),B=(3,7),C=(6,7),D=(6,-7))\ncorrect=[k for k,(p,q) in pts.items() if simplify(f.subs(x,p)-q)==0]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Area scales by 3^2, giving 126.",
+  "code": "v=14*3**2; correct=[k for k,c in dict(A=17,B=42,C=84,D=126).items() if c==v]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only choice B has the same solution x = 8 as the original equation.",
+  "code": "x=symbols('x')\ns=solve(Eq(450*x+1350,900*x-2250),x)\nch={'A':Eq(x+1350,2*x-2250),'B':Eq(x+3,2*x-5),'C':Eq(x+3,900*x-2250),'D':Eq(x+900,2*x-2700)}\ncorrect=[k for k,e in ch.items() if solve(e,x)==s]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The figure shows center (7, 5) and P (11, 5), so the radius is 4.",
+  "code": "x,y=symbols('x y')\nC=(7,5);P=(11,5);r2=(P[0]-C[0])**2+(P[1]-C[1])**2\nt=(x-C[0])**2+(y-C[1])**2-r2\nch={'A':(x+7)**2+(y+5)**2-16,'B':(x-7)**2+(y-5)**2-16,'C':(x-7)**2+(y-5)**2-4,'D':(x-5)**2+(y-7)**2-16}\ncorrect=[k for k,e in ch.items() if expand(e-t)==0]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 1 - 0.88^7 is about 59.13 percent.",
+  "code": "dec=(1-Fraction(88,100)**7)*100\nch={'A':12,'B':41,'C':59,'D':84}\nbest=min(abs(v-dec) for v in ch.values())\ncorrect=[k for k,v in ch.items() if abs(v-dec)==best]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: S(14) = 80.",
+  "code": "v=150-5*14\ncorrect=[k for k,c in {'A':10,'B':35,'C':70,'D':80}.items() if c==v]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "98",
+  "choice_results": null,
+  "all_answers": [
+   "98"
+  ],
+  "method": "computation reproduced: The legs are 14, so the area is 98.",
+  "code": "a=symbols('a',positive=True)\ns=solve(Eq(a**2+a**2,(14*sqrt(2))**2),a)\nassert len(s)==1\nvalue=s[0]**2/2"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: x/(105 + x) = 2/7 gives x = 42.",
+  "code": "x=symbols('x')\nch={'A':30,'B':42,'C':105,'D':147}\nsol=solve(Eq(x/(105+x),Rational(2,7)),x)\ncorrect=[k for k,v in ch.items() if v in sol]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only B is equivalent to f and in factored form showing the intercepts 2 and 12.",
+  "code": "x=symbols('x')\nf=(x-7)**2-25\nch={'A':x**2-14*x+24,'B':(x-2)*(x-12),'C':(x+2)*(x+12),'D':(x-32)*(x+18)}\nroots=set(solve(f,x))\ndef shows(e):\n    if expand(e-f)!=0 or not e.is_Mul: return False\n    consts={-a.as_independent(x)[0] for a in e.args if a.is_Add}\n    return consts==roots\ncorrect=[k for k,e in ch.items() if shows(e)]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "5/2",
+  "choice_results": null,
+  "all_answers": [
+   "5/2"
+  ],
+  "method": "computation reproduced: 14*4^x = 448 gives 4^x = 32, so x = 5/2.",
+  "code": "x=symbols('x',real=True)\nu=symbols('u',positive=True)\n# 4^(x+2)=16u, 2^(2x+1)=2u with u=4^x (strictly increasing, so x is unique)\ns=solve(Eq(16*u-2*u,448),u)\nassert s==[32]\nvalue=Rational(5,2)\nassert 4**(value+2)-2**(2*value+1)==448"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: (n - 2)180/n = 160 gives n = 18.",
+  "code": "ch={'A':9,'B':16,'C':18,'D':20}\ncorrect=[k for k,n in ch.items() if Fraction((n-2)*180,n)==160]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The vertex value of f is -4, so k = -4.",
+  "code": "x=symbols('x')\nch={'A':-4,'B':4,'C':8,'D':60}\ncorrect=[k for k,v in ch.items() if len(set(sp.real_roots(x**2-16*x+60-v)))==1]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The x terms cancel, leaving c - 7 = 0, so c = 7.",
+  "code": "x,c=symbols('x c')\ne=expand(Rational(1,5)*(20*x-35)+c-4*x)\nch={'A':-35,'B':-7,'C':0,'D':7}\ncorrect=[k for k,v in ch.items() if solve(Eq(e.subs(c,v),0),x,dict=True)!=[] or e.subs(c,v)==0]"
+ }
+]

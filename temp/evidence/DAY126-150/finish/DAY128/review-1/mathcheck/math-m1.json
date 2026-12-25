@@ -1,0 +1,273 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Ridge is 6 degrees colder, so subtract 6 from T(x).",
+  "code": "x=symbols('x')\nT=sp.Function('T')\nwant=T(x)-6\nch={'A':T(x)+6,'B':T(x-6),'C':T(x)-6,'D':6*T(x)}\ncorrect=[k for k,v in ch.items() if simplify(v-want)==0]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: With y=4, x/3=7 so x=21.",
+  "code": "x,y=symbols('x y')\ns=solve([x/3+y-11,y-4],[x,y])\ncorrect=[k for k,v in dict(A=7,B=21,C=33,D=45).items() if s[x]==v]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: T(0)=1240 is the count at week 0, when the project began.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "4",
+  "choice_results": null,
+  "all_answers": [
+   "4"
+  ],
+  "method": "computation reproduced: 4*3^d=324 gives d=4.",
+  "code": "d=symbols('d')\nr=Rational(12,4)\nsols=[n for n in range(0,100) if 4*r**n==324]\nassert len(sols)==1\nvalue=sols[0]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Angle C is 90 degrees, so B=56.",
+  "code": "# AB diameter => angle C = 90\nB=180-90-34\ncorrect=[k for k,v in dict(A=56,B=68,C=90,D=146).items() if v==B]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: x counts wedges worth 10 each, so 10x is the total value of the corner-shaped wedges.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Area ratio is 5^2=25.",
+  "code": "s=symbols('s',positive=True)\nq=simplify((5*s)**2/s**2)\ncorrect=[k for k,v in dict(A=5,B=10,C=20,D=25).items() if q==v]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The roots are 5 and 12, so only choice C holds.",
+  "code": "x=symbols(\"x\")\nroots=sp.solve(x**2-17*x+60,x)\nothers=[r for r in roots if r!=5]\nch={\"A\":-22,\"B\":-12,\"C\":12,\"D\":22}\ncorrect=[k for k,v in ch.items() if 5 in roots and v in others]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 35 clocks in storage out of 200 is 7/40.",
+  "code": "clock=80-45\nassert clock+90==125\np=Rational(clock,200)\ncorrect=[k for k,v in dict(A=Rational(7,40),B=Rational(9,40),C=Rational(7,25),D=Rational(7,16)).items() if v==p]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: x+2=10 so x=8.",
+  "code": "x=symbols('x')\nch=dict(A=-8,B=5,C=8,D=10)\nassert solve(Eq(60/(x+2),6),x)==[8]\ncorrect=[k for k,v in ch.items() if Rational(60,v+2)==6]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Apartments are 4b/3.",
+  "code": "b=symbols('b',positive=True);a=symbols('a')\nn=solve(Eq(b/a,Rational(3,4)),a)[0]\nch=dict(A=Rational(3,4)*b,B=Rational(4,3)*b,C=b+1,D=4*b)\ncorrect=[k for k,v in ch.items() if simplify(v-n)==0]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The total is 240 + 15s = 1140.",
+  "code": "s=symbols('s')\nref=solve(Eq(240+15*s,1140),s)\nch={'A':(15*s+240,1140),'B':(240*s+15,1140),'C':(15*s-240,1140),'D':(255*s,1140)}\ncorrect=[k for k,(l,r) in ch.items() if expand((l-r)-(240+15*s-1140))==0]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: A double root requires k^2 = 4*16*81, so k = 72.",
+  "code": "x=symbols('x')\ncorrect=[]\nfor L,k in zip('ABCD',[13,18,36,72]):\n    if len(set(sp.real_roots(16*x**2-k*x+81)))==1: correct.append(L)"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only -40 lies in the interval.",
+  "code": "correct=[L for L,t in zip('ABCD',[-52,-43,-40,40]) if -40<=t<=25]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "4",
+  "choice_results": null,
+  "all_answers": [
+   "4"
+  ],
+  "method": "computation reproduced: The x-coefficients match at k = 4 while the constants differ.",
+  "code": "k,x=symbols('k x')\nd=expand(k*(5*x+2)-12*x-(2*k*x+9))\na=d.coeff(x,1); b=d.coeff(x,0)\nvals=[v for v in solve(a,k) if b.subs(k,v)!=0]\nassert len(vals)==1\nvalue=vals[0]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: B has slope 0.02 and intercept 1.0 versus A's 0.015 and 1.2.",
+  "code": "d=symbols('d')\nfa=Rational(15,1000)*d+Rational(12,10)\nmb=(Rational(34,10)-Rational(18,10))/(120-40); bb=Rational(18,10)-mb*40\nma=Rational(15,1000); ba=Rational(12,10)\nt={'A':ma>mb and ba>bb,'B':ma>mb and bb>ba,'C':mb>ma and bb>ba,'D':mb>ma and ba>bb}\ncorrect=[k for k,v in t.items() if v]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "15",
+  "choice_results": null,
+  "all_answers": [
+   "15"
+  ],
+  "method": "computation reproduced: The labeled points (0,40) and (1,34) give a 15% daily decrease.",
+  "code": "value=(1-Fraction(34,40))*100"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The difference of squares expands to 32x + 16.",
+  "code": "x=symbols('x')\narea=(2*x+5)**2-(2*x-3)**2\nch={'A':32*x+16,'B':32*x+34,'C':8*x+16,'D':16}\ncorrect=[k for k,v in ch.items() if expand(area-v)==0]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "76",
+  "choice_results": null,
+  "all_answers": [
+   "76"
+  ],
+  "method": "computation reproduced: Vertical angles AEB and CED are both 65 degrees, so angle CDE = 180 - 65 - 39 = 76.",
+  "code": "AEB = 180-47-68\nCED = AEB  # vertical angles\nvalue = 180-CED-39"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: Without a comparison group lacking film, the January-to-March drop could be due to seasonal warming, so B weakens the causal claim most.",
+  "code": null
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solo routines last 5 minutes and group routines 8, a difference of 3.",
+  "code": "s,g=symbols('s g')\nsol=solve([Eq(24*s,120),Eq(15*g,120)],[s,g])\ndiff=sol[g]-sol[s]\ncorrect=[L for L,v in zip('ABCD',[3,5,8,9]) if v==diff]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "73/2",
+  "choice_results": null,
+  "all_answers": [
+   "73/2"
+  ],
+  "method": "computation reproduced: The slope is -6 and the distance at 10:15 a.m. is 36.5 thousand km.",
+  "code": "m=Fraction(59-86,1)/(Fraction(13,2)-2)\nvalue=86+m*(Fraction(41,4)-2)"
+ }
+]

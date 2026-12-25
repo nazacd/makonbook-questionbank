@@ -1,0 +1,28 @@
+[
+ {
+  "day": "DAY131",
+  "qid": "math-m2-02",
+  "action": "rewrite",
+  "passage": null,
+  "stem": "During a call-in contest, a radio station raises the prize by $15 each time a caller answers incorrectly. The function \\(f\\) gives the prize \\(f(n)\\), in dollars, after \\(n\\) incorrect answers. If \\(f(4) = 140\\), what is the value of \\(f(0)\\)?",
+  "choices": {
+   "A": "60",
+   "B": "80",
+   "C": "125",
+   "D": "200"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Each incorrect answer adds $15, so 4 incorrect answers add \\(4(15) = 60\\) dollars. The prize before any incorrect answer was \\(140 - 60 = 80\\) dollars, so \\(f(0) = 80\\).\n\n- A: This is only the amount added by 4 incorrect answers.\n- C: This is \\(140 - 15\\), which goes back one answer instead of four.\n- D: This is \\(140 + 60\\), which adds the increases instead of removing them.\n\n**Answer:** B",
+  "distractors": {
+   "A": "This is only the amount added by 4 incorrect answers.",
+   "C": "This is \\(140 - 15\\), which goes back one answer instead of four.",
+   "D": "This is \\(140 + 60\\), which adds the increases instead of removing them."
+  },
+  "skill": "Linear functions",
+  "domain": "Algebra",
+  "difficulty": "easy",
+  "note": "Point-on-the-line template was a repeat; replaced with a new contest-prize item that works back to f(0)."
+ }
+]

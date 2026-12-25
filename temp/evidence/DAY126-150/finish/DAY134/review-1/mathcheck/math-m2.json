@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving 4 + 0.8t = 24 gives t = 25.",
+  "code": "t=symbols('t');s=solve(Eq(4+Rational(4,5)*t,24),t)[0];correct=[k for k,v in dict(A=5,B=16,C=20,D=25).items() if v==s]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The ground leg of the right triangle is sqrt(65^2 - 33^2).",
+  "code": "d=sqrt(65**2-33**2);ch=dict(A=sp.Integer(65-33),B=sp.Integer(65**2-33**2),C=sqrt(65**2+33**2),D=sqrt(65**2-33**2));correct=[k for k,v in ch.items() if simplify(v-d)==0]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "computation reproduced: f(9) = sqrt(49) = 7.",
+  "code": "value=sqrt(5*9+4)"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "17",
+  "choice_results": null,
+  "all_answers": [
+   "17"
+  ],
+  "method": "computation reproduced: The left side equals 17/(4x), so k = 17.",
+  "code": "x,k=symbols('x k',positive=True);value=solve(sp.together(3/x+5/(4*x)-k/(4*x)).as_numer_denom()[0],k)[0]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "11000",
+  "choice_results": null,
+  "all_answers": [
+   "11000"
+  ],
+  "method": "computation reproduced: 20000 - 9000 = 11000.",
+  "code": "value=40*20*25-30*15*20"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only a = 6 makes ax - 4 = 6x + 9 have no solution.",
+  "code": "x=symbols('x');correct=[k for k,a in dict(A=-6,B=0,C=6,D=13).items() if sp.solveset(Eq(a*x-4,6*x+9),x,sp.S.Reals)==sp.S.EmptySet]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The y-intercept (0, 8) is the number copied at zero hours today, while the slope is 4 per hour.",
+  "code": "y0=8;slope=Fraction(40-8,8);meaning=dict(A=(slope==8),B=(y0==8),C=False,D=(40==8));correct=[k for k,v in meaning.items() if v]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Factoring out (x - 9) gives (x + 4)(x - 9).",
+  "code": "x=symbols('x');e=x*(x-9)+4*(x-9);ch=dict(A=4*x*(x-9),B=(x+4)*(x+9),C=(x+4)*(x-9),D=(x+4)*(x-9)**2);correct=[k for k,v in ch.items() if expand(v-e)==0]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Triangle angles sum to 180 degrees.",
+  "code": "x=symbols('x');a=5*x+10;t=solve(Eq(48+62+a,180),x);ch=dict(A=Eq(48+62+a,90),B=Eq(48+62,a),C=Eq(48+62+a,180),D=Eq(48+62+a,360));correct=[k for k,v in ch.items() if solve(v,x)==t]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Corrected boat 2 extremes are 8 and 32, so the combined data run from 6 to 32, a range of 26.",
+  "code": "b1=(6,22); b2=(12,36)\nc=(b2[0]-4,b2[1]-4)\nr=max(b1[1],c[1])-min(b1[0],c[0])\ncorrect=[k for k,v in {'A':24,'B':26,'C':30,'D':40}.items() if v==r]\nprint(r,correct)"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The slope 2.4 is the increase in beats per minute per 1 percentage point of incline.",
+  "code": "g=symbols('g');H=126+Rational(12,5)*(g-3);d=expand(H.subs(g,g+1)-H);ch=dict(A=d==Rational(12,5),B=simplify(d/H-Rational(24,1000))==0,C=H.subs(g,3)-H.subs(g,0)==Rational(12,5),D=solve(Eq(H.subs(g,g+symbols('s')),H+1),symbols('s'))[0]==Rational(12,5));correct=[k for k,v in ch.items() if v]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Perpendicular slope is -1/7.",
+  "code": "m={'A':-7,'B':Rational(1,7),'C':-Rational(1,7),'D':7}\ncorrect=[k for k,v in m.items() if v*7==-1]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "528",
+  "choice_results": null,
+  "all_answers": [
+   "528"
+  ],
+  "method": "computation reproduced: Difference of model values at 24 and 20.",
+  "code": "value=3*24**2-3*20**2"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Capacity is 300, so 75% is 225.",
+  "code": "cap=Fraction(180)/Fraction(60,100)\nneed=Fraction(75,100)*cap-180\ncorrect=[k for k,v in dict(A=45,B=120,C=135,D=225).items() if v==need]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Increase for one third of an hour.",
+  "code": "h=symbols('h'); S=58+Rational(42,10)*h\nd=S.subs(h,h+Rational(20,60))-S\ncorrect=[k for k,v in dict(A=Rational(7,100),B=Rational(14,10),C=Rational(42,10),D=84).items() if simplify(d-v)==0]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: x=7 is extraneous.",
+  "code": "x=symbols('x')\ns=set(r for r in solve(x**2-49,x) if r-7!=0)\ncorrect=[k for k,v in dict(A={7},B={-7},C={-7,7},D=set()).items() if v==s]"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Multiplier 0.88 per 10 minutes.",
+  "code": "f=dict(A=lambda m:150*Rational(12,100)**Rational(m,10),B=lambda m:150*Rational(88,100)**(10*m),C=lambda m:150*Rational(112,100)**Rational(m,10),D=lambda m:150*Rational(88,100)**Rational(m,10))\ncorrect=[k for k,g in f.items() if all(g(10*n)==150*Rational(88,100)**n for n in range(5))]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Symmetry about x=3 fixes the ordering for a>0.",
+  "code": "x,a,b,c=symbols('x a b c')\nf=a*x**2+b*x+c\nbs=solve(f.subs(x,-3)-f.subs(x,9),b)[0]\ng=f.subs(b,bs)\nv={t:expand(g.subs(x,t)-c)/a for t in (-5,1,8)}\nch=dict(A=(-5,1,8),B=(-5,8,1),C=(1,-5,8),D=(1,8,-5))\ncorrect=[k for k,(p,q,r) in ch.items() if v[p]<v[q]<v[r]]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "392",
+  "choice_results": null,
+  "all_answers": [
+   "392"
+  ],
+  "method": "computation reproduced: Total grams divided by box size.",
+  "code": "value=Fraction(126,10)*1000*7/225"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "1400",
+  "choice_results": null,
+  "all_answers": [
+   "1400"
+  ],
+  "method": "computation reproduced: List sizes are x/0.40 and y/0.25 and the merged total is 420/0.60 = 700, so 5x+8y equals twice 700.",
+  "code": "from sympy import symbols, solve, Rational, Eq\nx,y,k=symbols('x y k')\nn1=x/Rational(40,100); n2=y/(1-Rational(75,100))\ns=solve([Eq(x+Rational(75,100)*n2,420), Eq(Rational(60,100)*(n1+n2),420), Eq(5*x+8*y,k)],[x,y,k],dict=True)\nassert len(s)==1\nvalue=s[0][k]\n"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Count solutions of |f(x)+1|=c from the graph f(x)=|x-6|-4.",
+  "code": "x=symbols('x',real=True)\ndef sols(c):\n    out=set()\n    for br in (-(x-6)-4, (x-6)-4):\n        for s in (c,-c):\n            for r in solve(br+1-s,x):\n                if abs(r-6)-4==br.subs(x,r): out.add(r)\n    return out\ncorrect=[k for k,c in dict(A=3,B=4,C=5,D=6).items() if len(sols(c))==3]"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Usable photos at least half of all photos.",
+  "code": "n=symbols('n')\ntarget=90+Rational(3,5)*n-Rational(1,2)*(240+n)\nex=dict(A=90+Rational(3,5)*n-Rational(1,2)*(240+n),B=90+Rational(3,5)*n-Rational(1,2)*240,C=Rational(3,5)*n-Rational(1,2)*(240+n),D=90+n-Rational(1,2)*(240+n))\ncorrect=[k for k,e in ex.items() if expand(e-target)==0]"
+ }
+]

@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Intercept 7 and slope -3 give only choice A.",
+  "code": "x=symbols('x');ch={'A':-3*x+7,'B':-3*x-7,'C':3*x+7,'D':7*x-3}\ncorrect=[k for k,f in ch.items() if f.subs(x,0)==7 and expand(f.subs(x,x+1)-f)==-3]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The sorted list's fourth value is 12.",
+  "code": "d=sorted([20,9,27,15,6,12,9]);m=d[len(d)//2]\ncorrect=[k for k,v in {'A':9,'B':12,'C':14,'D':15}.items() if v==m]"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "7",
+  "choice_results": null,
+  "all_answers": [
+   "7"
+  ],
+  "method": "computation reproduced: b = 4 and a = 7.",
+  "code": "a,b=symbols('a b',positive=True);s=solve([a*b-28,a*b**2-112],[a,b],dict=True)\nvals={t[a] for t in s};assert len(vals)==1;value=vals.pop()"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The line is y = 8 + x/2 as read from the figure, and only S (16, 14) lies 2 cm below its predicted value of 16.",
+  "code": "from fractions import Fraction\nline=lambda x: 8+Fraction(x,2)\npts={'A':(6,10),'B':(10,10),'C':(14,17),'D':(16,14)}\ncorrect=[k for k,(x,y) in pts.items() if y-line(x)==-2]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The sum over a common denominator is (3x+7)/(x+4).",
+  "code": "x=symbols('x');t=7/(x+4)+3*x/(x+4)\nch={'A':10*x/(x+4),'B':(3*x+7)/(2*x+8),'C':(3*x+7)/(x+4)**2,'D':(3*x+7)/(x+4)}\ncorrect=[k for k,f in ch.items() if simplify(f-t)==0]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Flour 3m+4s<=36 and sugar 2m+s<=14.",
+  "code": "ch={'A':lambda m,s:3*m+2*s<=36 and 4*m+s<=14,'B':lambda m,s:3*m+4*s<=14 and 2*m+s<=36,'C':lambda m,s:3*m+4*s<=36 and 2*m+s<=14,'D':lambda m,s:3*m+4*s>=36 and 2*m+s>=14}\ntrue=lambda m,s:3*m+4*s<=36 and 2*m+1*s<=14\ng=[(Fraction(i,2),Fraction(j,2)) for i in range(41) for j in range(41)]\ncorrect=[k for k,f in ch.items() if all(f(m,s)==true(m,s) for m,s in g)]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "255",
+  "choice_results": null,
+  "all_answers": [
+   "255"
+  ],
+  "method": "computation reproduced: Each step is 17 cm, so 15 steps rise 255 cm.",
+  "code": "value=Fraction(136,8)*15"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Area is width times length, w(w+5)=84.",
+  "code": "w=symbols('w');t=w*(w+5)-84\nch={'A':w+(w+5)-84,'B':2*w+2*(w+5)-84,'C':5*w-84,'D':w*(w+5)-84}\ncorrect=[k for k,e in ch.items() if expand(e-t)==0]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The line passes through (3,18) and (8,38), giving y=4x+6.",
+  "code": "x=symbols('x');ch={'A':-4*x+30,'B':x/4+6,'C':4*x+6,'D':4*x+18}\ncorrect=[k for k,f in ch.items() if f.subs(x,3)==18 and f.subs(x,8)==38]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: The y-intercept is the ink used at zero pages, which is the priming amount (verbal).",
+  "code": null
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The second piece was 15+26=41 m and the pieces are equal.",
+  "code": "L=symbols('L');v=solve(Eq(L-15,26),L)[0]\ncorrect=[k for k,c in {'A':41,'B':52,'C':67,'D':82}.items() if c==v]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Sixth bead equals the mean 15, so the mean of six is 15.",
+  "code": "m=[10,18,11,16,20]; a=Fraction(sum(m),5); v=Fraction(sum(m)+a,6); correct=[k for k,c in dict(A=Fraction(25,2),B=15,C=16,D=18).items() if c==v]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "26",
+  "choice_results": null,
+  "all_answers": [
+   "26"
+  ],
+  "method": "computation reproduced: 4f+9=3f+35 has the single solution f=26.",
+  "code": "f=symbols('f'); s=solve(Eq(4*f+9,3*f+35),f); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "18",
+  "choice_results": null,
+  "all_answers": [
+   "18"
+  ],
+  "method": "computation reproduced: With y=2.5x, y=45 gives x=18.",
+  "code": "x=symbols('x'); s=solve(Eq(Rational(5,2)*x,45),x); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: g has zeros 2, -5, 6, and only (2,0) is listed.",
+  "code": "x=symbols('x'); f=lambda t:(t-5)*(t+2)*(t-9); correct=[k for k,p in dict(A=-2,B=2,C=5,D=8).items() if f(p+3)==0]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The intersection is (4,-2), so r-s=6.",
+  "code": "x,y=symbols('x y'); s=solve([Eq(7*x+3*y,22),Eq(3*x,-7*y-2)],[x,y],dict=True); assert len(s)==1; v=s[0][x]-s[0][y]; correct=[k for k,c in dict(A=-6,B=2,C=6,D=24).items() if c==v]"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "63",
+  "choice_results": null,
+  "all_answers": [
+   "63"
+  ],
+  "method": "computation reproduced: The horizontal distances are 48 and 15, giving 63.",
+  "code": "value=36/Rational(3,4)+36/Rational(12,5)"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "3/2",
+  "choice_results": null,
+  "all_answers": [
+   "3/2"
+  ],
+  "method": "computation reproduced: The only admissible root of (10-2w)(13-2w)=70 is 3/2.",
+  "code": "w=symbols('w'); s=[r for r in solve(Eq((10-2*w)*(13-2*w),70),w) if r>0 and 10-2*r>0 and 13-2*r>0]; assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 180 inches is 5 yards, costing $16.",
+  "code": "v=Fraction(4*45,36)*Fraction(32,10); correct=[k for k,c in dict(A=Fraction(156,100),B=4,C=16,D=48).items() if c==v]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: P(4)=a and t=4 is 2012; a is not the yearly increase.",
+  "code": "a=symbols('a',positive=True); P=lambda t:a*Rational(103,100)**(t-4); yr={'A':2008,'B':2012,'C':2004}; correct=[k for k,y in yr.items() if y-2008>=4 and P(y-2008)==a]; assert P(6)-P(5)!=a"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The adjacent leg is n and the hypotenuse is sqrt(n^2+49).",
+  "code": "n=symbols('n',positive=True); t=n/sqrt(n**2+49); ch=dict(A=n/sqrt(n**2+49),B=7/sqrt(n**2+49),C=7/n,D=n/(n**2+49)); correct=[k for k,c in ch.items() if simplify(c-t)==0]"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Angle BIC equals 90+x/2.",
+  "code": "x=symbols('x'); B=symbols('B'); v=expand(180-(B/2+(180-x-B)/2)); ch=dict(A=180-x,B=90-x/2,C=180-x/2,D=90+x/2); correct=[k for k,c in ch.items() if simplify(c-v)==0]"
+ }
+]

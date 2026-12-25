@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "english-m1-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "In “when sunlight passes through them, ______ main effect is to spread each color widely,” choice A “its” is grammatically possible with “sunlight” as antecedent, so only the logic of the passage rules it out."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "A fogbow has the same arched shape as a rainbow, but it looks almost colorless. The difference lies in the size of the water droplets. Unlike raindrops, fog droplets are so small that when the sun’s rays pass through them, ______ main effect is to spread each color widely. The colors overlap, and the eye sees a pale white band."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key B is right: the sentence explains what the fog droplets do because they are so small, so the pronoun must be the plural “their”; “its” could grammatically point to “sunlight” but does not fit that logic, so the issue is kept with a small rewording that removes the singular antecedent."
+ }
+]

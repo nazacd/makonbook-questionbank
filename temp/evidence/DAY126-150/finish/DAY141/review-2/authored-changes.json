@@ -1,0 +1,29 @@
+[
+ {
+  "day": "DAY141",
+  "qid": "english-m2-08",
+  "passage": "For many centuries, people in China calculated with small rods laid out on a flat surface. One to five rods side by side stood for the digits 1 through 5. For 6 through 9, a single rod placed at a right angle to the others counted as five. As in modern numerals, the ones were on the right, with the tens and then the hundreds to the left. Because neighboring groups of rods could easily run together, their direction alternated: upright for ones, flat for tens, upright again for hundreds. A place with no value was simply left bare. Even if the gap was hard to see, two upright groups standing next to each other told a careful reader that something had been skipped.",
+  "stem": "Based on the text, which statement about counting-rod numerals is accurate?",
+  "choices": {
+   "A": "The direction of the rods could reveal that a place between two groups was empty.",
+   "B": "A rod set at a right angle to others was used to mark a place that was empty.",
+   "C": "A group of upright rods always represented a digit in the ones place.",
+   "D": "Each digit from 1 to 9 was shown with the same number of rods as its value."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "rationale": "Two details must be combined. Neighboring places alternated in direction, and an empty place was left bare. Two upright groups next to each other therefore showed that a flat group's place between them \"had been skipped,\" that is, was empty.\n\n- B: A rod at a right angle counted as five in the digits 6 through 9. An empty place was left bare.\n- C: Upright rods were used for ones but \"again for hundreds,\" so they did not always show ones.\n- D: This holds only for 1 through 5. For 6 through 9, one rod counted as five, so fewer rods were needed.\n\n**Answer:** A",
+  "distractors": {
+   "B": "A rod at a right angle counted as five in the digits 6 through 9. An empty place was left bare.",
+   "C": "Upright rods were used for ones but \"again for hundreds,\" so they did not always show ones.",
+   "D": "This holds only for 1 through 5. For 6 through 9, one rod counted as five, so fewer rods were needed."
+  },
+  "skill": "Central Ideas and Details",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "peer_unit": "DAY141.english-m2-a.r1",
+  "action": "rewrite",
+  "note": "Tally sticks are used in an older item; replaced with a new passage on Chinese counting rods."
+ }
+]

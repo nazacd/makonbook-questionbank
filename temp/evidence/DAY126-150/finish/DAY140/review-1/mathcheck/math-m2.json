@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The line meets y=0 at x=8.",
+  "code": "x,y=symbols('x y')\nr=solve(7*x-56,x)[0]\ncorrect=[k for k,p in {'A':(0,-56),'B':(-8,0),'C':(0,8),'D':(8,0)}.items() if p==(r,0)]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "136",
+  "choice_results": null,
+  "all_answers": [
+   "136"
+  ],
+  "method": "computation reproduced: 318-26*7=136.",
+  "code": "value=318-26*7"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The third score must be 3*82-158=88.",
+  "code": "correct=[k for k,v in {'A':82,'B':85,'C':88,'D':90}.items() if Fraction(74+84+v,3)==82]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Substitution gives x^2-5x-7=0.",
+  "code": "x=symbols('x')\ns=set(solve(x**2-3-(5*x+4),x))\ncorrect=[k for k,e in {'A':x**2-5*x-7,'B':x**2-5*x+1,'C':x**2+5*x-7,'D':x**2+5*x+1}.items() if all(simplify(e.subs(x,r))==0 for r in s)]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: n(9)-n(4)=240.",
+  "code": "n=lambda h:48*h+15\ncorrect=[k for k,v in {'A':48,'B':207,'C':225,'D':240}.items() if v==n(9)-n(4)]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The graph passes through (-3,0) and (3,0) with vertex (0,9), so b=0.",
+  "code": "x,b=symbols('x b')\ns=solve([-9-3*b+9, -9+3*b+9],b,dict=True)\ncorrect=[k for k,v in {'A':-3,'B':0,'C':3,'D':9}.items() if s and s[0][b]==v]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "17",
+  "choice_results": null,
+  "all_answers": [
+   "17"
+  ],
+  "method": "computation reproduced: sin 38 equals cos 52, so the value is 17.",
+  "code": "value=sp.nsimplify(simplify(17*sp.sin(sp.pi*38/180)/sp.cos(sp.pi*52/180)))"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Angle COB is 104 degrees, so AOD=76+52=128 degrees.",
+  "code": "AOC=76\nAOD=AOC+Fraction(180-AOC,2)\ncorrect=[k for k,v in {'A':38,'B':52,'C':104,'D':128}.items() if v==AOD]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: x+84=7x gives x=14.",
+  "code": "x=symbols('x')\ns=solve(Eq((x+84)/x,7),x)\ncorrect=[k for k,v in {'A':12,'B':14,'C':78,'D':84}.items() if s==[v]]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Total mass 35x+120y must be at most 900.",
+  "code": "x,y=symbols('x y')\ndef ok(a,c): return 35*a+120*c<=900\nch={'A':lambda a,c:120*a+35*c<=900,'B':lambda a,c:35*a+120*c>=900,'C':lambda a,c:35*a+120*c<=900,'D':lambda a,c:155*(a+c)<=900}\ncorrect=[k for k,f in ch.items() if all(f(a,c)==ok(a,c) for a in range(30) for c in range(10))]"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: (900-520-252)/8=16.",
+  "code": "v=Fraction(45,2)*40-20*26-12*21\nm=v/8\ncorrect=[k for k,c in {'A':16,'B':Fraction(41,2),'C':Fraction(45,2),'D':128}.items() if c==m]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "4",
+  "choice_results": null,
+  "all_answers": [
+   "4"
+  ],
+  "method": "computation reproduced: The remainder at x=-3 is zero for exactly one k.",
+  "code": "x,k=symbols('x k')\nr=sp.rem(2*x**3+k*x**2-7*x-3,x+3,x)\ns=solve(r,k); assert len(s)==1; value=s[0]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Rectangle plus triangle area.",
+  "code": "A=14*5+Rational(1,2)*14*6\ncorrect=[l for l,v in dict(A=70,B=112,C=119,D=154).items() if v==A]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The denominator's zeros are exactly the undefined values.",
+  "code": "x=symbols('x')\nz=set(solve(x**2-3*x-28,x))\ncorrect=[l for l,v in dict(A={-4},B={7},C={-7,4},D={-4,7}).items() if v==z]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "780",
+  "choice_results": null,
+  "all_answers": [
+   "780"
+  ],
+  "method": "computation reproduced: The fee is 3h, so 8h=520 and the 9-hour charge is 12h.",
+  "code": "h=symbols('h')\ns=solve(Eq(3*h+5*h,520),h); assert len(s)==1; value=3*s[0]+9*s[0]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "650",
+  "choice_results": null,
+  "all_answers": [
+   "650"
+  ],
+  "method": "computation reproduced: The graph shows 50 m/min with the benchmark passed at 5 minutes.",
+  "code": "speed=Fraction(250,5); assert Fraction(100,7-5)==speed\nvalue=speed*(18-5)"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Combined ratio word:face:shape is 9:12:10.",
+  "code": "w=Fraction(3,4)*6; f=6; s=5\nr=w/(w+f+s)\ncorrect=[l for l,v in dict(A=Fraction(1,4),B=Fraction(9,31),C=Fraction(10,31),D=Fraction(9,10)).items() if v==r]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Only a parallel, distinct pair never intersects.",
+  "code": "x,y=symbols('x y')\ncorrect=[]\nfor l,a in dict(A=-2,B=Rational(-2,3),C=Rational(5,6),D=2).items():\n    M=sp.Matrix([[Rational(1,6),-Rational(3,4)],[a,9]]); Ab=M.row_join(sp.Matrix([2,10]))\n    if M.rank()<Ab.rank(): correct.append(l)"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The surcharge applies only to the usage charge.",
+  "code": "g=symbols('g')\nb,u=Rational(37,2),Rational(21,5)*g\nt=b+u+Rational(15,100)*u\nk=Rational(115,100)\ncorrect=[l for l,v in dict(A=b+k*u,B=b+Rational(15,100)*u,C=k*b+u,D=k*(b+u)).items() if expand(v-t)==0]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "47",
+  "choice_results": null,
+  "all_answers": [
+   "47"
+  ],
+  "method": "computation reproduced: Matching D=2SN/(45-3S) gives a=2, b=45.",
+  "code": "S,D,N,a,b=symbols('S D N a b')\nd=solve(Eq(S,90*D/(6*D+4*N)),D)[0]\nnum,den=sp.fraction(sp.together(d-a*S*N/(b-3*S)))\ns=solve(sp.Poly(expand(num),S,N).coeffs(),[a,b],dict=True); assert len(s)==1\nvalue=s[0][a]+s[0][b]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Kite area minus the 120-degree sector.",
+  "code": "r=symbols('r',positive=True)\nhalf=sp.pi/6\nPA=r/sp.tan(half)\nA=2*Rational(1,2)*PA*r-Rational(1,2)*r**2*(sp.pi-sp.pi/3)\nch=dict(A=(sqrt(3)/2-sp.pi/6),B=(sqrt(3)-sp.pi/6),C=(sqrt(3)-sp.pi/3),D=(2*sqrt(3)-sp.pi/3))\ncorrect=[l for l,v in ch.items() if simplify(v*r**2-A)==0]"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Coefficient matching with b<0 gives a=-5, b=-6.",
+  "code": "x,a,b,c,d=symbols('x a b c d')\np=sp.Poly(expand((x**2+a*x+b)**2-(x**4-10*x**3+c*x**2+d*x+36)),x)\ns=[m for m in solve(p.coeffs(),[a,b,c,d],dict=True) if m[b]<0]\nv={m[c]+m[d] for m in s}; assert len(v)==1\ncorrect=[l for l,w in dict(A=-23,B=43,C=73,D=85).items() if w in v]"
+ }
+]

@@ -1,0 +1,270 @@
+[
+ {
+  "qid": "math-m2-01",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Exponents add: 1/2 + 1/6 = 2/3.",
+  "code": "a=symbols('a',positive=True)\nt=sqrt(a)*a**Rational(1,6)\nch={'A':Rational(2,3),'B':Rational(1,3),'C':Rational(1,4),'D':Rational(1,12)}\ncorrect=[k for k,v in ch.items() if simplify(t/a**v-1)==0]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Complementary angles give 3x = 78, so x = 26.",
+  "code": "def ok(x):\n    return 0<3*x<90 and sp.simplify(sp.sin(sp.pi*3*x/180)-sp.cos(sp.pi*12/180))==0\nch={'A':4,'B':12,'C':18,'D':26}\ncorrect=[k for k,v in ch.items() if ok(v)]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "14",
+  "choice_results": null,
+  "all_answers": [
+   "14"
+  ],
+  "method": "computation reproduced: The minimum value 0 of |x - 14| occurs only at x = 14.",
+  "code": "x=symbols('x',real=True)\ns=solve(Eq(sp.Abs(x-14),0),x)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "60",
+  "choice_results": null,
+  "all_answers": [
+   "60"
+  ],
+  "method": "computation reproduced: Volume is base area times depth.",
+  "code": "value=24*Fraction(5,2)"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "15",
+  "choice_results": null,
+  "all_answers": [
+   "15"
+  ],
+  "method": "computation reproduced: The plotted points lie on y = 2x + 3, so y = 15 at x = 6.",
+  "code": "pts=[(1,5),(2,7),(3,9),(4,11)]\nm=Fraction(pts[1][1]-pts[0][1],pts[1][0]-pts[0][0])\nb=pts[0][1]-m*pts[0][0]\nassert all(m*x+b==y for x,y in pts)\nvalue=m*6+b"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 250% of 60 is 150.",
+  "code": "t=Fraction(250,100)*60\nch={'A':15,'B':24,'C':90,'D':150}\ncorrect=[k for k,v in ch.items() if v==t]"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The price is raised by 6 and then the sum is doubled to give 52.",
+  "code": "p=symbols('p')\ntrue=solve(Eq(2*(p+6),52),p)\nch={'A':Eq(2*(p+6),52),'B':Eq(2*p+6,52),'C':Eq(p+2*6,52),'D':Eq(p+6+2,52)}\ncorrect=[k for k,e in ch.items() if expand(e.lhs-e.rhs-(2*(p+6)-52))==0]"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Substituting x = 7 gives y = 21.",
+  "code": "t=7**2-4*7\nch={'A':21,'B':28,'C':49,'D':77}\ncorrect=[k for k,v in ch.items() if v==t]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Equal angles B and C make the opposite sides AC and AB equal.",
+  "code": "AB,BC=11,8\nAC=AB\nassert AC+AB>BC and AB+BC>AC\nch={'A':4,'B':8,'C':11,'D':19}\ncorrect=[k for k,v in ch.items() if v==AC]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Completing the square gives center (4, -6).",
+  "code": "x,y=symbols('x y')\nF=3*x**2+3*y**2-24*x+36*y+81\nch={'A':(-4,6),'B':(4,-6),'C':(8,-12),'D':(12,-18)}\ncorrect=[k for k,(h,l) in ch.items() if expand(F-3*((x-h)**2+(y-l)**2)).free_symbols==set()]"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Solving 5c - 20 = c gives c = 5.",
+  "code": "c=symbols('c')\ns=solve(Eq(5*c-20,c),c)\nch={'A':4,'B':5,'C':16,'D':20}\ncorrect=[k for k,v in ch.items() if v in s]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "75",
+  "choice_results": null,
+  "all_answers": [
+   "75"
+  ],
+  "method": "computation reproduced: Right triangle with legs equal to the intercepts 20 and 15/2.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nx,y=symbols('x y')\nX=solve(3*x-60,x)[0];Y=solve(8*y-60,y)[0]\nvalue=X*Y/2"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Painted pieces are 4 of every 11 pieces.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nv=Rational(4,4+7)\nch={'A':Rational(11,4),'B':Rational(7,11),'C':Rational(4,7),'D':Rational(4,11)}\ncorrect=[k for k,c in ch.items() if c==v]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "28",
+  "choice_results": null,
+  "all_answers": [
+   "28"
+  ],
+  "method": "computation reproduced: The expression simplifies to 4x+28.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nx,b=symbols('x b')\ns=solve(cancel(4*x**2/(x-7)-196/(x-7))-(4*x+b),b)\nassert len(s)==1\nvalue=s[0]"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The term equals 2000 minus the number placed, so it is the number not yet placed.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nt=symbols('t')\nF=2000-2000*Rational(85,100)**t\nR=2000*Rational(85,100)**t\nm={'A':F,'B':F-F.subs(t,t-1),'C':Integer(2000),'D':2000-F}\ncorrect=[k for k,e in m.items() if simplify(e-R)==0]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "reasoned, no computation: Random sampling allows generalizing to the state's pantries, but without random assignment only association, not causation, can be concluded.",
+  "code": null
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Two intersections occur exactly when 0<m<3.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nx=symbols('x')\ndef n(m):\n    s=set()\n    for sg in (1,-1):\n        d=sg*3-m\n        if d!=0:\n            r=sg*15/d\n            if abs(3*r-15)==m*r: s.add(r)\n    return len(s)\nsets={'A':lambda m:m>3,'B':lambda m:0<m<=3,'C':lambda m:0<m<3,'D':lambda m:m>0}\nT=[Rational(i,10) for i in range(1,101)]\ncorrect=[k for k,f in sets.items() if all(f(m)==(n(m)==2) for m in T)]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: L=30, and each half has covered area 540 out of total area 960, giving 9/16.",
+  "code": "L=symbols(\"L\")\nh=sqrt(13**2-5**2); base=Rational(1,2)*10*h\nlat=(13+13+10)*L\nL0=solve(Eq(lat, Rational(9,10)*(lat+2*base)),L)[0]\ncov=(5+13)*L0  # half of face AB plus one 13 face\ntot=cov+h*L0+2*base/2\nr=cov/tot\nch={\"A\":Rational(6,11),\"B\":Rational(9,16),\"C\":Rational(9,10),\"D\":Rational(15,16)}\ncorrect=[k for k,v in ch.items() if v==r]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: 21 kg of salt is 2.1% of 1000 kg, so 400 kg of water is added.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nw=symbols('w')\ns=solve(Rational(35,1000)*600-Rational(21,1000)*(600+w),w)[0]\nch={'A':Rational(84,10),'B':240,'C':400,'D':1000}\ncorrect=[k for k,c in ch.items() if c==s]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: The boundary through (0,4) and (6,0) is 2x+3y=12, shaded below.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nV=[(-3,6),(-3,-2),(9,-2)]\nch={'A':lambda x,y:2*x-3*y<=12,'B':lambda x,y:2*x+3*y>=12,'C':lambda x,y:2*x+3*y<=12,'D':lambda x,y:3*x+2*y<=12}\ndef inside(x,y): return x>=-3 and y>=-2 and y<=4-Fraction(2,3)*x\npts=[(Fraction(i,2),Fraction(j,2)) for i in range(-30,31) for j in range(-30,31)]\ncorrect=[k for k,f in ch.items() if all((x>=-3 and y>=-2 and f(x,y))==inside(x,y) for x,y in pts)]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "3",
+  "choice_results": null,
+  "all_answers": [
+   "3"
+  ],
+  "method": "computation reproduced: k=-1, 9 give tangency and k=0 gives a single intersection with a horizontal line.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nx,k=symbols('x k')\np=k*x**2-6*x+k-8\ncand=set(solve(discriminant(p,x),k))|{S.Zero}\nvals=[c for c in cand if c.is_real and len(set(solveset(p.subs(k,c),x,S.Reals)))==1]\nvalue=len(vals)"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "computation reproduced: Four distinct real roots require 0<c<49.",
+  "code": "from sympy import *\nfrom fractions import Fraction\nx=symbols('x')\nch={'A':0,'B':40,'C':49,'D':70}\ncorrect=[k for k,c in ch.items() if len(set(real_roots(x**4-14*x**2+c)))==4]"
+ }
+]
