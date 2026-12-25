@@ -27,5 +27,5 @@ return await parallel(J.map(([s, l]) => () => { const [p, m, ph] = P[s]
  const list = l.map(([b, i, o, sc]) => `Batch: ${b}. Input: ${i}. Output: ${o}.${sc ? ` Script: ${sc}.` : ''}`).join('\n')
  return agent(`Read ${p} (in the repository /home/user/makonbook-questionbank, your working directory) and follow it exactly.${l.length > 1 ? ' You have several batches: do each one separately and completely, with its own output file.' : ''}
 ${list}
-Read only the files named there or in your input (figures included). Work through every question with care; do not skim. If you need a scratch file, put it next to your output file with a name that starts with the output file's name and does not end in .json.${args.errors ? '\n' + args.errors : ''}`,
+Read only the files named there or in your input (figures included). Work through every question with care; do not skim. Other agents run at the same time and share /tmp and the scratchpad: never write there. If you need a scratch file, put it next to your output file with a name that starts with the output file's name and does not end in .json.${args.errors ? '\n' + args.errors : ''}`,
  { label: `${s}:${l.map(x => x[0]).join('+')}`.slice(0, 60), phase: ph, model: m, effort: 'low' }) }))

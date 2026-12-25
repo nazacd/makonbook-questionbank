@@ -13,5 +13,5 @@ sed -i "s/@RANGE@/$O/g; s/@FIRST@/$A/g; s/@LAST@/$B/g; s/@END@/$((B+1))/g; s/@PR
 T=$E/tools; python3 $T/corpus.py >/dev/null; python3 $T/blueprint.py | tail -1; python3 $T/variety.py; python3 $T/authored.py batches $A-$B
 API=/home/user/nazacd/makonbook-api
 [ -d $API ] || git clone -q --depth 1 https://github.com/nazacd/makonbook-api $API || echo "WARNING: attach nazacd/makonbook-api (read only) and clone it to $API; the import check needs it"
-[ ! -f $API/temp/bulk_test.go.txt ] || cp $API/temp/bulk_test.go.txt $API/internal/practice/partner_offline_test.go
+[ ! -d $API/internal/practice ] || cp temp/bulk_test.go.txt $API/internal/practice/partner_offline_test.go
 echo "ready: $E, $(ls -d work/DAY*/batches | wc -l) test plans in work/"

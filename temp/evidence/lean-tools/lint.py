@@ -21,6 +21,7 @@ def run_check(r):
     if v is None: return dict(ok=False,error='set value = answer (or a list of all answers)',got=None)
     acc=r.get('accepted') or [];num=lambda z:z if review.parse_num(z) is not None else str(sp_float(z))
     return dict(ok=all(any(review.same_number(num(z),y) for y in acc) for z in v) and bool(v),error='',got=v)
+def wrong_letters(r): return set(re.findall(r'^\W*(?:Choice )?([A-D])\b[^.:\n]{0,20}(?:fails|is wrong|is incorrect|:)',str(r.get('explanation') or ''),re.M))
 def sp_float(z):
     import sympy;return float(sympy.sympify(z))
 def check(r,slot):
@@ -42,6 +43,7 @@ def check(r,slot):
         c=run_check(r)
         if c['error']: e.append('check code failed: '+c['error'])
         elif not c['ok']: e.append(f"check code gives {c['got']}, key is {r['key']}")
+    if slot['type']=='mcq' and 'english' in slot['module'] and r['key'] in wrong_letters(r): e.append(f"the explanation rejects choice {r['key']}, but {r['key']} is the key: a choice is under the wrong letter")
     T={'stem':r['stem']}
     if r.get('passage'): T['passage']=r['passage']
     if slot['type']=='mcq':

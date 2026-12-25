@@ -61,6 +61,7 @@ transitions, 65-120 for the others, up to 150 for paired texts. Use exactly thes
 - Verify every math answer by running Python (exact fractions/sympy), and check that every wrong choice fails.
 
 ## Output
+Write each choice under its final letter, with the correct one at key_letter. Never move or shuffle choices by script afterwards. In the explanation, name each wrong choice at the start of its own line ("A fails: ..."); the key never has such a line.
 Write a JSON array to your output path, one object per slot, in order:
 ```json
 {"qid":"math-m1-07","passage":null,"stem":"...","choices":{"A":"...","B":"...","C":"...","D":"..."},"key":"C","accepted":[],"figures":[],
