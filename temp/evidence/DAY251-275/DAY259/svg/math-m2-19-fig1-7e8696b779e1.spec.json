@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  44,
+  2
+ ],
+ "y": [
+  0,
+  36,
+  2
+ ],
+ "xnum": 10,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "34-x",
+   "domain": [
+    0,
+    34
+   ]
+  },
+  {
+   "expr": "26-0.6*x",
+   "domain": [
+    0,
+    43
+   ]
+  }
+ ],
+ "xlabel": "Number of A4 packs",
+ "ylabel": "Number of A3 packs"
+}

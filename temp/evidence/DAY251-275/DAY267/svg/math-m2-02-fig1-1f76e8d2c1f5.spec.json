@@ -1,0 +1,51 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  64,
+  8
+ ],
+ "xnum": 1,
+ "ynum": 8,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     16
+    ],
+    [
+     8,
+     48
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     8,
+     64
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    32
+   ]
+  }
+ ],
+ "xlabel": "Number of lines",
+ "ylabel": "Cost (dollars)"
+}

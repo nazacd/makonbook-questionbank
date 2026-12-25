@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  240,
+  8
+ ],
+ "xnum": 1,
+ "ynum": 40,
+ "curves": [
+  {
+   "expr": "40*x+16",
+   "domain": [
+    0,
+    5.5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    16
+   ],
+   "label": "(0, 16)",
+   "offset": [
+    34,
+    6
+   ]
+  },
+  {
+   "at": [
+    5,
+    216
+   ],
+   "label": "(5, 216)",
+   "offset": [
+    -36,
+    -8
+   ]
+  }
+ ],
+ "xlabel": "Number of spans",
+ "ylabel": "Wire (meters)"
+}

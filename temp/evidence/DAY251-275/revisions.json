@@ -1,0 +1,2206 @@
+[
+ {
+  "day": "DAY251",
+  "qid": "english-m1-17",
+  "round": "r1",
+  "action": "edit",
+  "note": "Moved the blank to the sentence boundary so that the item tests the slot skill, Boundaries.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The skill is labeled \"Boundaries\", but the item tests verb form after \"advise users\" (to choose / choosing / chooses / chose), with no punctuation involved.",
+    "suggested": "Change the skill label to \"Form, Structure, and Sense\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-17",
+   "passage": "A password that is short and common is easy to guess. For that reason, many security guides advise users ______ a long phrase made of unrelated words.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "to choose",
+    "B": "choosing",
+    "C": "chooses",
+    "D": "chose"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The verb “advise” with an object takes an infinitive: advise someone to do something.\n\nB fails: “advise users choosing” leaves the advice incomplete.\nC fails: “chooses” is a finite verb that cannot follow “advise users.”\nD fails: “chose” is a past-tense verb that cannot follow “advise users.”\n\n**Answer:** A",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY251",
+  "qid": "english-m1-18",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed \"appeared\" to \"appear\" so that the tenses in the completed sentence agree.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Tense clash in the keyed sentence: \"may become successful decades later, once cheaper materials appeared\" joins a general present/future \"may become\" to a past-tense \"appeared\". In a conventions item the completed sentence must itself be correct.",
+    "suggested": "Change \"once cheaper materials appeared\" to \"once cheaper materials appear\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-18",
+   "passage": "Many inventions that failed at first were later revived in a new form. An early design that sold poorly because its parts were too costly ______ successful decades later, once cheaper materials appeared.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "may become",
+    "B": "may becoming",
+    "C": "may became",
+    "D": "may to become"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "A modal verb such as “may” is followed by the base form of a verb.\n\nB fails: “may becoming” puts an -ing form after a modal.\nC fails: “may became” puts a past form after a modal.\nD fails: “may to become” adds “to” after a modal.\n\n**Answer:** A",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY251",
+  "qid": "english-m2-25",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed the doorstop on a counter to a paperweight in the note, the key and the explanation.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The notes say Mr. Okafor puts the frog \"on the counter as a doorstop\". A doorstop holds a door at floor level and cannot work on a counter, so the note makes no sense, and the key repeats \"doorstop\".",
+    "suggested": "Change \"doorstop\" to \"paperweight\" in the last note and in choice C."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- This is a summary of an original short story written for this test.\n- Mr. Okafor is a clerk at a small post office.\n- A customer gives him a large ceramic frog to thank him.\n- He has no space for it at home.\n- He places it on the counter as a doorstop so that the customer can see it is used.",
+   "stem": "The student wants to show how Mr. Okafor deals with a gift he does not want. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Mr. Okafor, a clerk at a small post office, receives a large ceramic frog from a grateful customer.",
+    "B": "Mr. Okafor has no space at home for the large ceramic frog that a customer gave him.",
+    "C": "With no room for the frog at home, Mr. Okafor uses it as a doorstop where the giver can see it.",
+    "D": "A customer thanks Mr. Okafor, a post office clerk, by giving him a large ceramic frog."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The goal asks what he does about the unwanted gift: he turns it into a visible doorstop.\n\nA fails: it reports the gift but not his response.\nB fails: it gives the problem without his solution.\nD fails: it describes the giving only.\n\n**Answer:** C",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY252",
+  "qid": "english-m2-02",
+  "round": "r1",
+  "action": "edit",
+  "note": "Removed the false causal link between missing word spaces and rare punctuation marks.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: \"wrote with little or no space between words, so that marks were ______ rather than routine\" states a false cause: a lack of word spacing does not make punctuation marks rare. The two are separate facts about the same manuscripts.",
+    "suggested": "Change \"with little or no space between words, so that marks were\" to \"with little or no space between words and that punctuation marks were\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-02",
+   "passage": "Explaining early punctuation to a general audience, a guide might say that some ancient scribes wrote with little or no space between words, so that marks were ______ rather than routine; a reader met them only now and then and had to work out most breaks in sense unaided.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "sporadic",
+    "B": "systematic",
+    "C": "ornate",
+    "D": "obligatory"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "“Rather than routine” and “only now and then” call for a word meaning occasional and irregular.\n\nB fails: “Systematic” marks would be routine, which the sentence denies.\nC fails: The text concerns how often marks appeared, not how decorated they were.\nD fails: Required marks would appear regularly, not “only now and then.”\n\n**Answer:** A",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY252",
+  "qid": "math-m1-09",
+  "round": "r1",
+  "action": "keep",
+  "note": "Both accepted answers are right (deviation of m from 52 is 7 either way); rewrote the check so that it returns both.",
+  "problems": [
+   {
+    "kind": "computation",
+    "detail": "computed answers ['59'], accepted ['59', '45']: writer code, run again by script"
+   }
+  ],
+  "before": {
+   "qid": "math-m1-09",
+   "passage": null,
+   "stem": "Shipment P has five boxes with masses, in kilograms, of 16, 21, 21, 26, and 28. Shipment Q has five boxes with masses, in kilograms, of 47, 52, 52, 57, and \\(m\\). The standard deviation of the masses in shipment Q is equal to the standard deviation of the masses in shipment P. What is one possible value of \\(m\\)?",
+   "choices": null,
+   "key": "59",
+   "accepted": [
+    "59",
+    "45"
+   ],
+   "figures": [],
+   "explanation": "Adding the same number to every value does not change the standard deviation. Adding 31 to each mass in P gives 47, 52, 52, 57, 59, so \\(m = 59\\) works.\n\nReflecting a data set also keeps its spread. Subtracting each mass in P from 73 gives 57, 52, 52, 47, 45, so \\(m = 45\\) also works.\n\n**Answer:** 59",
+   "check": "m=Symbol('m')\nv=lambda L: sum((a-Rational(sum(L),1)/5 if False else a-sum(L)/S(5))**2 for a in L)/5\nvalue=solve(expand(v([47,52,52,57,m])-v([S(16),21,21,26,28])),m)",
+   "skill": "One-variable data: distributions and measures of center and spread",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY253",
+  "qid": "english-m1-19",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced choice D, which doubled the article after the blank.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Choice D (\"atlases, a\") duplicates a word that follows the blank: inserted, it reads \"atlases, a a mapmaker in one port\".",
+    "suggested": "Change choice D to \"atlases, and,\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-19",
+   "passage": "A new way of drawing a coastline could travel surprisingly far in the age of hand-copied ______ a mapmaker in one port might copy a chart, sail elsewhere, and lend it to a colleague, who copied it in turn.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "atlases:",
+    "B": "atlases",
+    "C": "atlases,",
+    "D": "atlases, a"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The words after the blank form an independent clause that explains how the drawing traveled. A colon correctly joins them.\n\nB fails: with no punctuation, the two clauses are fused.\nC fails: a comma alone creates a comma splice.\nD fails: adding \"a\" after a comma still leaves a comma splice and doubles the article.\n\n**Answer:** A",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY253",
+  "qid": "english-m2-18",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced choice D, which doubled the article after the blank.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Choice D (\"together, the\") duplicates a word that follows the blank: inserted, it reads \"together, the the machine issues\".",
+    "suggested": "Change choice D to \"together, and,\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "At the fictional city records office, a ticket machine and a display screen do their work ______ the machine issues each visitor a number, and the screen announces that number when a clerk is free.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "together:",
+    "B": "together,",
+    "C": "together",
+    "D": "together, the"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "An independent clause follows that explains how the two work together, so a colon is correct.\n\nB fails: a comma alone creates a comma splice.\nC fails: with no punctuation, the sentences run together.\nD fails: this leaves a comma splice and doubles the article.\n\n**Answer:** A",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY254",
+  "qid": "english-m1-19",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced choice A, which was also correct.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A is also correct: \"store donated winter coats in labeled bins through the summer months so that, when the weather turns, volunteers can carry out exactly the sizes that the racks need\" is standard edited English (purpose clause with \"so that\" and a when-clause set off by a comma pair). It is arguably better than the key.",
+    "suggested": "Change choice A to \"months so, that\"; keep D as the key."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-19",
+   "passage": "Some thrift shops store donated winter coats in labeled bins through the summer ______ when the weather turns, volunteers can carry out exactly the sizes that the racks need.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "months so that,",
+    "B": "months,",
+    "C": "months; so that",
+    "D": "months, so"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Two independent clauses are joined correctly with a comma and the conjunction “so.”\n\nA fails: a comma after “so that” splits the conjunction from its clause.\nB fails: a comma alone creates a comma splice.\nC fails: a semicolon cannot precede the dependent “so that” clause.\n\n**Answer:** D",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY254",
+  "qid": "english-m1-21",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible \"Instead\" without punctuation by \"Instead:\".",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A is defensible: a comma after a one-word introductory adverb is often omitted in edited English, and \"Instead clerks carried them on small folded cards\" is acceptable.",
+    "suggested": "Change choice A from \"Instead\" to \"Instead:\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-21",
+   "passage": "The reformed spellings that a fictional academy approved were not stored in a single heavy volume. ______ clerks carried them on small folded cards that fit inside a coat pocket.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "Instead",
+    "B": "Instead;",
+    "C": "Instead,",
+    "D": "Instead and,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The introductory transition “Instead” is set off from the clause by a comma.\n\nA fails: the introductory transition needs a comma here.\nB fails: a semicolon cannot separate a lone transition from its clause.\nD fails: “and” has no role between the transition and the subject.\n\n**Answer:** C",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY255",
+  "qid": "english-m1-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Named the microwave frequencies, where rain fade really matters.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: \"especially at very high frequencies\" is misleading: \"very high frequency\" (VHF) is the name of the 30-300 MHz radio band, which rain hardly affects. Rain fade matters at microwave frequencies, mainly above about 10 GHz.",
+    "suggested": "Change \"especially at very high frequencies\" to \"especially at the high microwave frequencies some links use\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-03",
+   "passage": "A radio signal that reaches a village clearly on a dry afternoon may fade during a downpour, especially at very high frequencies. The equipment and the distance are the same in both cases; what has changed is the air, where raindrops now ______ part of the signal before it can arrive.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "generate",
+    "B": "amplify",
+    "C": "absorb",
+    "D": "record"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The signal fades although equipment and distance are unchanged, so the raindrops must be taking up part of it.\n\nA fails: creating signal would not make the reception fade.\nB fails: amplifying the signal would make it stronger, not weaker.\nD fails: recording a signal does not explain why less of it arrives, and raindrops do not record.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY255",
+  "qid": "english-m2-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible choice \"replied\" with \"delayed\".",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B can be defended: in \"it answered what I asked\" the plain sense is that the dictionary gave replies to the speaker's questions, so \"replied\" is a dictionary synonym of \"answered\" here. The key \"satisfied\" needs a less direct reading.",
+    "suggested": "Replace choice B \"replied\" with a clearly wrong word such as \"delayed\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-04",
+   "passage": "The following text is from an original poem.\n\nI took the old dictionary down, expecting little,\nits spine gone soft, its pages brown as tea.\nBut word by word it <u>answered</u> what I asked,\nand better than the new one did for me.",
+   "stem": "As used in the text, what does the word “answered” most nearly mean?",
+   "choices": {
+    "A": "satisfied",
+    "B": "replied",
+    "C": "echoed",
+    "D": "argued"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The old book met the speaker’s need better than the new one, so “answered what I asked” means it satisfied the speaker’s questions.\n\nB fails: “replied what I asked” is not a meaning the sentence can take, since a book does not speak back.\nC fails: echoing would merely repeat the question.\nD fails: nothing suggests disagreement.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY255",
+  "qid": "english-m2-22",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the whole-clause choice C with a real transition.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Choice C (\"Consequently, tape is preferred;\") is not a transition but a whole clause; it breaks the format of the choices and contradicts the passage, so it gives itself away. (Plain \"Consequently,\" would be defensible, so do not simply shorten it.)",
+    "suggested": "Change choice C to \"In other words,\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-22",
+   "passage": "When a page of an old atlas tears, a conservator does not simply press tape across the break. Tape adhesives can stain paper and grow brittle with age. ______ she joins the edges with thin tissue and a paste that can later be removed with moisture.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Likewise,",
+    "B": "For example,",
+    "C": "Consequently, tape is preferred;",
+    "D": "Instead,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text rejects tape and then gives what the conservator does in its place.\n\nA fails: the tissue repair is not similar to taping.\nB fails: the tissue repair is not an example of staining or brittle adhesive.\nC fails: preferring tape contradicts the drawbacks just described.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY256",
+  "qid": "english-m1-18",
+  "round": "r1",
+  "action": "edit",
+  "note": "Dropped the false claim that cold weather makes sewing thread brittle.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage claims that cold weather makes shirt-button thread brittle enough to snap ('When the weather turns cold ... because brittle fibers cannot stretch'). Ordinary cold does not embrittle cotton or polyester sewing thread; age, wear and sunlight do.",
+    "suggested": "Drop the cold: 'As the years pass, a shirt button sewn with old thread ______ more likely to snap off, because brittle fibers cannot stretch.' The key 'is' is unchanged."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-18",
+   "passage": "When the weather turns cold, a shirt button sewn with old thread ______ more likely to snap off, because brittle fibers cannot stretch.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "are",
+    "B": "is",
+    "C": "were",
+    "D": "have been"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The subject is the singular “button,” so the verb is “is.”\n\nA fails: “are” is plural.\nC fails: “were” is plural and past.\nD fails: “have been” is plural.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY256",
+  "qid": "english-m1-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible \"Instead,\" with \"In other words,\" (\"For example,\" could be read as an instance of sentence 1) and deleted \"simply\".",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'Instead' (C) can be defended: 'Some do so to catch mumbled lines. Instead, others simply find...' reads as an alternative reason, and 'others simply' signals contrast rather than the similarity that the key 'Likewise' marks.",
+    "suggested": "Replace choice C with 'For example,' and delete 'simply' from the last sentence."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-24",
+   "passage": "Many viewers keep subtitles switched on even when they understand the spoken language. Some do so to catch mumbled lines. ______ others simply find that reading along helps them follow a complicated plot.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Likewise,",
+    "B": "Consequently,",
+    "C": "Instead,",
+    "D": "Nevertheless,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The third sentence adds a second, parallel reason, so “Likewise” fits.\n\nB fails: the second group’s reason is not caused by the first.\nC fails: nothing is being replaced.\nD fails: there is no contrast that needs to be conceded.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY256",
+  "qid": "english-m2-06",
+  "round": "r1",
+  "action": "edit",
+  "note": "Described the convention correctly as the written word \"stop\" in telegrams.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The convention is misdescribed. In telegrams the sentence marker was the written word 'stop' in the message itself, not 'a short signal meaning \"stop\"' relied on by operators. The later point that senders paying by the word left it out to save money makes sense only if it was a word.",
+    "suggested": "Change the first sentence to: 'Telegrams often relied on one small convention: the word \"stop\" marked the end of a sentence.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-06",
+   "passage": "Telegraph operators often relied on one small convention: a short signal meaning “stop” marked the end of a sentence. Without it, a message such as one telling a relative not to sell could be read two ways, depending on where the reader paused. Senders sometimes paid for each word, however, and some omitted the marker to save money. The convention thus shows how a tiny, seemingly optional item could decide what a message meant.",
+   "stem": "Which choice best describes the overall structure of the text?",
+   "choices": {
+    "A": "It presents a problem with telegraph pricing and then offers several solutions to it.",
+    "B": "It traces the history of the telegraph from its invention to its decline.",
+    "C": "It contrasts the methods that two telegraph operators used to mark sentences and concludes that one method was superior.",
+    "D": "It introduces a convention, shows the risk of leaving it out, and draws a general point about its importance."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text moves from the convention to the ambiguity and the cost of omission, then to the general lesson.\n\nA fails: pricing is mentioned once and no solutions are offered.\nB fails: no history of invention or decline appears.\nC fails: no two operators are compared.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY257",
+  "qid": "english-m2-08",
+  "round": "r1",
+  "action": "edit",
+  "note": "Removed the unsupported claim about histories of pencil making.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: 'Histories of pencil making often treat the switch ... as a mere economy, a way to use scraps' presents an unsupported claim about real scholarship as fact. Standard accounts of the clay-graphite process commonly stress the control of hardness that the passage says they miss.",
+    "suggested": "Change the first two sentences to: 'The switch from sawed graphite sticks to leads molded from powdered graphite and clay can look like a mere economy, a way to use scraps. That view misses what the method made possible.' The key still fits."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "Histories of pencil making often treat the switch from sawed graphite sticks to leads molded from powdered graphite and clay as a mere economy, a way to use scraps. That view misses what the method made possible. A sawed stick is only as hard or soft as the block it came from. A molded lead, by contrast, can be made harder by adding more clay or softer by adding less, so makers could offer a graded range and reproduce each grade reliably.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": {
+    "A": "Molded leads gave makers control over hardness, a benefit that an emphasis on saving material overlooks.",
+    "B": "Molded leads replaced sawed sticks mainly because they allowed makers to use scraps of graphite.",
+    "C": "Sawed graphite sticks were more reliable than molded leads because each came from a single block.",
+    "D": "Makers abandoned graded pencils once it became possible to mold leads from powder."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text rejects the idea that the change was merely thrifty and stresses adjustable, repeatable hardness.\n\nB fails: this is the view the text says misses something.\nC fails: the text credits molded leads with reliability.\nD fails: the method is what made graded ranges possible.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY258",
+  "qid": "english-m2-02",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible choice \"even out\" with \"trim away\".",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'Even out' (D) is defensible: compositors justified a line by adding thin spaces so that the gaps between words were equal, so 'had to even out the space between words, adding thin slivers of metal until the line fit' is accurate and idiomatic.",
+    "suggested": "Replace choice D with 'trim away'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-02",
+   "passage": "Printers who set type by hand measured space in small units called points and picas. Because the pieces of metal were physical objects, a line could not be stretched or squeezed by a fraction at will; the compositor had to ______ the space between words, adding thin slivers of metal until the line fit its frame exactly.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "ignore",
+    "B": "estimate",
+    "C": "build up",
+    "D": "even out"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The compositor adds thin slivers of metal to a gap until the line fits.\n\nMaking a space by adding pieces is to “build up” the gap.\n\nA fails: Adding slivers to a space is the opposite of ignoring it.\nB fails: An estimate is a rough judgment, but the line had to fit exactly by adding metal.\nD fails: “Even out” means make the gaps equal, but the text describes adding metal until the line fits, not making gaps match one another.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY258",
+  "qid": "english-m2-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Reworded the redundant clause and replaced choice C so that only \"provoke\" fits.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'Have an unwelcome effect that they themselves provoke' is redundant (an effect of the rules is by definition provoked by them), which pushes students to 'overlook' (C): rules that overlook an unwelcome effect of their own is a sensible reading.",
+    "suggested": "Replace choice C 'overlook' with 'reverse'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-03",
+   "passage": "One might expect that rules demanding frequent password changes would make accounts safer. In some workplaces, however, such rules have an unwelcome effect that they themselves ______: workers tired of memorizing new passwords simply add a number to the old one.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "provoke",
+    "B": "prohibit",
+    "C": "overlook",
+    "D": "postpone"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The effect is that workers make weak changes because they are tired of the rule.\n\nThe rule causes this behavior, so it “provokes” the effect.\n\nB fails: The rules do not forbid the effect in a way that explains it; the text says the effect follows from the rules.\nC fails: The rules may fail to foresee the effect, but the colon explains how they bring it about, not what they miss.\nD fails: Nothing is delayed.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY258",
+  "qid": "english-m2-19",
+  "round": "r1",
+  "action": "edit",
+  "note": "Named the tubes, not their glow, as what did the calculating.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: 'The same glow that did the calculating' is false. The tubes did the calculating by switching current; the glow was only a by-product of their heated filaments.",
+    "suggested": "Change to 'The same tubes that did the calculating also gave off heat that wore out parts, so engineers often found ______ replacing a failed tube...'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-19",
+   "passage": "Early electronic computers filled entire rooms with glowing vacuum tubes. The same glow that did the calculating also gave off heat that wore out parts, so engineers often found ______ replacing a failed tube before a calculation could continue.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "itself",
+    "B": "themselves",
+    "C": "ourselves",
+    "D": "himself"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The pronoun refers back to “engineers,” which is plural and in the third person.\n\n“Themselves” agrees with it.\n\nA fails: “Itself” is singular.\nC fails: “Ourselves” is first person, but the subject is “engineers.”\nD fails: “Himself” is singular.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY258",
+  "qid": "english-m2-21",
+  "round": "r1",
+  "action": "edit",
+  "note": "Ended the sentence after two clauses so that a comma can no longer be read as part of a series.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A is acceptable standard English: 'Readers photograph the jacket, their friends pass the pictures along, and before long, people ... can recognize its design' is a correctly punctuated series of three independent clauses, not a comma splice.",
+    "suggested": "Break the series: 'Readers photograph the ______ their friends then pass the pictures along. Before long, people who have never opened the book can recognize its design.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-21",
+   "passage": "A striking book cover can travel far beyond the shop that first displays it. Readers photograph the ______ their friends pass the pictures along, and before long, people who have never opened the book can recognize its design.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "jacket,",
+    "B": "jacket",
+    "C": "jacket, and,",
+    "D": "jacket;"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "“Readers photograph the jacket” and “their friends pass the pictures along, and before long . . .” are independent clauses.\n\nA semicolon joins them correctly, especially since the second part already contains “and.”\n\nA fails: A comma alone between these two clauses creates a comma splice.\nB fails: With no punctuation, the two clauses run together.\nC fails: A comma after “and” is incorrect.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY258",
+  "qid": "english-m2-22",
+  "round": "r1",
+  "action": "edit",
+  "note": "Recast the last two sentences as “not that X; rather, it is that Y” and replaced choice A, so that neither a concession nor a result reading works.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'Even so' (A) is defensible: she concedes that the slivers cannot be stitched into anything; even so, she finds a use for them in pincushions. This concession-then-contrast reading is as natural as 'Rather'.",
+    "suggested": "Replace choice A with 'Similarly,'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-22",
+   "passage": "A dressmaker in a short story keeps every offcut that her scissors leave behind, insisting that nothing is waste. Her apprentice doubts this, pointing to the slivers too small to sew. The dressmaker does not claim that such slivers can be stitched into anything. ______ she stuffs them into pincushions, where their size is no drawback at all.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Even so,",
+    "B": "Accordingly,",
+    "C": "For instance,",
+    "D": "Rather,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence before says what she does not claim about the slivers.\n\nThe next sentence gives what she does instead, so “Rather” fits.\n\nA fails: “Even so” would mean she stuffs pincushions despite not claiming they can be sewn, treating the denial as an obstacle, when the second sentence is the alternative to it.\nB fails: Stuffing pincushions does not follow as a result of declining to make a claim.\nC fails: Stuffing is not an instance of the claim she does not make.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY259",
+  "qid": "english-m2-01",
+  "round": "r1",
+  "action": "edit",
+  "note": "Reversed the rule to one sound per letter, which is what the stated reason needs.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The logic is reversed. 'Every sound is always written with the same letter' does not stop one letter from standing for two sounds, so it does not support the stated reason that a child 'would never meet it making a different sound'.",
+    "suggested": "Change the first sentence to: 'In an imagined spelling reform, every letter always stands for the same sound.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-01",
+   "passage": "In an imagined spelling reform, every sound is always written with the same letter. Supporters say that beginners would find reading easier to ______, since a child who learned a letter once would never meet it making a different sound.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "avoid",
+    "B": "master",
+    "C": "judge",
+    "D": "postpone"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "A consistent system would make reading easier to learn thoroughly.\n\nA fails: Supporters want children to read, not avoid it.\nC fails: Beginners are learning reading, not judging it.\nD fails: Nothing is said about delaying lessons.\n\n**Answer:** B",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY260",
+  "qid": "english-m1-17",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the doubtful claim about look-alike words with a general one.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: It is doubtful that the eyebrows, the jaw and the shoulders each help 'to separate words that look identical on the lips'. Eyebrows and shoulders convey emotion, emphasis or a question, not the identity of look-alike words.",
+    "suggested": "Change the ending to: '... each of which can offer clues that the lips alone do not.' The key is unchanged."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-17",
+   "passage": "The phrase “lip reading” suggests that the skill depends on the mouth alone. In practice, a skilled reader also watches the ______ each of which helps to separate words that look identical on the lips.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "eyebrows, the jaw, and the shoulders;",
+    "B": "eyebrows, the jaw, and the shoulders.",
+    "C": "eyebrows, the jaw, and the shoulders,",
+    "D": "eyebrows, the jaw, and the shoulders"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "“Each of which helps ...” is a nonessential relative clause that depends on the main clause, so it must be attached with a comma.\n\nA fails: a semicolon would leave the dependent “each of which” clause standing alone.\nB fails: a period would turn the “each of which” clause into a fragment.\nD fails: without punctuation, the nonessential clause runs into the list.\n\n**Answer:** C",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY260",
+  "qid": "english-m1-21",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced “their,” which could refer to the children, with “theirs,” which cannot come before a noun phrase (“there” could be read as an adverb of place).",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'Their' (C) is grammatical and sensible: 'children who were learning to read chanted their rhyming words until they knew each one by sight', with 'their' referring to the nearby plural 'children'.",
+    "suggested": "Replace choice C 'their' with 'there'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-21",
+   "passage": "A slogan written to sell umbrellas in a fictional seaside town found a second life: children who were learning to read chanted ______ rhyming words until they knew each one by sight.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "it’s",
+    "B": "its",
+    "C": "their",
+    "D": "they’re"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The pronoun shows possession and refers to the singular noun “slogan,” so “its” is correct.\n\nA fails: “it’s” means “it is” or “it has.”\nC fails: “their” is plural and does not match the singular “slogan.”\nD fails: “they’re” means “they are.”\n\n**Answer:** B",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY260",
+  "qid": "english-m1-26",
+  "round": "r1",
+  "action": "edit",
+  "note": "Named the hypothetical town in the first note.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The first note says 'Painted billboards there' but no place has been named, and choice B refers to 'the town', which the notes never mention.",
+    "suggested": "Change the first note to: 'In a hypothetical town, billboards were once lettered by hand.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Painted billboards there were once lettered by hand.\n- A hand-painted sign took a two-person crew about four days.\n- A printed vinyl sheet can be hung by the same crew in about two hours.\n- Some shop owners still prefer the look of painted signs.",
+   "stem": "The student wants to contrast the time required by the two methods. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "A two-person crew needs about four days to paint a sign by hand but only about two hours to hang a printed vinyl sheet.",
+    "B": "Billboards in the town were once carefully lettered by hand by painters, although printed vinyl sheets can now be hung there instead.",
+    "C": "Although a printed vinyl sheet can be hung quickly, some shop owners still prefer the look of painted signs.",
+    "D": "A hand-painted sign took a two-person crew about four days of work."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "A contrast of time needs both figures: about four days against about two hours.\n\nB fails: it contrasts old and new methods without giving either time.\nC fails: it contrasts speed with preference and gives no comparison of times.\nD fails: it gives only one method’s time.\n\n**Answer:** A",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY260",
+  "qid": "english-m1-27",
+  "round": "r1",
+  "action": "edit",
+  "note": "Named the fictional valley in the first note.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The first note says 'Many families there' but no place has been named, and choice B refers to 'the valley', which the notes never mention.",
+    "suggested": "Change the first note to: 'In a fictional valley, many families have names ending in -ossa.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Many families there have names ending in -ossa.\n- Residents say the ending sounds soft, like a hush.\n- The name Brellossa is one common example.\n- Records show the ending first appeared on mill workers’ rolls.\n- The origin of the ending is unknown.",
+   "stem": "The student wants to describe how the ending sounds to residents. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "The ending -ossa, whose origin remains unknown to this day, is recorded as first appearing on mill workers’ rolls.",
+    "B": "Many families in the valley, including those named Brellossa, have names ending in -ossa.",
+    "C": "The origin of the soft-sounding name Brellossa is recorded on mill workers’ rolls.",
+    "D": "To residents, the ending -ossa, found in names such as Brellossa, sounds soft, like a hush."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Only a choice reporting what residents say about the sound meets the goal.\n\nA fails: it covers records and origin, not sound.\nB fails: it says how common the ending is, not how it sounds.\nC fails: it misstates the notes, which say the origin is unknown, and does not report the residents’ description.\n\n**Answer:** D",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY260",
+  "qid": "english-m2-27",
+  "round": "r1",
+  "action": "edit",
+  "note": "Identified the ticket machine in the first note.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The first note says 'The machine' without saying what machine, and choice D refers to 'the ticket machine', which the notes never mention.",
+    "suggested": "Change the first note to: 'A hypothetical ticket machine keeps its error messages in a small memory chip inside the cabinet.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The machine keeps its error messages in a small memory chip inside the cabinet.\n- Each message is stored under a short code number.\n- When a fault occurs, the screen shows the message that matches the code.\n- The messages are written in plain language.\n- Technicians can update them.",
+   "stem": "The student wants to explain where and how the messages are stored. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "The messages are stored in a small memory chip inside the cabinet, each one filed under a short code number.",
+    "B": "When a fault occurs, the machine’s screen shows the message that matches the fault’s code.",
+    "C": "The machine’s error messages are written in plain language, and technicians can update them.",
+    "D": "Each error message on the ticket machine has its own short code number and is shown when needed."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The goal needs both place (chip in the cabinet) and manner (filed by code number).\n\nB fails: it explains how a message is displayed, not where it is stored.\nC fails: it covers wording and updating, not storage.\nD fails: it mentions code numbers but not where the messages are kept.\n\n**Answer:** A",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY261",
+  "qid": "english-m1-16",
+  "round": "r1",
+  "action": "edit",
+  "note": "Made the blank the main verb directly after “he,” because a participle would still have been acceptable in a longer series.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A is standard English: \"he stays late, resetting the type, and delivers a fresh batch\" is a compound predicate (stays ... and delivers) with a participial phrase set off by commas. The sentence therefore has two correct answers, A and B.",
+    "suggested": "Add another finite verb so that only a parallel series works: \"he stays late, ______ the type, runs the press again, and delivers a fresh batch to her door by morning.\" Key B is unchanged."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-16",
+   "passage": "In a story written for this test, a printer discovers that he has misspelled a customer’s name on two hundred invitations. Instead of merely saying he is sorry, he stays late, ______ the type, and delivers a fresh batch to her door by morning.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "resetting",
+    "B": "resets",
+    "C": "to reset",
+    "D": "having reset"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "“Stays,” “resets,” and “delivers” form a series of present-tense verbs with the same subject.\n\nA fails: a participle breaks the parallel series of verbs.\nC fails: an infinitive cannot serve as the second verb in the series.\nD fails: “having reset” is not a finite verb and breaks the series.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY262",
+  "qid": "english-m1-20",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed the unidiomatic progressive in the key to the simple past.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The keyed form is unidiomatic: after the simple past \"scribes practiced,\" a habitual past use calls for \"served,\" not the progressive \"was serving.\"",
+    "suggested": "Change B to \"served\" (key B). A \"serving,\" C \"were serving,\" and D \"have served\" remain wrong."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-20",
+   "passage": "In some early writing systems, scribes practiced picture signs on scraps of broken pottery. Each of these scraps, which might otherwise have been thrown away, ______ as a cheap surface for a student’s exercises.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "serving",
+    "B": "was serving",
+    "C": "were serving",
+    "D": "have served"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The subject is “Each,” which is singular; the relative clause between the commas does not change that. The singular verb “was serving” agrees.\n\nA fails: “serving” leaves the sentence without a finite verb.\nC fails: “were serving” is plural.\nD fails: “have served” is plural.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY262",
+  "qid": "english-m2-09",
+  "round": "r1",
+  "action": "edit",
+  "note": "Made the habit an overlong rest after each word, so that there is something to explain, and matched choice A to it.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The first sentence does not make sense: the habit is dropping the arms to rest \"after every word,\" \"even though\" this \"is needed only to mark a word's end.\" Doing it after every word is exactly marking each word's end, so there is no contrast and no puzzling habit to explain.",
+    "suggested": "Replace the first sentence with: \"In a fictional coastal club, members who signal with semaphore flags have a habit of holding the rest position, with both arms down, after each word for much longer than is needed to mark the word's end.\" The rest and the key C stay the same."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-09",
+   "passage": "In a fictional coastal club, members who signal with semaphore flags have a habit of dropping both arms to the rest position after every word, even though beginners are told this is needed only to mark a word’s end. A researcher proposes that the habit persists mainly because it gives the sender a moment to plan the next word, not because receivers need the pause.",
+   "stem": "Which finding, if true, would most strongly support the researcher’s proposal?",
+   "choices": {
+    "A": "Receivers read messages less accurately when senders leave out the rest position between words.",
+    "B": "Senders who learned semaphore from the same instructor hold the rest position for similar lengths of time.",
+    "C": "The rest pause is longer before words a sender must think about, even when receivers cannot see the sender.",
+    "D": "Experienced senders form each letter more quickly than beginners do and make fewer errors."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "If the pause grows with the sender’s planning load and persists with no receiver watching, it serves the sender rather than the receiver.\n\nA fails: this suggests receivers do need the pause, which weakens the proposal.\nB fails: shared timing points to training, not to planning.\nD fails: letter speed and accuracy say nothing about why the pause occurs.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY263",
+  "qid": "english-m1-07",
+  "round": "r1",
+  "action": "edit",
+  "note": "Clarified that the club spread from Westfield when a student transferred away.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The opening is confusing: it says that at Westfield High nobody set out to start a second debate club, but the second club was started at a different school by a student who had left Westfield.",
+    "suggested": "Change the first sentence to \"Nobody at Westfield High set out to spread its debate club.\" and the second to begin \"A student who had debated at Westfield before transferring simply missed it and gathered four classmates at her new school.\"; change choice C to \"It explains why the student who transferred first enjoyed debating.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-07",
+   "passage": "At Westfield High, nobody set out to start a second debate club. A transfer student who had debated at Westfield simply missed it and gathered four classmates at her new school. One of them later moved away and did the same elsewhere. <u>Within three years, five schools had teams, none of which had been planned by any district office.</u> The activity had traveled with people rather than through official programs.",
+   "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": {
+    "A": "It shows the result of the informal spread that the text describes.",
+    "B": "It introduces an objection to the idea that students can lead clubs.",
+    "C": "It explains why the transfer student first enjoyed debating.",
+    "D": "It describes the official program that replaced the students’ efforts."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence reports the outcome (five teams, no district planning), which supports the closing claim that the activity traveled with people.\n\nB fails: no objection is raised anywhere.\nC fails: the sentence says nothing about why she liked debate.\nD fails: it says no office planned the teams, the opposite of an official program.\n\n**Answer:** A",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY263",
+  "qid": "english-m1-23",
+  "round": "r1",
+  "action": "edit",
+  "note": "Turned the last sentence into a clear concession so that a result transition no longer fits.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A can be defended: since respelling leaves sound and meaning untouched, it follows (\"For this reason\") that a reform could be criticized on other grounds \"without any suggestion that it would alter what people say.\" The last sentence draws a consequence at least as much as it concedes a point.",
+    "suggested": "Make the last sentence a clear concession: \"______ such a reform would have real drawbacks, such as its cost and the difficulty of reading older books, but a change in what people say would not be one of them.\" Key C is unchanged."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-23",
+   "passage": "It is often said that reformers who want to respell English words are trying to change the language itself. The claim mistakes writing for speech: a new way of writing “though” would leave its sound and meaning untouched. ______ a reform could be criticized on many grounds, such as cost or the difficulty of reading older books, without any suggestion that it would alter what people say.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "For this reason,",
+    "B": "In other words,",
+    "C": "Admittedly,",
+    "D": "Similarly,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The writer has rejected one objection and now concedes that other objections remain possible, while still holding that speech is unaffected.\n\nA fails: the possibility of other criticisms does not follow from the point about speech.\nB fails: the second sentence raises new grounds for criticism; it does not restate the first.\nD fails: the sentence does not give a parallel case; it grants a limit to the argument.\n\n**Answer:** C",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY263",
+  "qid": "english-m1-26",
+  "round": "r1",
+  "action": "edit",
+  "note": "Rewrote the clipped key as a full sentence that names the timer and the reason, and lengthened C for balance.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The keyed choice is clipped and faulty: \"Lacking records of its use, curators differ: sermons or ship watches?\" has no antecedent for \"its,\" never names the timer, and ends a statement with a fragmentary question.",
+    "suggested": "Change D to \"Because no records show where the timer was used, one curator can think it timed sermons while another thinks it timed watches on a ship.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-26",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- An old sand timer in a fictional town museum has no maker’s mark.\n- It runs for about 28 minutes.\n- One curator thinks it timed sermons.\n- Another curator thinks it timed watches on a ship.\n- No records show where it was used.",
+   "stem": "The student wants to explain why the two curators disagree about the timer. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "The museum’s sand timer, which has no maker’s mark, runs for about 28 minutes.",
+    "B": "One curator at the museum thinks that the sand timer was used to time sermons.",
+    "C": "The two curators at the museum work with a sand timer that runs for about 28 minutes.",
+    "D": "Lacking records of its use, curators differ: sermons or ship watches?"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Explaining a disagreement needs both views and the reason it remains open: no records.\n\nA fails: it describes the object and mentions no disagreement.\nB fails: it gives only one view.\nC fails: it says nothing about the competing views or why they persist.\n\n**Answer:** D",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY263",
+  "qid": "english-m2-27",
+  "round": "r1",
+  "action": "edit",
+  "note": "Attributed the anti-jam aim to a common account in the note and the key, because historians dispute it.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The notes and key state as settled fact that the aim of the QWERTY layout was to prevent typebar jams. This is a popular account, but it is disputed: researchers such as Koichi and Motoko Yasuoka argue that the layout grew out of telegraph operators' needs, and there is no firm documentary proof of the anti-jam aim.",
+    "suggested": "Change the last note to \"According to a common account, the aim was to prevent jams, which allowed typing to proceed without interruption.\" and choice B to \"According to a common account, the layout was meant not to slow typists but to prevent jams that would interrupt them.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m2-27",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- Many people believe the QWERTY layout was designed to slow typists down.\n- Early typewriters could jam when neighboring typebars were struck in quick succession.\n- The layout separated some letters that are often typed together.\n- The aim was to prevent jams, which allowed typing to proceed without interruption.",
+   "stem": "The student wants to correct a common mistake about the QWERTY layout. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Early typewriters could jam when neighboring typebars were struck one after another.",
+    "B": "The layout was meant not to slow typists but to prevent jams that would interrupt them.",
+    "C": "Many people believe that the QWERTY layout was designed to slow typists down.",
+    "D": "The QWERTY layout separated some letters that are often typed together."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Correcting a mistake requires rejecting the belief and giving the true aim.\n\nA fails: it gives background without addressing the belief.\nC fails: it only states the mistake.\nD fails: it gives a feature without rejecting the belief.\n\n**Answer:** B",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY264",
+  "qid": "english-m1-15",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed the frame and choices so that only the key follows from the text.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The frame \"It would be a mistake to conclude from the high price alone that ______\" also fits A and B: a high price alone does not show that a third bidder took part or that the catalog gave the size correctly. The key is also awkwardly worded (\"was known by anyone to have\").",
+    "suggested": "Replace the last sentence with \"The high price therefore ______\" and the choices with A \"shows that no one other than the two dealers took part in the sale.\" B \"proves that the catalog gave the box's size incorrectly.\" C \"does not by itself show that anyone knew the box to have some special value.\" D \"means that the dealers offered no more for the box than its appearance would justify.\" Key C is unchanged."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-15",
+   "passage": "At a fictional estate auction, an unlabeled wooden box drew bids far above what its plain appearance would justify. The catalog described only its size, and the seller declined to comment. One bidder later said she had raised her offer simply because two experienced dealers were competing for it. The dealers, however, have never said why they wanted the box. It would therefore be a mistake to conclude from the high price alone that ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "any bidder other than the two dealers took part in the sale.",
+    "B": "the catalog gave the box’s size correctly.",
+    "C": "the box was known by anyone to have some special value.",
+    "D": "the dealers offered more for the box than its appearance would justify."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "At least one bidder raised her offer only because others were bidding, and the dealers’ reasons are unknown.\n\nSo the price does not show that anyone knew of a special value.\n\nA fails: the text reports another bidder’s own statement, and the price is not the issue there.\nB fails: nothing about the price or the bidding bears on the accuracy of the size.\nD fails: the text states that the bids were far above what the appearance would justify.\n\n**Answer:** C",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY264",
+  "qid": "english-m1-23",
+  "round": "r1",
+  "action": "edit",
+  "note": "Made the redesign fit the whole grid on the screen, which explains why no scrolling was needed.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The cause given is illogical: enlarging an on-screen grid would normally require more scrolling, not let solvers see crossing answers \"without scrolling.\"",
+    "suggested": "Change to \"a redesign that fit the entire grid on the screen, which let solvers see crossing answers without scrolling.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-23",
+   "passage": "In a hypothetical study, solvers at a crossword website suddenly began finishing puzzles much faster one spring. The editors assumed that the clues had become easier. ______ the cause turned out to be a redesign that enlarged the on-screen grid, which let solvers see crossing answers without scrolling.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "For instance,",
+    "B": "Similarly,",
+    "C": "Instead,",
+    "D": "Consequently,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The real cause replaces the editors’ assumption, so “Instead” fits.\n\nA fails: the redesign is not an example of easier clues.\nB fails: the sentence does not add a parallel case.\nD fails: the redesign did not result from the editors’ assumption.\n\n**Answer:** C",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY265",
+  "qid": "english-m1-08",
+  "round": "r1",
+  "action": "edit",
+  "note": "Corrected the typical size of a bookmobile collection.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The text says generally that \"a bookmobile carries a few hundred items,\" and the vehicle is described as large. Full-size bookmobiles typically carry a few thousand items, so the figure is misleading.",
+    "suggested": "Change \"a few hundred items\" to \"a few thousand items\" in the passage and in choice B."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-08",
+   "passage": "In a hypothetical training program for bookmobile staff, newcomers usually expect the hard part to be driving the large vehicle. Trainers report otherwise: most trainees handle the road competently within a week, but for months they misjudge what to load. A branch library can offer whatever its shelves hold, whereas a bookmobile carries a few hundred items, so each title brought for one stop displaces a title that someone at another stop might have wanted. Trainees improve mainly by riding the same route repeatedly and noting who asks for what.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": {
+    "A": "Bookmobile trainees find driving the large vehicle so difficult that they have little time left to learn what readers at each stop want.",
+    "B": "Bookmobiles serve readers less well than branch libraries do because they can carry only a few hundred items, far fewer than a branch can shelve.",
+    "C": "Repeating a route is the quickest way for trainees to become competent drivers of a bookmobile.",
+    "D": "For new bookmobile staff, choosing what to carry is a more lasting challenge than driving, and it is learned largely through experience on a route."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text corrects an expectation (driving) with the real difficulty (selection) and says how it is learned.\n\nA fails: most trainees handle the road competently within a week.\nB fails: the limited space explains why loading is hard; no overall judgment of service is made.\nC fails: route riding improves choices about what to load, not driving.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY265",
+  "qid": "english-m1-18",
+  "round": "r1",
+  "action": "edit",
+  "note": "Reworded the first sentence so that it matches the form being turned in.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: \"check in the clipboard\" is confusing: it reads as \"look in the clipboard\" or as checking in at reception, and it does not match the next sentence, in which the patient leaves a form.",
+    "suggested": "Change the first sentence to \"In a hypothetical clinic, the final thing a patient does before leaving the waiting room is turn in a form.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-18",
+   "passage": "In a hypothetical clinic, the final thing a patient does before leaving the waiting room is check in the clipboard. After the nurse calls a name, the patient ______ the completed form at the desk.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "leaving",
+    "B": "leaves",
+    "C": "to leave",
+    "D": "having left"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The subject “the patient” needs a finite verb; the present “leaves” matches “calls” and “does.”\n\nA fails: “leaving” alone cannot be the main verb.\nC fails: an infinitive cannot be the main verb.\nD fails: “having left” is a participle phrase, not a finite verb.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY265",
+  "qid": "english-m2-18",
+  "round": "r1",
+  "action": "edit",
+  "note": "Put the opening sentence in the past tense to match the rest.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The narration shifts tense without reason: \"locks up and leaves\" (present) is followed by \"reached,\" \"did she realize,\" and \"hurried\" (past). In an item that tests verb tense, this confuses the time frame.",
+    "suggested": "Change the first sentence to \"In a short story, a night librarian locked up and left.\" Key C is unchanged."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "In a short story, a night librarian locks up and leaves. Only when she reached her bus stop did she realize that the lamp in the reading room ______ on all evening with a scarf draped over it, and she hurried back.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "is",
+    "B": "will be",
+    "C": "had been",
+    "D": "has been"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The lamp’s being on came before she realized it, so the past perfect “had been” is needed.\n\nA fails: present “is” clashes with the past “did she realize.”\nB fails: future “will be” cannot describe the evening already past.\nD fails: “has been” ties the action to the present, not to the past moment of realizing.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY266",
+  "qid": "english-m2-23",
+  "round": "r1",
+  "action": "edit",
+  "note": "Drawing from memory now tests recall only.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage says drawing a logo from memory 'tests recognition and recall'. Drawing from memory without seeing the logo is a test of free recall; recognition is the separate ability to identify the logo when it is shown.",
+    "suggested": "Change 'which tests recognition and recall rather than taste' to 'which tests recall rather than taste'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-23",
+   "passage": "A company might judge a new logo simply by asking people whether they like it. ______ it could measure how many of them can draw the logo from memory a week later, which tests recognition and recall rather than taste.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Alternatively,",
+    "B": "As a consequence,",
+    "C": "Specifically,",
+    "D": "Similarly,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The second sentence offers a different way of judging, so “Alternatively” fits.\n\nB fails: the second measure does not result from the first.\nC fails: drawing from memory is not a detail of asking about liking.\nD fails: the sentence stresses that the two tests measure different things.\n\n**Answer:** A",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY267",
+  "qid": "english-m1-10",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choice D now quotes the story itself instead of the introductory sentence.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The stem asks for a 'quotation from the story', but choice D ('Ines has found her late uncle’s wall calendar.') is quoted from the editor's introductory sentence, not from the story text, so it is not a quotation from the story at all.",
+    "suggested": "Replace D with a real line of the story, e.g. '“Only one square, the second Friday in May, held a small penciled circle with nothing written beside it.”' trimmed to '“Only one square, the second Friday in May, held a small penciled circle . . .”'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-10",
+   "passage": "The following text is from an original short story. Ines has found her late uncle’s wall calendar.\n\nEvery month had its appointments in neat blue ink. Only one square, the second Friday in May, held a small penciled circle with nothing written beside it. Ines asked her mother, then her aunt. Neither could say what it was for.",
+   "stem": "Which quotation from the story most effectively illustrates that the meaning of the marked date remains unknown to the family?",
+   "choices": {
+    "A": "“Every month had its appointments in neat blue ink.”",
+    "B": "“Neither could say what it was for.”",
+    "C": "“Ines asked her mother, then her aunt.”",
+    "D": "“Ines has found her late uncle’s wall calendar.”"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The quoted sentence states directly that neither relative knew the purpose of the mark.\n\nA fails: this describes the other, explained entries.\nC fails: asking shows curiosity but not the outcome.\nD fails: finding the calendar says nothing about what anyone knows.\n\n**Answer:** B",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY267",
+  "qid": "english-m2-18",
+  "round": "r1",
+  "action": "edit",
+  "note": "Removed the reference to a story that was never introduced.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: 'the small telegraph office in the story' refers to a story that has never been mentioned, so a student will look for missing context.",
+    "suggested": "Change 'at the small telegraph office in the story' to 'at the small telegraph office' (or open with 'In an original story,')."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-18",
+   "passage": "By the time the first messages of the morning arrived at the small telegraph office in the story, Hilda ______ the stove, swept the floor, and checked the line.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "lights",
+    "B": "will light",
+    "C": "had lit",
+    "D": "has lit"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "“By the time ... arrived” marks actions finished before a past moment, which calls for the past perfect.\n\nA fails: the present tense clashes with “arrived” and with the past forms “swept” and “checked.”\nB fails: the future does not fit a past narrative.\nD fails: the present perfect cannot describe an action completed before a past event.\n\n**Answer:** C",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY268",
+  "qid": "english-m1-17",
+  "round": "r1",
+  "action": "edit",
+  "note": "Removed the reference to a story that was never introduced.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: 'When two people in the story greet each other awkwardly' refers to a story never introduced; the rest of the passage is a general statement about people ('they usually laugh'), so the phrase is confusing.",
+    "suggested": "Delete 'in the story': 'When two people greet each other awkwardly, ...'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-17",
+   "passage": "When two people in the story greet each other awkwardly, one offering a hand just as the other bows, they usually laugh and try again. The second attempt tends to go ______ each now knows what the other expects.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "smoothly; after all,",
+    "B": "smoothly, after all,",
+    "C": "smoothly after all",
+    "D": "smoothly, after all"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Two independent clauses (\"The second attempt tends to go smoothly\" and \"each now knows...\") need a semicolon or period. \"After all\" then introduces the second with a comma.\n\nB fails: commas around \"after all\" leave a comma splice.\nC fails: with no punctuation the two sentences run together.\nD fails: a single comma leaves the two clauses run together.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY270",
+  "qid": "english-m1-05",
+  "round": "r1",
+  "action": "edit",
+  "note": "The example now uses words that differ only in sounds that look alike on the lips.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The underlined example is meant to show context resolving a word that is unclear on the lips, but 'bread' and 'dread' are not lip-reading look-alikes: 'b' is made with visibly closed lips and 'd' is not. This also does not match the passage's own confusable set 'p,' 'b,' 'm'.",
+    "suggested": "Use words that differ only in p/b/m: 'can reasonably guess that an unclear word is “meat” and not “beat.”'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-05",
+   "passage": "People who begin learning to read lips often try to catch every sound, one after another. The effort usually fails, since sounds such as “p,” “b,” and “m” look nearly alike on the mouth. Instructors therefore encourage beginners to watch for whole phrases and to use the topic of the conversation as a guide. <u>A learner who knows that two friends are discussing dinner can reasonably guess that an unclear word is “bread” and not “dread” or “bred.”</u>",
+   "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": {
+    "A": "It introduces a new difficulty that the rest of the text then tries to explain.",
+    "B": "It questions whether the instructors’ advice is useful to beginners.",
+    "C": "It restates the reason that reading sound by sound tends to fail.",
+    "D": "It illustrates how the recommended strategy can resolve an unclear word."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence before it advises using the topic as a guide, and the underlined sentence gives a case of doing that.\n\nA fails: The difficulty is introduced earlier, and the text does not go on after this sentence.\nB fails: The sentence supports the advice and raises no doubt.\nC fails: It shows a solution and does not repeat why lookalike sounds cause trouble.\n\n**Answer:** D",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY270",
+  "qid": "english-m1-09",
+  "round": "r1",
+  "action": "edit",
+  "note": "Reworded the key in clear, idiomatic English.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The key, A, reads 'unless they are proven checked', which is unidiomatic and unclear English.",
+    "suggested": "Change A to 'The shop rejects electrical items unless they come with proof of a safety check.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-09",
+   "passage": "A thrift shop in a short story accepts almost any donation: chipped frames, single bookends, coats missing a button. Its one firm refusal is anything with a plug. The volunteers have no way to test wiring safely. The exception to that refusal is a lamp or appliance that arrives with a dated certificate from a repair service, which the shop will gladly shelve.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": {
+    "A": "The shop rejects electrical items unless they are proven checked.",
+    "B": "The shop prefers damaged goods to goods that are in working condition.",
+    "C": "The volunteers have learned to test wiring so that more items can be sold.",
+    "D": "The shop refuses any donation that is missing one of its parts."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The shop refuses plugged items because it cannot test them, but accepts one that comes with a repair certificate.\n\nB fails: Accepting chipped items does not mean they are preferred.\nC fails: The text says the volunteers have no safe way to test wiring.\nD fails: Coats missing a button and single bookends are accepted.\n\n**Answer:** A",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY270",
+  "qid": "english-m2-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible choice “In fact,” with “By contrast,” which cannot fit.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'In fact,' (D) is defensible: 'A child cannot tell how much is in her piggy bank . . . In fact, she refuses to guess aloud, saying only that it has grown heavy' reads naturally as an intensifying elaboration of her uncertainty, alongside the causal 'Accordingly,'.",
+    "suggested": "Replace choice D with 'For example,'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "A child in a short story cannot tell how much is in her piggy bank, since its china sides show nothing and it has no opening below. ______ she refuses to guess aloud, saying only that it has grown heavy.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Accordingly,",
+    "B": "Meanwhile,",
+    "C": "Likewise,",
+    "D": "In fact,"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Because she cannot see or count the money, she does not guess: a result.\n\nB fails: No second event at the same time is being introduced.\nC fails: The second sentence does not add a similar case.\nD fails: The sentence does not strengthen or correct the first; it follows from it.\n\n**Answer:** A",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY271",
+  "qid": "english-m1-11",
+  "round": "r1",
+  "action": "edit",
+  "note": "Corrected the column header and made the table title agree with the text, which describes several copyists.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The first column is headed 'Century of copy', but its rows are 'First copy', 'Second copy', 'Third copy'; no century is given, so the header does not describe the entries.",
+    "suggested": "Change the header 'Century of copy' to 'Copy'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-11",
+   "passage": "**Marks counted in a hypothetical study of one scribe’s pages**\n\n| Century of copy | Pages examined | Commas | Semicolons |\n|---|---|---|---|\n| First copy | 40 | 120 | 8 |\n| Second copy | 40 | 200 | 8 |\n| Third copy | 40 | 310 | 9 |\n\nIn an invented project, a class counted punctuation marks in three copies of the same text, made at different times. To compare the copies fairly, they examined the same number of pages in each. They concluded that later copyists added commas much more often than they added semicolons: ______",
+   "stem": "Which choice most effectively uses data from the table to complete the statement?",
+   "choices": {
+    "A": "from the first copy to the third, commas rose from 120 to 310, while semicolons rose only from 8 to 9.",
+    "B": "the third copy has 310 commas and 40 examined pages.",
+    "C": "semicolons stayed at exactly 8 in both the first and the second copies, although 40 pages of each copy were examined.",
+    "D": "each of the three copies had 40 pages examined."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The claim compares growth in two marks, so it needs both changes: a large rise in commas and a tiny rise in semicolons.\n\nB fails: it gives no earlier comma count and nothing about semicolons.\nC fails: it says nothing about commas.\nD fails: it shows the comparison was fair but not how the marks changed.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY271",
+  "qid": "english-m2-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible choice “frequent” with “surprising.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B 'frequent' is defensible. A stricter rule yields more rejected honest owners and a looser rule more successful impostors, so by setting the strictness the manager literally decides which error is more frequent. That fits 'No level of strictness is free of cost; a manager can only decide which error is more ______' as well as 'tolerable' does.",
+    "suggested": "Replace choice B 'frequent' with a word that cannot fit, such as 'accidental'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-03",
+   "passage": "A lost property office that asks claimants for detailed descriptions will turn away more impostors, but it will also frustrate honest owners who cannot recall every scratch on an umbrella. No level of strictness is free of cost; a manager can only decide which error is more ______.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "preventable",
+    "B": "frequent",
+    "C": "deliberate",
+    "D": "tolerable"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Every level of strictness causes some mistake, so the manager chooses which kind of mistake is easier to accept: tolerable.\n\nA fails: the text says each setting has a cost; asking which error is preventable misses that the manager must accept one.\nB fails: frequency is something to be observed, not decided by a manager’s judgment.\nC fails: neither admitting impostors nor frustrating owners is presented as intentional.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY271",
+  "qid": "english-m2-05",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the false claim about gaps in page numbers with the real practice of filling blank pages at the end of a book.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The passage presents as real practice that printers fill a mid-book gap in page numbering, left by a cut chapter, with a list of the publisher's other titles. A numbering gap is not blank space to fill. The real practice is that lists of other titles fill blank pages left at the end of a book because pages are printed in fixed-size groups.",
+    "suggested": "Rewrite the first two sentences: 'Because a book's pages are printed in large folded sheets, a few may be left blank at the end. Rather than waste them, some publishers fill the space with a list of their other titles.' In choice A change 'a gap left by a cut' to 'leftover space'; in choice C change 'renumbering' to 'printing'; change choice B to 'To argue that publishers should never leave any pages blank at the end of a book'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-05",
+   "passage": "When a publisher cuts a chapter late in production, the later page numbers may not be reset, leaving a gap. Rather than pay to renumber everything, some printers fill the space with a list of the publisher’s other titles. A leftover problem thus becomes free advertising.",
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices": {
+    "A": "To show how a gap left by a cut can be turned to a useful purpose",
+    "B": "To argue that publishers should never cut a chapter once production of a book is late",
+    "C": "To explain the steps involved in renumbering a book",
+    "D": "To compare the costs of two kinds of advertising"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text describes the gap and how some printers use it for advertising.\n\nB fails: no rule about cutting chapters is urged.\nC fails: renumbering is avoided, not explained.\nD fails: only one kind of advertising appears.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY272",
+  "qid": "english-m1-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced “Only then,” which required inverted word order, with “Finally,”.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The key makes an ungrammatical sentence. Fronted 'Only then' requires subject-auxiliary inversion ('Only then, as she was packing up, did she notice'), but the passage has 'she noticed'. No choice is therefore fully correct.",
+    "suggested": "Change choice D from 'Only then,' to 'Finally,' (key stays D)."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-24",
+   "passage": "A fictional clock repairer spent a whole afternoon adjusting the springs of an old mantel clock that would not keep time. She cleaned every gear twice. ______ as she was packing up, she noticed that the shelf it stood on tilted slightly to one side.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Similarly,",
+    "B": "For example,",
+    "C": "Therefore,",
+    "D": "Only then,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text describes long work followed by a late discovery; “Only then” marks that the noticing came after all that effort.\n\nA fails: the discovery is not similar to cleaning the gears.\nB fails: noticing the shelf is not an example of the earlier work.\nC fails: the noticing is not a result of the cleaning.\n\n**Answer:** D",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY273",
+  "qid": "english-m1-12",
+  "round": "r1",
+  "action": "edit",
+  "note": "The alt text now gives the chart’s actual title.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The figure's alt text says the chart is titled 'Correct Product Named', but the image is titled 'Participants' Answers'. The alt-text title is also wrong for a chart that shows slogan recall as well as product naming.",
+    "suggested": "In the alt text replace 'Bar chart titled Correct Product Named.' with 'Bar chart titled Participants’ Answers.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-12",
+   "passage": "![Bar chart titled Correct Product Named. Vertical axis: percent of participants, 0 to 100. Rhyming slogan: recalled the slogan 80, named the product 35. Plain slogan: recalled the slogan 50, named the product 45.](new:fig1)\n\nIt is easy to suppose that a slogan people remember is also one that tells them what is being sold. In a hypothetical test, participants heard one of two slogans and later answered questions about it. The rhyming slogan shows why the supposition can be wrong: ______",
+   "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+   "choices": {
+    "A": "80 percent of participants recalled it, compared with 50 percent for the plain slogan.",
+    "B": "80 percent of participants recalled it, but only 35 percent named its product.",
+    "C": "45 percent of participants who heard the plain slogan named its product.",
+    "D": "35 percent of participants named its product, and even fewer recalled the slogan."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "chart",
+     "alt": "Bar chart titled Correct Product Named. Vertical axis: percent of participants, 0 to 100. Rhyming slogan: recalled the slogan 80, named the product 35. Plain slogan: recalled the slogan 50, named the product 45.",
+     "spec": {
+      "type": "bar",
+      "title": "Participants' Answers",
+      "categories": [
+       "Rhyming slogan",
+       "Plain slogan"
+      ],
+      "y": [
+       0,
+       100,
+       10
+      ],
+      "ylabel": "Percent",
+      "series": [
+       {
+        "name": "Recalled slogan",
+        "values": [
+         80,
+         50
+        ]
+       },
+       {
+        "name": "Named product",
+        "values": [
+         35,
+         45
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "explanation": "The point is the gap between remembering the rhyme (80) and knowing the product (35).\n\nA fails: it shows the rhyme is memorable but says nothing about the product.\nC fails: it concerns only the plain slogan.\nD fails: it misreads the chart: more participants recalled the slogan than named the product.\n\n**Answer:** B",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY274",
+  "qid": "english-m1-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the near synonym “imaginary” with “undeniable.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choices A 'imaginary' and D 'illusory' are near synonyms here: an advantage that disappears once lost time is counted can be called either. A careful reader cannot rule out A.",
+    "suggested": "Replace choice A 'imaginary' with 'undeniable'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-03",
+   "passage": "Safety pins and plain straight pins can both hold two layers of cloth. In a hypothetical comparison, a tailor finds the straight pin quicker to insert but notes that its advantage is ______: in garments that are then moved or tried on, pins slip out so often that the minutes saved are spent finding and replacing them.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "imaginary",
+    "B": "permanent",
+    "C": "cumulative",
+    "D": "illusory"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The pin really is quicker to insert, but the gain disappears later, so the advantage only seems to be one.\n\nA fails: the speed at insertion is real and observed, so it is not made up; it just fails to deliver a net gain.\nB fails: the advantage is canceled by later delays, so it does not last.\nC fails: nothing suggests the advantage builds up over time; later delays cancel it.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY274",
+  "qid": "english-m1-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "The last clause now refers to the dim light, the problem that the text states.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The last clause says the magnifying glasses did not help 'with the glare', but no glare has been mentioned; the stated problem is that the cases were too dim. The clause confuses the reader about what the problem was.",
+    "suggested": "Change 'though not with the glare' to 'though not with the dimness'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-24",
+   "passage": "A fictional museum’s coin cases were too dim for visitors to read the dates, but brighter lamps would have warmed the displays. ______ the staff added magnifying glasses beside each case, which helped with the small lettering, though not with the glare.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Similarly,",
+    "B": "Instead,",
+    "C": "For example,",
+    "D": "Previously,"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The staff rejected brighter lamps and did something else.\n\nA fails: nothing comparable came before.\nC fails: the magnifiers are not an example of the problem.\nD fails: the action follows the problem; it does not precede it.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY274",
+  "qid": "english-m2-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible choice “confidence” with “reluctance.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice A 'confidence' is defensible: 'quiet confidence' is a common collocation, and Ben calmly flexing his fingers, finding his place and typing on despite the snickering fits it. Nothing in the text rules it out in favor of 'resolve'.",
+    "suggested": "Replace choice A 'confidence' with a word that cannot fit, such as 'amusement'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-04",
+   "passage": "The following text is from an original short story.\n\nAt the typing contest, Ben’s keyboard stuck twice in the first minute, and a boy beside him snickered. Ben did not raise his hand to quit. He flexed his fingers, found his place in the passage, and typed on with a quiet ______ that his teacher remembered long after she had forgotten who won.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "confidence",
+    "B": "resolve",
+    "C": "delight",
+    "D": "haste"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "He keeps going despite trouble and mockery, which shows determination.\n\nA fails: his equipment is failing and he is mocked, so the text shows persistence more than certainty of success.\nC fails: nothing suggests he is enjoying himself.\nD fails: he pauses to flex and find his place, so rushing is not the point.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY274",
+  "qid": "english-m2-08",
+  "round": "r1",
+  "action": "edit",
+  "note": "Exchanged choices B and C so that the supported answer stands at the slot’s key letter, B.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: The key B is wrong. The passage says small radios 'cannot follow this rule', so the ferrite antenna does not follow the length rule, and no full-length wire is mentioned. C is the supported answer: the antenna departs from the rule, fits a small device, and is 'weaker than a full-size antenna would be, but strong enough'.",
+    "suggested": "Change the key from B to C."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "A familiar rule of thumb holds that a simple wire antenna works best when its length suits the wavelength it is meant to receive, so that a longer wavelength calls for a longer wire. Small radios that must pick up very long waves cannot follow this rule, since a suitable straight wire would be far larger than the device. Many instead wind a fine wire around a rod of ferrite, a material that concentrates the magnetic part of the signal. The result is weaker than a full-size antenna would be, but strong enough for powerful stations.",
+   "stem": "Based on the text, what is true of the ferrite antenna in small radios?",
+   "choices": {
+    "A": "It outperforms a full-length wire because ferrite concentrates the signal.",
+    "B": "It follows the length rule by winding a full-length wire into a small space.",
+    "C": "It departs from the usual sizing rule and accepts some loss in exchange for compactness.",
+    "D": "It can receive long waves only from stations that are located very near the radio."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "It is used where the length rule cannot be followed, and it is weaker than a full-size antenna but still useful.\n\nA fails: the text says it is weaker than a full-size antenna.\nC fails: the text says these radios cannot follow the rule; nothing says the wound wire is full length.\nD fails: the condition given is powerful stations, not nearby ones.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY275",
+  "qid": "english-m2-17",
+  "round": "r1",
+  "action": "edit",
+  "note": "Put the passage in the present tense to agree with the key.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The key 'shows' creates an unexplained tense shift: the programmer 'set' a phone and 'scheduled' a call, and the app 'displayed' a list that 'shows' the time. The narrative calls for 'showed', which is not offered.",
+    "suggested": "Put the passage in the present: 'a programmer sets a phone to one city and schedules a call with someone in another. The list of meetings that the app displays ______ the start time in both places.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-17",
+   "passage": "To test whether a travel app handles time zones correctly, a programmer set a phone to one city and scheduled a call with someone in another. The list of meetings that the app displayed ______ the start time in both places.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "shows",
+    "B": "show",
+    "C": "are showing",
+    "D": "have shown"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The subject is the singular \"list,\" not \"meetings,\" so the verb must be singular: \"shows.\"\n\nB fails: \"show\" is plural.\nC fails: \"are showing\" is plural.\nD fails: \"have shown\" is plural.\n\n**Answer:** A",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY257",
+  "qid": "english-m1-25",
+  "round": "r1",
+  "action": "edit",
+  "note": "correct text moved to the planned key letter",
+  "problems": [
+   {
+    "kind": "review",
+    "verdict": "key_wrong",
+    "reason": "The key B only repeats the mistaken belief, while C alone refutes it with the over-50% figure, so the key should be C.",
+    "proof": "The goal is to correct the common belief that a shared birthday in a small group is very unlikely. Choice B (the key) only restates that belief (\"Many people believe that a shared birthday is very unlikely in a small group\") and gives nothing that contradicts it, so it cannot correct it. Choice C acknowledges the belief (\"may seem unlikely\") and refutes it with the fact in the fourth note (among 23 people the chance is just over 50%). A gives only assumptions and D gives only the number of pairs; neither mentions the belief or the probability. Only C meets the goal.",
+    "issues": [
+     {
+      "kind": "wrong_key",
+      "severity": "content",
+      "source": "question",
+      "detail": "The key is B, \"Many people believe that a shared birthday is very unlikely in a small group,\" which only repeats the mistaken belief; C is the choice that corrects it."
+     }
+    ],
+    "proposed_fix": {
+     "key": "C"
+    },
+    "proposed_key": "C",
+    "solvers": [
+     {
+      "qid": "english-m1-25",
+      "answer": "C",
+      "confidence": "high",
+      "reasoning": "C states the belief and corrects it with the over-50% chance among 23 people."
+     },
+     {
+      "qid": "english-m1-25",
+      "answer": "C",
+      "confidence": "high",
+      "reasoning": "It contrasts the belief with the over-50% figure for 23 people."
+     }
+    ],
+    "flags": [
+     "solver disagrees with key: solver 1 says C, key B",
+     "solver disagrees with key: solver 2 says C, key B"
+    ]
+   }
+  ],
+  "before": {
+   "qid": "english-m1-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- A common belief holds that sharing a birthday within a small group is very unlikely.\n- There are 365 possible birthdays, ignoring leap day.\n- In a group of 23 people, there are 253 possible pairs.\n- The chance that at least two of 23 people share a birthday is just over 50%.\n- This result assumes that all birthdays are equally likely.",
+   "stem": "The student wants to correct the common belief. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "There are 365 possible birthdays if leap day is ignored, and all are assumed equally likely.",
+    "B": "Many people believe that a shared birthday is very unlikely in a small group.",
+    "C": "A shared birthday may seem unlikely, but among just 23 people the chance of one is over 50%.",
+    "D": "A group of 23 people contains 253 possible pairs."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Correcting the belief means stating it and giving the fact that overturns it.\n\nA fails: this gives assumptions without addressing the belief.\nC fails: this only states the mistaken belief.\nD fails: the number of pairs alone does not say the belief is wrong.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY257",
+  "qid": "english-m2-09",
+  "round": "r1",
+  "action": "edit",
+  "note": "correct text moved to the planned key letter",
+  "problems": [
+   {
+    "kind": "review",
+    "verdict": "key_wrong",
+    "reason": "The key D concerns price and is irrelevant to the claim, while C alone shows extra time and labor per sheet, so the key should be C.",
+    "proof": "The owner's claim is that each sheet cost labor and time well beyond the minute under the lamp. Support must therefore show extra work or time per sheet after or besides exposure. Choice D (the key) says only that the price matched competitors' prices, which gives no information about time or labor per sheet, so it does not support the claim. Choice C says each sheet had to be washed, hung up, and left to dry after exposure, which is exactly additional labor and time per sheet. A (who the customers were) and B (lasting color) also say nothing about time or labor. Only C supports the claim.",
+    "issues": [
+     {
+      "kind": "wrong_key",
+      "severity": "content",
+      "source": "question",
+      "detail": "The key is D, \"The shop charged the same price for a copy as its competitors did,\" which says nothing about time or labor per sheet; C is the choice that supports the owner."
+     }
+    ],
+    "proposed_fix": {
+     "key": "C"
+    },
+    "proposed_key": "C",
+    "solvers": [
+     {
+      "qid": "english-m2-09",
+      "answer": "C",
+      "confidence": "high",
+      "reasoning": "Washing, hanging and drying each sheet shows time spent well beyond the minute under the lamp."
+     },
+     {
+      "qid": "english-m2-09",
+      "answer": "C",
+      "confidence": "high",
+      "reasoning": "Washing, hanging and drying show each copy took labor beyond exposure."
+     }
+    ],
+    "flags": [
+     "solver disagrees with key: solver 1 says C, key D",
+     "solver disagrees with key: solver 2 says C, key D"
+    ]
+   }
+  ],
+  "before": {
+   "qid": "english-m2-09",
+   "passage": "A blueprint-copying shop in a fictional city is described by its owner as having made every copy a small labor. Each sheet, she says, cost time well beyond the minute or so it spent under the lamp.",
+   "stem": "Which finding, if true, would most directly support the owner’s description?",
+   "choices": {
+    "A": "The shop’s customers were mostly architects with offices nearby.",
+    "B": "The blue color of the copies stayed bright for many years.",
+    "C": "After exposure, each sheet had to be washed, hung up, and left to dry before it could be delivered.",
+    "D": "The shop charged the same price for a copy as its competitors did."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Washing and drying are extra work and time beyond the exposure.\n\nA fails: who the customers were does not bear on the time per copy.\nB fails: lasting color concerns quality, not effort.\nC fails: price matching says nothing about time spent.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY258",
+  "qid": "math-m1-14",
+  "round": "r1",
+  "action": "edit",
+  "note": "whole number of gold tokens",
+  "problems": [
+   {
+    "kind": "review",
+    "verdict": "key_correct",
+    "reason": "The key 5 is right since 5x + 4(5x) = 125 gives x = 5, but the number of gold tokens comes out as 20/3; changing 15y to 20y makes it 5 and keeps the key.",
+    "proof": null,
+    "issues": [
+     {
+      "kind": "other",
+      "severity": "content",
+      "source": "question",
+      "detail": "The context is impossible: with \"\\(5x+15y=125\\)\" and gold points equal to 4 times blue points, \\(15y=100\\), so the player would hold \\(y=\\frac{20}{3}\\) gold tokens, which is not a whole number."
+     }
+    ],
+    "proposed_fix": {
+     "stem": "\\(5x+20y=125\\)\n\nIn a board game, the equation above relates the number of blue tokens, \\(x\\), and the number of gold tokens, \\(y\\), held by a player whose tokens are worth 125 points in all. The term \\(20y\\) represents the points from gold tokens. If the player’s gold tokens are worth 4 times as many points as the player’s blue tokens, how many blue tokens does the player have?"
+    },
+    "proposed_key": null,
+    "solvers": [
+     {
+      "qid": "math-m1-14",
+      "answer": "5",
+      "confidence": "medium",
+      "reasoning": "With 15y = 4(5x), 25x = 125 and x = 5. The context is flawed, since the gold tokens would be worth 100 points and y = 100/15 is not a whole number of tokens."
+     },
+     {
+      "qid": "math-m1-14",
+      "answer": "5",
+      "confidence": "high",
+      "reasoning": "15y=4(5x) gives 25x=125."
+     }
+    ],
+    "flags": [
+     "solver not sure: solver 1 medium"
+    ]
+   }
+  ],
+  "before": {
+   "qid": "math-m1-14",
+   "passage": null,
+   "stem": "\\(5x+15y=125\\)\n\nIn a board game, the equation above relates the number of blue tokens, \\(x\\), and the number of gold tokens, \\(y\\), held by a player whose tokens are worth 125 points in all. The term \\(15y\\) represents the points from gold tokens. If the player’s gold tokens are worth 4 times as many points as the player’s blue tokens, how many blue tokens does the player have?",
+   "choices": null,
+   "key": "5",
+   "accepted": [
+    "5"
+   ],
+   "figures": [],
+   "explanation": "The term \\(5x\\) is the points from blue tokens, so \\(15y=4(5x)=20x\\).\n\nThen \\(5x+20x=125\\), so \\(x=5\\).\n\n**Answer:** 5",
+   "check": "x,y=sp.symbols('x y');s=sp.solve([5*x+15*y-125,15*y-4*5*x],[x,y]);value=s[x]",
+   "skill": "Linear equations in two variables",
+   "domain": "Algebra",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY274",
+  "qid": "english-m2-06",
+  "round": "r1",
+  "action": "edit",
+  "note": "correct text moved to the planned key letter",
+  "problems": [
+   {
+    "kind": "review",
+    "verdict": "key_wrong",
+    "reason": "The underlined sentence says when the forecasters' judgments diverge (B) and gives no reason for trusting any model, so the key C fails.",
+    "proof": "The underlined sentence, \"Their quarrel begins only when the models split,\" states when the disagreement starts. Choice C (the key) says it gives the reason one forecaster trusts the recently best model, but the sentence mentions neither forecaster individually, nor recent performance, nor any reason for trust; that forecaster first appears in the next sentence. Choice B matches: the previous sentence says both see identical maps and model runs (shared information), the underlined sentence names the circumstance (the models split), and the following sentences give the two differing judgments. A contradicts \"both see identical maps and model runs,\" and D contradicts \"Neither choice is careless,\" since both forecasters use the models. Only B is correct.",
+    "issues": [
+     {
+      "kind": "wrong_key",
+      "severity": "content",
+      "source": "question",
+      "detail": "The key is C, \"It gives the reason one forecaster trusts the model that has recently performed best,\" but the underlined sentence says only when the quarrel begins; B describes it correctly."
+     }
+    ],
+    "proposed_fix": {
+     "key": "B"
+    },
+    "proposed_key": "B",
+    "solvers": [
+     {
+      "qid": "english-m2-06",
+      "answer": "B",
+      "confidence": "high",
+      "reasoning": "The forecasters share the same data; the sentence marks the point, when models split, at which their judgments diverge."
+     },
+     {
+      "qid": "english-m2-06",
+      "answer": "B",
+      "confidence": "high",
+      "reasoning": "It marks the point at which identical data lead to different judgments."
+     }
+    ],
+    "flags": [
+     "solver disagrees with key: solver 1 says B, key C",
+     "solver disagrees with key: solver 2 says B, key C"
+    ]
+   }
+  ],
+  "before": {
+   "qid": "english-m2-06",
+   "passage": "Asked why two forecasters in the same office often disagree, people tend to assume that one has better data. In the hypothetical office described here, both see identical maps and model runs. <u>Their quarrel begins only when the models split.</u> Then one leans on the model that has lately performed best, while the other averages all of them, reasoning that a recent winning streak may be luck. Neither choice is careless; each rests on a different judgment about how much the recent past should count.",
+   "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": {
+    "A": "It confirms the common assumption by showing that one forecaster has information the other lacks.",
+    "B": "It identifies the circumstance in which shared information gives way to differing judgments.",
+    "C": "It gives the reason one forecaster trusts the model that has recently performed best.",
+    "D": "It states the author’s verdict that the models are too unreliable for either forecaster to use."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence pinpoints when the two, who see the same data, start to differ; the next sentences show their judgments.\n\nA fails: both forecasters see identical data.\nB fails: the sentence says when they disagree, not why anyone trusts a model.\nD fails: the author calls neither choice careless and gives no verdict against the models.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY274",
+  "qid": "english-m2-14",
+  "round": "r1",
+  "action": "edit",
+  "note": "correct text moved to the planned key letter",
+  "problems": [
+   {
+    "kind": "review",
+    "verdict": "key_wrong",
+    "reason": "The key B is not necessary because the unchanged line has a fixed capacity, while D follows directly from doubled demand on that line.",
+    "proof": "Choice B (the key) claims the line will \"necessarily carry exactly twice as many messages each hour.\" The line is unchanged and every message takes about the same time to send, so its hourly capacity is fixed. If the line was already more than half full, it cannot carry twice as many: for example, a line that can carry 10 messages an hour and already carries 8 cannot carry 16. So \"necessarily\" is false and B fails. Choice D follows: twice as many offices, each writing about as many messages as before, produce about twice the demand on a line of fixed capacity, so demand may exceed capacity and messages may wait. A fails because the time to send a message is unchanged, and C fails because nothing links message length to being understood. Only D is correct.",
+    "issues": [
+     {
+      "kind": "wrong_key",
+      "severity": "content",
+      "source": "question",
+      "detail": "The key is B, \"the central line will necessarily carry exactly twice as many messages each hour as before,\" but an unchanged line has a fixed capacity and need not be able to do this; D is the logical conclusion."
+     }
+    ],
+    "proposed_fix": {
+     "key": "D"
+    },
+    "proposed_key": "D",
+    "solvers": [
+     {
+      "qid": "english-m2-14",
+      "answer": "D",
+      "confidence": "high",
+      "reasoning": "Twice as many offices feed one unchanged line, so demand may exceed capacity and messages may queue."
+     },
+     {
+      "qid": "english-m2-14",
+      "answer": "D",
+      "confidence": "high",
+      "reasoning": "Twice the offices on an unchanged line can exceed capacity and cause waiting."
+     }
+    ],
+    "flags": [
+     "solver disagrees with key: solver 1 says D, key B",
+     "solver disagrees with key: solver 2 says D, key B"
+    ]
+   }
+  ],
+  "before": {
+   "qid": "english-m2-14",
+   "passage": "In a hypothetical telegraph network, each office can send only one message at a time over a single line, and every message takes about the same time to send. The company doubles the number of offices that feed one central line but leaves that line unchanged. Even if each office writes no more messages than before, ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "each message will now take about twice as long to travel from one end of the line to the other.",
+    "B": "the central line will necessarily carry exactly twice as many messages each hour as before.",
+    "C": "the offices will have to shorten their messages to half their former length to be understood.",
+    "D": "the central line may face more demand than it can handle, causing messages to wait."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Twice the offices at the same rate means about twice the messages wanting one unchanged line, which may exceed its capacity.\n\nA fails: sending time per message is unchanged; waiting is different from travel time.\nC fails: if the line is full it cannot carry twice as many, so this is not necessary.\nD fails: nothing about being understood depends on length.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "hard"
+  }
+ },
+ {
+  "day": "DAY251",
+  "qid": "english-m2-25",
+  "round": "r2",
+  "action": "edit",
+  "note": "Stem no longer says the gift is unwanted",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The stem says Mr. Okafor 'does not want' the gift, but no note says so; the notes say only that he has no space for it at home, and he displays it so the customer can see it is used. The goal rests on a premise the notes do not support.",
+    "suggested": "Change the stem to: 'The student wants to show how Mr. Okafor deals with a gift he has no room for at home.' Key C stays."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- This is a summary of an original short story written for this test.\n- Mr. Okafor is a clerk at a small post office.\n- A customer gives him a large ceramic frog to thank him.\n- He has no space for it at home.\n- He places it on the counter as a paperweight so that the customer can see it is used.",
+   "stem": "The student wants to show how Mr. Okafor deals with a gift he does not want. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "Mr. Okafor, a clerk at a small post office, receives a large ceramic frog from a grateful customer.",
+    "B": "Mr. Okafor has no space at home for the large ceramic frog that a customer gave him.",
+    "C": "With no room for the frog at home, Mr. Okafor uses it as a paperweight where the giver can see it.",
+    "D": "A customer thanks Mr. Okafor, a post office clerk, by giving him a large ceramic frog."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The goal asks what he does about the unwanted gift: he turns it into a paperweight that the giver can see.\n\nA fails: it reports the gift but not his response.\nB fails: it gives the problem without his solution.\nD fails: it describes the giving only.\n\n**Answer:** C",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "check": "",
+   "day": "DAY251",
+   "action": "edit",
+   "note": "Changed the doorstop on a counter to a paperweight in the note, the key and the explanation."
+  }
+ }
+]

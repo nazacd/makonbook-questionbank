@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 5,
+ "curves": [
+  {
+   "expr": "34-(x-5)**2",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Month",
+ "ylabel": "Stamps added"
+}

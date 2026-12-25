@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Errors by Practice Stage",
+ "categories": [
+  "Slow ×1",
+  "Slow ×5",
+  "Normal ×5",
+  "Fast ×5"
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "ylabel": "Total errors",
+ "xlabel": "Practice stage",
+ "series": [
+  {
+   "name": "Errors",
+   "values": [
+    40,
+    25,
+    35,
+    55
+   ]
+  }
+ ]
+}

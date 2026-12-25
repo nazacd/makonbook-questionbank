@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  28,
+  2
+ ],
+ "y": [
+  0,
+  500,
+  50
+ ],
+ "xnum": 4,
+ "ynum": 100,
+ "curves": [
+  {
+   "expr": "-3*x*(x-24)",
+   "domain": [
+    0,
+    24
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    12,
+    432
+   ],
+   "label": "(12, 432)",
+   "offset": [
+    0,
+    -14
+   ]
+  },
+  {
+   "at": [
+    24,
+    0
+   ],
+   "label": "(24, 0)",
+   "offset": [
+    10,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Price (dollars)",
+ "ylabel": "Daily revenue (dollars)"
+}

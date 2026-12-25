@@ -1,0 +1,12 @@
+[
+ {
+  "qid": "math-m1-14",
+  "answer": "5",
+  "choice_results": null,
+  "all_answers": [
+   "5"
+  ],
+  "method": "writer code, run again by script",
+  "code": "x,y=sp.symbols('x y');s=sp.solve([5*x+20*y-125,20*y-4*5*x],[x,y]);value=s[x]"
+ }
+]

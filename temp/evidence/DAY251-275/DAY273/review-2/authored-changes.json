@@ -1,0 +1,60 @@
+[
+ {
+  "qid": "english-m1-12",
+  "passage": "![Bar chart titled Participants’ Answers. Vertical axis: percent of participants, 0 to 100. Rhyming slogan: recalled the slogan 80, named the product 35. Plain slogan: recalled the slogan 50, named the product 45.](new:fig1)\n\nIt is easy to suppose that a slogan people remember is also one that tells them what is being sold. In a hypothetical test, participants heard one of two slogans and later answered questions about it. The rhyming slogan shows why the supposition can be wrong: ______",
+  "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+  "choices": {
+   "A": "80 percent of participants recalled it, compared with 50 percent for the plain slogan.",
+   "B": "80 percent of participants recalled it, but only 35 percent named its product.",
+   "C": "45 percent of participants who heard the plain slogan named its product.",
+   "D": "35 percent of participants named its product, and even fewer recalled the slogan."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar chart titled Participants’ Answers. Vertical axis: percent of participants, 0 to 100. Rhyming slogan: recalled the slogan 80, named the product 35. Plain slogan: recalled the slogan 50, named the product 45.",
+    "spec": {
+     "type": "bar",
+     "title": "Participants' Answers",
+     "categories": [
+      "Rhyming slogan",
+      "Plain slogan"
+     ],
+     "y": [
+      0,
+      100,
+      10
+     ],
+     "ylabel": "Percent",
+     "series": [
+      {
+       "name": "Recalled slogan",
+       "values": [
+        80,
+        50
+       ]
+      },
+      {
+       "name": "Named product",
+       "values": [
+        35,
+        45
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "explanation": "The point is the gap between remembering the rhyme (80) and knowing the product (35).\n\nA fails: it shows the rhyme is memorable but says nothing about the product.\nC fails: it concerns only the plain slogan.\nD fails: it misreads the chart: more participants recalled the slogan than named the product.\n\n**Answer:** B",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "easy",
+  "check": "",
+  "day": "DAY273",
+  "action": "edit",
+  "note": "The alt text now gives the chart’s actual title."
+ }
+]

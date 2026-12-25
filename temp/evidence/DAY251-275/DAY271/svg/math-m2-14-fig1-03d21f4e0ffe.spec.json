@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "4*x+17",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    17
+   ],
+   "label": "(0, 17)",
+   "offset": [
+    14,
+    14
+   ]
+  },
+  {
+   "at": [
+    6,
+    41
+   ],
+   "label": "(6, 41)",
+   "offset": [
+    14,
+    14
+   ]
+  }
+ ],
+ "xlabel": "Number of notebooks x",
+ "ylabel": "Cost y (dollars)"
+}

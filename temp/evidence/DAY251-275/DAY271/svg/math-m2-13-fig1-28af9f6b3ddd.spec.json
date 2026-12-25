@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  50,
+  5
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 10,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "450/x",
+   "domain": [
+    4.5,
+    50
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    10,
+    45
+   ],
+   "label": "(10, 45)",
+   "offset": [
+    14,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Rate r (MB per second)",
+ "ylabel": "Time T (seconds)"
+}

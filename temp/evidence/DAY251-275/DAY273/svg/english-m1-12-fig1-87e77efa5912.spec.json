@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Participants' Answers",
+ "categories": [
+  "Rhyming slogan",
+  "Plain slogan"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Percent",
+ "series": [
+  {
+   "name": "Recalled slogan",
+   "values": [
+    80,
+    50
+   ]
+  },
+  {
+   "name": "Named product",
+   "values": [
+    35,
+    45
+   ]
+  }
+ ]
+}

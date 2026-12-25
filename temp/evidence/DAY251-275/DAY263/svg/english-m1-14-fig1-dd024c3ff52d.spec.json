@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Average pleasantness rating of made-up words",
+ "categories": [
+  "Soft sounds",
+  "Harsh sounds"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Rating",
+ "xlabel": "Type of word",
+ "series": [
+  {
+   "name": "Heard aloud",
+   "values": [
+    8,
+    3
+   ]
+  },
+  {
+   "name": "Read silently",
+   "values": [
+    6,
+    5
+   ]
+  }
+ ]
+}

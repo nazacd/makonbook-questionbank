@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  96,
+  12
+ ],
+ "xnum": 1,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "24+12*x",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    24
+   ]
+  },
+  {
+   "at": [
+    2,
+    48
+   ]
+  },
+  {
+   "at": [
+    4,
+    72
+   ]
+  }
+ ],
+ "xlabel": "Number of pages",
+ "ylabel": "Fee (dollars)"
+}

@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  17,
+  1
+ ],
+ "y": [
+  0,
+  68,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "28+8*sqrt(x)",
+   "domain": [
+    0,
+    17
+   ]
+  }
+ ],
+ "xlabel": "Weight (ounces)",
+ "ylabel": "Cost (cents)"
+}

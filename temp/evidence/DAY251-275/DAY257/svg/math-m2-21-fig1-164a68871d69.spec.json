@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  72,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "64*0.75**x",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    64
+   ]
+  },
+  {
+   "at": [
+    1,
+    48
+   ]
+  },
+  {
+   "at": [
+    2,
+    36
+   ]
+  }
+ ],
+ "xlabel": "Time (months)",
+ "ylabel": "Ink (milliliters)"
+}

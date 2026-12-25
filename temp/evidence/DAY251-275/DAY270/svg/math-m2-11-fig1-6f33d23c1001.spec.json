@@ -1,0 +1,57 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  72,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "4+8*x",
+   "domain": [
+    0,
+    8
+   ]
+  },
+  {
+   "expr": "52-4*x",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    36
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    6.3,
+    62
+   ],
+   "text": "Tank A"
+  },
+  {
+   "at": [
+    6.8,
+    30
+   ],
+   "text": "Tank B"
+  }
+ ],
+ "xlabel": "Minutes after noon",
+ "ylabel": "Water (liters)"
+}

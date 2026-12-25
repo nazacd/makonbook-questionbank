@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Drivers Slowing at a Test Curve",
+ "categories": [
+  "No sign",
+  "Plain sign",
+  "Flashing sign"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Percent of drivers",
+ "xlabel": "Warning at the curve",
+ "series": [
+  {
+   "name": "Drivers",
+   "values": [
+    10,
+    30,
+    70
+   ]
+  }
+ ]
+}

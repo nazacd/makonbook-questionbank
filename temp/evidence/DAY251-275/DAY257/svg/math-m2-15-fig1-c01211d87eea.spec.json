@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  18,
+  1
+ ],
+ "y": [
+  0,
+  22,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "(17-x)/2",
+   "domain": [
+    0,
+    17
+   ]
+  },
+  {
+   "expr": "21-3*x",
+   "domain": [
+    0,
+    7
+   ]
+  }
+ ],
+ "xlabel": "Shirt price (dollars)",
+ "ylabel": "Hat price (dollars)"
+}

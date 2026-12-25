@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  5
+ ],
+ "y": [
+  0,
+  168,
+  12
+ ],
+ "xnum": 10,
+ "ynum": 24,
+ "curves": [
+  {
+   "expr": "3*x+42",
+   "domain": [
+    0,
+    40
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    10,
+    72
+   ],
+   "label": "(10, 72)",
+   "offset": [
+    10,
+    14
+   ]
+  },
+  {
+   "at": [
+    30,
+    132
+   ],
+   "label": "(30, 132)",
+   "offset": [
+    10,
+    14
+   ]
+  }
+ ],
+ "xlabel": "Weight (grams)",
+ "ylabel": "Postage (cents)"
+}

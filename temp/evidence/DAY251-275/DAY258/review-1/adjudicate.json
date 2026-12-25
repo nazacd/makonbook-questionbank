@@ -1,0 +1,59 @@
+[
+ {
+  "qid": "english-m2-02",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key C stands because \"adding thin slivers of metal until the line fit\" defines building up the space, while nothing in the text says the gaps were uneven or had to match, as \"even out\" would require."
+ },
+ {
+  "qid": "english-m2-21",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Both A and D are grammatical: \"Readers photograph the jacket, their friends pass the pictures along, and before long, people . . . can recognize its design\" is a correct series of three independent clauses, and \"jacket;\" also correctly joins the first clause to the rest."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "A striking book cover can travel far beyond the shop that first displays it. Readers photograph the ______ their friends pass the pictures along. Before long, people who have never opened the book can recognize its design."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key D is grammatical, but A is too, because commas can separate a series of three independent clauses ending in \"and\"; starting a new sentence at \"Before long\" would make A a comma splice and leave only D."
+ },
+ {
+  "qid": "math-m1-14",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "other",
+    "severity": "content",
+    "source": "question",
+    "detail": "The context is impossible: with \"\\(5x+15y=125\\)\" and gold points equal to 4 times blue points, \\(15y=100\\), so the player would hold \\(y=\\frac{20}{3}\\) gold tokens, which is not a whole number."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "\\(5x+20y=125\\)\n\nIn a board game, the equation above relates the number of blue tokens, \\(x\\), and the number of gold tokens, \\(y\\), held by a player whose tokens are worth 125 points in all. The term \\(20y\\) represents the points from gold tokens. If the player’s gold tokens are worth 4 times as many points as the player’s blue tokens, how many blue tokens does the player have?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key 5 is right since 5x + 4(5x) = 125 gives x = 5, but the number of gold tokens comes out as 20/3; changing 15y to 20y makes it 5 and keeps the key."
+ }
+]

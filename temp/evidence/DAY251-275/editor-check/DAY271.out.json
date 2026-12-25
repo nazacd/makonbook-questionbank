@@ -1,0 +1,20 @@
+[
+ {
+  "qid": "english-m1-11",
+  "kind": "finish",
+  "detail": "The first column is headed 'Century of copy', but its rows are 'First copy', 'Second copy', 'Third copy'; no century is given, so the header does not describe the entries.",
+  "fix": "Change the header 'Century of copy' to 'Copy'."
+ },
+ {
+  "qid": "english-m2-03",
+  "kind": "ambiguous",
+  "detail": "Choice B 'frequent' is defensible. A stricter rule yields more rejected honest owners and a looser rule more successful impostors, so by setting the strictness the manager literally decides which error is more frequent. That fits 'No level of strictness is free of cost; a manager can only decide which error is more ______' as well as 'tolerable' does.",
+  "fix": "Replace choice B 'frequent' with a word that cannot fit, such as 'accidental'."
+ },
+ {
+  "qid": "english-m2-05",
+  "kind": "fact",
+  "detail": "The passage presents as real practice that printers fill a mid-book gap in page numbering, left by a cut chapter, with a list of the publisher's other titles. A numbering gap is not blank space to fill. The real practice is that lists of other titles fill blank pages left at the end of a book because pages are printed in fixed-size groups.",
+  "fix": "Rewrite the first two sentences: 'Because a book's pages are printed in large folded sheets, a few may be left blank at the end. Rather than waste them, some publishers fill the space with a list of their other titles.' In choice A change 'a gap left by a cut' to 'leftover space'; in choice C change 'renumbering' to 'printing'; change choice B to 'To argue that publishers should never leave any pages blank at the end of a book'."
+ }
+]

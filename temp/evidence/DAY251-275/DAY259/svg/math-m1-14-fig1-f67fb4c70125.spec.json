@@ -1,0 +1,29 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  2
+ ],
+ "y": [
+  0,
+  36,
+  2
+ ],
+ "xnum": 10,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "32-x",
+   "domain": [
+    0,
+    32
+   ]
+  },
+  {
+   "expr": "25-x/2"
+  }
+ ],
+ "xlabel": "Number of nickels",
+ "ylabel": "Number of dimes"
+}

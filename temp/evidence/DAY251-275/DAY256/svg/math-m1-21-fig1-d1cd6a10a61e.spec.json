@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  48,
+  3
+ ],
+ "xnum": 2,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "4*x+9",
+   "domain": [
+    0,
+    9.75
+   ]
+  },
+  {
+   "expr": "3*x+15",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    9,
+    47
+   ],
+   "text": "Shop P"
+  },
+  {
+   "at": [
+    9.3,
+    39
+   ],
+   "text": "Shop Q"
+  }
+ ],
+ "xlabel": "Number of notebooks",
+ "ylabel": "Total cost (dollars)"
+}

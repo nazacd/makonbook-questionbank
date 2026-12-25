@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Navigation errors by atlas",
+ "categories": [
+  "Route A",
+  "Route B",
+  "Route C"
+ ],
+ "y": [
+  0,
+  14,
+  2
+ ],
+ "ylabel": "Errors per 100 trips",
+ "xlabel": "Route",
+ "series": [
+  {
+   "name": "Old atlas",
+   "values": [
+    12,
+    9,
+    6
+   ]
+  },
+  {
+   "name": "New atlas",
+   "values": [
+    4,
+    8,
+    10
+   ]
+  }
+ ]
+}

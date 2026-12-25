@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  16,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "14-2*x",
+   "domain": [
+    0,
+    7
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    14
+   ],
+   "label": "(0, 14)",
+   "offset": [
+    30,
+    -6
+   ]
+  },
+  {
+   "at": [
+    7,
+    0
+   ],
+   "label": "(7, 0)",
+   "offset": [
+    16,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Packs of large notebooks",
+ "ylabel": "Packs of small notebooks"
+}

@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  44,
+  4
+ ],
+ "xnum": 2,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "4*x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "12+2*x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    9.1,
+    39.5
+   ],
+   "text": "chess"
+  },
+  {
+   "at": [
+    9,
+    27
+   ],
+   "text": "garden"
+  }
+ ],
+ "xlabel": "Months after September 1",
+ "ylabel": "Total meetings"
+}

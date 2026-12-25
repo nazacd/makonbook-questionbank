@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Pigeons Home Within Two Hours",
+ "categories": [
+  "Clear",
+  "Overcast",
+  "Rainy"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of pigeons (of 50)",
+ "xlabel": "Weather",
+ "series": [
+  {
+   "name": "Pigeons",
+   "values": [
+    44,
+    35,
+    19
+   ]
+  }
+ ]
+}

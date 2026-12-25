@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Minutes Spent Arranging One Meeting",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Minutes",
+ "xlabel": "Time zones among participants",
+ "series": [
+  {
+   "name": "No planner",
+   "values": [
+    5,
+    15,
+    25,
+    35
+   ]
+  },
+  {
+   "name": "Planner",
+   "values": [
+    5,
+    5,
+    10,
+    10
+   ]
+  }
+ ]
+}

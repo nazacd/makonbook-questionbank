@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Errors per 100 Clues",
+ "categories": [
+  "Abbreviations",
+  "Puns",
+  "Plain definitions"
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "ylabel": "Errors",
+ "series": [
+  {
+   "name": "First-time",
+   "values": [
+    6,
+    18,
+    4
+   ]
+  },
+  {
+   "name": "Regular",
+   "values": [
+    5,
+    9,
+    2
+   ]
+  }
+ ]
+}

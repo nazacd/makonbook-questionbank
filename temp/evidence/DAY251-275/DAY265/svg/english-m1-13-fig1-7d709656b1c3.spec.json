@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Posters printed per hour",
+ "categories": [
+  "10",
+  "50",
+  "100",
+  "500"
+ ],
+ "y": [
+  0,
+  140,
+  20
+ ],
+ "ylabel": "Posters per hour",
+ "xlabel": "Copies in run",
+ "series": [
+  {
+   "name": "Hand press",
+   "values": [
+    8,
+    30,
+    40,
+    50
+   ]
+  },
+  {
+   "name": "Powered press",
+   "values": [
+    4,
+    20,
+    45,
+    120
+   ]
+  }
+ ]
+}
