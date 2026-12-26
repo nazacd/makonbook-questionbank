@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "10-x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "2*x-2",
+   "domain": [
+    1,
+    7
+   ]
+  }
+ ],
+ "xlabel": "Paper loads, x",
+ "ylabel": "Glass loads, y"
+}

@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Daily energy from turbine A",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Energy (kWh)",
+ "xlabel": "Day",
+ "series": [
+  {
+   "name": "Turbine A",
+   "values": [
+    60,
+    90,
+    50,
+    80,
+    70
+   ]
+  }
+ ]
+}

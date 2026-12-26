@@ -1,0 +1,532 @@
+[
+ {
+  "qid": "math-m1-01",
+  "answer": "180",
+  "choice_results": null,
+  "all_answers": [
+   "180"
+  ],
+  "method": "writer code, run again by script",
+  "code": "c=symbols('c'); value=solve(Rational(1,9)*c+17-37,c)[0]"
+ },
+ {
+  "qid": "math-m1-02",
+  "answer": "228",
+  "choice_results": null,
+  "all_answers": [
+   "228"
+  ],
+  "method": "writer code, run again by script",
+  "code": "f=symbols('f'); value=expand(42*(f+7)+22*(2*f-3)).subs(f,0)"
+ },
+ {
+  "qid": "math-m1-03",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "f={3:0,5:4,7:12,9:28,11:40}; correct=[l for l,v in zip('ABCD',[4,8,9,28]) if v==f[5+4]]"
+ },
+ {
+  "qid": "math-m1-04",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "a=Rational(54,360)*pi*18**2; correct=[l for l,v in zip('ABCD',['27/10','27/5','243/10','243/5']) if Rational(v)*pi==a]"
+ },
+ {
+  "qid": "math-m1-05",
+  "answer": "93",
+  "choice_results": null,
+  "all_answers": [
+   "93"
+  ],
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x'); value=solve((x+111)/(x-59)-6,x)[0]"
+ },
+ {
+  "qid": "math-m1-06",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "h=Rational(4*35,14); correct=[l for l,v in zip('ABCD',[Rational(8,5),6,10,25]) if v==h]"
+ },
+ {
+  "qid": "math-m1-07",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "a,b,x=symbols('a b x'); f=lambda t:29+Rational(57)*(t-a)/(b-a); k=simplify(f(3*b-2*a)); correct=[l for l,v in zip('ABCD',[171,200,257,258]) if v==k]"
+ },
+ {
+  "qid": "math-m1-08",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[l for l,v in zip('ABCD',[104,42,34,26]) if 17*8-4*v==32]"
+ },
+ {
+  "qid": "math-m1-09",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "ok=[v for v in [15,30] if sqrt(v+34)==v-22]; x=symbols('x'); s=solve(sqrt(x+34)-x+22,x); correct=[l for l,c in zip('ABCD',[[30],[15],[15,30],[]]) if sorted(s)==c]"
+ },
+ {
+  "qid": "math-m1-10",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "R=180-36-52; T=180-36-92; correct=[l for l,v in zip('ABCD',[False,False,sorted([36,52,R])==sorted([36,T,92]),T==92]) if v]"
+ },
+ {
+  "qid": "math-m1-11",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[l for l,v in zip('ABCD',[45,40,35,9]) if v==10*4+5]"
+ },
+ {
+  "qid": "math-m1-12",
+  "answer": "-4",
+  "choice_results": null,
+  "all_answers": [
+   "-4"
+  ],
+  "method": "writer code, run again by script",
+  "code": "x,k=symbols('x k'); value=solve((13*2**x+k)-(13*2**x+15-19),k)[0]"
+ },
+ {
+  "qid": "math-m1-13",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[l for l,(d) in zip('ABCD',[Rational(317-44,53),Rational(317,44)-53,Rational(317-53,44),Rational(317+53,44)]) if 53+44*d==317]"
+ },
+ {
+  "qid": "math-m1-14",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "y=symbols('y'); v=solve(53*y-2173,y)[0]; correct=['A'] if v==41 else []"
+ },
+ {
+  "qid": "math-m1-15",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "V=lambda t:Rational(1,32)*(2*t+27)*(138-2*t); correct=[l for l,v in zip('ABCD',[Rational(27,2),69,Rational(165,2),138]) if V(v)==0 and v>=0]"
+ },
+ {
+  "qid": "math-m1-16",
+  "answer": "3/7",
+  "choice_results": null,
+  "all_answers": [
+   "3/7"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=Rational(27,63)"
+ },
+ {
+  "qid": "math-m1-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "bc=Rational(3,5)*55; ac=sqrt(55**2-bc**2); a=bc*ac/2; correct=[l for l,v in zip('ABCD',[132,726,Rational(1815,2),1452]) if v==a]"
+ },
+ {
+  "qid": "math-m1-18",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "t=symbols('t'); k=expand((3*t+8)*(5*t+6)).coeff(t,1); correct=[l for l,v in zip('ABCD',[18,40,58,90]) if v==k]"
+ },
+ {
+  "qid": "math-m1-19",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "N=lambda m:31*2**Rational(m,13); r=N(65)/N(26); correct=[l for l,v in zip('ABCD',[8,6,3,Rational(5,2)]) if v==r]"
+ },
+ {
+  "qid": "math-m1-20",
+  "answer": "53",
+  "choice_results": null,
+  "all_answers": [
+   "53"
+  ],
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x'); value=solve(13*(x+32)-9*(x+69)-7,x)[0]"
+ },
+ {
+  "qid": "math-m1-21",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x,y=symbols('x y'); s=solve([y-30-6*x,y-12-9*x],[x,y]); correct=['B'] if (s[x],s[y])==(6,66) else []"
+ },
+ {
+  "qid": "math-m1-22",
+  "answer": "375",
+  "choice_results": null,
+  "all_answers": [
+   "375"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=12*(0+35)-45"
+ },
+ {
+  "qid": "math-m2-01",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=Rational(88,4); correct=[l for l,c in zip('ABCD',[Rational(176,7),25,24,22]) if c==v]"
+ },
+ {
+  "qid": "math-m2-02",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x'); c=[(-(x-13)**2+210,210),(-(x+13)**2+210,210),(-x*(x-26)+41,41),(-(x-13)**2+41,41)]; correct=[l for l,(e,k) in zip('ABCD',c) if expand(e-(-x**2+26*x+41))==0 and k==210]"
+ },
+ {
+  "qid": "math-m2-03",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "import statistics as st; a=st.pstdev([24,24,26,45,47,47]); b=st.pstdev([34,35,35,36,36,37]); correct=[l for l,v in zip('ABCD',[a<b,a>b,a==b,False]) if v]"
+ },
+ {
+  "qid": "math-m2-04",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[l for l,v in zip('ABCD',[81,108,117,126]) if 36+4*v==(5-2)*180]"
+ },
+ {
+  "qid": "math-m2-05",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "R=lambda w:21+4*w; S=lambda w:41+2*w; t=[R(0)-S(0)==20, S(1)-S(0)>R(1)-R(0), (R(1)-R(0))-(S(1)-S(0))==4, S(0)-R(0)==20 and (R(1)-R(0))-(S(1)-S(0))==2]; correct=[l for l,v in zip('ABCD',t) if v]"
+ },
+ {
+  "qid": "math-m2-06",
+  "answer": "3",
+  "choice_results": null,
+  "all_answers": [
+   "3"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=sum(1 for t,h in zip(range(1,7),[59,86,130,161,203,230]) if h>36*t+17)"
+ },
+ {
+  "qid": "math-m2-07",
+  "answer": "30",
+  "choice_results": null,
+  "all_answers": [
+   "30"
+  ],
+  "method": "writer code, run again by script",
+  "code": "ys=[55,40,30,25]; value=max(ys)-min(ys)"
+ },
+ {
+  "qid": "math-m2-08",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x'); P=-3*(x-46)*(x-78); v=solve(diff(P,x),x)[0]; m=P.subs(x,v); lead=Poly(P,x).LC(); c=[('max',768,124),('max',768,62),('max',256,62),('min',768,62)]; correct=[l for l,t in zip('ABCD',c) if t==('max' if lead<0 else 'min',m,v)]"
+ },
+ {
+  "qid": "math-m2-09",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "ineq=[lambda x,y:x+y>=105 and y>=2*x, lambda x,y:x+y<=105 and y<=2*x, lambda x,y:x+y<=105 and y>=2*x, lambda x,y:x+y>=105 and y<=2*x]; reg=lambda x,y:x+y<=105 and y>=2*x; correct=[l for l,f in zip('ABCD',ineq) if all(f(x,y)==reg(x,y) for x in range(0,121,5) for y in range(0,121,5))]"
+ },
+ {
+  "qid": "math-m2-10",
+  "answer": "14",
+  "choice_results": null,
+  "all_answers": [
+   "14"
+  ],
+  "method": "writer code, run again by script",
+  "code": "t=symbols('t'); value=solve(t/2-2-(t+6)/4,t)[0]; assert 24*8**Rational(value,6)==96*4**Rational(value+6,8)"
+ },
+ {
+  "qid": "math-m2-11",
+  "answer": "30",
+  "choice_results": null,
+  "all_answers": [
+   "30"
+  ],
+  "method": "writer code, run again by script",
+  "code": "s=[(x,y) for x,y in [(19,43),(37,7),(41,19),(45,31)] if 2*x+y==81 and 3*x-y==104]; assert len(s)==1; value=s[0][0]-s[0][1]"
+ },
+ {
+  "qid": "math-m2-12",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "L=lambda d:56*Rational(81,100)**d; t=[all(1-L(d+1)/L(d)==Rational(19,100) for d in range(4)), 1-L(1)/L(0)==Rational(81,100), L(0)-L(1)==L(1)-L(2)==Rational(81,100), L(0)==Rational(81,100)]; correct=[l for l,v in zip('ABCD',t) if v]"
+ },
+ {
+  "qid": "math-m2-13",
+  "answer": "D",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": false,
+   "D": true
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "v=Rational(135*82,100); correct=[l for l,c in zip('ABCD',[217,153,117,Rational(1107,10)]) if c==v]"
+ },
+ {
+  "qid": "math-m2-14",
+  "answer": "95.5",
+  "choice_results": null,
+  "all_answers": [
+   "95.5"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=Rational(36-8,12-4)*(29-4)+8"
+ },
+ {
+  "qid": "math-m2-15",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "s,g=symbols('s g'); total=24*s+55*g; correct=[l for l,e in zip('ABCD',[24*s+55*g,55*s+24*g,79*(s+g),s/24+g/55]) if expand(e-total)==0]"
+ },
+ {
+  "qid": "math-m2-16",
+  "answer": "33/2",
+  "choice_results": null,
+  "all_answers": [
+   "33/2"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=18*Rational(2*55,2*(180-55-65))"
+ },
+ {
+  "qid": "math-m2-17",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "h=symbols('h'); s=solve(9*(h-2)+28-6*h-88,h)[0]; correct=[l for l,v in zip('ABCD',[12,24,26,28]) if v==s-2]"
+ },
+ {
+  "qid": "math-m2-18",
+  "answer": "B",
+  "choice_results": {
+   "A": false,
+   "B": true,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "correct=[l for l,v in zip('ABCD',[4,96,192,384]) if 65*2**Rational(v,24)==1040]"
+ },
+ {
+  "qid": "math-m2-19",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "f=[lambda x:12*x+5,lambda x:7*x+12,lambda x:5*x+12,lambda x:5*x+42]; correct=[l for l,g in zip('ABCD',f) if g(0)==12 and g(6)==42]"
+ },
+ {
+  "qid": "math-m2-20",
+  "answer": "A",
+  "choice_results": {
+   "A": true,
+   "B": false,
+   "C": false,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "n=symbols('n'); C=n**2-70*n+1292; v=solve(diff(C,n),n)[0]; t=('min',C.subs(n,v),v); correct=[l for l,c in zip('ABCD',[('min',67,35),('min',35,67),('min',1292,35),('max',67,35)]) if c==t]"
+ },
+ {
+  "qid": "math-m2-21",
+  "answer": "6591",
+  "choice_results": null,
+  "all_answers": [
+   "6591"
+  ],
+  "method": "writer code, run again by script",
+  "code": "value=1029*sqrt(Rational(676,196))**3"
+ },
+ {
+  "qid": "math-m2-22",
+  "answer": "C",
+  "choice_results": {
+   "A": false,
+   "B": false,
+   "C": true,
+   "D": false
+  },
+  "all_answers": null,
+  "method": "writer code, run again by script",
+  "code": "x=symbols('x',real=True); s=[Rational(47+17,2),Rational(-47+17,2)]; correct=[l for l,v in zip('ABCD',[-15,Rational(17,2),17,32]) if v==sum(s)]"
+ }
+]

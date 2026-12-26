@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  7,
+  1
+ ],
+ "y": [
+  0,
+  110,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "102-13*x",
+   "domain": [
+    0,
+    7
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    2,
+    76
+   ],
+   "label": "(2, 76)",
+   "offset": [
+    18,
+    -10
+   ]
+  },
+  {
+   "at": [
+    5,
+    37
+   ],
+   "label": "(5, 37)",
+   "offset": [
+    18,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Time (quarter-hours)",
+ "ylabel": "Boxes remaining"
+}

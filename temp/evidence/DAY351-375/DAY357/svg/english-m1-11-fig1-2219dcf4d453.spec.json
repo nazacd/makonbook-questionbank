@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Task Times by Suit Design",
+ "categories": [
+  "Turn valve",
+  "Climb ladder",
+  "Collect rock"
+ ],
+ "y": [
+  0,
+  14,
+  2
+ ],
+ "ylabel": "Time (minutes)",
+ "series": [
+  {
+   "name": "Soft",
+   "values": [
+    9,
+    6,
+    12
+   ]
+  },
+  {
+   "name": "Hybrid",
+   "values": [
+    7,
+    8,
+    8
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  45,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 5,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     19
+    ],
+    [
+     6,
+     43
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    19
+   ],
+   "label": "(0, 19)",
+   "offset": [
+    30,
+    12
+   ]
+  },
+  {
+   "at": [
+    2,
+    27
+   ],
+   "label": "(2, 27)",
+   "offset": [
+    30,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Weeks, w",
+ "ylabel": "Total recycled, T (kg)"
+}

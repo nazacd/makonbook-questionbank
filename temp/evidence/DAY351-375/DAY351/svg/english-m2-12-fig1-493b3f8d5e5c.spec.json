@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Glass Used in a Class Mosaic Project",
+ "categories": [
+  "Hexagons",
+  "Triangles",
+  "Squares",
+  "Rhombuses"
+ ],
+ "y": [
+  0,
+  400,
+  50
+ ],
+ "ylabel": "Mass (grams)",
+ "xlabel": "Design",
+ "series": [
+  {
+   "name": "Offcuts reused",
+   "values": [
+    120,
+    310,
+    150,
+    260
+   ]
+  },
+  {
+   "name": "New glass",
+   "values": [
+    380,
+    190,
+    350,
+    240
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  7,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "25+6*x",
+   "domain": [
+    0,
+    7
+   ]
+  }
+ ],
+ "xlabel": "Time (days)",
+ "ylabel": "Total trials completed"
+}

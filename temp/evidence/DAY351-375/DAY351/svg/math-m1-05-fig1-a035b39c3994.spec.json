@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  8
+ ],
+ "xnum": 1,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "8*x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Volume (cm³)",
+ "ylabel": "Mass (grams)"
+}

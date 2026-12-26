@@ -1,0 +1,52 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  104,
+  4
+ ],
+ "y": [
+  0,
+  2.4,
+  0.2
+ ],
+ "xnum": 16,
+ "ynum": 0.4,
+ "curves": [
+  {
+   "expr": "sqrt(x)/5",
+   "domain": [
+    0,
+    100
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    16,
+    0.8
+   ]
+  },
+  {
+   "at": [
+    36,
+    1.2
+   ]
+  },
+  {
+   "at": [
+    64,
+    1.6
+   ]
+  },
+  {
+   "at": [
+    100,
+    2
+   ]
+  }
+ ],
+ "xlabel": "Length (centimeters)",
+ "ylabel": "Period (seconds)"
+}

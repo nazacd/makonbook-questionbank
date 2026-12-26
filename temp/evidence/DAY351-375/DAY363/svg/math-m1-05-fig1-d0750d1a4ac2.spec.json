@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  2
+ ],
+ "xnum": 5,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "54-2*x",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "xlabel": "Time (days)",
+ "ylabel": "Height (kilometers)"
+}

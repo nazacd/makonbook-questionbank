@@ -1,0 +1,62 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  85,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "30+5*x",
+   "domain": [
+    0,
+    8
+   ]
+  },
+  {
+   "expr": "10+9*x",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    5,
+    55
+   ],
+   "label": "(5, 55)",
+   "offset": [
+    20,
+    18
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1,
+    41
+   ],
+   "text": "A"
+  },
+  {
+   "at": [
+    1,
+    13
+   ],
+   "text": "B"
+  }
+ ],
+ "xlabel": "Time (weeks)",
+ "ylabel": "Amount saved (dollars)"
+}
