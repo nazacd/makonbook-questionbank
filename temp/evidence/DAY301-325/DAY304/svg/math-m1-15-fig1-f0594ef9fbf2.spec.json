@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  70,
+  5
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "xnum": 10,
+ "ynum": 10,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     40
+    ],
+    [
+     60,
+     0
+    ]
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     0
+    ],
+    [
+     0,
+     40
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Number of chicken eggs",
+ "ylabel": "Number of duck eggs"
+}

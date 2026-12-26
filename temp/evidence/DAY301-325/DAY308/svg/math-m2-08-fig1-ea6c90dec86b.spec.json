@@ -1,0 +1,56 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  130,
+  10
+ ],
+ "y": [
+  0,
+  130,
+  10
+ ],
+ "xnum": 20,
+ "ynum": 20,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     100
+    ],
+    [
+     100,
+     0
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     120
+    ],
+    [
+     80,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    40,
+    60
+   ],
+   "label": "(40, 60)",
+   "offset": [
+    30,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Number of muffins",
+ "ylabel": "Number of scones"
+}

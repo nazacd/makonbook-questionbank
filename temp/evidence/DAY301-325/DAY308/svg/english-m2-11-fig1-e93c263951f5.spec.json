@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Pest Birds Seen per Day",
+ "categories": [
+  "Vineyard A",
+  "Vineyard B"
+ ],
+ "y": [
+  0,
+  140,
+  20
+ ],
+ "ylabel": "Average number of birds",
+ "xlabel": "Site (falcon flown at A only)",
+ "series": [
+  {
+   "name": "Before",
+   "values": [
+    120,
+    110
+   ]
+  },
+  {
+   "name": "During",
+   "values": [
+    30,
+    100
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  60,
+  80,
+  2
+ ],
+ "xnum": 4,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "74-0.5*x",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    72
+   ],
+   "label": "(4, 72)",
+   "offset": [
+    10,
+    -10
+   ]
+  },
+  {
+   "at": [
+    16,
+    66
+   ],
+   "label": "(16, 66)",
+   "offset": [
+    10,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Days of incubation",
+ "ylabel": "Mass (grams)"
+}

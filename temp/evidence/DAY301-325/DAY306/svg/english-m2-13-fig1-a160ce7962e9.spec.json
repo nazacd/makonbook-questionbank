@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Average rating of friendship closeness",
+ "categories": [
+  "0",
+  "2",
+  "4",
+  "6",
+  "8"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Closeness rating",
+ "xlabel": "Week",
+ "series": [
+  {
+   "name": "Weekly meal",
+   "values": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Weekly messages",
+   "values": [
+    3,
+    5,
+    5,
+    5,
+    5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Support for visitor limits near cranes",
+ "categories": [
+  "Farmers",
+  "Birdwatchers",
+  "Business owners"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Percent in support",
+ "xlabel": "Group",
+ "series": [
+  {
+   "name": "Before season",
+   "values": [
+    30,
+    80,
+    45
+   ]
+  },
+  {
+   "name": "After season",
+   "values": [
+    55,
+    82,
+    25
+   ]
+  }
+ ]
+}

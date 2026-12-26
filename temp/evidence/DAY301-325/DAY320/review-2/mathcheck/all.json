@@ -1,0 +1,12 @@
+[
+ {
+  "qid": "math-m2-21",
+  "answer": "337/2",
+  "choice_results": null,
+  "all_answers": [
+   "337/2"
+  ],
+  "method": "writer code, run again by script",
+  "code": "c=symbols('c'); t=symbols('t'); value=solve(discriminant(2*t**2-26*t+c-84,t),c)[0]"
+ }
+]

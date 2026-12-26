@@ -1,0 +1,32 @@
+[
+ {
+  "qid": "english-m1-17",
+  "kind": "finish",
+  "detail": "Agreement shifts inside one sentence: “the repair crew does not simply patch” treats the crew as singular, then “they also remove” treats it as plural. This is an error in a conventions item.",
+  "fix": "Change “the repair crew does not simply patch” to “the repair workers do not simply patch”."
+ },
+ {
+  "qid": "english-m1-21",
+  "kind": "ambiguous",
+  "detail": "Choice B (“branch; but”) is defensible: the first clause already contains a comma (“might miss, such as a low branch”) and the second contains a series, and standard style guides allow a semicolon before a coordinating conjunction joining independent clauses that have internal commas.",
+  "fix": "Change choice B to “branch but” (no punctuation inside or after) or “branch; but,”."
+ },
+ {
+  "qid": "english-m2-04",
+  "kind": "ambiguous",
+  "detail": "Choice D (“independent”) is well supported by the phrase that defines the blank: “one that does its work at night, unasked.” An ally that works unasked and alone is precisely an independent one, so D competes with the key “unexpected.” (“An independent ally” is also idiomatic.)",
+  "fix": "Replace choice D with “impatient”, and delete “at night, unasked,” so that the phrase reads “one that does its work by eating the pests.”"
+ },
+ {
+  "qid": "english-m2-21",
+  "kind": "fact",
+  "detail": "The passage says careful tests have found little evidence that shiny objects especially attract crows. The well-known published tests of the shiny-object belief were done on magpies (which mostly avoided shiny items), not on crows, so the claim as worded is doubtful.",
+  "fix": "Change “crows” to “magpies”."
+ },
+ {
+  "qid": "english-m2-24",
+  "kind": "fact",
+  "detail": "“Guidebooks often tell newcomers that a woodpecker’s drumming is a search for food” is doubtful as a claim about the real world: bird guides ordinarily explain that drumming is a territorial and mating signal. The mistake belongs to casual listeners, not guidebooks.",
+  "fix": "Change the first sentence to “Newcomers to birdwatching often assume that a woodpecker’s drumming is a search for food.”"
+ }
+]

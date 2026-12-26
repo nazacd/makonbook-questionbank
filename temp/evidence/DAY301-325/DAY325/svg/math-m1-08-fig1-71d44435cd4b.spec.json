@@ -1,0 +1,27 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  126,
+  14
+ ],
+ "xnum": 1,
+ "ynum": 28,
+ "curves": [
+  {
+   "expr": "14*x+28",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [],
+ "xlabel": "Number of lab tests",
+ "ylabel": "Total cost (dollars)"
+}

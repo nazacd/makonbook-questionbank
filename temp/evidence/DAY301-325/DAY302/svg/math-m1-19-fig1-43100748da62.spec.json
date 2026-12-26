@@ -1,0 +1,48 @@
+{
+ "type": "geometry",
+ "points": {
+  "D": [
+   0,
+   0
+  ],
+  "F": [
+   24,
+   0
+  ],
+  "E": [
+   24,
+   45
+  ]
+ },
+ "segments": [
+  [
+   "D",
+   "F"
+  ],
+  [
+   "F",
+   "E"
+  ],
+  [
+   "D",
+   "E",
+   {
+    "label": "51",
+    "side": 1
+   }
+  ]
+ ],
+ "right": [
+  [
+   "F",
+   "D",
+   "E"
+  ]
+ ],
+ "names": {
+  "D": true,
+  "E": true,
+  "F": true
+ },
+ "note": true
+}

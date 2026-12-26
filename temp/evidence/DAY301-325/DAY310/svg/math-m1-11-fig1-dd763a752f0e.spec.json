@@ -1,0 +1,50 @@
+{
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  300,
+  50
+ ],
+ "xnum": 1,
+ "ynum": 50,
+ "xlabel": "Months",
+ "ylabel": "Total cost (dollars)",
+ "curves": [
+  {
+   "expr": "33*x+67",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    67
+   ],
+   "label": "(0, 67)",
+   "offset": [
+    30,
+    12
+   ]
+  },
+  {
+   "at": [
+    1,
+    100
+   ],
+   "label": "(1, 100)",
+   "offset": [
+    30,
+    12
+   ]
+  }
+ ],
+ "type": "graph"
+}
