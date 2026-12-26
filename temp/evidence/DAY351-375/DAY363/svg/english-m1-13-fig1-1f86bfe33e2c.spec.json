@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Average altitude by launch guide",
+ "categories": [
+  "Calm",
+  "Light wind",
+  "Strong wind"
+ ],
+ "y": [
+  0,
+  200,
+  25
+ ],
+ "ylabel": "Altitude (meters)",
+ "series": [
+  {
+   "name": "Rail",
+   "values": [
+    182,
+    175,
+    165
+   ]
+  },
+  {
+   "name": "Rod",
+   "values": [
+    180,
+    160,
+    128
+   ]
+  }
+ ]
+}

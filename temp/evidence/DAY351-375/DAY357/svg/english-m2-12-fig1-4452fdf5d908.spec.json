@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Run Time of Each Program Part",
+ "categories": [
+  "100",
+  "200",
+  "300"
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "ylabel": "Time (seconds)",
+ "xlabel": "Number of stops",
+ "series": [
+  {
+   "name": "Sorting",
+   "values": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Searching",
+   "values": [
+    4,
+    10,
+    18
+   ]
+  }
+ ]
+}

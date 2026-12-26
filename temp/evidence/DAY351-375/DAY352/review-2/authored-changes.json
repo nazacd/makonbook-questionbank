@@ -1,0 +1,89 @@
+[
+ {
+  "day": "DAY352",
+  "qid": "english-m1-22",
+  "passage": "Engineers sometimes place a heavy hanging mass near the top of a tall building to counter its swaying during earthquakes or high winds. ______ such a device is hidden, but in at least one skyscraper, the Taipei 101 tower, it has been turned into an attraction that visitors line up to see.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Similarly,",
+   "B": "Ordinarily,",
+   "C": "Consequently,",
+   "D": "Previously,"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The words “but in at least one skyscraper” introduce an exception (a device on display), so the first part must state what is usual (a hidden device). “Ordinarily” does this.\n\nA fails: nothing comparable has been mentioned for this to resemble.\nC fails: hiding the device does not follow as a result of its purpose.\nD fails: the text describes what is usual now, not an earlier period.\n\n**Answer:** B",
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "easy",
+  "check": "",
+  "action": "edit",
+  "note": "Deleted “usually,” which repeated the meaning of the key."
+ },
+ {
+  "day": "DAY352",
+  "qid": "english-m2-13",
+  "passage": "![Line graph titled Model of a Solar Sail Driven by Sunlight. Vertical axis: score from 0 to 100. Horizontal axis: sail width in meters, 10, 20, 30, 40. Thrust score is 10, 30, 55, 90. Ease-of-deployment score is 95, 75, 50, 20.](new:fig1)\n\nA hypothetical design team is modeling a sail that would be pushed by sunlight. A wider sail catches more light but is harder to unfold in space. The model shows this trade-off: ______",
+  "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+  "choices": {
+   "A": "both scores rise steadily as the sail grows from 10 to 40 meters wide.",
+   "B": "as width grows from 10 to 40 meters, the ease-of-deployment score stays at 95 while the thrust score rises to 90.",
+   "C": "the thrust score falls from 90 to 10 as the sail is made wider.",
+   "D": "as width grows from 10 to 40 meters, the thrust score rises from 10 to 90 while the ease score falls from 95 to 20."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Line graph titled Model of a Solar Sail Driven by Sunlight. Vertical axis: score from 0 to 100. Horizontal axis: sail width in meters, 10, 20, 30, 40. Thrust score is 10, 30, 55, 90. Ease-of-deployment score is 95, 75, 50, 20.",
+    "spec": {
+     "type": "line",
+     "title": "Model of a Solar Sail Driven by Sunlight",
+     "categories": [
+      "10",
+      "20",
+      "30",
+      "40"
+     ],
+     "y": [
+      0,
+      100,
+      10
+     ],
+     "ylabel": "Score",
+     "xlabel": "Sail width (meters)",
+     "series": [
+      {
+       "name": "Thrust",
+       "values": [
+        10,
+        30,
+        55,
+        90
+       ]
+      },
+      {
+       "name": "Ease of deployment",
+       "values": [
+        95,
+        75,
+        50,
+        20
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "explanation": "A trade-off means one quality improves as the other worsens, and these values match the graph.\n\nA fails: the ease score falls rather than rises.\nB fails: the ease score drops to 20.\nC fails: the thrust score rises with width.\n\n**Answer:** D",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "easy",
+  "check": "",
+  "action": "edit",
+  "note": "Changed the sail’s driving force from the solar wind to sunlight in the text, title and alt text, so the physics is right."
+ }
+]

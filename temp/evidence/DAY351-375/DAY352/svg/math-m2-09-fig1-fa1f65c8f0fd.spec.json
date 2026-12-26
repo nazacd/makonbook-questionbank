@@ -1,0 +1,51 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  120,
+  15
+ ],
+ "y": [
+  0,
+  120,
+  15
+ ],
+ "xnum": 30,
+ "ynum": 30,
+ "curves": [
+  {
+   "expr": "2*x",
+   "domain": [
+    0,
+    60
+   ]
+  },
+  {
+   "expr": "105-x",
+   "domain": [
+    0,
+    105
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     35,
+     70
+    ],
+    [
+     0,
+     105
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Tin (kilograms)",
+ "ylabel": "Copper (kilograms)"
+}

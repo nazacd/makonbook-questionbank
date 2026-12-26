@@ -1,0 +1,36 @@
+{
+ "type": "bar",
+ "title": "Fictional climbing gym",
+ "categories": [
+  "Beginners, no mats",
+  "Beginners, mats",
+  "Experienced, no mats",
+  "Experienced, mats"
+ ],
+ "y": [
+  0,
+  24,
+  4
+ ],
+ "ylabel": "Number",
+ "series": [
+  {
+   "name": "Falls per 100 sessions",
+   "values": [
+    12,
+    11,
+    7,
+    6
+   ]
+  },
+  {
+   "name": "Injuries per 100 falls",
+   "values": [
+    20,
+    5,
+    18,
+    4
+   ]
+  }
+ ]
+}

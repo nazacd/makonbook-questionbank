@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Signal Delay from a Hypothetical Probe",
+ "categories": [
+  "Mar. 4",
+  "June 11",
+  "Sept. 16",
+  "Dec. 24"
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "ylabel": "One-way delay (minutes)",
+ "xlabel": "Date of record",
+ "series": [
+  {
+   "name": "Delay",
+   "values": [
+    4,
+    9,
+    11,
+    18
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "english-m2-19",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "grammar",
+    "severity": "content",
+    "source": "question",
+    "detail": "The keyed choice \"position.\" is followed by a lowercase \"a player who does so,\" so the completed text starts a sentence without a capital letter and no choice gives fully standard English."
+   }
+  ],
+  "proposed_fix": {
+   "choices.B": "position;"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "B is clearly the intended answer because two independent clauses need a strong break, but its period leaves the next sentence starting with a lowercase \"a\"; changing B to \"position;\" repairs the question and keeps the key."
+ }
+]

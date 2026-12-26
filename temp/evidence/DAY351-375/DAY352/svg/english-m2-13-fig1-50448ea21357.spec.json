@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Model of a Solar Sail Driven by the Solar Wind",
+ "categories": [
+  "10",
+  "20",
+  "30",
+  "40"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Score",
+ "xlabel": "Sail width (meters)",
+ "series": [
+  {
+   "name": "Thrust",
+   "values": [
+    10,
+    30,
+    55,
+    90
+   ]
+  },
+  {
+   "name": "Ease of deployment",
+   "values": [
+    95,
+    75,
+    50,
+    20
+   ]
+  }
+ ]
+}

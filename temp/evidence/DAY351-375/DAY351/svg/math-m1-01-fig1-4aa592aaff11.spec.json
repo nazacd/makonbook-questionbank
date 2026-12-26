@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "4*x+52",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Pressure (psi)"
+}
