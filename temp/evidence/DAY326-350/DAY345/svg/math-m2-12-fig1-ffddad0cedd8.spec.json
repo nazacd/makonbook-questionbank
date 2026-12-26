@@ -1,0 +1,63 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  90,
+  180,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 30,
+ "curves": [
+  {
+   "expr": "108+7*x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "126+4*x",
+   "domain": [
+    0,
+    10
+   ],
+   "dashed": true
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    6,
+    150
+   ],
+   "label": "(6, 150)",
+   "offset": [
+    -8,
+    -16
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    9,
+    174
+   ],
+   "text": "R"
+  },
+  {
+   "at": [
+    1,
+    136
+   ],
+   "text": "S"
+  }
+ ],
+ "xlabel": "Years after 2020",
+ "ylabel": "Value (thousands of dollars)"
+}

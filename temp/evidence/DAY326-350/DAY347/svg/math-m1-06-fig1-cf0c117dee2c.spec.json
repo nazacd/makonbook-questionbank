@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  16,
+  1
+ ],
+ "y": [
+  0,
+  63,
+  7
+ ],
+ "xnum": 2,
+ "ynum": 7,
+ "curves": [
+  {
+   "expr": "-(x-7)**2+49",
+   "domain": [
+    0,
+    14
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    7,
+    49
+   ],
+   "label": "(7, 49)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Distance (feet)",
+ "ylabel": "Height (feet)"
+}

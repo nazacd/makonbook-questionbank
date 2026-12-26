@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  55,
+  5
+ ],
+ "y": [
+  0,
+  55,
+  5
+ ],
+ "xnum": 10,
+ "ynum": 10,
+ "xlabel": "Small boxes, x",
+ "ylabel": "Large boxes, y",
+ "curves": [
+  {
+   "expr": "47-x",
+   "domain": [
+    0,
+    47
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    47
+   ],
+   "label": "(0, 47)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    47,
+    0
+   ],
+   "label": "(47, 0)",
+   "offset": [
+    6,
+    -16
+   ]
+  }
+ ]
+}

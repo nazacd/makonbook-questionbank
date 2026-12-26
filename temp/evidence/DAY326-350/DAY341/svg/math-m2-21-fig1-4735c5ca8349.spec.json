@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  40,
+  4
+ ],
+ "y": [
+  0,
+  40,
+  4
+ ],
+ "xnum": 8,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "36-x",
+   "domain": [
+    0,
+    36
+   ]
+  },
+  {
+   "expr": "1.5*x+6",
+   "domain": [
+    0,
+    22
+   ]
+  }
+ ],
+ "xlabel": "Wool (square yards)",
+ "ylabel": "Nylon (square yards)"
+}

@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Pots Cracked in Firing",
+ "categories": [
+  "Trimmed evenly",
+  "Trimmed unevenly"
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "ylabel": "Number of cracked pots",
+ "xlabel": "Wall trimming",
+ "series": [
+  {
+   "name": "Studio A",
+   "values": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Studio B",
+   "values": [
+    2,
+    9
+   ]
+  }
+ ]
+}

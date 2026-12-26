@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  30,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 5,
+ "curves": [
+  {
+   "expr": "3*x+5",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "xlabel": "Distance (miles)",
+ "ylabel": "Fare (dollars)"
+}

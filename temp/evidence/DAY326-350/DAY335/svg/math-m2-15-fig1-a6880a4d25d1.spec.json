@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  80,
+  4
+ ],
+ "xnum": 4,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "x+52",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    52
+   ]
+  },
+  {
+   "at": [
+    20,
+    72
+   ]
+  }
+ ],
+ "xlabel": "Years after start",
+ "ylabel": "Population (thousands)"
+}

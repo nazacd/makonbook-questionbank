@@ -1,0 +1,51 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  100,
+  10
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "54",
+   "domain": [
+    0,
+    100
+   ]
+  },
+  {
+   "expr": "93-x",
+   "domain": [
+    0,
+    93
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     54
+    ],
+    [
+     39,
+     54
+    ],
+    [
+     0,
+     93
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Daytime rentals",
+ "ylabel": "Evening rentals"
+}

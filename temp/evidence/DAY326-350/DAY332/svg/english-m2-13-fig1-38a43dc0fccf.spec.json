@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Height of water jet",
+ "categories": [
+  "Low setting",
+  "High setting"
+ ],
+ "y": [
+  0,
+  120,
+  10
+ ],
+ "ylabel": "Height (cm)",
+ "xlabel": "Pump setting",
+ "series": [
+  {
+   "name": "No nozzle",
+   "values": [
+    20,
+    45
+   ]
+  },
+  {
+   "name": "Narrow nozzle",
+   "values": [
+    50,
+    110
+   ]
+  }
+ ]
+}

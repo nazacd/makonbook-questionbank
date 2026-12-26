@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Residents Using Flat Roofs, by Activity",
+ "categories": [
+  "Drying laundry",
+  "Growing food",
+  "Exercise"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of residents",
+ "xlabel": "Activity",
+ "series": [
+  {
+   "name": "Block A",
+   "values": [
+    40,
+    10,
+    25
+   ]
+  },
+  {
+   "name": "Block B",
+   "values": [
+    15,
+    35,
+    30
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  17,
+  1
+ ],
+ "y": [
+  0,
+  20,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "36/x",
+   "domain": [
+    2,
+    16
+   ]
+  }
+ ],
+ "xlabel": "Number of spaces",
+ "ylabel": "Distance (meters)"
+}

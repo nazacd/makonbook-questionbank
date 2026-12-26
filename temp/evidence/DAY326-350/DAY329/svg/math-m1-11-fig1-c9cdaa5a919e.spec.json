@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "5*x+45",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Very cold days",
+ "ylabel": "Bill (dollars)"
+}

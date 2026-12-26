@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  18,
+  3
+ ],
+ "y": [
+  0,
+  36,
+  3
+ ],
+ "xnum": 3,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "33-2*x",
+   "domain": [
+    0,
+    16.5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    33
+   ],
+   "label": "(0, 33)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    15,
+    3
+   ],
+   "label": "(15, 3)",
+   "offset": [
+    20,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Minutes after 2:00",
+ "ylabel": "Boxes remaining"
+}

@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  120,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "14*x+30",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    30
+   ],
+   "label": "(0, 30)",
+   "offset": [
+    32,
+    8
+   ]
+  },
+  {
+   "at": [
+    5,
+    100
+   ],
+   "label": "(5, 100)",
+   "offset": [
+    -34,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Window panes",
+ "ylabel": "Total cost (dollars)"
+}

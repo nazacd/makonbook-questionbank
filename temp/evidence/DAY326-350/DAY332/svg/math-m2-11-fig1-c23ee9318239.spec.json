@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  4
+ ],
+ "xnum": 2,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "52-4*x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "4+8*x",
+   "domain": [
+    0,
+    7
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    9,
+    21
+   ],
+   "text": "P"
+  },
+  {
+   "at": [
+    6,
+    57
+   ],
+   "text": "Q"
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Volume (liters)"
+}

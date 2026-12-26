@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  120,
+  10
+ ],
+ "xnum": 4,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "3*x+44",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    44
+   ],
+   "label": "(0, 44)",
+   "offset": [
+    30,
+    12
+   ]
+  },
+  {
+   "at": [
+    12,
+    80
+   ],
+   "label": "(12, 80)",
+   "offset": [
+    30,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Vehicles counted"
+}

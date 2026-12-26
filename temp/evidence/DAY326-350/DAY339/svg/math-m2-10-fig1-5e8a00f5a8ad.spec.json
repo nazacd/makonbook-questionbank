@@ -1,0 +1,63 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  64,
+  8
+ ],
+ "y": [
+  0,
+  32,
+  4
+ ],
+ "xnum": 8,
+ "ynum": 4,
+ "xlabel": "Short route runs",
+ "ylabel": "Long route runs",
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     56,
+     0
+    ],
+    [
+     0,
+     28
+    ]
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     28
+    ],
+    [
+     56,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    28
+   ]
+  },
+  {
+   "at": [
+    56,
+    0
+   ]
+  }
+ ]
+}

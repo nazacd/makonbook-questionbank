@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Falls Recorded per Month",
+ "categories": [
+  "Elm",
+  "Oak",
+  "Pine"
+ ],
+ "y": [
+  0,
+  30,
+  5
+ ],
+ "ylabel": "Number of falls",
+ "xlabel": "Street",
+ "series": [
+  {
+   "name": "Before repairs",
+   "values": [
+    20,
+    20,
+    10
+   ]
+  },
+  {
+   "name": "After repairs",
+   "values": [
+    5,
+    15,
+    10
+   ]
+  }
+ ]
+}

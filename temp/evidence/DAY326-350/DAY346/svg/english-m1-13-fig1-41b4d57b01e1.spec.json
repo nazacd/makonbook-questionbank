@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Boxes at a fictional town archive",
+ "categories": [
+  "Week 1",
+  "Week 2",
+  "Week 3",
+  "Week 4"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Boxes (total so far)",
+ "xlabel": "End of week",
+ "series": [
+  {
+   "name": "Cataloged",
+   "values": [
+    30,
+    50,
+    70,
+    90
+   ]
+  },
+  {
+   "name": "Shelved",
+   "values": [
+    20,
+    30,
+    40,
+    80
+   ]
+  }
+ ]
+}

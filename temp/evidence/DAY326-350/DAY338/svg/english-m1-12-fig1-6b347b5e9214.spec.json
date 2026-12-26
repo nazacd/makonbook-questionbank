@@ -1,0 +1,36 @@
+{
+ "type": "bar",
+ "title": "Tram repairs by depot",
+ "categories": [
+  "North Y1",
+  "North Y2",
+  "South Y1",
+  "South Y2"
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "ylabel": "Number of repairs",
+ "series": [
+  {
+   "name": "All repairs",
+   "values": [
+    40,
+    30,
+    20,
+    50
+   ]
+  },
+  {
+   "name": "Done in one day",
+   "values": [
+    30,
+    25,
+    10,
+    40
+   ]
+  }
+ ]
+}

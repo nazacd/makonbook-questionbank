@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Values of five items",
+ "categories": [
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T"
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "ylabel": "Value",
+ "xlabel": "Item",
+ "series": [
+  {
+   "name": "Value",
+   "values": [
+    30,
+    35,
+    45,
+    55,
+    40
+   ]
+  }
+ ]
+}

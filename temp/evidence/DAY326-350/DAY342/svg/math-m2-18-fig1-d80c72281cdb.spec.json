@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  3,
+  1
+ ],
+ "y": [
+  0,
+  160,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "40*1.5**x",
+   "domain": [
+    0,
+    3
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    40
+   ]
+  },
+  {
+   "at": [
+    1,
+    60
+   ]
+  },
+  {
+   "at": [
+    2,
+    90
+   ]
+  }
+ ],
+ "xlabel": "Years",
+ "ylabel": "Population (hundreds)"
+}
