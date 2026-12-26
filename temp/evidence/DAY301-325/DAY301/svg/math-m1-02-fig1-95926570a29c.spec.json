@@ -1,0 +1,40 @@
+{
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "-5*x+45",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    1,
+    40
+   ]
+  },
+  {
+   "at": [
+    7,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Line number",
+ "ylabel": "Letter height (millimeters)",
+ "type": "graph"
+}

@@ -1,0 +1,28 @@
+[
+ {
+  "qid": "english-m2-17",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "grammar",
+    "severity": "content",
+    "source": "question",
+    "detail": "With the key \"door.\" the text reads \"door. his sister had promised\", which starts a new sentence with a lowercase \"his\", so no choice is fully correct as printed."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "Ilan sat on an overturned crate among the tomato pots, watching the stairwell ______ sister had promised to come up before the light was gone.",
+   "choices.A": "door. His",
+   "choices.B": "door, his",
+   "choices.C": "door his",
+   "choices.D": "door and, his"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "A is clearly the intended answer because two independent clauses need a period, but the bank's own text leaves \"his\" in lowercase after it, so no choice is correct as printed; moving \"his\" into the choices fixes it and keeps key A."
+ }
+]

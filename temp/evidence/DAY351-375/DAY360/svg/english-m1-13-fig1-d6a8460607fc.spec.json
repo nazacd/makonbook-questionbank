@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Average Landing Error",
+ "categories": [
+  "0",
+  "5",
+  "10",
+  "15",
+  "20"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Error (centimeters)",
+ "xlabel": "Wind speed (km/h)",
+ "series": [
+  {
+   "name": "Satellite only",
+   "values": [
+    60,
+    60,
+    70,
+    80,
+    90
+   ]
+  },
+  {
+   "name": "Camera assisted",
+   "values": [
+    10,
+    10,
+    20,
+    40,
+    70
+   ]
+  }
+ ]
+}

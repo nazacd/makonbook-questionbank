@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Outcomes of Final Checks on Proposed Names",
+ "categories": [
+  "Mosses",
+  "Ferns",
+  "Grasses",
+  "Orchids"
+ ],
+ "y": [
+  0,
+  16,
+  2
+ ],
+ "ylabel": "Number of names",
+ "xlabel": "Plant group",
+ "series": [
+  {
+   "name": "Accepted",
+   "values": [
+    10,
+    9,
+    6,
+    14
+   ]
+  },
+  {
+   "name": "Returned",
+   "values": [
+    6,
+    5,
+    10,
+    4
+   ]
+  }
+ ]
+}

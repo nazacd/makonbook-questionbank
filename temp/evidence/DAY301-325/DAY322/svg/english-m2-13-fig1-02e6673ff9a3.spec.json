@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Evacuation time for a model crowd",
+ "categories": [
+  "1 m exit",
+  "2 m exit"
+ ],
+ "y": [
+  0,
+  180,
+  30
+ ],
+ "ylabel": "Time (seconds)",
+ "xlabel": "Exit width",
+ "series": [
+  {
+   "name": "No guide",
+   "values": [
+    150,
+    90
+   ]
+  },
+  {
+   "name": "With guide",
+   "values": [
+    120,
+    60
+   ]
+  }
+ ]
+}

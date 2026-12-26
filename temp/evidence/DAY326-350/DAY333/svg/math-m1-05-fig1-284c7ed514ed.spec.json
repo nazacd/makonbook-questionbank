@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  40,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 5,
+ "curves": [
+  {
+   "expr": "4*x+13",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    13
+   ],
+   "label": "(0, 13)",
+   "offset": [
+    30,
+    10
+   ]
+  },
+  {
+   "at": [
+    4,
+    29
+   ],
+   "label": "(4, 29)",
+   "offset": [
+    30,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Number of hours",
+ "ylabel": "Total charge (dollars)"
+}

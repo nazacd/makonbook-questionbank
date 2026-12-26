@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  24,
+  2
+ ],
+ "y": [
+  0,
+  32,
+  2
+ ],
+ "xnum": 4,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "16+0.5*x",
+   "domain": [
+    0,
+    24
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    16
+   ]
+  },
+  {
+   "at": [
+    20,
+    26
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Distance (kilometers)"
+}

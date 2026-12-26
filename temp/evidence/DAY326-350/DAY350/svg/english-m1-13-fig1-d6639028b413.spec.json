@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Heat Lost Through a Test Door",
+ "categories": [
+  "No weatherstripping",
+  "Weatherstripping"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Heat lost (watts)",
+ "xlabel": "Condition",
+ "series": [
+  {
+   "name": "Hollow door",
+   "values": [
+    90,
+    55
+   ]
+  },
+  {
+   "name": "Solid door",
+   "values": [
+    80,
+    45
+   ]
+  }
+ ]
+}

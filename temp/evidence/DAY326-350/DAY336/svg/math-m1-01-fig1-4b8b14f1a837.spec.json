@@ -1,0 +1,57 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  56,
+  7
+ ],
+ "xnum": 1,
+ "ynum": 14,
+ "xlabel": "Hours after noon",
+ "ylabel": "Area covered (square meters)",
+ "curves": [
+  {
+   "expr": "6*x",
+   "domain": [
+    0,
+    9
+   ]
+  },
+  {
+   "expr": "2*x+28",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    7,
+    42
+   ],
+   "label": "(7, 42)",
+   "offset": [
+    12,
+    14
+   ]
+  },
+  {
+   "at": [
+    0,
+    28
+   ],
+   "label": "(0, 28)",
+   "offset": [
+    14,
+    16
+   ]
+  }
+ ]
+}

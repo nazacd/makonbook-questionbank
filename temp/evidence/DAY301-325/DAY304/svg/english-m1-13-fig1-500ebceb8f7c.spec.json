@@ -1,0 +1,30 @@
+{
+ "type": "line",
+ "title": "Minutes Dana needed per evening round",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "ylabel": "Minutes",
+ "xlabel": "Night",
+ "series": [
+  {
+   "name": "Round time",
+   "values": [
+    55,
+    45,
+    40,
+    30,
+    25
+   ]
+  }
+ ]
+}

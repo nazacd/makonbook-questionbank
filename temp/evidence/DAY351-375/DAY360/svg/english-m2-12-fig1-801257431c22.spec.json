@@ -1,0 +1,40 @@
+{
+ "type": "line",
+ "title": "Joint Strength After Water Soaking",
+ "categories": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Strength (megapascals)",
+ "xlabel": "Days soaked",
+ "series": [
+  {
+   "name": "Hide-based",
+   "values": [
+    30,
+    15,
+    10,
+    5,
+    5
+   ]
+  },
+  {
+   "name": "Synthetic",
+   "values": [
+    25,
+    25,
+    20,
+    20,
+    20
+   ]
+  }
+ ]
+}

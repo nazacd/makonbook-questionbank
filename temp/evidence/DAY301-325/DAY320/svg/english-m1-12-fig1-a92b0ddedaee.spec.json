@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Animal Crossings at a Hypothetical Overpass",
+ "categories": [
+  "Spring",
+  "Summer",
+  "Fall",
+  "Winter"
+ ],
+ "y": [
+  0,
+  200,
+  20
+ ],
+ "ylabel": "Number of crossings",
+ "xlabel": "Season",
+ "series": [
+  {
+   "name": "Deer",
+   "values": [
+    120,
+    60,
+    180,
+    40
+   ]
+  },
+  {
+   "name": "Elk",
+   "values": [
+    50,
+    30,
+    40,
+    110
+   ]
+  }
+ ]
+}

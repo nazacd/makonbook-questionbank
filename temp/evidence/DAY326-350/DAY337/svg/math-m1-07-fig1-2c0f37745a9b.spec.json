@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "6*x-6",
+   "domain": [
+    1,
+    10
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    1,
+    0
+   ]
+  },
+  {
+   "at": [
+    6,
+    30
+   ]
+  }
+ ],
+ "xlabel": "Number of posts, x",
+ "ylabel": "Fence length (feet)"
+}

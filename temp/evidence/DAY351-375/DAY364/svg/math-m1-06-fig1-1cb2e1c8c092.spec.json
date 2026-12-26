@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  36,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 4,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     32
+    ],
+    [
+     11,
+     10
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    32
+   ],
+   "label": "(0, 32)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    11,
+    10
+   ],
+   "label": "(11, 10)",
+   "offset": [
+    14,
+    -22
+   ]
+  }
+ ],
+ "xlabel": "Grinding time (hours)",
+ "ylabel": "Thickness (mm)"
+}

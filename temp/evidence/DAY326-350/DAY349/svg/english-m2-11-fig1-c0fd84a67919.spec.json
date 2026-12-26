@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Sound near a drawbridge",
+ "categories": [
+  "Gatehouse",
+  "Footpath",
+  "Cafe"
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "ylabel": "Sound level (decibels)",
+ "series": [
+  {
+   "name": "Still",
+   "values": [
+    52,
+    55,
+    58
+   ]
+  },
+  {
+   "name": "Lifting",
+   "values": [
+    78,
+    70,
+    61
+   ]
+  }
+ ]
+}

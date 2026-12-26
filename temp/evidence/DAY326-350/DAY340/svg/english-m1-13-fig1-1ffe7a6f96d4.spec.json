@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Average heart rate on two staircases",
+ "categories": [
+  "Straight",
+  "Spiral"
+ ],
+ "y": [
+  0,
+  140,
+  10
+ ],
+ "ylabel": "Beats per minute",
+ "xlabel": "Staircase type",
+ "series": [
+  {
+   "name": "Going up",
+   "values": [
+    112,
+    124
+   ]
+  },
+  {
+   "name": "Going down",
+   "values": [
+    88,
+    90
+   ]
+  }
+ ]
+}

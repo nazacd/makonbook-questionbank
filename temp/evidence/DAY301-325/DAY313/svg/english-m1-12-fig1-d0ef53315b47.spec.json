@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Insects Caught per Web per Day",
+ "categories": [
+  "Plain",
+  "Zigzag",
+  "Zigzag, net"
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "ylabel": "Average number of insects",
+ "xlabel": "Type of web",
+ "series": [
+  {
+   "name": "Insects",
+   "values": [
+    8,
+    14,
+    11
+   ]
+  }
+ ]
+}

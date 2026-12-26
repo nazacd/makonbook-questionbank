@@ -1,0 +1,66 @@
+[
+ {
+  "qid": "english-m1-22",
+  "passage": "An adult African savanna elephant can weigh several thousand kilograms, more than any other living land animal. ______ a calf, though tiny beside its mother, already weighs more than most adult humans.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Nevertheless,",
+   "B": "Even at birth,",
+   "C": "For that reason,",
+   "D": "In other words,"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The second sentence shows that great size is present from the very start of life: “Even at birth.”\n\nA fails: a calf’s great weight does not contrast with the adults’ great weight.\nC fails: the adult’s weight is not presented as the cause of the calf’s weight.\nD fails: the calf’s weight is a new point, not a restatement.\n\n**Answer:** B",
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "medium",
+  "check": "",
+  "day": "DAY320",
+  "action": "edit",
+  "note": "Removed the redundant “newborn” and made the weight comparison precise (savanna elephant, “more than”)."
+ },
+ {
+  "qid": "english-m2-11",
+  "passage": "In a class project, students estimated how much mold grew on bread slices by laying a clear grid over each slice and counting the squares that showed any mold. One student argues that this method can overstate the difference in moldy area between two slices.",
+  "stem": "Which finding, if true, would most directly support the student’s argument?",
+  "choices": {
+   "A": "One slice, dotted with tiny specks, had three times as many marked squares as another slice but only slightly more moldy area.",
+   "B": "Two students who counted the same slice with the same grid arrived at totals that differed by only one square.",
+   "C": "A slice kept in a warm cupboard had more marked squares and more moldy area than a slice kept in a refrigerator.",
+   "D": "Using a grid with smaller squares took the students longer but gave area estimates close to those from photographs."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Any mold at all marks a whole square, so scattered specks can triple the count while adding little moldy area. The counts then make the difference look much larger than it is.\n\nB fails: close agreement between counters shows consistency, not whether the method overstates a difference.\nC fails: the counts and the areas point the same way, and nothing shows the difference was overstated.\nD fails: this concerns the time and accuracy of smaller squares, not an overstated difference between two slices.\n\n**Answer:** A",
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "check": "",
+  "day": "DAY320",
+  "action": "edit",
+  "note": "Choice A now shows a counted difference much larger than the real one, which is the student’s exact claim."
+ },
+ {
+  "qid": "math-m2-21",
+  "passage": null,
+  "stem": "In a hypothetical model, a runner’s heart rate, in beats per minute, \\(t\\) minutes after a race is \\(H(t) = 2t^2 - 26t + c\\), where \\(c\\) is a constant and \\(0 \\leq t \\leq 13\\). In the model, the equation \\(H(t) = 84\\) has exactly one real solution. What is the value of \\(c\\)?",
+  "choices": null,
+  "key": "337/2",
+  "accepted": [
+   "337/2",
+   "168.5"
+  ],
+  "figures": [],
+  "explanation": "Rewrite the equation as \\(2t^2 - 26t + (c - 84) = 0\\).\n\nExactly one solution means the discriminant is 0: \\((-26)^2 - 8(c - 84) = 0\\).\n\nSo \\(c - 84 = 84.5\\) and \\(c = 168.5\\).\n\n**Answer:** 337/2",
+  "check": "c=symbols('c'); t=symbols('t'); value=solve(discriminant(2*t**2-26*t+c-84,t),c)[0]",
+  "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+  "domain": "Advanced Math",
+  "difficulty": "medium",
+  "day": "DAY320",
+  "action": "edit",
+  "note": "Applied the adjudicator's proposed wording fix."
+ }
+]

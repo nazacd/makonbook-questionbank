@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  7
+ ],
+ "xnum": 1,
+ "ynum": 7,
+ "curves": [
+  {
+   "expr": "63-7*x",
+   "domain": [
+    0,
+    9
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    63
+   ],
+   "label": "(0, 63)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    9,
+    0
+   ],
+   "label": "(9, 0)",
+   "offset": [
+    0,
+    -16
+   ]
+  }
+ ],
+ "xlabel": "Years since study began",
+ "ylabel": "Deer above target"
+}

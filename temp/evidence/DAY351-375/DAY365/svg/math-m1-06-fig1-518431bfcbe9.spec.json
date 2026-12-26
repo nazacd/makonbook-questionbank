@@ -1,0 +1,73 @@
+{
+ "type": "geometry",
+ "points": {
+  "O": [
+   0,
+   9.51
+  ],
+  "P": [
+   -3.09,
+   0
+  ],
+  "Q": [
+   3.09,
+   0
+  ]
+ },
+ "segments": [
+  [
+   "O",
+   "P",
+   {
+    "ticks": 1
+   }
+  ],
+  [
+   "O",
+   "Q",
+   {
+    "ticks": 1
+   }
+  ],
+  [
+   "P",
+   "Q",
+   {
+    "dashed": true
+   }
+  ]
+ ],
+ "angles": [
+  {
+   "at": "O",
+   "from": "P",
+   "to": "Q",
+   "label": "36°",
+   "r": 30,
+   "gap": 20
+  },
+  {
+   "at": "P",
+   "from": "Q",
+   "to": "O",
+   "label": "x°",
+   "r": 24,
+   "gap": 18
+  }
+ ],
+ "names": {
+  "O": true,
+  "P": true,
+  "Q": true
+ },
+ "labels": [
+  {
+   "at": [
+    -2.9,
+    4.8
+   ],
+   "text": "41 cm"
+  }
+ ],
+ "note": true
+}

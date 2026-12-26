@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Quiz Scores in a Fictional Science Unit",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "y": [
+  40,
+  100,
+  10
+ ],
+ "ylabel": "Score (points)",
+ "xlabel": "Week",
+ "series": [
+  {
+   "name": "Predicted",
+   "values": [
+    60,
+    62,
+    64,
+    66
+   ]
+  },
+  {
+   "name": "Actual",
+   "values": [
+    58,
+    67,
+    78,
+    85
+   ]
+  }
+ ]
+}

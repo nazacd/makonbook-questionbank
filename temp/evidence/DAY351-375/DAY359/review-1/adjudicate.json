@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "english-m1-22",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "\"For example,\" (C) also fits, because the agency review is a specific case of \"The company does not get to make that choice alone,\" while \"Instead,\" (B) presents the review as what happens in place of deciding alone."
+   }
+  ],
+  "proposed_fix": {
+   "choices.C": "Nevertheless,"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The key B is the natural not-X-instead-Y reading, but C is also defensible because the agency review illustrates the claim that the company does not decide alone, so a teacher should decide or replace choice C."
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  190,
+  19
+ ],
+ "xnum": 2,
+ "ynum": 38,
+ "curves": [
+  {
+   "expr": "19*x+38",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    38
+   ]
+  },
+  {
+   "at": [
+    2,
+    76
+   ]
+  },
+  {
+   "at": [
+    4,
+    114
+   ]
+  },
+  {
+   "at": [
+    6,
+    152
+   ]
+  }
+ ],
+ "xlabel": "Number of posts",
+ "ylabel": "Total cost (dollars)"
+}

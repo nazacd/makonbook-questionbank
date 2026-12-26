@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  20,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 3,
+ "curves": [
+  {
+   "expr": "0.75*x+9",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    9
+   ]
+  },
+  {
+   "at": [
+    4,
+    12
+   ]
+  },
+  {
+   "at": [
+    8,
+    15
+   ]
+  }
+ ],
+ "xlabel": "Distance (feet)",
+ "ylabel": "Height (feet)"
+}

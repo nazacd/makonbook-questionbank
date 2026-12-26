@@ -1,0 +1,72 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "7*x+27",
+   "domain": [
+    0,
+    5
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     62
+    ],
+    [
+     0,
+     27
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    27
+   ],
+   "label": "(0, 27)",
+   "offset": [
+    32,
+    8
+   ]
+  },
+  {
+   "at": [
+    4,
+    55
+   ],
+   "label": "(4, 55)",
+   "offset": [
+    -32,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Years after upgrade",
+ "ylabel": "Population (thousands)"
+}

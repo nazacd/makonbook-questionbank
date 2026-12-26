@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 16,
+ "xlabel": "Months",
+ "ylabel": "Total cost (dollars)",
+ "curves": [
+  {
+   "expr": "3*x+25",
+   "domain": [
+    0,
+    20
+   ]
+  },
+  {
+   "expr": "2*x+38",
+   "domain": [
+    0,
+    20
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    18,
+    87
+   ],
+   "text": "Plan A"
+  },
+  {
+   "at": [
+    18,
+    67
+   ],
+   "text": "Plan B"
+  }
+ ]
+}

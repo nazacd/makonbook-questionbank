@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "xnum": 2,
+ "ynum": 1,
+ "curves": [
+  {
+   "expr": "9-x/2",
+   "domain": [
+    0,
+    18
+   ]
+  }
+ ],
+ "xlabel": "Small boxes",
+ "ylabel": "Large boxes"
+}

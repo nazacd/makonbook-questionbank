@@ -1,0 +1,58 @@
+{
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  8
+ ],
+ "xnum": 1,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "32+4*x",
+   "domain": [
+    0,
+    8
+   ]
+  },
+  {
+   "expr": "8+8*x",
+   "domain": [
+    0,
+    8
+   ],
+   "dashed": true
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    6,
+    56
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1.2,
+    44
+   ],
+   "text": "Ana"
+  },
+  {
+   "at": [
+    1.6,
+    13
+   ],
+   "text": "Ben"
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Water (ounces)",
+ "type": "graph"
+}

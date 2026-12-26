@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  150,
+  25
+ ],
+ "xnum": 1,
+ "ynum": 25,
+ "curves": [
+  {
+   "expr": "34*sqrt(x)+25",
+   "domain": [
+    0,
+    9
+   ]
+  }
+ ],
+ "xlabel": "Hours",
+ "ylabel": "Units collected"
+}

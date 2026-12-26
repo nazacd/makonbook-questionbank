@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Footage recorded and used",
+ "categories": [
+  "River",
+  "Market",
+  "Glacier"
+ ],
+ "y": [
+  0,
+  130,
+  10
+ ],
+ "ylabel": "Hours",
+ "series": [
+  {
+   "name": "Raw hours",
+   "values": [
+    90,
+    60,
+    120
+   ]
+  },
+  {
+   "name": "Finished hours",
+   "values": [
+    15,
+    20,
+    10
+   ]
+  }
+ ]
+}

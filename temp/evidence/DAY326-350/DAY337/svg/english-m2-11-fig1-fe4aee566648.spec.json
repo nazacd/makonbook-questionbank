@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Weekly Cost to Run Arcade Machines",
+ "categories": [
+  "Pinball",
+  "Video",
+  "Claw"
+ ],
+ "y": [
+  0,
+  25,
+  5
+ ],
+ "ylabel": "Dollars",
+ "xlabel": "Machine type",
+ "series": [
+  {
+   "name": "Electricity",
+   "values": [
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "name": "Repairs",
+   "values": [
+    22,
+    6,
+    11
+   ]
+  }
+ ]
+}

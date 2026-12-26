@@ -1,0 +1,51 @@
+{
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  90,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "curves": [
+  {
+   "expr": "80*0.75**x",
+   "domain": [
+    0,
+    5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    80
+   ]
+  },
+  {
+   "at": [
+    1,
+    60
+   ],
+   "label": "(1, 60)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    2,
+    45
+   ]
+  }
+ ],
+ "xlabel": "Time asleep (hours)",
+ "ylabel": "Amount (milligrams)",
+ "type": "graph"
+}

@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  64,
+  8
+ ],
+ "xnum": 4,
+ "ynum": 8,
+ "curves": [
+  {
+   "expr": "56-3.5*x",
+   "domain": [
+    0,
+    16
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    56
+   ],
+   "label": "(0, 56)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    16,
+    0
+   ],
+   "label": "(16, 0)",
+   "offset": [
+    10,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Height (meters)"
+}

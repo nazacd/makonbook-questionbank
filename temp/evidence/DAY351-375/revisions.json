@@ -1,0 +1,958 @@
+[
+ {
+  "day": "DAY351",
+  "qid": "english-m2-06",
+  "round": "r1",
+  "action": "edit",
+  "note": "Removed “second” because no first use of lichens had been mentioned.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The text says lichens 'have a second use that few passersby suspect', but no first use has been mentioned (being 'best known as crusty patches' is not a use), so the reader looks for a missing first one.",
+    "suggested": "Change 'Yet they have a second use that few passersby suspect.' to 'Yet they have a use that few passersby suspect.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-06",
+   "passage": "Lichens are best known as crusty patches on rocks and bark. Yet they have a second use that few passersby suspect. Because many lichens take in water and nutrients largely from the air, they also absorb pollutants such as sulfur dioxide, to which some species are highly sensitive. Surveys of which lichens grow on a city’s trees can therefore suggest how clean its air is, with no electronic instrument at all.",
+   "stem": "Which choice best describes the overall structure of the text?",
+   "choices": {
+    "A": "It introduces a familiar organism, reveals a less obvious use for it, and explains why that use is possible.",
+    "B": "It poses a question about the air in cities, rejects one way of answering that question, and then proposes another way.",
+    "C": "It describes two kinds of lichen and then explains which of the two is more common in cities.",
+    "D": "It reports the results of a survey and then questions whether those results can be trusted."
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text moves from the familiar patches, to their surprising use as air indicators, to the reason they work.\n\nB fails: no question is posed and no method is rejected.\nC fails: two kinds of lichen are not compared for how common they are.\nD fails: no particular survey results are reported or doubted.\n\n**Answer:** A",
+   "check": "",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY351",
+  "qid": "english-m2-22",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced “Accordingly,” with “In other words,” because a cause-and-effect reading was defensible.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'Accordingly,' (A) can be defended: the filter has very small pores, and as a consequence of those small pores water passes through more slowly. That is a true cause-and-effect reading, so the key 'However,' is not the only logical transition.",
+    "suggested": "Replace choice A 'Accordingly,' with 'In other words,'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-22",
+   "passage": "A water filter with very small pores can trap much finer particles than a filter with large pores can. ______ water passes through it more slowly, so a household may have to wait longer to fill a pitcher.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Accordingly,",
+    "B": "Similarly,",
+    "C": "However,",
+    "D": "For instance,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence gives a drawback after a benefit, so a contrast word is needed.\n\nA fails: “Accordingly,” presents the drawback as following from the benefit of trapping, not as opposing it.\nB fails: “Similarly,” signals a like point, but this is a cost, not another advantage.\nD fails: “For instance,” would treat slowness as an example of trapping fine particles.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY352",
+  "qid": "english-m1-22",
+  "round": "r1",
+  "action": "edit",
+  "note": "Deleted “usually,” which repeated the meaning of the key.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: With the key inserted the sentence reads 'Ordinarily, such a device is usually hidden', which says the same thing twice; the redundancy makes the correct answer look wrong.",
+    "suggested": "Delete 'usually': '______ such a device is hidden, but in at least one skyscraper, the Taipei 101 tower, ...'"
+   }
+  ],
+  "before": {
+   "qid": "english-m1-22",
+   "passage": "Engineers sometimes place a heavy hanging mass near the top of a tall building to counter its swaying during earthquakes or high winds. ______ such a device is usually hidden, but in at least one skyscraper, the Taipei 101 tower, it has been turned into an attraction that visitors line up to see.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Similarly,",
+    "B": "Ordinarily,",
+    "C": "Consequently,",
+    "D": "Previously,"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence contrasts what is usual (hidden) with an exception (on display), so “Ordinarily” fits.\n\nA fails: nothing comparable has been mentioned for this to resemble.\nC fails: hiding the device does not follow as a result of its purpose.\nD fails: the text describes what is usual now, not an earlier period.\n\n**Answer:** B",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY352",
+  "qid": "english-m2-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed the sail’s driving force from the solar wind to sunlight in the text, title and alt text, so the physics is right.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The figure title calls the device a 'Solar Sail Driven by the Solar Wind'. Solar sails are pushed by the pressure of sunlight, not by the solar wind, whose push on a sheet is thousands of times weaker. The item repeats a well-known misconception, and the 'hypothetical' label does not signal that the physics is wrong.",
+    "suggested": "Retitle the figure (and its alt text) 'Model of a Solar Sail Driven by Sunlight', and in the passage write 'a sail that would be pushed by sunlight. A wider sail catches more light but is harder to unfold in space.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-13",
+   "passage": "![Line graph titled Model of a Solar Sail Driven by the Solar Wind. Vertical axis: value from 0 to 100. Horizontal axis: sail width in meters, 10, 20, 30, 40. Thrust score is 10, 30, 55, 90. Ease-of-deployment score is 95, 75, 50, 20.](new:fig1)\n\nA hypothetical design team is modeling a sail that would be pushed by the solar wind. A wider sail catches more of the wind but is harder to unfold in space. The model shows this trade-off: ______",
+   "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+   "choices": {
+    "A": "both scores rise steadily as the sail grows from 10 to 40 meters wide.",
+    "B": "as width grows from 10 to 40 meters, the ease-of-deployment score stays at 95 while the thrust score rises to 90.",
+    "C": "the thrust score falls from 90 to 10 as the sail is made wider.",
+    "D": "as width grows from 10 to 40 meters, the thrust score rises from 10 to 90 while the ease score falls from 95 to 20."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "chart",
+     "alt": "Line graph titled Model of a Solar Sail Driven by the Solar Wind. Vertical axis: value from 0 to 100. Horizontal axis: sail width in meters, 10, 20, 30, 40. Thrust score is 10, 30, 55, 90. Ease-of-deployment score is 95, 75, 50, 20.",
+     "spec": {
+      "type": "line",
+      "title": "Model of a Solar Sail Driven by the Solar Wind",
+      "categories": [
+       "10",
+       "20",
+       "30",
+       "40"
+      ],
+      "y": [
+       0,
+       100,
+       10
+      ],
+      "ylabel": "Score",
+      "xlabel": "Sail width (meters)",
+      "series": [
+       {
+        "name": "Thrust",
+        "values": [
+         10,
+         30,
+         55,
+         90
+        ]
+       },
+       {
+        "name": "Ease of deployment",
+        "values": [
+         95,
+         75,
+         50,
+         20
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "explanation": "A trade-off means one quality improves as the other worsens, and these values match the graph.\n\nA fails: the ease score falls rather than rises.\nB fails: the ease score drops to 20.\nC fails: the thrust score rises with width.\n\n**Answer:** D",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY353",
+  "qid": "english-m1-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced “originated,” which could be defended, with “evaporated.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'originated' (C) can be defended: the sentence contrasts how the habit did NOT arrive ('did not arrive through any official rule. Instead it ______:') with an account that starts from its first instance, one researcher asking an officemate. 'Arrive' sets up a word about beginnings at least as naturally as one about spreading.",
+    "suggested": "Replace choice C 'originated' with 'evaporated'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-03",
+   "passage": "In one hypothetical department, the habit of commenting on colleagues’ drafts did not arrive through any official rule. Instead it ______: one researcher asked an officemate for feedback, the officemate later asked two others, and within a year nearly everyone was exchanging manuscripts.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "proliferated",
+    "B": "stagnated",
+    "C": "originated",
+    "D": "relented"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The chain after the colon shows the habit passing from one person to two more and then to nearly everyone.\n\n“Proliferated” means spread or multiplied rapidly.\n\nB fails: “stagnated” means failed to grow, but the habit grew.\nC fails: “originated” names only the start, while the examples show the habit spreading.\nD fails: “relented” means gave in or became less severe, which does not describe a habit spreading.\n\n**Answer:** A",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY353",
+  "qid": "english-m2-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible “grudgingly” with “cheerfully” and added a clue that everyone in the room heard Ines.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'grudgingly' (D) is strongly defensible: Ines's mouth goes dry, she waits for someone else to speak, and speaks only 'at last' when no one does, which is reluctance. The key 'audibly' has little direct support, since nothing in the text concerns how loud she is.",
+    "suggested": "Replace choice D 'grudgingly' with 'cheerfully', and support the key by adding a clue such as 'At last she said, quite ______, so that even the visitors at the back turned, ...'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-03",
+   "passage": "The following text is from an original short story. Ines is the newest assistant at an observatory.\n\nThe director had already announced the figure to the visitors, and he was pleased with it. Ines had checked it that morning. She stood by the door with her logbook, feeling her mouth go dry, and waited for someone else to speak. No one did. At last she said, quite ______, “I think that should be fifty-one, sir, not fifteen,” and held the page out so that he could see.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "carelessly",
+    "B": "audibly",
+    "C": "triumphantly",
+    "D": "grudgingly"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Ines is nervous and has been waiting for someone else to speak, then finally speaks up so the director can respond.\n\n“Audibly” means loudly enough to be heard, a small act of courage.\n\nA fails: she checked the figure and offers the page, so she is not careless.\nC fails: her dry mouth shows fear, not a sense of victory.\nD fails: “grudgingly” means unwillingly toward a request, but no one asked her to speak.\n\n**Answer:** B",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY354",
+  "qid": "english-m1-03",
+  "round": "r1",
+  "action": "edit",
+  "note": "Limited the statement to a single “yes,” since a “no” in this method would reveal a true answer.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: In the method described (the coin decides whether a person answers truthfully or simply says 'yes'), a 'no' can come only from someone answering truthfully, so a 'no' does reveal that person's true answer. 'No single reply can reveal anything' is therefore false; only the 'yes' replies are masked.",
+    "suggested": "Change 'so no single reply can ______ anything' to 'so no single “yes” can ______ a person’s secret'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-03",
+   "passage": "Probability might seem useful mainly for games, yet it can also help people get honest answers to awkward questions. In one survey method, a coin toss decides whether each person answers truthfully or simply says “yes,” so no single reply can ______ anything, although the overall rate can still be estimated.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "conceal",
+    "B": "reveal",
+    "C": "repeat",
+    "D": "postpone"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Because a “yes” may have been forced by the coin, one reply does not tell the researcher the truth about that person.\n\n“Reveal” means to make something known.\n\nA fails: the method is designed to hide individual truth, so saying a reply cannot conceal anything reverses the point.\nC fails: whether a reply can repeat something is irrelevant to privacy.\nD fails: nothing in the text concerns delaying anything.\n\n**Answer:** B",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY354",
+  "qid": "english-m2-10",
+  "round": "r1",
+  "action": "edit",
+  "note": "Rewrote the passage so that it no longer promises a poem that is not shown and presents the claim as a claim.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The passage opens 'The following poem is an original work', but no poem follows, only a description of one; the stem then refers to 'the claim' although nothing has been presented as a claim. A student would think the text is missing.",
+    "suggested": "Rewrite the passage: '“Two Chairs” is an original poem written for this test in which two people differ about the night sky. A student claims that the poem presents a speaker who does not quarrel with her companion’s way of looking, even though she does not share it.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-10",
+   "passage": "The following poem is an original work written for this test. In it, two people differ about the night sky.\n\n“Two Chairs” presents a speaker who does not quarrel with her companion’s way of looking, even though she does not share it.",
+   "stem": "Which quotation from “Two Chairs” most effectively illustrates the claim?",
+   "choices": {
+    "A": "“You shout that I am blind; I slam the door / and leave you counting sparks alone.”",
+    "B": "“You name each light; I let them stay unnamed, / and pour us both more tea.”",
+    "C": "“We see one sky, we two, and see it whole, / and never once has either seen it else.”",
+    "D": "“The clouds came in at nine and shut the view, / so both of us went early to our beds.”"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The claim has two parts: the speaker looks differently, and she does so without quarreling.\n\nNaming versus not naming shows the difference; pouring tea shows goodwill.\n\nA fails: shouting and slamming a door is a quarrel.\nC fails: this describes complete agreement, not a difference.\nD fails: this concerns weather and shows no difference of view.\n\n**Answer:** B",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY355",
+  "qid": "english-m1-01",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced “borrowed,” which fit the line about owing, with “forgotten,” and “shared,” open to a similar argument, with “hidden.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: 'borrowed' (D) is strongly defensible: the next line, 'I did not want to owe', explains why the thing would be heavy, and owing is exactly what follows from borrowing. 'A thing borrowed is heavy, friend; / I did not want to owe' reads more tightly than the key.",
+    "suggested": "Replace choice D 'borrowed' with 'forgotten'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-01",
+   "passage": "The following text is from an original poem.\n\n*You held the glass out, brimming, clear,*\n*and I, who had not asked, said no.*\n*I watched your hand stay waiting there*\n*and would not take it, even so.*\n*A thing ______ is heavy, friend;*\n*I did not want to owe.*",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "shared",
+    "B": "spilled",
+    "C": "unwanted",
+    "D": "borrowed"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The speaker had not asked for the water, refuses it, and does not want to owe anything, so the offered thing is \"unwanted.\"\n\nA fails: the speaker never accepts any of the water, so nothing is shared.\nB fails: nothing in the poem says the water falls from the glass.\nD fails: the water is offered as a gift, not taken on loan by the speaker.\n\n**Answer:** C",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY355",
+  "qid": "english-m1-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced “estimate by eye,” which did not fit the blank grammatically, with “exclude.”",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Choice B does not fit the blank grammatically: 'testers must estimate by eye it from other measurements'. The other three choices are single verbs, so B can be eliminated on form alone.",
+    "suggested": "Replace choice B 'estimate by eye' with 'exclude'."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-04",
+   "passage": "A parachute’s descent rate is not read from the fabric itself; testers must ______ it from other measurements. In one hypothetical trial, a crew records the height at which a canopy opens and the seconds that pass before landing, then divides the distance by the time.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "conceal",
+    "B": "estimate by eye",
+    "C": "derive",
+    "D": "memorize"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The rate is calculated from height and time, so testers \"derive\" it.\n\nA fails: the testers are finding the rate, not hiding it.\nB fails: the crew records numbers and divides them, which is calculation rather than a visual guess.\nD fails: learning a value by heart does not produce it from other measurements.\n\n**Answer:** C",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY355",
+  "qid": "english-m2-11",
+  "round": "r1",
+  "action": "edit",
+  "note": "Reworded the opening so that it no longer promises poem lines that are not shown.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The passage says 'The following text is from an original poem titled “Echo”', but no text from the poem follows, only a student's claim. A student would think that lines are missing.",
+    "suggested": "Change the first sentence to '“Echo” is an original poem written for this test.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-11",
+   "passage": "The following text is from an original poem titled “Echo.”\n\nA student claims that in the poem, the echo does not simply repeat: it decides for itself what part of a call to send back.",
+   "stem": "Which quotation from “Echo” most effectively illustrates the claim?",
+   "choices": {
+    "A": "“I shouted to the canyon wall, / and every word I shouted came to me.”",
+    "B": "“The stone stood high and gray and still / and waited for another call.”",
+    "C": "“I begged, ‘Don’t go.’ The cliff, a judge, / kept back one word and ruled: ‘Go.’”",
+    "D": "“My voice ran out across the empty air / and took a long, slow moment to return.”"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The cliff acts as a judge, choosing to withhold \"Don’t\" and return only \"Go.\"\n\nA fails: it says the whole shout came back, with no choosing.\nB fails: it shows the stone waiting and nothing being sent back.\nD fails: it describes a delay, not a decision.\n\n**Answer:** C",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY355",
+  "qid": "english-m2-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed choice B so that it no longer says the solar wind reaches beyond Neptune, which also met the goal.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice B also emphasizes the vast size of the region: it says the solar wind extends far beyond Neptune's orbit and gives that orbit's scale (30 times Earth's distance). It even names the solar wind, which the key D does not. D is more specific, but B achieves the stated goal and can reasonably be defended.",
+    "suggested": "Replace choice B with 'Neptune orbits about 30 times as far from the Sun as Earth does, and the solar wind is a stream of charged particles that flows outward from the Sun.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The solar wind is a stream of charged particles flowing outward from the Sun.\n- It extends far beyond the orbit of Neptune.\n- The region it fills is called the heliosphere.\n- Neptune orbits about 30 times as far from the Sun as Earth does.\n- Voyager 1 crossed the heliosphere’s outer boundary at more than 120 times Earth’s distance from the Sun.",
+   "stem": "The student wants to emphasize the vast size of the region filled by the solar wind. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "The solar wind, a stream of charged particles, flows outward from the Sun and fills the heliosphere.",
+    "B": "Neptune orbits about 30 times as far from the Sun as Earth does, and the solar wind, a stream of charged particles, extends far beyond Neptune’s orbit.",
+    "C": "Voyager 1 is a spacecraft that crossed the outer boundary of the region called the heliosphere.",
+    "D": "Voyager 1 left the heliosphere only past 120 times Earth’s distance from the Sun, about four times as far out as Neptune."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The comparison with Earth’s and Neptune’s distances shows how enormous the region is.\n\nA fails: it defines the region without giving its size.\nB fails: it shows the wind passes Neptune but not how far the region reaches.\nC fails: it reports a crossing with no distance.\n\n**Answer:** D",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY357",
+  "qid": "english-m1-01",
+  "round": "r1",
+  "action": "edit",
+  "note": "Changed “doubts” to “suspects” and “doubt” to “suspicion,” so that the wavering confirms what the person believes.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The logic is reversed. Someone who 'doubts that a piano has drifted out of adjustment' thinks it has NOT drifted, yet the text then calls this a 'suspicion' to verify and says a clear wavering (evidence that it HAS drifted) 'shows that the doubt was justified.' It would show the doubt was wrong.",
+    "suggested": "Change the opening to 'Anyone who suspects that a piano has drifted out of tune can ______ the suspicion without special equipment' and the last sentence to 'A clear wavering shows that the suspicion was justified.' Key D stays."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-01",
+   "passage": "Anyone who doubts that a piano has drifted out of adjustment can ______ the suspicion without special equipment: play the same note in two different octaves and listen for a slow wavering between them. A clear wavering shows that the doubt was justified.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "postpone",
+    "B": "conceal",
+    "C": "exaggerate",
+    "D": "verify"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence after the colon describes a way to check whether the doubt is right, so the word must mean confirm.\n\nA fails: Listening to two notes does not delay the suspicion.\nB fails: The test brings the problem to light and hides nothing.\nC fails: The test checks the doubt; it does not make it sound bigger than it is.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY357",
+  "qid": "english-m2-23",
+  "round": "r1",
+  "action": "edit",
+  "note": "Limited the description to traditional analog photocopiers.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The process described (light reflected from the page discharges the drum) is that of older analog copiers. Most photocopiers today are digital: they scan the page and a laser or LEDs write the image on the drum. The unqualified present-tense 'A photocopier' is outdated.",
+    "suggested": "Change 'A photocopier relies on' to 'A traditional analog photocopier relies on'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-23",
+   "passage": "A photocopier relies on static charge in two cooperating steps. First, light reflected from the page removes charge from parts of a drum, leaving charge only where the image is dark. ______ powdered toner carrying the opposite charge clings to those charged areas.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "However,",
+    "B": "For example,",
+    "C": "In contrast,",
+    "D": "Next,"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The text describes two steps in order. “First” is followed by “Next.”\n\nA fails: The second step does not oppose the first.\nB fails: The second step is not an example of the first.\nC fails: The steps work together and are not being contrasted.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY358",
+  "qid": "english-m2-12",
+  "round": "r1",
+  "action": "edit",
+  "note": "Alt text now gives the real chart title and both series.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The image's alt text says the chart is 'titled Falls per 100 practice sessions at a fictional climbing gym', but the title on the figure is 'Fictional climbing gym', and the chart shows two series, not falls alone. The data values agree.",
+    "suggested": "Change the start of the alt text to 'Bar chart titled Fictional climbing gym. Falls per 100 sessions: without floor mats, beginners 12, experienced 7; with floor mats, beginners 11, experienced 6. Injuries per 100 falls: without mats, ...' (values unchanged)."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-12",
+   "passage": "![Bar chart titled Falls per 100 practice sessions at a fictional climbing gym. Without floor mats: beginners 12, experienced 7. With floor mats: beginners 11, experienced 6. Injuries per 100 falls appear as a separate series: without mats, beginners 20, experienced 18; with mats, beginners 5, experienced 4.](new:fig1)\n\nGravity makes any fall from a climbing wall a concern. An instructor at a fictional gym argues that thick floor mats improve safety mainly not by preventing falls but by making the falls that do happen less likely to cause injury. The data support this view: ______",
+   "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+   "choices": {
+    "A": "beginners fell more often than experienced climbers both with mats and without them.",
+    "B": "for beginners, falls per 100 sessions dropped from 12 to 11 when mats were used.",
+    "C": "for beginners, mats barely changed the rate of falls (12 versus 11) but cut injuries per 100 falls from 20 to 5.",
+    "D": "with mats, experienced climbers had only 6 falls per 100 sessions and only 4 injuries per 100 falls, the lowest values of any of the groups shown."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [
+    {
+     "name": "fig1",
+     "kind": "chart",
+     "alt": "Bar chart titled Falls per 100 practice sessions at a fictional climbing gym. Without floor mats: beginners 12, experienced 7. With floor mats: beginners 11, experienced 6. Injuries per 100 falls appear as a separate series: without mats, beginners 20, experienced 18; with mats, beginners 5, experienced 4.",
+     "spec": {
+      "type": "bar",
+      "title": "Fictional climbing gym",
+      "categories": [
+       "Beginners, no mats",
+       "Beginners, mats",
+       "Experienced, no mats",
+       "Experienced, mats"
+      ],
+      "y": [
+       0,
+       24,
+       4
+      ],
+      "ylabel": "Number",
+      "series": [
+       {
+        "name": "Falls per 100 sessions",
+        "values": [
+         12,
+         11,
+         7,
+         6
+        ]
+       },
+       {
+        "name": "Injuries per 100 falls",
+        "values": [
+         20,
+         5,
+         18,
+         4
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "explanation": "The claim has two parts: mats do little to the number of falls but much to the injury rate. The beginner data show both.\n\nA fails: this compares skill levels, not the effect of mats.\nB fails: this shows only the small change in falls, not the change in injuries.\nD fails: values from only the mat condition cannot show what mats changed.\n\n**Answer:** C",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY359",
+  "qid": "english-m1-21",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the malformed choice B with “Alternatively,”; “In contrast,” was avoided because it could be read as contrasting with the ten-entry list.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Choice B, 'For instance, in contrast,', is two contradictory transitions strung together. It is not a possible English transition and looks like an editing error.",
+    "suggested": "Replace choice B with 'In contrast,' (do not use 'For instance,' alone, which could be defended)."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-21",
+   "passage": "A method for putting a list of names in order may seem quick when the list has ten entries. One simple method compares nearly every name with every other. ______ a list a hundred times as long requires roughly ten thousand times as many comparisons.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Nevertheless,",
+    "B": "For instance, in contrast,",
+    "C": "As a result,",
+    "D": "Similarly,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Comparing every pair is the reason the work grows with the square of the length.\n\nA fails: the growth follows from the method; it does not contrast with it.\nB fails: the sentence offers no contrast.\nD fails: no parallel case is being introduced.\n\n**Answer:** C",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY360",
+  "qid": "english-m2-08",
+  "round": "r1",
+  "action": "edit",
+  "note": "The reservoir is no longer called new, so it can explain a long-standing delay.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The farmers 'long blamed' their late spring on lingering winter, which implies the problem is long-standing, but the cause given is a 'new reservoir'. A new reservoir cannot explain springs that were late before it existed, which weakens the keyed conclusion.",
+    "suggested": "Change 'because a new reservoir upstream released' to 'because a reservoir upstream released', and in choice D change 'A new reservoir' to 'The reservoir'."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-08",
+   "passage": "In one imagined valley, farmers long blamed their late spring on a lingering winter in the air. A student’s year of readings suggested another cause. The thermometers in the air warmed on schedule, but the soil stayed cold for weeks because a new reservoir upstream released chilly water into the irrigation ditches that soaked the fields.",
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": {
+    "A": "Farmers in the valley were wrong to think that spring had been arriving late in their fields.",
+    "B": "Air temperatures throughout the valley stayed low for several weeks longer than they had in any of the earlier years.",
+    "C": "A delayed spring in the fields seems to stem from cold irrigation water rather than from the weather.",
+    "D": "A new reservoir has made the valley’s winters longer and its summers noticeably cooler."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The air warmed on time, while water from the reservoir kept the soil cold.\n\nA fails: the delay was real; only its cause was misjudged.\nB fails: the air warmed on schedule.\nD fails: nothing is said about winter or summer temperatures.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY360",
+  "qid": "english-m2-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "The ice is now frozen to the walls below the surface, so it really raises the water level.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: 'Ice forming inside the vessel, however, would take up room and raise the water level, increasing the pressure at the outlet' is false for ordinary floating ice: it displaces only the volume of the water it formed from, so level and outlet pressure do not rise. The claim holds only for ice held below the surface, e.g. frozen to the walls. The keyed inference rests on this claim.",
+    "suggested": "Replace the sentence with 'Ice that froze to the vessel’s walls and was held below the surface, however, would take up more room than the water it formed from and raise the water level, increasing the pressure at the outlet.' and make key B 'check whether ice forms on the vessel’s inner walls on the days when the clock gains time.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-13",
+   "passage": "Suppose that a medieval monastery’s water clock began running fast every winter. A monk first blamed careless refilling. But the refilling routine was the same all year, and the clock kept time through the summer. Water grows thicker, and so flows more slowly, as it cools, which would make such a clock run slow, not fast. Ice forming inside the vessel, however, would take up room and raise the water level, increasing the pressure at the outlet. The monk’s most promising next step would be to ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "let the water in the vessel grow even colder, since water that is colder should flow out of the outlet faster.",
+    "B": "check whether ice forms in the vessel on the days when the clock gains time.",
+    "C": "require that the vessel be refilled more carefully during the winter months.",
+    "D": "compare the clock’s summer readings from one year with those from another."
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "Cooling alone would slow the clock and refilling is constant, so ice is the remaining explanation to test.\n\nA fails: colder water flows more slowly according to the text.\nC fails: the routine is the same all year, so it does not explain a winter change.\nD fails: the problem occurs in winter.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY360",
+  "qid": "english-m2-24",
+  "round": "r1",
+  "action": "edit",
+  "note": "Choices A and C are now standard transitions, and the key no longer repeats the hot-weather condition.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The keyed choice does not fit cleanly: 'When temperatures soar, however, on a very hot afternoon, the metal expands' states the same condition twice. Choice A, 'As a matter of plain fact,', is also unnatural and, like the key, not a standard transition.",
+    "suggested": "Change choice C to 'However,' and choice A to 'For example,'. Key C stays."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-24",
+   "passage": "A steel footbridge sits comfortably in its supports on a mild day. ______ on a very hot afternoon, the metal expands, and without a gap to grow into, the deck could push hard against its ends.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "As a matter of plain fact,",
+    "B": "For the same reason,",
+    "C": "When temperatures soar, however,",
+    "D": "In short,"
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The sentence contrasts the hot-day condition with the mild one.\n\nA fails: it does not reinforce the comfort of the mild day.\nB fails: no reason for expansion was given earlier.\nD fails: the sentence adds a new condition and does not sum up.\n\n**Answer:** C",
+   "check": "",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY360",
+  "qid": "english-m2-25",
+  "round": "r1",
+  "action": "edit",
+  "note": "Reworded the key so that the air, not the fabric, is heated.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: Key D says 'Early balloons used fabric and paper heated over burning straw and the like', which says that the fabric and paper were heated; the notes say the air was heated. 'And the like' is also awkward.",
+    "suggested": "Change D to 'Early balloons had fabric-and-paper envelopes and air heated by burning fuel such as straw, but today’s usually have nylon envelopes and propane burners.'"
+   }
+  ],
+  "before": {
+   "qid": "english-m2-25",
+   "passage": "While researching a topic, a student has taken the following notes:\n\n- The first hot-air balloons to carry people flew in France in 1783.\n- Their envelopes were made of fabric and paper.\n- The air was heated by burning fuel such as straw.\n- Modern hot-air balloons usually use nylon envelopes.\n- They usually heat the air with propane burners.",
+   "stem": "The student wants to describe how hot-air balloons have changed since the first crewed flights. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": {
+    "A": "The first hot-air balloons to carry people, which flew in France in 1783, had envelopes made of fabric and paper.",
+    "B": "Modern hot-air balloons usually have envelopes made of nylon, and the air inside those envelopes is usually heated by burners that use propane as fuel.",
+    "C": "Both early and modern hot-air balloons rise because the air inside their envelopes has been heated.",
+    "D": "Early balloons used fabric and paper heated over burning straw and the like, but today’s usually use nylon and propane burners."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "It contrasts the materials and heat source then and now.\n\nA fails: it describes only the early balloons.\nB fails: it describes only modern balloons.\nC fails: it states a similarity, not a change.\n\n**Answer:** D",
+   "check": "",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY361",
+  "qid": "english-m1-15",
+  "round": "r1",
+  "action": "edit",
+  "note": "Swapped the wings to make the aerodynamics correct and named the bend in question.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: The aerodynamics is backwards. Bending up the back edge of a wing reduces that wing's lift, so that wing drops and the plane turns toward it. For a plane that curves left, bending up the LEFT edge would tighten the left curve and bending up the RIGHT edge would straighten it; the passage reports the opposite.",
+    "suggested": "Swap the wings in the passage: \"Bending up the back edge of the left wing only made the curve tighter, while bending up the back edge of the right wing straightened the path for the first half of each flight.\" Also change choice B to \"would have worked better if placed on the left wing.\" The key stays D."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-15",
+   "passage": "A student’s paper airplane flew far but always curved to the left. Bending up the back edge of the right wing only made the curve tighter, while bending up the back edge of the left wing straightened the path for the first half of each flight. In the second half, as the plane slowed, it still drifted left. The results suggest that the bend ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "caused the plane to curve left in the first place.",
+    "B": "would have worked better if placed on the right wing.",
+    "C": "shortened the flights so much that the drift to the left no longer mattered to the student.",
+    "D": "corrected the problem only in part, mainly while the plane was moving quickly."
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The bend on the left wing straightened only the fast first half; the drift returned as the plane slowed.\n\nA fails: the plane curved left before any bend was made.\nB fails: bending the right wing made the curve worse.\nC fails: nothing says the flights became shorter.\n\n**Answer:** D",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY362",
+  "qid": "english-m2-04",
+  "round": "r1",
+  "action": "edit",
+  "note": "The gust now causes the tilt instead of being measured in degrees.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: \"a gust of only a few degrees of tilt\" is garbled: a gust is not measured in degrees of tilt; the gust causes the drone to tilt. A student may stumble over what \"that tilt\" refers to.",
+    "suggested": "Change the first sentence to \"On a mapping drone, a gust that causes only a few degrees of tilt can seem trivial.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m2-04",
+   "passage": "On a mapping drone, a gust of only a few degrees of tilt can seem trivial. Yet if the flight software fails to ______ that tilt, each photograph will be assigned to a patch of ground slightly off from the one the camera actually saw.",
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": {
+    "A": "account for",
+    "B": "bring about",
+    "C": "boast of",
+    "D": "hold back"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The software must take the tilt into consideration; otherwise positions are wrong.\n\nB fails: the gust causes the tilt; software failing to cause it would be no problem.\nC fails: boasting about a tilt makes no sense.\nD fails: the software need not restrain the tilt to place the photo correctly, and the text concerns where images are assigned.\n\n**Answer:** A",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY363",
+  "qid": "english-m1-20",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the defensible choice C with a clearly nonstandard one.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "ambiguous: Choice C (\"nouns, where a visitor 'launches a ball'...\") yields a sentence with no punctuation error: a main clause plus a nonrestrictive \"where\" clause. It is loose in meaning, but a careful reader could defend it as acceptable, taking \"where\" to refer to the museum's description.",
+    "suggested": "Change choice C to \"nouns, that\", which is clearly nonstandard."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-20",
+   "passage": "When a science museum describes a new exhibit to people who have never visited, it often chooses verbs over ______ a visitor “launches a ball” or “builds an arch” rather than “encounters principles of mechanics.”",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "nouns,",
+    "B": "nouns",
+    "C": "nouns, where",
+    "D": "nouns:"
+   },
+   "key": "D",
+   "accepted": [],
+   "figures": [],
+   "explanation": "An independent clause comes before the blank, and another follows that illustrates it.\n\nA colon can join them when the second explains the first.\n\nA fails: a comma alone between two independent clauses is a comma splice.\nB fails: no punctuation produces a run-on.\nC fails: “where” has no place noun to modify, since it would attach to “nouns.”\n\n**Answer:** D",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY363",
+  "qid": "english-m2-13",
+  "round": "r1",
+  "action": "edit",
+  "note": "Removed the redundant “there” from the choices.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "finish: The passage ends \"then in that corner ______\", but every choice except B repeats the place with \"there\": the keyed sentence reads \"in that corner a single warning could easily be mistaken there for the signal to return\", which is redundant and awkward.",
+    "suggested": "Delete \"there\" from the choices: A \"workers will be unable to hear...\"; C \"a single warning could easily be mistaken for the signal to return.\"; D \"an echo would protect workers by giving them...\"."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-13",
+   "passage": "In a hypothetical quarry, a horn warns workers before each blast. The high rock walls throw back the sound, and a worker standing in one corner hears the echo about a second after the horn itself, loud enough to be mistaken for a second signal. If site rules treat two separate blasts of the horn as the sign that it is safe to return, then in that corner ______",
+   "stem": "Which choice most logically completes the text?",
+   "choices": {
+    "A": "workers there will be unable to hear the horn that warns them before a blast.",
+    "B": "the rock walls should be expected to make each blast in the quarry less powerful.",
+    "C": "a single warning could easily be mistaken there for the signal to return.",
+    "D": "an echo would protect workers there by giving them an extra second to leave."
+   },
+   "key": "C",
+   "accepted": [],
+   "figures": [],
+   "explanation": "A single horn blast plus its loud echo can sound like two signals. Two signals mean “safe to return.”\n\nSo a warning could be taken as an all-clear, which is dangerous.\n\nA fails: the worker hears the horn and also its echo.\nB fails: echoes of the horn say nothing about the force of a blast.\nD fails: the echo comes after the horn and risks sending workers back, not away.\n\n**Answer:** C",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY364",
+  "qid": "english-m1-15",
+  "round": "r1",
+  "action": "edit",
+  "note": "Replaced the false comparison with skyscrapers.",
+  "problems": [
+   {
+    "kind": "editor",
+    "detail": "fact: Exaggerated to the point of being false: the Saturn V launch umbilical tower stood roughly 400 feet above its platform (about 445 feet above the ground), far shorter than city skyscrapers of its day (the Empire State Building's roof is 1,250 feet), so its height was not remarkable \"even by the standards of city skyscrapers.\"",
+    "suggested": "End the sentence \"______ remarkable for something that could be moved from place to place.\""
+   }
+  ],
+  "before": {
+   "qid": "english-m1-15",
+   "passage": "The mobile platform that once carried giant Saturn V rockets to the launch pad held a tall steel structure beside each vehicle. The height of that structure, with all of its swinging arms and walkways, ______ remarkable even by the standards of city skyscrapers.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "was",
+    "B": "were",
+    "C": "are",
+    "D": "have been"
+   },
+   "key": "A",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The subject of the sentence is “The height,” which is singular.\n\nThe singular verb “was” agrees with it.\n\nB fails: the subject is the singular “height,” not the plural “arms and walkways.”\nC fails: “are” is plural and does not agree with “height.”\nD fails: “have been” is plural and does not agree with “height.”\n\n**Answer:** A",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ },
+ {
+  "day": "DAY359",
+  "qid": "english-m1-22",
+  "round": "adj",
+  "action": "edit",
+  "note": "Adjudication: \"For example,\" was also defensible; replaced.",
+  "problems": [
+   {
+    "kind": "review",
+    "reason": "Adjudication: \"For example,\" was also defensible; replaced."
+   }
+  ],
+  "before": {
+   "qid": "english-m1-22",
+   "passage": "Suppose that a company wants to place underwater turbines in a narrow channel. The company does not get to make that choice alone. ______ a public agency must review the effects on fish and boat traffic before granting a permit.",
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": {
+    "A": "Likewise,",
+    "B": "Instead,",
+    "C": "For example,",
+    "D": "Earlier,"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The second idea replaces the notion of the company deciding alone with who else takes part.\n\nA fails: nothing similar has been described.\nC fails: agency review is not an example of the company choosing alone.\nD fails: no time sequence before the previous sentence is involved.\n\n**Answer:** B",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium"
+  }
+ },
+ {
+  "day": "DAY365",
+  "qid": "english-m2-19",
+  "round": "adj",
+  "action": "edit",
+  "note": "Adjudication: a period left the next sentence starting in lowercase; changed to a semicolon.",
+  "problems": [
+   {
+    "kind": "review",
+    "reason": "Adjudication: a period left the next sentence starting in lowercase; changed to a semicolon."
+   }
+  ],
+  "before": {
+   "qid": "english-m2-19",
+   "passage": "In chess, giving up a piece can sometimes win a stronger ______ a player who does so is betting that the new position will be worth more than what was lost.",
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": {
+    "A": "position",
+    "B": "position.",
+    "C": "position,",
+    "D": "position and"
+   },
+   "key": "B",
+   "accepted": [],
+   "figures": [],
+   "explanation": "The blank separates two complete sentences, so a period is correct.\n\nA fails: no punctuation creates a run-on.\nC fails: a comma alone creates a comma splice.\nD fails: \"and\" with no comma does not properly join the two long independent clauses.\n\n**Answer:** B",
+   "check": "",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy"
+  }
+ }
+]

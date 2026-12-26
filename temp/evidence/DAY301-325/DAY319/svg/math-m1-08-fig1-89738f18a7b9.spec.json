@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  120,
+  15
+ ],
+ "xnum": 1,
+ "ynum": 30,
+ "xlabel": "Days",
+ "ylabel": "Cost (dollars)",
+ "curves": [
+  {
+   "expr": "15*x+30",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ]
+}

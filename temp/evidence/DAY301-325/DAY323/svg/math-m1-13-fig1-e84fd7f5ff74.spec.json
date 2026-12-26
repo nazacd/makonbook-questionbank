@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  16,
+  2
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     58
+    ],
+    [
+     14,
+     22
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    58
+   ],
+   "label": "(0, 58)",
+   "offset": [
+    30,
+    -10
+   ]
+  },
+  {
+   "at": [
+    14,
+    22
+   ],
+   "label": "(14, 22)",
+   "offset": [
+    0,
+    -16
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Volume (liters)"
+}

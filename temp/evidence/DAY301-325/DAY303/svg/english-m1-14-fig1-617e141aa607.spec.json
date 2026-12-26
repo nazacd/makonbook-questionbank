@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Eye-chart scores",
+ "categories": [
+  "Small, screen",
+  "Small, paper",
+  "Large, screen",
+  "Large, paper"
+ ],
+ "y": [
+  0,
+  10,
+  2
+ ],
+ "ylabel": "Lines read correctly",
+ "xlabel": "Print size and surface",
+ "series": [
+  {
+   "name": "Before",
+   "values": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "name": "After",
+   "values": [
+    6,
+    6,
+    8,
+    8
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  8
+ ],
+ "xnum": 1,
+ "ynum": 16,
+ "curves": [
+  {
+   "expr": "8*x+32",
+   "domain": [
+    0,
+    5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    32
+   ],
+   "label": "(0, 32)",
+   "offset": [
+    32,
+    8
+   ]
+  },
+  {
+   "at": [
+    4,
+    64
+   ],
+   "label": "(4, 64)",
+   "offset": [
+    -32,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Volume (cubic feet)"
+}

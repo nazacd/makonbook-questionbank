@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Water evaporated in 3 hours",
+ "categories": [
+  "No wick",
+  "Wick"
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "ylabel": "Water (mL)",
+ "series": [
+  {
+   "name": "Fan off",
+   "values": [
+    10,
+    20
+   ]
+  },
+  {
+   "name": "Fan on",
+   "values": [
+    15,
+    45
+   ]
+  }
+ ]
+}

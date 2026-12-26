@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  30,
+  1
+ ],
+ "y": [
+  0,
+  24,
+  1
+ ],
+ "xnum": 5,
+ "ynum": 5,
+ "curves": [
+  {
+   "expr": "21-x",
+   "domain": [
+    0,
+    21
+   ]
+  },
+  {
+   "expr": "15-0.4*x",
+   "domain": [
+    0,
+    30
+   ]
+  }
+ ],
+ "xlabel": "Small boxes, x",
+ "ylabel": "Large boxes, y"
+}

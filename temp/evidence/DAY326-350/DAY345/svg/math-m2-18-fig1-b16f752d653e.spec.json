@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  14,
+  2
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "xnum": 2,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "4*x+6",
+   "domain": [
+    0,
+    13.5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    22
+   ],
+   "label": "(4, 22)",
+   "offset": [
+    30,
+    10
+   ]
+  },
+  {
+   "at": [
+    12,
+    54
+   ],
+   "label": "(12, 54)",
+   "offset": [
+    -32,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Area (square meters)",
+ "ylabel": "Bags of soil"
+}

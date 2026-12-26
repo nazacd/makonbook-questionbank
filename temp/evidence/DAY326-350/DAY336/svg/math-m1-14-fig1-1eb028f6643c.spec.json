@@ -1,0 +1,60 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "xlabel": "Years after appraisal",
+ "ylabel": "Value (thousands of dollars)",
+ "curves": [
+  {
+   "expr": "3*x+38",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    50
+   ],
+   "label": "(4, 50)",
+   "offset": [
+    10,
+    14
+   ]
+  },
+  {
+   "at": [
+    9,
+    65
+   ],
+   "label": "(9, 65)",
+   "offset": [
+    10,
+    14
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    11,
+    76
+   ],
+   "text": "P",
+   "italic": true
+  }
+ ]
+}

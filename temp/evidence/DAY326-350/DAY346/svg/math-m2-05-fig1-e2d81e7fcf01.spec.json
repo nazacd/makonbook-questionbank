@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  90,
+  5
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "xnum": 10,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "55-x",
+   "domain": [
+    0,
+    55
+   ]
+  },
+  {
+   "expr": "(170-2*x)/5",
+   "domain": [
+    0,
+    85
+   ]
+  }
+ ],
+ "xlabel": "Number of cars, c",
+ "ylabel": "Number of trucks, t",
+ "labels": [
+  {
+   "at": [
+    12,
+    52
+   ],
+   "text": "c + t = 55"
+  },
+  {
+   "at": [
+    72,
+    12
+   ],
+   "text": "2c + 5t = 170"
+  }
+ ]
+}

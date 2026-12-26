@@ -1,0 +1,44 @@
+{
+ "type": "geometry",
+ "points": {
+  "A": [
+   0,
+   0
+  ],
+  "B": [
+   8,
+   0
+  ],
+  "C": [
+   8,
+   6
+  ]
+ },
+ "segments": [
+  [
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "C"
+  ],
+  [
+   "C",
+   "A"
+  ]
+ ],
+ "right": [
+  [
+   "B",
+   "A",
+   "C"
+  ]
+ ],
+ "names": {
+  "A": true,
+  "B": true,
+  "C": true
+ },
+ "note": true
+}

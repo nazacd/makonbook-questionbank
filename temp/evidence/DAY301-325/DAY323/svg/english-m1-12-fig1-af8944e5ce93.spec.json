@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Fate of 40 acorns of each kind",
+ "categories": [
+  "White oak",
+  "Red oak"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Number of acorns",
+ "xlabel": "Kind of acorn",
+ "series": [
+  {
+   "name": "Eaten right away",
+   "values": [
+    30,
+    8
+   ]
+  },
+  {
+   "name": "Buried",
+   "values": [
+    10,
+    32
+   ]
+  }
+ ]
+}

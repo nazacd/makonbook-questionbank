@@ -1,0 +1,14 @@
+[
+ {
+  "qid": "english-m1-22",
+  "kind": "finish",
+  "detail": "The keyed text reads “Even at birth, a newborn calf ... already weighs more”: “at birth” and “newborn” say the same thing, a redundancy that makes the correct answer look faulty.",
+  "fix": "Change “a newborn calf” to “a calf”."
+ },
+ {
+  "qid": "english-m2-11",
+  "kind": "ambiguous",
+  "detail": "The student claims the method can overstate the difference in moldy area between two slices. Key A describes a slice with more marked squares but less moldy area, which shows that the method can reverse the ranking, not that it exaggerates a difference; the true gap could even be larger than the counted one. The key is not fully supported.",
+  "fix": "Change choice A to “One slice, dotted with tiny specks, had three times as many marked squares as another slice but only slightly more moldy area.”"
+ }
+]

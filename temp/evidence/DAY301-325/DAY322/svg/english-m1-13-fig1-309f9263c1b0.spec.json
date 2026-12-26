@@ -1,0 +1,34 @@
+{
+ "type": "line",
+ "title": "Blood pressure in a class model",
+ "categories": [
+  "Arteries",
+  "Capillaries",
+  "Veins"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Pressure (mmHg)",
+ "xlabel": "Vessel type",
+ "series": [
+  {
+   "name": "Body circuit",
+   "values": [
+    90,
+    30,
+    10
+   ]
+  },
+  {
+   "name": "Lung circuit",
+   "values": [
+    20,
+    10,
+    10
+   ]
+  }
+ ]
+}

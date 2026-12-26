@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Willingness to Attempt a Trust Fall",
+ "categories": [
+  "Coached",
+  "Uncoached"
+ ],
+ "y": [
+  0,
+  100,
+  20
+ ],
+ "ylabel": "Percent of beginners",
+ "xlabel": "Group",
+ "series": [
+  {
+   "name": "Week 1",
+   "values": [
+    30,
+    35
+   ]
+  },
+  {
+   "name": "Week 4",
+   "values": [
+    80,
+    45
+   ]
+  }
+ ]
+}

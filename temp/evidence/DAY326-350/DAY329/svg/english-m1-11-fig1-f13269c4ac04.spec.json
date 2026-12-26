@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Residents who heard the news by hour",
+ "categories": [
+  "9 a.m.",
+  "10 a.m.",
+  "11 a.m.",
+  "Noon"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Residents",
+ "xlabel": "Time",
+ "series": [
+  {
+   "name": "Residents",
+   "values": [
+    20,
+    45,
+    70,
+    80
+   ]
+  }
+ ]
+}

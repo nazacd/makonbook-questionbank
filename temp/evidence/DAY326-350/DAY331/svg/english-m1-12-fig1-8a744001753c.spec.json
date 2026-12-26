@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "One month at the shop",
+ "categories": [
+  "Hemming",
+  "Jackets",
+  "Zippers"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Amount",
+ "xlabel": "Service",
+ "series": [
+  {
+   "name": "Orders",
+   "values": [
+    60,
+    20,
+    30
+   ]
+  },
+  {
+   "name": "Earnings (tens of $)",
+   "values": [
+    60,
+    90,
+    30
+   ]
+  }
+ ]
+}

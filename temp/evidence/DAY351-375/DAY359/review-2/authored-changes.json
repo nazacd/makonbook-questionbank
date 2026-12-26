@@ -1,0 +1,42 @@
+[
+ {
+  "qid": "english-m1-21",
+  "passage": "A method for putting a list of names in order may seem quick when the list has ten entries. One simple method compares nearly every name with every other. ______ a list a hundred times as long requires roughly ten thousand times as many comparisons.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Nevertheless,",
+   "B": "Alternatively,",
+   "C": "As a result,",
+   "D": "Similarly,"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Comparing every pair is the reason the work grows with the square of the length.\n\nA fails: the growth follows from the method; it does not contrast with it.\nB fails: the sentence gives a consequence of the same method, not another option.\nD fails: no parallel case is being introduced.\n\n**Answer:** C",
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "medium",
+  "check": "",
+  "day": "DAY359",
+  "action": "edit",
+  "note": "Replaced the malformed choice B with “Alternatively,”; “In contrast,” was avoided because it could be read as contrasting with the ten-entry list."
+ },
+ {
+  "qid": "english-m1-22",
+  "passage": "Suppose that a company wants to place underwater turbines in a narrow channel. The company does not get to make that choice alone. ______ a public agency must review the effects on fish and boat traffic before granting a permit.",
+  "stem": "Which choice completes the text with the most logical transition?",
+  "choices": {
+   "A": "Likewise,",
+   "B": "Instead,",
+   "C": "Nevertheless,",
+   "D": "Earlier,"
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The second idea replaces the notion of the company deciding alone with who else takes part.\n\nA fails: nothing similar has been described.\nC fails: \"Nevertheless\" signals a result that holds despite the previous point, but the agency review does not go against it.\nD fails: no time sequence before the previous sentence is involved.\n\n**Answer:** B",
+  "skill": "Transitions",
+  "domain": "Expression of Ideas",
+  "difficulty": "medium"
+ }
+]

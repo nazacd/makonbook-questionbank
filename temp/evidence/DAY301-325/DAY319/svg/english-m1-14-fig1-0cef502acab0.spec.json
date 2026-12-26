@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Women listed in county register, by title",
+ "categories": [
+  "1910",
+  "1920",
+  "1930",
+  "1940"
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "ylabel": "Number of women",
+ "xlabel": "Year",
+ "series": [
+  {
+   "name": "Attendant",
+   "values": [
+    40,
+    45,
+    25,
+    10
+   ]
+  },
+  {
+   "name": "Trained nurse",
+   "values": [
+    10,
+    30,
+    50,
+    65
+   ]
+  }
+ ]
+}

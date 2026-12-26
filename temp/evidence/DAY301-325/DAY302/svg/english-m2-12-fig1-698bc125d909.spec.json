@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Tries Needed to Open a Puzzle Box",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "y": [
+  0,
+  24,
+  4
+ ],
+ "ylabel": "Average tries",
+ "xlabel": "Session",
+ "series": [
+  {
+   "name": "Alone",
+   "values": [
+    20,
+    16,
+    14,
+    12
+   ]
+  },
+  {
+   "name": "Watched skilled crow",
+   "values": [
+    20,
+    8,
+    6,
+    4
+   ]
+  }
+ ]
+}

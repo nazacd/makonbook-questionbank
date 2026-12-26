@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  120,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 20,
+ "xlabel": "Time (seconds)",
+ "ylabel": "Distance (centimeters)",
+ "curves": [
+  {
+   "expr": "12*x+20",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    20
+   ],
+   "label": "(0, 20)",
+   "offset": [
+    30,
+    8
+   ]
+  },
+  {
+   "at": [
+    5,
+    80
+   ],
+   "label": "(5, 80)",
+   "offset": [
+    32,
+    8
+   ]
+  }
+ ]
+}

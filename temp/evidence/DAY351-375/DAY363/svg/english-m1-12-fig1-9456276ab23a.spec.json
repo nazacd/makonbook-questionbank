@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Testers rating samples smooth",
+ "categories": [
+  "Material A",
+  "Material B",
+  "Material C"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Testers (of 40)",
+ "series": [
+  {
+   "name": "Before sanding",
+   "values": [
+    8,
+    22,
+    5
+   ]
+  },
+  {
+   "name": "After sanding",
+   "values": [
+    30,
+    26,
+    33
+   ]
+  }
+ ]
+}

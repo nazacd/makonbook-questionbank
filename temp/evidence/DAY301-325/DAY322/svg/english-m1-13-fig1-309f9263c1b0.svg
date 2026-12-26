@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440">
+<rect x="0" y="0" width="560" height="440" fill="#ffffff"/>
+<text x="280.0" y="24.0" font-family="sans-serif" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">Blood pressure in a class model</text>
+<line x1="78.00" y1="347.00" x2="540.00" y2="347.00" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="352.0" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">0</text>
+<line x1="78.00" y1="317.10" x2="540.00" y2="317.10" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="322.1" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">10</text>
+<line x1="78.00" y1="287.20" x2="540.00" y2="287.20" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="292.2" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">20</text>
+<line x1="78.00" y1="257.30" x2="540.00" y2="257.30" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="262.3" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">30</text>
+<line x1="78.00" y1="227.40" x2="540.00" y2="227.40" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="232.4" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">40</text>
+<line x1="78.00" y1="197.50" x2="540.00" y2="197.50" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="202.5" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">50</text>
+<line x1="78.00" y1="167.60" x2="540.00" y2="167.60" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="172.6" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">60</text>
+<line x1="78.00" y1="137.70" x2="540.00" y2="137.70" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="142.7" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">70</text>
+<line x1="78.00" y1="107.80" x2="540.00" y2="107.80" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="112.8" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">80</text>
+<line x1="78.00" y1="77.90" x2="540.00" y2="77.90" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="82.9" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">90</text>
+<line x1="78.00" y1="48.00" x2="540.00" y2="48.00" stroke="#d0d0d0" stroke-width="1"/>
+<text x="70.0" y="53.0" font-family="sans-serif" font-size="14" text-anchor="end" fill="#111">100</text>
+<text x="155.0" y="367.0" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#111">Arteries</text>
+<text x="309.0" y="367.0" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#111">Capillaries</text>
+<text x="463.0" y="367.0" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#111">Veins</text>
+<polyline points="155.0,77.90 309.0,257.30 463.0,317.10" fill="none" stroke="#111" stroke-width="2.4"/>
+<circle cx="155.0" cy="77.9" r="5" fill="#111"/>
+<circle cx="309.0" cy="257.3" r="5" fill="#111"/>
+<circle cx="463.0" cy="317.1" r="5" fill="#111"/>
+<polyline points="155.0,287.20 309.0,317.10 463.0,317.10" fill="none" stroke="#111" stroke-width="2.4" stroke-dasharray="8 5"/>
+<rect x="150.0" y="282.2" width="10" height="10" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="304.0" y="312.1" width="10" height="10" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="458.0" y="312.1" width="10" height="10" fill="#fff" stroke="#111" stroke-width="2"/>
+<line x1="78.00" y1="48.00" x2="78.00" y2="347.00" stroke="#111" stroke-width="2"/>
+<line x1="78.00" y1="347.00" x2="540.00" y2="347.00" stroke="#111" stroke-width="2"/>
+<text x="22.0" y="197.5" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#111" transform="rotate(-90 22 197.5)">Pressure (mmHg)</text>
+<text x="309.0" y="390.0" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#111">Vessel type</text>
+<line x1="70.00" y1="423.00" x2="104.00" y2="423.00" stroke="#111" stroke-width="2.4"/>
+<circle cx="87.0" cy="423.0" r="5" fill="#111"/>
+<text x="112.0" y="428.0" font-family="sans-serif" font-size="14" text-anchor="start" fill="#111">Body circuit</text>
+<line x1="230.00" y1="423.00" x2="264.00" y2="423.00" stroke="#111" stroke-width="2.4" stroke-dasharray="8 5"/>
+<rect x="242.0" y="418.0" width="10" height="10" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="272.0" y="428.0" font-family="sans-serif" font-size="14" text-anchor="start" fill="#111">Lung circuit</text>
+</svg>

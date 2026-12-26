@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  90,
+  10
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "0.5*x+37",
+   "domain": [
+    0,
+    40
+   ]
+  },
+  {
+   "expr": "-x+97",
+   "domain": [
+    40,
+    80
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    40,
+    57
+   ],
+   "label": "(40, 57)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Distance from wall (inches)",
+ "ylabel": "Height (inches)"
+}

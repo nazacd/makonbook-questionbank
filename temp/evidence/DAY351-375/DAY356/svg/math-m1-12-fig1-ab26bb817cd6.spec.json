@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "5*x+40",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    40
+   ]
+  },
+  {
+   "at": [
+    2,
+    50
+   ]
+  },
+  {
+   "at": [
+    4,
+    60
+   ]
+  }
+ ],
+ "xlabel": "Pump strokes",
+ "ylabel": "Pressure (kPa)"
+}
