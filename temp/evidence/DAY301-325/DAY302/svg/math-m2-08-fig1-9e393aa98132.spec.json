@@ -1,0 +1,37 @@
+{
+ "type": "geometry",
+ "points": {
+  "O": [
+   0,
+   0
+  ],
+  "P": [
+   -4,
+   0
+  ],
+  "Q": [
+   4,
+   0
+  ]
+ },
+ "circles": [
+  {
+   "center": "O",
+   "r": 4
+  }
+ ],
+ "segments": [
+  [
+   "P",
+   "Q",
+   {
+    "label": "d",
+    "side": 1
+   }
+  ]
+ ],
+ "dots": [
+  "O"
+ ],
+ "note": true
+}

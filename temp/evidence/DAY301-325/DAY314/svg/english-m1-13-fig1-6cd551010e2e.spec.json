@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Puzzles solved per round",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Average puzzles",
+ "xlabel": "Round",
+ "series": [
+  {
+   "name": "Planned first",
+   "values": [
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "name": "Started at once",
+   "values": [
+    4,
+    5,
+    5,
+    6
+   ]
+  }
+ ]
+}

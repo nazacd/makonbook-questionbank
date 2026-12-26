@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Strength of hair samples",
+ "categories": [
+  "0",
+  "2",
+  "4",
+  "6"
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "ylabel": "Strength (newtons)",
+ "xlabel": "Sun exposure (hours per day)",
+ "series": [
+  {
+   "name": "Untreated",
+   "values": [
+    80,
+    70,
+    55,
+    40
+   ]
+  },
+  {
+   "name": "Dyed",
+   "values": [
+    80,
+    60,
+    40,
+    20
+   ]
+  }
+ ]
+}

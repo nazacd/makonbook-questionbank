@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  9,
+  1
+ ],
+ "y": [
+  0,
+  12,
+  1
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "24/x",
+   "domain": [
+    2,
+    9
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    3,
+    8
+   ],
+   "label": "(3, 8)",
+   "offset": [
+    10,
+    -10
+   ]
+  },
+  {
+   "at": [
+    6,
+    4
+   ],
+   "label": "(6, 4)",
+   "offset": [
+    10,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Speed s (km per hour)",
+ "ylabel": "Time T (hours)"
+}

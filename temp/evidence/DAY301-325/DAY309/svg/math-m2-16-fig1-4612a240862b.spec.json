@@ -1,0 +1,27 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  20,
+  2
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "xnum": 2,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "18-x",
+   "domain": [
+    0,
+    18
+   ]
+  }
+ ],
+ "xlabel": "Number of sparrows",
+ "ylabel": "Number of finches",
+ "equal": false
+}

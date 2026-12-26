@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  161,
+  23
+ ],
+ "xnum": 2,
+ "ynum": 46,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     138
+    ],
+    [
+     8,
+     46
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    138
+   ],
+   "label": "(0, 138)",
+   "offset": [
+    36,
+    -8
+   ]
+  },
+  {
+   "at": [
+    4,
+    92
+   ],
+   "label": "(4, 92)",
+   "offset": [
+    32,
+    -8
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Water (gallons)"
+}

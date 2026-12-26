@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "math-m2-21",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "With \"\\(0 \\leq t \\leq 10\\)\", \"exactly one real solution\" does not fix \\(c\\): for example, \\(c = 84\\) gives \\(2t(t - 13) = 0\\), whose only solution in the domain is \\(t = 0\\)."
+   }
+  ],
+  "proposed_fix": {
+   "stem": "In a hypothetical model, a runner’s heart rate, in beats per minute, \\(t\\) minutes after a race is \\(H(t) = 2t^2 - 26t + c\\), where \\(c\\) is a constant and \\(0 \\leq t \\leq 13\\). In the model, the equation \\(H(t) = 84\\) has exactly one real solution. What is the value of \\(c\\)?"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "The intended discriminant condition gives c = 168.5, but the roots sum to 13, so on the stated domain 0 ≤ t ≤ 10 every c with 84 ≤ c < 144 also gives exactly one solution; extending the domain to 13 makes the key unique."
+ }
+]

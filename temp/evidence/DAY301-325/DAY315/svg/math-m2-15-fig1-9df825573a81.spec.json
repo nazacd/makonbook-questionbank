@@ -1,0 +1,52 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  4
+ ],
+ "xnum": 1,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "12+8*x",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    12
+   ]
+  },
+  {
+   "at": [
+    2,
+    28
+   ]
+  },
+  {
+   "at": [
+    4,
+    44
+   ]
+  },
+  {
+   "at": [
+    6,
+    60
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Water consumed (ounces)"
+}

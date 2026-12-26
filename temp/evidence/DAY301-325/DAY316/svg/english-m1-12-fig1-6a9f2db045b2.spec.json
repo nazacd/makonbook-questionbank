@@ -1,0 +1,26 @@
+{
+ "type": "bar",
+ "title": "Moths Counted at One Window",
+ "categories": [
+  "On, open",
+  "On, closed",
+  "Off, open"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of moths",
+ "xlabel": "Lamp and curtain",
+ "series": [
+  {
+   "name": "Moths Counted at One Window",
+   "values": [
+    42,
+    12,
+    6
+   ]
+  }
+ ]
+}

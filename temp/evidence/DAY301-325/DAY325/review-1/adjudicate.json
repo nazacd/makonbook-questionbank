@@ -1,0 +1,30 @@
+[
+ {
+  "qid": "english-m1-19",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Choice B \"floor,\" makes an acceptable series of three clauses: \"The old dog sleeps ..., the leash hangs ..., and no one has the heart to move it\"."
+   },
+   {
+    "kind": "typo",
+    "severity": "content",
+    "source": "question",
+    "detail": "With the keyed period, the new sentence starts with a lowercase letter: \"floor.\" then \"the leash hangs\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "The following lines are from a poem written for this test.\n\nThe old dog sleeps beside the door,\nOne ear laid flat across the ______\nThe leash hangs waiting on its nail\nBecause no one has the heart to move it."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "D is the intended sentence break, but B is defensible because the poem then reads as a series of three independent clauses with \"and\" before the last, and the lowercase \"the\" after the blank favors B."
+ }
+]

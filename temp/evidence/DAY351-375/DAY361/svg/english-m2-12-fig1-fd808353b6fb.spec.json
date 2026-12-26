@@ -1,0 +1,27 @@
+{
+ "type": "bar",
+ "title": "Average noon sound level",
+ "categories": [
+  "Library",
+  "Cafeteria",
+  "Bus stop",
+  "Park"
+ ],
+ "y": [
+  0,
+  80,
+  10
+ ],
+ "ylabel": "Decibels",
+ "series": [
+  {
+   "name": "Level",
+   "values": [
+    40,
+    70,
+    70,
+    50
+   ]
+  }
+ ]
+}

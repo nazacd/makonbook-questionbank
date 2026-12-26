@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  16,
+  1
+ ],
+ "y": [
+  0,
+  24,
+  3
+ ],
+ "xnum": 2,
+ "ynum": 3,
+ "curves": [
+  {
+   "expr": "126/(x+6)",
+   "domain": [
+    0,
+    16
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Amount (mg)"
+}

@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "57-4*x",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    2,
+    49
+   ],
+   "label": "(2, 49)",
+   "offset": [
+    14,
+    -12
+   ]
+  },
+  {
+   "at": [
+    4,
+    41
+   ],
+   "label": "(4, 41)",
+   "offset": [
+    14,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Distance (tens of meters)",
+ "ylabel": "Sound level (decibels)"
+}

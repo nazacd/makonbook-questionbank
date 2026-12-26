@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  18,
+  1
+ ],
+ "y": [
+  0,
+  70,
+  10
+ ],
+ "xnum": 5,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "60-4*x",
+   "domain": [
+    0,
+    15
+   ]
+  }
+ ],
+ "xlabel": "Row number",
+ "ylabel": "Letter height (mm)"
+}

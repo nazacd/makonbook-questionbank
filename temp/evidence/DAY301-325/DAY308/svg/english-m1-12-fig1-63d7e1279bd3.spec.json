@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Time Before First Clinic Visit",
+ "categories": [
+  "Under 2",
+  "2 to 4",
+  "5 to 8",
+  "Over 8"
+ ],
+ "y": [
+  0,
+  30,
+  5
+ ],
+ "ylabel": "Number of dogs",
+ "xlabel": "Weeks after first limp",
+ "series": [
+  {
+   "name": "Dogs",
+   "values": [
+    6,
+    11,
+    17,
+    26
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+[
+ {
+  "qid": "english-m2-12",
+  "passage": "![Bar chart titled Fictional climbing gym. Falls per 100 sessions: without floor mats, beginners 12, experienced 7; with floor mats, beginners 11, experienced 6. Injuries per 100 falls: without mats, beginners 20, experienced 18; with mats, beginners 5, experienced 4.](new:fig1)\n\nGravity makes any fall from a climbing wall a concern. An instructor at a fictional gym argues that thick floor mats improve safety mainly not by preventing falls but by making the falls that do happen less likely to cause injury. The data support this view: ______",
+  "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+  "choices": {
+   "A": "beginners fell more often than experienced climbers both with mats and without them.",
+   "B": "for beginners, falls per 100 sessions dropped from 12 to 11 when mats were used.",
+   "C": "for beginners, mats barely changed the rate of falls (12 versus 11) but cut injuries per 100 falls from 20 to 5.",
+   "D": "with mats, experienced climbers had only 6 falls per 100 sessions and only 4 injuries per 100 falls, the lowest values of any of the groups shown."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [
+   {
+    "name": "fig1",
+    "kind": "chart",
+    "alt": "Bar chart titled Fictional climbing gym. Falls per 100 sessions: without floor mats, beginners 12, experienced 7; with floor mats, beginners 11, experienced 6. Injuries per 100 falls: without mats, beginners 20, experienced 18; with mats, beginners 5, experienced 4.",
+    "spec": {
+     "type": "bar",
+     "title": "Fictional climbing gym",
+     "categories": [
+      "Beginners, no mats",
+      "Beginners, mats",
+      "Experienced, no mats",
+      "Experienced, mats"
+     ],
+     "y": [
+      0,
+      24,
+      4
+     ],
+     "ylabel": "Number",
+     "series": [
+      {
+       "name": "Falls per 100 sessions",
+       "values": [
+        12,
+        11,
+        7,
+        6
+       ]
+      },
+      {
+       "name": "Injuries per 100 falls",
+       "values": [
+        20,
+        5,
+        18,
+        4
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "explanation": "The claim has two parts: mats do little to the number of falls but much to the injury rate. The beginner data show both.\n\nA fails: this compares skill levels, not the effect of mats.\nB fails: this shows only the small change in falls, not the change in injuries.\nD fails: values from only the mat condition cannot show what mats changed.\n\n**Answer:** C",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "check": "",
+  "day": "DAY358",
+  "action": "edit",
+  "note": "Alt text now gives the real chart title and both series."
+ }
+]

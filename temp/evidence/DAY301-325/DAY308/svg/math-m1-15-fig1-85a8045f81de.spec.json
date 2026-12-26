@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  56,
+  7
+ ],
+ "xnum": 2,
+ "ynum": 7,
+ "curves": [
+  {
+   "expr": "56/x",
+   "domain": [
+    1,
+    10
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    4,
+    14
+   ],
+   "label": "(4, 14)",
+   "offset": [
+    14,
+    -12
+   ]
+  }
+ ],
+ "xlabel": "Tablets per day",
+ "ylabel": "Days"
+}

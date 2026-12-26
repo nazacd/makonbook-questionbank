@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Votes for two projects",
+ "categories": [
+  "Friday",
+  "Saturday"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Votes",
+ "xlabel": "Day",
+ "series": [
+  {
+   "name": "Volcano model",
+   "values": [
+    18,
+    34
+   ]
+  },
+  {
+   "name": "Solar oven",
+   "values": [
+    27,
+    22
+   ]
+  }
+ ]
+}

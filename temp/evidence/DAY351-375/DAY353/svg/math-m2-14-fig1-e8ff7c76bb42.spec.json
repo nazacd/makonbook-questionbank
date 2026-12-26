@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  80,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "15*sqrt(x)+20",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Time (weeks)",
+ "ylabel": "Mass (kilograms)"
+}

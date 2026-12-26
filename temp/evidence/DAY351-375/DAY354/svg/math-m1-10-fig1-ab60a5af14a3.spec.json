@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  27,
+  3
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "xnum": 6,
+ "ynum": 2,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     8
+    ],
+    [
+     24,
+     0
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    8
+   ],
+   "label": "(0, 8)",
+   "offset": [
+    28,
+    -8
+   ]
+  },
+  {
+   "at": [
+    24,
+    0
+   ],
+   "label": "(24, 0)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Time with fan (minutes)",
+ "ylabel": "Time in water bath (minutes)"
+}

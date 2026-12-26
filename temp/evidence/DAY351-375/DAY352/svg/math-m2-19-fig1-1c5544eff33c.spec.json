@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  48,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 6,
+ "curves": [
+  {
+   "expr": "5*x+12",
+   "domain": [
+    0,
+    7
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    12
+   ],
+   "label": "(0, 12)",
+   "offset": [
+    36,
+    8
+   ]
+  },
+  {
+   "at": [
+    6,
+    42
+   ],
+   "label": "(6, 42)",
+   "offset": [
+    -34,
+    -8
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Altitude (meters)"
+}

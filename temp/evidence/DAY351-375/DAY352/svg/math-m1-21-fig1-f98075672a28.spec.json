@@ -1,0 +1,49 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  108,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "30+6*x",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "12+9*x",
+   "domain": [
+    0,
+    10
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1.2,
+    45
+   ],
+   "text": "Studio R"
+  },
+  {
+   "at": [
+    2.6,
+    24
+   ],
+   "text": "Studio S"
+  }
+ ],
+ "xlabel": "Hours",
+ "ylabel": "Total cost (dollars)"
+}

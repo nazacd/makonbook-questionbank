@@ -1,0 +1,14 @@
+[
+ {
+  "qid": "english-m1-22",
+  "kind": "finish",
+  "detail": "With the key inserted the sentence reads 'Ordinarily, such a device is usually hidden', which says the same thing twice; the redundancy makes the correct answer look wrong.",
+  "fix": "Delete 'usually': '______ such a device is hidden, but in at least one skyscraper, the Taipei 101 tower, ...'"
+ },
+ {
+  "qid": "english-m2-13",
+  "kind": "fact",
+  "detail": "The figure title calls the device a 'Solar Sail Driven by the Solar Wind'. Solar sails are pushed by the pressure of sunlight, not by the solar wind, whose push on a sheet is thousands of times weaker. The item repeats a well-known misconception, and the 'hypothetical' label does not signal that the physics is wrong.",
+  "fix": "Retitle the figure (and its alt text) 'Model of a Solar Sail Driven by Sunlight', and in the passage write 'a sail that would be pushed by sunlight. A wider sail catches more light but is harder to unfold in space.'"
+ }
+]

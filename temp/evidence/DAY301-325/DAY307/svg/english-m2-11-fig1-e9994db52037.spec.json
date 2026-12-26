@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Newts Counted Crossing a Road in One Week",
+ "categories": [
+  "No tunnel",
+  "Tunnel only",
+  "With fences"
+ ],
+ "y": [
+  0,
+  200,
+  20
+ ],
+ "ylabel": "Number of newts",
+ "series": [
+  {
+   "name": "Crossed safely",
+   "values": [
+    60,
+    90,
+    140
+   ]
+  },
+  {
+   "name": "Killed on road",
+   "values": [
+    90,
+    60,
+    10
+   ]
+  }
+ ]
+}

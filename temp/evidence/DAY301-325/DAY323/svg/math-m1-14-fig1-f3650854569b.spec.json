@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  6,
+  1
+ ],
+ "y": [
+  0,
+  20,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "3*x+1",
+   "domain": [
+    0,
+    6
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Distance (miles)"
+}

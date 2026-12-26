@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  4,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "13*x+9",
+   "domain": [
+    0,
+    3.8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    1,
+    22
+   ],
+   "label": "(1, 22)",
+   "offset": [
+    28,
+    10
+   ]
+  },
+  {
+   "at": [
+    3,
+    48
+   ],
+   "label": "(3, 48)",
+   "offset": [
+    28,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Number of tickets",
+ "ylabel": "Total cost (dollars)"
+}

@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  45,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     7
+    ],
+    [
+     8,
+     39
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    7
+   ],
+   "label": "(0, 7)",
+   "offset": [
+    30,
+    10
+   ]
+  },
+  {
+   "at": [
+    4,
+    23
+   ],
+   "label": "(4, 23)",
+   "offset": [
+    30,
+    12
+   ]
+  }
+ ],
+ "xlabel": "Number of trials",
+ "ylabel": "Volume used (mL)"
+}

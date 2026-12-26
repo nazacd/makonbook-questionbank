@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  48,
+  4
+ ],
+ "y": [
+  0,
+  120,
+  8
+ ],
+ "xnum": 8,
+ "ynum": 24,
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     104
+    ],
+    [
+     40,
+     24
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    104
+   ],
+   "label": "(0, 104)",
+   "offset": [
+    36,
+    -8
+   ]
+  },
+  {
+   "at": [
+    40,
+    24
+   ],
+   "label": "(40, 24)",
+   "offset": [
+    0,
+    -16
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Height (centimeters)"
+}
