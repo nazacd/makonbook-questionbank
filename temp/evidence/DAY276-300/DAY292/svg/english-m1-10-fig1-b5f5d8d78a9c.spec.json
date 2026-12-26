@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Approximate tube length of four flutes",
+ "categories": [
+  "Piccolo",
+  "Concert",
+  "Alto",
+  "Bass"
+ ],
+ "y": [
+  0,
+  140,
+  20
+ ],
+ "ylabel": "Length (cm)",
+ "xlabel": "Flute",
+ "series": [
+  {
+   "name": "Length",
+   "values": [
+    32,
+    66,
+    86,
+    131
+   ]
+  }
+ ]
+}

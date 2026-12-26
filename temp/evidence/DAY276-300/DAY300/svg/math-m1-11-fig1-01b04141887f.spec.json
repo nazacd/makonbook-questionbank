@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  5,
+  1
+ ],
+ "y": [
+  0,
+  90,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 2,
+ "curves": [
+  {
+   "expr": "80*0.5**x",
+   "domain": [
+    0,
+    5
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Brightness (percent)"
+}

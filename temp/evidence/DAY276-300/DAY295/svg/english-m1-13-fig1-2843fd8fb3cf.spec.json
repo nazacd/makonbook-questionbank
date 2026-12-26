@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Recordings in the archive",
+ "categories": [
+  "1930s",
+  "1940s",
+  "1950s",
+  "1960s"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of recordings",
+ "xlabel": "Decade",
+ "series": [
+  {
+   "name": "Labeled work song",
+   "values": [
+    20,
+    30,
+    40,
+    40
+   ]
+  },
+  {
+   "name": "Made during work",
+   "values": [
+    18,
+    18,
+    12,
+    4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "qid": "english-m1-03",
+  "kind": "ambiguous",
+  "detail": "Choice A, \"inconsequential,\" fits: \"The change was nearly inconsequential, yet it was enough to tilt the seat\" makes a natural contrast between a trifling change and its real effect, arguably as good a contrast as \"imperceptible.\"",
+  "fix": "Replace choice A with a word that cannot fit, e.g. \"intentional.\""
+ },
+ {
+  "qid": "english-m1-27",
+  "kind": "fact",
+  "detail": "The notes state as real-world fact that \"many people assume\" the drum major plays the loudest instrument, and the stem calls it \"a common mistake.\" No such widespread belief is known; it appears invented. The plausible misconception is that a drum major plays a drum.",
+  "fix": "Change note 1 to \"Some people assume that a marching band’s drum major plays a drum.\" and make B and C match: B \"Some people assume that the drum major plays a drum in a marching band.\"; C \"Though sometimes assumed to play a drum, a drum major frequently plays no instrument at all.\" In the stem, change \"a common mistake\" to \"a mistaken belief.\""
+ },
+ {
+  "qid": "english-m2-11",
+  "kind": "finish",
+  "detail": "The passage is introduced as \"The following text is from an original short story,\" but what follows (\"Our narrator claims that her uncle...\") is a description of the story, not text from it; the choices are the quotations from the story. This confuses the reader about what is being quoted.",
+  "fix": "Delete the introductory line and begin: \"The narrator of an original short story claims that her uncle, a jazz pianist, could not leave any tune as he found it, ...\""
+ },
+ {
+  "qid": "english-m2-20",
+  "kind": "ambiguous",
+  "detail": "Choice A gives \"near the loading docks, where looking down at a page, he might not notice a forklift.\" Omitting the comma between a clause-opening connective and a following introductory phrase is accepted by some style guides (open punctuation), so an expert could defend A as well as B.",
+  "fix": "Replace choice A with \"docks; where\" (a semicolon before a dependent clause is clearly wrong), and, to avoid near duplicates, change D to \"docks where,\"."
+ }
+]

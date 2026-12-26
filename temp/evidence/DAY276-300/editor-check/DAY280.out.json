@@ -1,0 +1,26 @@
+[
+ {
+  "qid": "english-m1-13",
+  "kind": "ambiguous",
+  "detail": "Choice C is accurate and also supports the volunteer: pages tripled (4 to 12) while reading time rose only from 8 to 12 minutes, so time per page fell from 2.0 to 1.0 as the total rose. It even states the growth in length, which key B omits.",
+  "fix": "Make C false to the table: 'From spring to winter, the notes grew from 4 to 12 pages while average reading time fell from 12 to 8 minutes.'"
+ },
+ {
+  "qid": "english-m1-16",
+  "kind": "finish",
+  "detail": "The choices do not fit the blank. The passage reads 'a detail most spectators overlook ______ the magician's...', and the key inserts 'detail:' to give 'a detail most spectators overlook detail: the magician's...', so no choice yields a correct sentence.",
+  "fix": "Delete 'overlook' from the passage before the blank and make the choices A 'overlook,', B 'overlook', C 'overlook, the fact,', D 'overlook:'."
+ },
+ {
+  "qid": "english-m1-18",
+  "kind": "finish",
+  "detail": "The physical logic fails: at a tall, narrow door, a flat that is too wide upright is not helped by being turned on its side. Turning a flat on its side is the remedy for one that is too tall.",
+  "fix": "Change 'too wide to pass upright' to 'too tall to pass upright'."
+ },
+ {
+  "qid": "english-m2-20",
+  "kind": "finish",
+  "detail": "The word 'people' is duplicated: the passage has 'takes many people ______' and every choice begins with 'people', so the key gives 'takes many people people: a single event...'. No choice yields a correct sentence.",
+  "fix": "Delete 'people' before the blank so the passage reads 'takes many ______ a single event may need...'."
+ }
+]

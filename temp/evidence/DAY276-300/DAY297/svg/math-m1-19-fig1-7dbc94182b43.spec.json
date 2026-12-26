@@ -1,0 +1,61 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  3,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  6
+ ],
+ "xnum": 1,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "54*(2/3)**x",
+   "domain": [
+    0,
+    2
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    54
+   ],
+   "label": "(0, 54)",
+   "offset": [
+    30,
+    -6
+   ]
+  },
+  {
+   "at": [
+    1,
+    36
+   ],
+   "label": "(1, 36)",
+   "offset": [
+    30,
+    -8
+   ]
+  },
+  {
+   "at": [
+    2,
+    24
+   ],
+   "label": "(2, 24)",
+   "offset": [
+    8,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Amplitude (units)"
+}

@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Darkroom Enlarger Faults Before and After Repair",
+ "categories": [
+  "Enlarger 1",
+  "Enlarger 2",
+  "Enlarger 3"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Faulty prints per 100",
+ "xlabel": "",
+ "series": [
+  {
+   "name": "Before repair",
+   "values": [
+    30,
+    35,
+    20
+   ]
+  },
+  {
+   "name": "After repair",
+   "values": [
+    10,
+    30,
+    5
+   ]
+  }
+ ]
+}

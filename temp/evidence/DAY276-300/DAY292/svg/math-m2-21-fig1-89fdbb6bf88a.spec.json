@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  1.25,
+  0.25
+ ],
+ "y": [
+  0,
+  175,
+  25
+ ],
+ "xnum": 0.25,
+ "ynum": 25,
+ "curves": [
+  {
+   "expr": "-400*(x-0.5)**2+125",
+   "domain": [
+    0,
+    1
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0.5,
+    125
+   ],
+   "label": "(0.5, 125)",
+   "offset": [
+    0,
+    -14
+   ]
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Height (centimeters)"
+}

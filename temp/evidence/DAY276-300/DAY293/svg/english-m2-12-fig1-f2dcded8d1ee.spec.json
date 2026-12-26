@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Panel results by method",
+ "categories": [
+  "Forgeries flagged",
+  "Genuine flagged"
+ ],
+ "y": [
+  0,
+  40,
+  2
+ ],
+ "ylabel": "Paintings (of 40)",
+ "series": [
+  {
+   "name": "Visual only",
+   "values": [
+    22,
+    4
+   ]
+  },
+  {
+   "name": "With lab tests",
+   "values": [
+    34,
+    12
+   ]
+  }
+ ]
+}

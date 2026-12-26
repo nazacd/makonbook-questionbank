@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Panels by name and material",
+ "categories": [
+  "“Stained”",
+  "“Art glass”"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "ylabel": "Number of panels",
+ "xlabel": "Name under which sold",
+ "series": [
+  {
+   "name": "Painted film",
+   "values": [
+    12,
+    30
+   ]
+  },
+  {
+   "name": "Colored through",
+   "values": [
+    28,
+    10
+   ]
+  }
+ ]
+}

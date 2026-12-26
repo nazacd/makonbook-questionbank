@@ -1,0 +1,14 @@
+[
+ {
+  "qid": "english-m1-03",
+  "kind": "ambiguous",
+  "detail": "Choice A, \"justify,\" is defensible: Priya already suspects the die, does not want to rest on a few memorable rolls, and gathers better evidence, so \"To justify her suspicion, she rolled it six hundred times\" is natural and logical.",
+  "fix": "Replace choice A with a word that cannot fit, e.g. \"ignore.\""
+ },
+ {
+  "qid": "english-m1-22",
+  "kind": "fact",
+  "detail": "The physics is wrong. Thermal expansion of its dimensions is not why a warm bell sounds lower: uniform expansion at constant mass would by itself raise the frequency very slightly (f is proportional to (t/R^2)*sqrt(E/density), which grows as the square root of the linear size). The pitch falls because the metal's stiffness (elastic modulus) decreases as it warms.",
+  "fix": "Change the first sentence to: \"A bell’s pitch depends partly on the stiffness of its metal, and metal becomes slightly less stiff as it warms.\" The key and choices stay the same."
+ }
+]

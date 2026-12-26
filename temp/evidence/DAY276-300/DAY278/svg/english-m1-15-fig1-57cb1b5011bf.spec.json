@@ -1,0 +1,37 @@
+{
+ "type": "line",
+ "title": "Votes for two tunes by meeting",
+ "categories": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "y": [
+  0,
+  30,
+  3
+ ],
+ "ylabel": "Votes",
+ "xlabel": "Meeting",
+ "series": [
+  {
+   "name": "Tune A",
+   "values": [
+    18,
+    15,
+    12,
+    9
+   ]
+  },
+  {
+   "name": "Tune B",
+   "values": [
+    6,
+    11,
+    16,
+    21
+   ]
+  }
+ ]
+}

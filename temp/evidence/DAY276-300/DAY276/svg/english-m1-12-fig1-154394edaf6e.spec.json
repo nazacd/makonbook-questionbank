@@ -1,0 +1,27 @@
+{
+ "type": "bar",
+ "title": "Domino repairs by type of damage",
+ "categories": [
+  "Chipped corner",
+  "Faded dots",
+  "Cracked face",
+  "Warped tile"
+ ],
+ "y": [
+  0,
+  50,
+  10
+ ],
+ "ylabel": "Number of repairs",
+ "series": [
+  {
+   "name": "Repairs",
+   "values": [
+    40,
+    25,
+    15,
+    10
+   ]
+  }
+ ]
+}

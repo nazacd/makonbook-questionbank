@@ -1,0 +1,34 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  134,
+  158,
+  2
+ ],
+ "xnum": 1,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "(x-4)**2+139",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    1,
+    148
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Pace (seconds)"
+}

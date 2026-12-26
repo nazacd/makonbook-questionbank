@@ -1,0 +1,24 @@
+[
+ {
+  "qid": "english-m2-17",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "typo",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "The passage prints \"having struck first ______\" and every choice also begins with \"first\", so each completion reads \"first first\"."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "Two students sparring with foils may both be certain of having struck ______ only the official watching them can award the point."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Broken: the passage prints \"first\" before the blank and every choice repeats it, so even the key gives \"struck first first, but\"; deleting \"first\" from the passage makes C the one correct answer."
+ }
+]

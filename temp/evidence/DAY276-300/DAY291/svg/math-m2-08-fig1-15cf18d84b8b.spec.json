@@ -1,0 +1,26 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  14,
+  1
+ ],
+ "y": [
+  0,
+  30,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 5,
+ "xlabel": "Price per bag (dollars)",
+ "ylabel": "Weekly profit (dollars)",
+ "curves": [
+  {
+   "expr": "25-(x-7)**2",
+   "domain": [
+    2,
+    12
+   ]
+  }
+ ]
+}

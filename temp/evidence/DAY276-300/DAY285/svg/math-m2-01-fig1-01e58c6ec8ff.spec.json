@@ -1,0 +1,39 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  180,
+  15
+ ],
+ "xnum": 1,
+ "ynum": 30,
+ "curves": [
+  {
+   "expr": "15*x+45",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    45
+   ],
+   "label": "(0, 45)",
+   "offset": [
+    30,
+    10
+   ]
+  }
+ ],
+ "xlabel": "Time (hours)",
+ "ylabel": "Charge (dollars)"
+}

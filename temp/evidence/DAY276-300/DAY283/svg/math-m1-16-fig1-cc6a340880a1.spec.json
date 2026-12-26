@@ -1,0 +1,61 @@
+{
+ "type": "geometry",
+ "points": {
+  "O": [
+   0,
+   0
+  ],
+  "A": [
+   26,
+   0
+  ],
+  "B": [
+   8.9,
+   24.43
+  ]
+ },
+ "segments": [
+  [
+   "O",
+   "A",
+   {
+    "label": "26 cm",
+    "side": -1
+   }
+  ],
+  [
+   "O",
+   "B"
+  ]
+ ],
+ "circles": [
+  {
+   "center": "O",
+   "r": 26
+  }
+ ],
+ "angles": [
+  {
+   "at": "O",
+   "from": "A",
+   "to": "B",
+   "label": "θ",
+   "r": 26,
+   "gap": 16
+  }
+ ],
+ "names": {
+  "O": [
+   -12,
+   8
+  ],
+  "A": true,
+  "B": true
+ },
+ "dots": [
+  "O",
+  "A",
+  "B"
+ ],
+ "note": true
+}

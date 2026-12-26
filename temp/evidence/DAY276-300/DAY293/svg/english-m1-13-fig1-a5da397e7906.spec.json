@@ -1,0 +1,30 @@
+{
+ "type": "line",
+ "title": "Instruments awaiting repair",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "y": [
+  0,
+  30,
+  2
+ ],
+ "ylabel": "Instruments",
+ "xlabel": "Month",
+ "series": [
+  {
+   "name": "Awaiting repair",
+   "values": [
+    24,
+    20,
+    14,
+    8,
+    6
+   ]
+  }
+ ]
+}

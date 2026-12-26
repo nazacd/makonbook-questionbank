@@ -1,0 +1,61 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  30,
+  3
+ ],
+ "y": [
+  0,
+  30,
+  3
+ ],
+ "xnum": 6,
+ "ynum": 6,
+ "regions": [
+  {
+   "points": [
+    [
+     0,
+     6
+    ],
+    [
+     18,
+     6
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     24
+    ],
+    [
+     24,
+     0
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     6
+    ],
+    [
+     30,
+     6
+    ]
+   ]
+  }
+ ],
+ "xlabel": "Animation (minutes)",
+ "ylabel": "Live action (minutes)"
+}

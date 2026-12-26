@@ -1,0 +1,40 @@
+{
+ "x": [
+  0,
+  70,
+  10
+ ],
+ "y": [
+  0,
+  56,
+  7
+ ],
+ "xnum": 10,
+ "ynum": 7,
+ "curves": [
+  {
+   "expr": "49-0.7*x",
+   "domain": [
+    0,
+    70
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    10,
+    42
+   ]
+  },
+  {
+   "at": [
+    60,
+    7
+   ]
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Distance remaining (km)",
+ "type": "graph"
+}

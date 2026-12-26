@@ -1,0 +1,46 @@
+[
+ {
+  "qid": "english-m2-10",
+  "passage": "A fictional gallery reports each year’s attendance by counting how many times its front door opens. A volunteer suspects that this method overstates the number of individual visitors.",
+  "stem": "Which finding, if true, would most directly support the volunteer’s suspicion?",
+  "choices": {
+   "A": "Most visitors spend more than half an hour inside the gallery.",
+   "B": "The gallery’s door was replaced with a heavier one during the spring.",
+   "C": "Many visitors step out the front door to a nearby café and come back in several times during one visit.",
+   "D": "Attendance counted by the door was lower this year than in the year before."
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The gallery counts door openings. If one visitor goes out and comes back several times, the count rises although the number of visitors does not.\n\nA fails: time spent inside does not change the number of door openings per visitor.\nB fails: a heavier door does not show that openings outnumber visitors.\nD fails: a change from one year to the next does not show that the method overcounts.\n\n**Answer:** C",
+  "check": "",
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "day": "DAY276",
+  "action": "edit",
+  "note": "Made the re-entries use the front door that is counted."
+ },
+ {
+  "qid": "english-m2-25",
+  "passage": "While researching a topic, a student has taken the following notes:\n\n- A fictional town’s ball field can buy a manual scoreboard or an electronic one.\n- The manual board costs little and needs no power.\n- A volunteer must stand beside it to change the numbers.\n- The electronic board costs much more.\n- It can be updated from the announcer’s table.",
+  "stem": "The student wants to present a trade-off of choosing the electronic scoreboard. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+  "choices": {
+   "A": "The manual board costs little, but a volunteer must stand beside it to change the numbers.",
+   "B": "The electronic board costs much more than the manual one, which needs no power.",
+   "C": "The electronic board can be updated from the announcer’s table, while a volunteer must stand beside the manual board to change its numbers.",
+   "D": "The electronic board spares a volunteer from standing at the scoreboard, but it costs much more."
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "explanation": "A trade-off of choosing the electronic board must pair a benefit of that board with a drawback of it.\n\nA fails: this gives a trade-off of the manual board.\nB fails: this gives a drawback of the electronic board but no benefit of it.\nC fails: this gives only an advantage of the electronic board, with no drawback.\n\n**Answer:** D",
+  "check": "",
+  "skill": "Rhetorical Synthesis",
+  "domain": "Expression of Ideas",
+  "difficulty": "hard",
+  "day": "DAY276",
+  "action": "edit",
+  "note": "Made a distractor give only an advantage, so it cannot be read as a trade-off."
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "x": [
+  0,
+  136,
+  17
+ ],
+ "y": [
+  0,
+  102,
+  17
+ ],
+ "xnum": 34,
+ "ynum": 17,
+ "xlabel": "Horizontal distance (feet)",
+ "ylabel": "Height (inches)",
+ "curves": [
+  {
+   "expr": "-(x-68)**2/272+85",
+   "domain": [
+    0,
+    136
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    68
+   ]
+  },
+  {
+   "at": [
+    68,
+    85
+   ]
+  }
+ ],
+ "type": "graph"
+}

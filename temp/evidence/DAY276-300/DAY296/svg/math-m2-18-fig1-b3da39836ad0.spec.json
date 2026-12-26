@@ -1,0 +1,57 @@
+{
+ "x": [
+  0,
+  30,
+  3
+ ],
+ "y": [
+  0,
+  90,
+  9
+ ],
+ "xnum": 6,
+ "ynum": 18,
+ "curves": [
+  {
+   "expr": "3*x",
+   "domain": [
+    0,
+    30
+   ]
+  },
+  {
+   "expr": "36+x",
+   "domain": [
+    0,
+    30
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    18,
+    54
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    26,
+    86
+   ],
+   "text": "A"
+  },
+  {
+   "at": [
+    28,
+    70
+   ],
+   "text": "B"
+  }
+ ],
+ "xlabel": "Time (seconds)",
+ "ylabel": "Distance (feet)",
+ "type": "graph"
+}

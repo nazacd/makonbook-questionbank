@@ -1,0 +1,46 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  50,
+  5
+ ],
+ "y": [
+  0,
+  66,
+  6
+ ],
+ "xnum": 10,
+ "ynum": 12,
+ "curves": [
+  {
+   "expr": "43-x",
+   "domain": [
+    0,
+    43
+   ]
+  },
+  {
+   "expr": "63-1.8*x",
+   "domain": [
+    0,
+    35
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    25,
+    18
+   ],
+   "label": "(25, 18)",
+   "offset": [
+    35,
+    -10
+   ]
+  }
+ ],
+ "xlabel": "Adult tickets",
+ "ylabel": "Student tickets"
+}

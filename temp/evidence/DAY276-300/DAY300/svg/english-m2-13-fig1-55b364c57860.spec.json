@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Whistle checks per match",
+ "categories": [
+  "Referee P",
+  "Referee Q",
+  "Referee R"
+ ],
+ "y": [
+  0,
+  10,
+  1
+ ],
+ "ylabel": "Average checks",
+ "series": [
+  {
+   "name": "First half",
+   "values": [
+    6,
+    3,
+    8
+   ]
+  },
+  {
+   "name": "Second half",
+   "values": [
+    7,
+    9,
+    4
+   ]
+  }
+ ]
+}

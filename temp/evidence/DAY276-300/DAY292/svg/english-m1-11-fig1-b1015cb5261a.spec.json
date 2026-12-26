@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Listeners who restated the rule correctly",
+ "categories": [
+  "Technical terms",
+  "Everyday words"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "ylabel": "Percent",
+ "xlabel": "Wording of description",
+ "series": [
+  {
+   "name": "Fencers",
+   "values": [
+    90,
+    88
+   ]
+  },
+  {
+   "name": "Non-fencers",
+   "values": [
+    25,
+    70
+   ]
+  }
+ ]
+}

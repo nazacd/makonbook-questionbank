@@ -1,0 +1,41 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "curves": [
+  {
+   "expr": "35+5*x"
+  },
+  {
+   "expr": "10*x"
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    2,
+    52
+   ],
+   "text": "Lena"
+  },
+  {
+   "at": [
+    3,
+    20
+   ],
+   "text": "Omar"
+  }
+ ],
+ "xlabel": "Time (minutes)",
+ "ylabel": "Pieces placed"
+}

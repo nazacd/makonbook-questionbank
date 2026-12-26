@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Missed entrances in one month",
+ "categories": [
+  "Door 1",
+  "Door 2",
+  "Door 3",
+  "Door 4"
+ ],
+ "y": [
+  0,
+  16,
+  2
+ ],
+ "ylabel": "Missed entrances",
+ "xlabel": "Stage door",
+ "series": [
+  {
+   "name": "Missed",
+   "values": [
+    14,
+    3,
+    8,
+    6
+   ]
+  }
+ ]
+}

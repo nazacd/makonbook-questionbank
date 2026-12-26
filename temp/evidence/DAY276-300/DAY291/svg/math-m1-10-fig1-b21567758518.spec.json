@@ -1,0 +1,28 @@
+{
+ "type": "bar",
+ "title": "Four of Five Numbers",
+ "categories": [
+  "First",
+  "Second",
+  "Third",
+  "Fourth"
+ ],
+ "y": [
+  0,
+  90,
+  5
+ ],
+ "ylabel": "Value",
+ "xlabel": "Number",
+ "series": [
+  {
+   "name": "Value",
+   "values": [
+    55,
+    85,
+    60,
+    70
+   ]
+  }
+ ]
+}

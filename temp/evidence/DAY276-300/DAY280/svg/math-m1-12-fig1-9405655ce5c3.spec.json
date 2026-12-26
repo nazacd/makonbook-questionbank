@@ -1,0 +1,50 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  12,
+  1
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xnum": 2,
+ "ynum": 20,
+ "xlabel": "Side length (inches)",
+ "ylabel": "Price (dollars)",
+ "curves": [
+  {
+   "expr": "0.5*x**2+22",
+   "domain": [
+    0,
+    12
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    22
+   ],
+   "label": "(0, 22)",
+   "offset": [
+    28,
+    14
+   ]
+  },
+  {
+   "at": [
+    10,
+    72
+   ],
+   "label": "(10, 72)",
+   "offset": [
+    -32,
+    -10
+   ]
+  }
+ ]
+}

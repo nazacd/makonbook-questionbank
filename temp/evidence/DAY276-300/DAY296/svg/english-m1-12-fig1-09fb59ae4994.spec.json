@@ -1,0 +1,34 @@
+{
+ "type": "bar",
+ "title": "Votes for Each Proposed Ending",
+ "categories": [
+  "Fox",
+  "Owl",
+  "Hare"
+ ],
+ "y": [
+  0,
+  40,
+  2
+ ],
+ "ylabel": "Number of votes",
+ "xlabel": "Ending",
+ "series": [
+  {
+   "name": "Children",
+   "values": [
+    34,
+    12,
+    8
+   ]
+  },
+  {
+   "name": "Adults",
+   "values": [
+    10,
+    28,
+    14
+   ]
+  }
+ ]
+}

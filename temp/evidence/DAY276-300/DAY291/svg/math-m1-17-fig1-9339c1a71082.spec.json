@@ -1,0 +1,55 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "xlabel": "Time (minutes)",
+ "ylabel": "Pieces placed",
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     11
+    ],
+    [
+     8,
+     59
+    ]
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    3,
+    29
+   ],
+   "label": "(3, 29)",
+   "offset": [
+    14,
+    12
+   ]
+  },
+  {
+   "at": [
+    7,
+    53
+   ],
+   "label": "(7, 53)",
+   "offset": [
+    -44,
+    -10
+   ]
+  }
+ ]
+}

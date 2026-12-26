@@ -1,0 +1,50 @@
+[
+ {
+  "qid": "english-m1-16",
+  "verdict": "broken",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "grammar",
+    "severity": "blocking",
+    "source": "question",
+    "detail": "With \"As for\" in every choice, \"As for who drew her, or why the last three pages were left blank, remains unknown\" has no subject for \"remains\", so no choice is correct."
+   }
+  ],
+  "proposed_fix": {
+   "passage": "The flip book in the attic has no title and no signature. Its forty pages show a girl releasing a red ______ who drew her, or why the last three pages were left blank, nobody knows."
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Broken: with every choice the last sentence reads \"As for who drew her, or why ..., remains unknown\", which has no subject, so no choice gives Standard English; ending it with \"nobody knows\" makes D the one correct answer."
+ },
+ {
+  "qid": "english-m2-20",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key D stands: the singular verb in \"troupe ... keeps\" marks the noun as singular, so the consistent possessive is \"its\"; \"their\" has no plural antecedent."
+ },
+ {
+  "qid": "english-m2-24",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key A stands: the baker's evasive reply keeps the secret, so it reinforces \"No one mentions it to visitors\" and does not contrast with it."
+ }
+]

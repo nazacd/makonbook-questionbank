@@ -1,0 +1,40 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  8,
+  1
+ ],
+ "y": [
+  0,
+  50,
+  5
+ ],
+ "xnum": 1,
+ "ynum": 10,
+ "xlabel": "Time (minutes)",
+ "ylabel": "Number of tiles",
+ "curves": [
+  {
+   "expr": "4*x+15",
+   "domain": [
+    0,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "at": [
+    0,
+    15
+   ]
+  },
+  {
+   "at": [
+    5,
+    35
+   ]
+  }
+ ]
+}

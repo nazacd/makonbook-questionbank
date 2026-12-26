@@ -1,0 +1,37 @@
+{
+ "type": "bar",
+ "title": "Listeners’ guesses about each song",
+ "categories": [
+  "P",
+  "Q",
+  "R",
+  "S"
+ ],
+ "y": [
+  0,
+  100,
+  10
+ ],
+ "xlabel": "Song",
+ "ylabel": "Listeners (%)",
+ "series": [
+  {
+   "name": "Sleep song",
+   "values": [
+    82,
+    71,
+    64,
+    23
+   ]
+  },
+  {
+   "name": "Another purpose",
+   "values": [
+    18,
+    29,
+    36,
+    77
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "qid": "english-m1-09",
+  "passage": "A student claims that the speaker of an original poem presents a cello, a large relative of the violin, as so big that it seems less like an object she holds than like another person sharing the room.",
+  "stem": "Which quotation from the poem most effectively illustrates the claim?",
+  "choices": {
+   "A": "“I tune it slowly, string by string, / and wait for the pitch to settle.”",
+   "B": "“Its case is scuffed along one side / from years of station stairs.”",
+   "C": "“My teacher said the wood was old, / much older than her mother.”",
+   "D": "“It takes the other chair, and more; / I ask its pardon, edging past.”"
+  },
+  "key": "D",
+  "accepted": [],
+  "figures": [],
+  "explanation": "The cello takes a whole chair and more, and the speaker apologizes to it as she would to a person.\n\nA fails: tuning shows handling an object, not its size or presence as a person.\nB fails: a scuffed case shows age and travel.\nC fails: this is about how old the wood is, not how big the cello is.\n\n**Answer:** D",
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "check": "",
+  "day": "DAY279",
+  "action": "edit",
+  "note": "Reworded the claim so that it no longer promises a poem that is not printed."
+ },
+ {
+  "qid": "english-m1-11",
+  "passage": "**Dana’s Checks of the Neighbor’s Damaged Barometer**\n\n| Day | True pressure (hPa) | Barometer reading (hPa) |\n|---|---|---|\n| Monday | 1012 | 996 |\n| Tuesday | 1008 | 992 |\n| Wednesday | 1015 | 999 |\n\nIn an original story, Dana drops a neighbor’s barometer and, too embarrassed to say much, sets out to make amends by working out exactly how far off it now is. She concludes that on all three days, ______",
+  "stem": "Which choice most effectively uses data from the table to complete the statement?",
+  "choices": {
+   "A": "the barometer read 16 hPa below the true pressure.",
+   "B": "the barometer read 16 hPa above the true pressure.",
+   "C": "the barometer showed the same reading despite changes in pressure.",
+   "D": "the true pressure was lower than the barometer’s reading."
+  },
+  "key": "A",
+  "accepted": [],
+  "figures": [],
+  "explanation": "1012 − 996, 1008 − 992, and 1015 − 999 all equal 16, with the reading below the true value.\n\nB fails: each reading is lower than the true pressure, not higher.\nC fails: the readings were 996, 992, and 999, which differ.\nD fails: the true pressure was higher than the reading every day.\n\n**Answer:** A",
+  "skill": "Command of Evidence (Quantitative)",
+  "domain": "Information and Ideas",
+  "difficulty": "easy",
+  "check": "",
+  "day": "DAY279",
+  "action": "edit",
+  "note": "Retitled the table to match its data; a title with 'True Pressure and Readings' triggered a lint REPEAT with DAY257 english-m1-14 (0.46), this one does not."
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Response of one untouched string",
+ "categories": [
+  "90",
+  "100",
+  "110",
+  "120",
+  "130"
+ ],
+ "y": [
+  0,
+  40,
+  5
+ ],
+ "xlabel": "Speaker frequency (hertz)",
+ "ylabel": "Vibration strength (units)",
+ "series": [
+  {
+   "name": "Strength",
+   "values": [
+    4,
+    9,
+    38,
+    11,
+    5
+   ]
+  }
+ ]
+}

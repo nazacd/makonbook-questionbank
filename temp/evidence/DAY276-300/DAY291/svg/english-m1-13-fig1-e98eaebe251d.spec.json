@@ -1,0 +1,33 @@
+{
+ "type": "bar",
+ "title": "Who should decide the design",
+ "categories": [
+  "Artist",
+  "Residents' vote",
+  "Town panel"
+ ],
+ "y": [
+  0,
+  60,
+  10
+ ],
+ "ylabel": "Percent of respondents",
+ "series": [
+  {
+   "name": "Riverside",
+   "values": [
+    20,
+    55,
+    25
+   ]
+  },
+  {
+   "name": "Hillcrest",
+   "values": [
+    35,
+    40,
+    25
+   ]
+  }
+ ]
+}

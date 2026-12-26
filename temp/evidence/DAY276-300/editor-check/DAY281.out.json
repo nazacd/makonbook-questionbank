@@ -1,0 +1,20 @@
+[
+ {
+  "qid": "english-m1-16",
+  "kind": "ambiguous",
+  "detail": "The keyed answer is itself ungrammatical in context: 'As for who drew her, or why the last three pages were left blank, remains unknown.' 'As for ...' is an introductory prepositional phrase, so 'remains' has no subject. No choice yields a correct text.",
+  "fix": "End the passage with 'left blank, that remains unknown.' (insert 'that' before 'remains'); choices and key stay the same."
+ },
+ {
+  "qid": "english-m1-21",
+  "kind": "ambiguous",
+  "detail": "Choice A is defensible: 'By the end of the month, she will play simple tunes with both hands' is standard English after a past-tense sentence, because nothing says the month is over (the lessons may have begun earlier this month).",
+  "fix": "Change 'By the end of the month' to 'By the end of that month' and 'where middle C is' to 'where middle C was', so that the whole account is clearly past."
+ },
+ {
+  "qid": "english-m2-11",
+  "kind": "finish",
+  "detail": "The table title 'Gap Between a Wooden Frame’s Corner Joint' is ungrammatical: 'between' needs two things, and the joint is one.",
+  "fix": "Change the title to 'Gap in a Wooden Frame’s Corner Joint in a Hypothetical Test' or 'Gap Width at a Wooden Frame’s Corner Joint (Hypothetical Test)'."
+ }
+]

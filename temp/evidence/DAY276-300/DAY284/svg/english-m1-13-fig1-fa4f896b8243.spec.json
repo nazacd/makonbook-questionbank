@@ -1,0 +1,31 @@
+{
+ "type": "bar",
+ "title": "Hypothetical Club Games",
+ "categories": [
+  "Cautious",
+  "Risky"
+ ],
+ "y": [
+  0,
+  60,
+  5
+ ],
+ "ylabel": "Percent of games",
+ "xlabel": "Style of play",
+ "series": [
+  {
+   "name": "Won",
+   "values": [
+    30,
+    45
+   ]
+  },
+  {
+   "name": "Lost",
+   "values": [
+    15,
+    40
+   ]
+  }
+ ]
+}

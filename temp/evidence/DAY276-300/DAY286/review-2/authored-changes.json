@@ -1,0 +1,45 @@
+[
+ {
+  "qid": "english-m2-08",
+  "passage": "In a hypothetical school orchestra, players began making more mistakes in one passage after receiving new copies of the sheet music. The notes were identical to those on the old copies. A student proposes that the cause was the new layout, which forced a page turn in the middle of the passage.",
+  "stem": "Which finding, if true, would most directly support the student’s proposal?",
+  "choices": {
+   "A": "Errors stayed high when players returned to the old copies, which had no turn in that passage.",
+   "B": "Errors fell to their old level when the new pages were rearranged so that no turn interrupted the passage.",
+   "C": "The new copies were printed on brighter paper than the old ones and in slightly darker ink.",
+   "D": "Players who received the new copies first made about as many errors in the passage as those who received them last."
+  },
+  "key": "B",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Removing only the page turn and seeing errors fall isolates it as the cause.\n\nA fails: that would point away from the new layout.\nC fails: this suggests another possible cause, not the page turn.\nD fails: when players received the copies says nothing about whether the page turn caused the errors.\n\n**Answer:** B",
+  "skill": "Command of Evidence (Textual)",
+  "domain": "Information and Ideas",
+  "difficulty": "medium",
+  "check": "",
+  "day": "DAY286",
+  "action": "edit",
+  "note": "Replaced D, which acted as a control supporting the proposal, with a finding that has no bearing on the page turn."
+ },
+ {
+  "qid": "english-m2-17",
+  "passage": "Two students sparring with foils may both be certain of having struck ______ only the official watching them can award the point.",
+  "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+  "choices": {
+   "A": "first but,",
+   "B": "first,",
+   "C": "first, but",
+   "D": "first"
+  },
+  "key": "C",
+  "accepted": [],
+  "figures": [],
+  "explanation": "Two independent clauses are joined with a comma and a coordinating conjunction.\n\nA fails: the comma belongs before “but,” not after it.\nB fails: a comma alone creates a comma splice.\nD fails: no punctuation or conjunction fuses the two clauses.\n\n**Answer:** C",
+  "skill": "Boundaries",
+  "domain": "Standard English Conventions",
+  "difficulty": "medium",
+  "day": "DAY286",
+  "action": "edit",
+  "note": "Removed the duplicated word \"first\" before the blank."
+ }
+]

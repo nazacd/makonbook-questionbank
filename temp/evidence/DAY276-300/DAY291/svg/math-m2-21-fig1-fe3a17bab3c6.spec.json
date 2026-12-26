@@ -1,0 +1,59 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  10,
+  1
+ ],
+ "y": [
+  0,
+  225,
+  25
+ ],
+ "xnum": 1,
+ "ynum": 25,
+ "xlabel": "Number of classes",
+ "ylabel": "Total cost (dollars)",
+ "segments": [
+  {
+   "points": [
+    [
+     0,
+     75
+    ],
+    [
+     10,
+     175
+    ]
+   ]
+  },
+  {
+   "points": [
+    [
+     0,
+     25
+    ],
+    [
+     10,
+     225
+    ]
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "at": [
+    1,
+    100
+   ],
+   "text": "P"
+  },
+  {
+   "at": [
+    9,
+    188
+   ],
+   "text": "Q"
+  }
+ ]
+}

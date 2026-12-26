@@ -1,0 +1,38 @@
+[
+ {
+  "qid": "english-m2-03",
+  "verdict": "key_correct",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [],
+  "proposed_fix": null,
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Key B stands: the rerouted bus line was not what members had assumed, and the text presents it as certain, simple and not aimed at the club, which rules out the other choices."
+ },
+ {
+  "qid": "english-m2-05",
+  "verdict": "ambiguous",
+  "proposed_key": null,
+  "proof": null,
+  "accepted": null,
+  "transcription_fix": null,
+  "issues": [
+   {
+    "kind": "ambiguous",
+    "severity": "content",
+    "source": "question",
+    "detail": "Both \"paradoxical\" and \"inconspicuous\" can complete \"its most ______ product\": spontaneity from drilling is a seeming contradiction, while \"no sign of it shows on the surface\" describes the training and not the admired spontaneity."
+   }
+  ],
+  "proposed_fix": {
+   "choices.D": "negligible",
+   "key": "B"
+  },
+  "explanation": null,
+  "answer_stated": null,
+  "reason": "Ambiguous: spontaneity as a product of years of drilling is naturally \"paradoxical\" (B), and the text calls the spontaneity something the audience admires, so what is hidden is the training and not the product, which weakens \"inconspicuous\" (D)."
+ }
+]

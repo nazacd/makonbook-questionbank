@@ -1,0 +1,33 @@
+{
+ "type": "graph",
+ "x": [
+  0,
+  60,
+  4
+ ],
+ "y": [
+  0,
+  28,
+  4
+ ],
+ "xnum": 8,
+ "ynum": 4,
+ "curves": [
+  {
+   "expr": "24-x",
+   "domain": [
+    0,
+    24
+   ]
+  },
+  {
+   "expr": "(112-2*x)/6",
+   "domain": [
+    0,
+    56
+   ]
+  }
+ ],
+ "xlabel": "Number of small boxes",
+ "ylabel": "Number of large boxes"
+}

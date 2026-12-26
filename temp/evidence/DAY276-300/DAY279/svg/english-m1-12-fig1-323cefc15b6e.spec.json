@@ -1,0 +1,30 @@
+{
+ "type": "bar",
+ "title": "Laps completed before derailing",
+ "categories": [
+  "Sharp curve",
+  "Gentle curve"
+ ],
+ "y": [
+  0,
+  30,
+  5
+ ],
+ "ylabel": "Number of laps",
+ "series": [
+  {
+   "name": "Light car",
+   "values": [
+    5,
+    20
+   ]
+  },
+  {
+   "name": "Weighted car",
+   "values": [
+    15,
+    25
+   ]
+  }
+ ]
+}
